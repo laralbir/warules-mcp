@@ -32,6 +32,7 @@ const state = {
   meta: null,
   glossary: [],
   activeLanguage: "en",
+  lastHighlightTerms: [],
   debounceTimer: null,
 };
 
@@ -357,9 +358,36 @@ function buildFtsMatchQuery(rawQuery) {
     }
   }
 
+  const highlightTerms = [];
+  const hlSeen = new Set();
+  for (const tok of tokens) {
+    const low = tok.toLowerCase();
+    if (low.length >= 2 && !hlSeen.has(low)) {
+      hlSeen.add(low);
+      highlightTerms.push(tok);
+    }
+  }
+  for (const [esPhrase, enEquivalents] of state.glossary) {
+    const pattern = new RegExp(
+      `(?:^|[^\\p{L}\\p{N}_])${escapeRegExp(esPhrase)}(?:$|[^\\p{L}\\p{N}_])`,
+      "iu",
+    );
+    if (pattern.test(normalizedText)) {
+      for (const eq of enEquivalents) {
+        const low = eq.toLowerCase();
+        if (low.length >= 2 && !hlSeen.has(low)) {
+          hlSeen.add(low);
+          highlightTerms.push(eq);
+        }
+      }
+    }
+  }
+  highlightTerms.sort((a, b) => b.length - a.length);
+
   return {
     ftsQuery: terms.length ? terms.join(" OR ") : null,
     expandedNotes,
+    highlightTerms,
   };
 }
 
@@ -433,7 +461,7 @@ function searchSections({ query, book, category, statusMode, language, limit = 2
   // Browse mode when query is empty but at least one filter is active
   if (!trimmed) {
     if (!book && !category && statusMode === "active") {
-      return { mode: "idle", results: [], expandedNotes: [], statusNote: null };
+      return { mode: "idle", results: [], expandedNotes: [], highlightTerms: [], statusNote: null };
     }
     const clauses = ["s.language = ?", statusInfo.sql];
     const params = [language, ...statusInfo.params];
@@ -474,6 +502,7 @@ function searchSections({ query, book, category, statusMode, language, limit = 2
         ),
       })),
       expandedNotes: [],
+      highlightTerms: [],
       statusNote: statusInfo.note,
     };
   }
@@ -514,7 +543,7 @@ function searchSections({ query, book, category, statusMode, language, limit = 2
   }
 
   // Layer 2: FTS5 BM25 search with ES-EN glossary expansion
-  const { ftsQuery, expandedNotes } = buildFtsMatchQuery(trimmed);
+  const { ftsQuery, expandedNotes, highlightTerms } = buildFtsMatchQuery(trimmed);
   const finalScores = new Map();
   if (ftsQuery) {
     const ftsClauses = ["sections_fts MATCH ?", "s.language = ?", statusInfo.sql];
@@ -569,6 +598,7 @@ function searchSections({ query, book, category, statusMode, language, limit = 2
       mode: "search",
       results: [],
       expandedNotes,
+      highlightTerms,
       statusNote: statusInfo.note,
     };
   }
@@ -613,14 +643,47 @@ function searchSections({ query, book, category, statusMode, language, limit = 2
     mode: "search",
     results,
     expandedNotes,
+    highlightTerms,
     statusNote: statusInfo.note,
   };
 }
 
+function cleanPdfDisplayText(rawText) {
+  return String(rawText || "")
+    .replace(/\r\n?/g, "\n")
+    .split("\n")
+    .map((line) => {
+      const trimmed = line.trim();
+      if (!trimmed) return "";
+      const bulletReplaced = trimmed.replace(/^(?:[\uE000-\uF8FF•▪▫■□◦‣●]+\s*|·\s+)/, "- ");
+      return bulletReplaced.replace(/[\uE000-\uF8FF]+/g, "").trim();
+    })
+    .join("\n");
+}
+
 function truncateSnippet(text, maxChars = 320) {
-  const clean = String(text || "").replace(/\s+/g, " ").trim();
+  const clean = cleanPdfDisplayText(text)
+    .replace(/^-\s+/gm, "• ")
+    .replace(/\s+/g, " ")
+    .trim();
   if (clean.length <= maxChars) return clean;
   return `${clean.slice(0, maxChars - 1).trimEnd()}…`;
+}
+
+function transformOutsideHtmlTags(html, transformFn) {
+  return html
+    .split(/(<[^>]+>)/g)
+    .map((part) => (part.startsWith("<") && part.endsWith(">") ? part : transformFn(part)))
+    .join("");
+}
+
+function highlightOutsideHtmlTags(html, terms) {
+  const valid = (terms || []).filter((t) => t && t.length >= 2);
+  if (!valid.length) return html;
+  const pattern = new RegExp(`(${valid.map(escapeRegExp).join("|")})`, "gi");
+  return transformOutsideHtmlTags(html, (chunk) =>
+    chunk.replace(pattern, '<mark class="search-hl">$1</mark>'),
+  );
 }
 
 function createBadge(text, className = "badge") {
@@ -690,13 +753,15 @@ function renderResults(payload) {
 
     const title = document.createElement("h3");
     title.className = "result-title";
-    title.textContent = item.article_ref
-      ? `${item.article_ref} — ${item.title}`
-      : item.title;
+    const titleStr = item.article_ref ? `${item.article_ref} — ${item.title}` : item.title;
+    title.innerHTML = highlightOutsideHtmlTags(escapeHtml(titleStr), payload.highlightTerms);
 
     const snippet = document.createElement("p");
     snippet.className = "result-snippet";
-    snippet.textContent = truncateSnippet(item.body);
+    snippet.innerHTML = highlightOutsideHtmlTags(
+      escapeHtml(truncateSnippet(item.body)),
+      payload.highlightTerms,
+    );
 
     const footer = document.createElement("div");
     footer.className = "result-footer";
@@ -736,8 +801,28 @@ function renderResults(payload) {
   }
 }
 
-/* Safe Markdown + Markdown Table renderer (escapes HTML first) */
-function renderInlineMarkdown(escapedText) {
+/* Safe Rich-Text Markdown + Table + Callout renderer (escapes HTML first) */
+const REF_BANNER_LINE_RE = /^(?:Book\s+(?:5\.1|[1-7])|Chapter\s+\d+|Art(?:icle|\.)\s*\d+(?:\.\d+)+)/i;
+const RULING_HEAD_RE =
+  /^(Response(?:\s+as\s+approved[^:]*)?|Decision|Answer|Interpretation(?:\s+of[^:]*)?|Conclusion|Ruling)\s*:\s*(.*)$/i;
+const SUB_ARTICLE_START_RE = /^(\d+(?:\.\d+){1,4}\.?)(?=\s|$)/;
+const INLINE_REF_RE =
+  /(?:Book\s+(5\.1|[1-7])(?:\s*,\s*Chapter\s+\d+)?\s*,\s*)?(?:Art(?:icle|\.)?|Rule)\s+(\d+(?:\.\d+){1,4})\.?/gi;
+const ABBREV_END_RE = /(?:etc|e\.g|i\.e|Art|No|Fig|vs|v|Ch|Sec)\.$|,$/i;
+const SENTENCE_END_RE = /[.!?:”"’']$/;
+
+function linkifyInlineReferences(html) {
+  return transformOutsideHtmlTags(html, (chunk) =>
+    chunk.replace(INLINE_REF_RE, (fullMatch, bookGroup, artRef) => {
+      const cleanArt = String(artRef || "").replace(/\.+$/, "");
+      if (!cleanArt) return fullMatch;
+      const bookAttr = bookGroup ? ` data-ref-book="${escapeHtml(bookGroup)}"` : "";
+      return `<button type="button" class="inline-ref-link" data-ref-article="${escapeHtml(cleanArt)}"${bookAttr}>${fullMatch}</button>`;
+    }),
+  );
+}
+
+function renderInlineMarkdown(escapedText, highlightTerms = []) {
   let out = escapedText;
   // Inline code
   out = out.replace(/`([^`]+)`/g, "<code>$1</code>");
@@ -751,7 +836,27 @@ function renderInlineMarkdown(escapedText) {
     if (!safe) return label;
     return `<a href="${escapeHtml(safe)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
   });
+  // Quoted rule excerpts (“...” or "...") >= 12 chars
+  out = out.replace(/“([^”]{12,})”/g, '<q class="rule-quote">“$1”</q>');
+  out = out.replace(/&quot;([^&]{12,})&quot;/g, '<q class="rule-quote">“$1”</q>');
+  // Clickable article references
+  out = linkifyInlineReferences(out);
+  // Highlight search terms safely
+  if (highlightTerms.length) {
+    out = highlightOutsideHtmlTags(out, highlightTerms);
+  }
   return out;
+}
+
+function renderParagraphHtml(text, highlightTerms = []) {
+  let escaped = escapeHtml(text);
+  let prefixBadge = "";
+  const subMatch = escaped.match(SUB_ARTICLE_START_RE);
+  if (subMatch) {
+    prefixBadge = `<span class="article-num-badge">${subMatch[1]}</span> `;
+    escaped = escaped.slice(subMatch[0].length).trimStart();
+  }
+  return `<p>${prefixBadge}${renderInlineMarkdown(escaped, highlightTerms)}</p>`;
 }
 
 function splitTableCells(line) {
@@ -768,10 +873,76 @@ function isTableSeparatorLine(line) {
   );
 }
 
-function renderMarkdownSafe(markdownText) {
-  const lines = String(markdownText || "").replace(/\r\n?/g, "\n").split("\n");
+function isBulletLine(trimmed) {
+  return /^[-*+]\s+/.test(trimmed);
+}
+
+function isOrderedLine(trimmed) {
+  return /^\d+\.\s+/.test(trimmed);
+}
+
+function isBlockBoundary(lines, idx) {
+  const current = lines[idx].trim();
+  if (!current) return true;
+  if (
+    current.startsWith("```") ||
+    /^#{1,6}\s+/.test(current) ||
+    current.startsWith(">") ||
+    isBulletLine(current) ||
+    isOrderedLine(current) ||
+    RULING_HEAD_RE.test(current) ||
+    SUB_ARTICLE_START_RE.test(current) ||
+    (current.includes("|") && idx + 1 < lines.length && isTableSeparatorLine(lines[idx + 1]))
+  ) {
+    return true;
+  }
+  return false;
+}
+
+function shouldBreakParagraphAfter(lineText) {
+  const trimmed = lineText.trim();
+  if (!trimmed) return true;
+  if (ABBREV_END_RE.test(trimmed)) return false;
+  return SENTENCE_END_RE.test(trimmed);
+}
+
+function renderMarkdownSafe(markdownText, highlightTerms = []) {
+  const lines = cleanPdfDisplayText(markdownText).split("\n");
   const blocks = [];
   let i = 0;
+
+  // Optional leading normative reference banner in Interpretations / Bylaws
+  const refLines = [];
+  let scan = 0;
+  while (scan < lines.length && scan < 6) {
+    const t = lines[scan].trim();
+    if (!t) {
+      if (refLines.length) break;
+      scan += 1;
+      continue;
+    }
+    if (REF_BANNER_LINE_RE.test(t) && t.length <= 120) {
+      refLines.push(t);
+      scan += 1;
+    } else {
+      break;
+    }
+  }
+  if (refLines.length > 0 && scan < lines.length) {
+    const joinedRefs = refLines.join(" ");
+    blocks.push(
+      `<div class="ref-banner"><span class="ref-banner-label">Referencias citadas</span><p>${renderInlineMarkdown(escapeHtml(joinedRefs), highlightTerms)}</p></div>`,
+    );
+    i = scan;
+  }
+
+  let inRulingCallout = false;
+  const closeRulingIfOpen = () => {
+    if (inRulingCallout) {
+      blocks.push("</div></section>");
+      inRulingCallout = false;
+    }
+  };
 
   while (i < lines.length) {
     const line = lines[i];
@@ -779,6 +950,37 @@ function renderMarkdownSafe(markdownText) {
 
     if (!trimmed) {
       i += 1;
+      continue;
+    }
+
+    // Ruling / Decision callout start (supports 1- or 2-line wrapped headers)
+    let rulingMatch = trimmed.match(RULING_HEAD_RE);
+    let rulingConsumedLines = 1;
+    if (
+      !rulingMatch &&
+      /^(?:Response|Decision|Answer|Interpretation|Conclusion|Ruling)\b/i.test(trimmed) &&
+      i + 1 < lines.length &&
+      lines[i + 1].trim()
+    ) {
+      const twoLine = `${trimmed} ${lines[i + 1].trim()}`;
+      const twoMatch = twoLine.match(RULING_HEAD_RE);
+      if (twoMatch) {
+        rulingMatch = twoMatch;
+        rulingConsumedLines = 2;
+      }
+    }
+    if (rulingMatch) {
+      closeRulingIfOpen();
+      const headLabel = rulingMatch[1].trim();
+      const inlineRest = rulingMatch[2].trim();
+      blocks.push(
+        `<section class="ruling-callout"><div class="ruling-callout-head">${escapeHtml(headLabel)}</div><div class="ruling-callout-body">`,
+      );
+      inRulingCallout = true;
+      if (inlineRest) {
+        blocks.push(renderParagraphHtml(inlineRest, highlightTerms));
+      }
+      i += rulingConsumedLines;
       continue;
     }
 
@@ -798,8 +1000,11 @@ function renderMarkdownSafe(markdownText) {
     // Headings
     const headingMatch = trimmed.match(/^(#{1,6})\s+(.+)$/);
     if (headingMatch) {
+      closeRulingIfOpen();
       const level = Math.min(headingMatch[1].length + 2, 6);
-      blocks.push(`<h${level}>${renderInlineMarkdown(escapeHtml(headingMatch[2]))}</h${level}>`);
+      blocks.push(
+        `<h${level}>${renderInlineMarkdown(escapeHtml(headingMatch[2]), highlightTerms)}</h${level}>`,
+      );
       i += 1;
       continue;
     }
@@ -819,7 +1024,7 @@ function renderMarkdownSafe(markdownText) {
         i += 1;
       }
       const theadHtml = `<thead><tr>${headers
-        .map((h) => `<th scope="col">${renderInlineMarkdown(escapeHtml(h))}</th>`)
+        .map((h) => `<th scope="col">${renderInlineMarkdown(escapeHtml(h), highlightTerms)}</th>`)
         .join("")}</tr></thead>`;
       const tbodyHtml = `<tbody>${bodyRows
         .map(
@@ -827,7 +1032,7 @@ function renderMarkdownSafe(markdownText) {
             `<tr>${headers
               .map((h, colIdx) => {
                 const cellVal = row[colIdx] ?? "";
-                return `<td data-label="${escapeHtml(h)}">${renderInlineMarkdown(escapeHtml(cellVal))}</td>`;
+                return `<td data-label="${escapeHtml(h)}">${renderInlineMarkdown(escapeHtml(cellVal), highlightTerms)}</td>`;
               })
               .join("")}</tr>`,
         )
@@ -846,58 +1051,80 @@ function renderMarkdownSafe(markdownText) {
         i += 1;
       }
       blocks.push(
-        `<blockquote><p>${renderInlineMarkdown(escapeHtml(quoteLines.join(" ")))}</p></blockquote>`,
+        `<blockquote><p>${renderInlineMarkdown(escapeHtml(quoteLines.join(" ")), highlightTerms)}</p></blockquote>`,
       );
       continue;
     }
 
-    // Unordered list
-    if (/^[-*+]\s+/.test(trimmed)) {
+    // Unordered list (with smart PDF continuation merging)
+    if (isBulletLine(trimmed)) {
       const items = [];
-      while (i < lines.length && /^[-*+]\s+/.test(lines[i].trim())) {
-        items.push(
-          `<li>${renderInlineMarkdown(escapeHtml(lines[i].trim().replace(/^[-*+]\s+/, "")))}</li>`,
-        );
+      while (i < lines.length && isBulletLine(lines[i].trim())) {
+        let itemText = lines[i].trim().replace(/^[-*+]\s+/, "");
+        let lastLine = itemText;
         i += 1;
+        while (
+          i < lines.length &&
+          !isBlockBoundary(lines, i) &&
+          (!shouldBreakParagraphAfter(lastLine) || /^[a-z(]/.test(lines[i].trim()))
+        ) {
+          const cont = lines[i].trim();
+          itemText = `${itemText} ${cont}`;
+          lastLine = cont;
+          i += 1;
+        }
+        items.push(`<li>${renderInlineMarkdown(escapeHtml(itemText), highlightTerms)}</li>`);
       }
-      blocks.push(`<ul>${items.join("")}</ul>`);
+      blocks.push(`<ul class="rich-list">${items.join("")}</ul>`);
       continue;
     }
 
-    // Ordered list
-    if (/^\d+\.\s+/.test(trimmed)) {
+    // Ordered list (with continuation merging)
+    if (isOrderedLine(trimmed)) {
       const items = [];
-      while (i < lines.length && /^\d+\.\s+/.test(lines[i].trim())) {
-        items.push(
-          `<li>${renderInlineMarkdown(escapeHtml(lines[i].trim().replace(/^\d+\.\s+/, "")))}</li>`,
-        );
+      while (i < lines.length && isOrderedLine(lines[i].trim())) {
+        let itemText = lines[i].trim().replace(/^\d+\.\s+/, "");
+        let lastLine = itemText;
         i += 1;
+        while (
+          i < lines.length &&
+          !isBlockBoundary(lines, i) &&
+          (!shouldBreakParagraphAfter(lastLine) || /^[a-z(]/.test(lines[i].trim()))
+        ) {
+          const cont = lines[i].trim();
+          itemText = `${itemText} ${cont}`;
+          lastLine = cont;
+          i += 1;
+        }
+        items.push(`<li>${renderInlineMarkdown(escapeHtml(itemText), highlightTerms)}</li>`);
       }
-      blocks.push(`<ol>${items.join("")}</ol>`);
+      blocks.push(`<ol class="rich-list">${items.join("")}</ol>`);
       continue;
     }
 
-    // Paragraph (stop at blank line or block starter)
-    const paraLines = [];
+    // Smart PDF Paragraph Reflow
+    const paraParts = [];
     while (i < lines.length) {
       const current = lines[i].trim();
-      if (
-        !current ||
-        current.startsWith("```") ||
-        /^#{1,6}\s+/.test(current) ||
-        current.startsWith(">") ||
-        /^[-*+]\s+/.test(current) ||
-        /^\d+\.\s+/.test(current) ||
-        (current.includes("|") && i + 1 < lines.length && isTableSeparatorLine(lines[i + 1]))
-      ) {
+      if (!current) {
+        i += 1;
         break;
       }
-      paraLines.push(renderInlineMarkdown(escapeHtml(current)));
+      if (paraParts.length > 0 && isBlockBoundary(lines, i)) {
+        break;
+      }
+      paraParts.push(current);
       i += 1;
+      if (shouldBreakParagraphAfter(current)) {
+        break;
+      }
     }
-    blocks.push(`<p>${paraLines.join("<br />")}</p>`);
+    if (paraParts.length) {
+      blocks.push(renderParagraphHtml(paraParts.join(" "), highlightTerms));
+    }
   }
 
+  closeRulingIfOpen();
   return blocks.join("\n");
 }
 
@@ -1036,7 +1263,7 @@ function openSectionDetail(sectionId) {
     }),
   );
 
-  dom.detailBody.innerHTML = renderMarkdownSafe(sec.body);
+  dom.detailBody.innerHTML = renderMarkdownSafe(sec.body, state.lastHighlightTerms);
 
   const safePdf = safeExternalUrl(sec.source_url);
   if (safePdf) {
@@ -1181,6 +1408,7 @@ function runSearch() {
     statusMode: dom.statusFilter.value || "active",
     language: state.activeLanguage,
   });
+  state.lastHighlightTerms = payload.highlightTerms || [];
   renderResults(payload);
 }
 
@@ -1275,6 +1503,35 @@ function setupEventListeners() {
   dom.retryLoadBtn.addEventListener("click", initApp);
 
   dom.detailCloseBtn.addEventListener("click", () => dom.detailDialog.close());
+  dom.detailBody.addEventListener("click", (event) => {
+    const btn = event.target.closest(".inline-ref-link[data-ref-article]");
+    if (!btn) return;
+    const art = btn.dataset.refArticle;
+    const book = btn.dataset.refBook || null;
+    if (!art) return;
+    const matched = queryRows(
+      `
+      SELECT section_id
+      FROM sections
+      WHERE language = ?
+        AND status = 'active'
+        AND category = 'rulebook'
+        AND (article_ref = ? OR article_ref LIKE ? || '.%')
+        AND (? IS NULL OR book = ?)
+      ORDER BY LENGTH(article_ref), order_index
+      LIMIT 1
+      `,
+      [state.activeLanguage, art, art, book, book],
+    );
+    if (matched.length) {
+      openSectionDetail(matched[0].section_id);
+      return;
+    }
+    dom.detailDialog.close();
+    dom.searchInput.value = book ? `Book ${book}, ${art}` : art;
+    dom.clearSearchBtn.hidden = false;
+    runSearch();
+  });
   dom.openMcpBtn.addEventListener("click", () => dom.mcpDialog.showModal());
   dom.mcpCloseBtn.addEventListener("click", () => dom.mcpDialog.close());
 

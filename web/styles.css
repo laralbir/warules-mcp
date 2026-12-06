@@ -721,8 +721,9 @@ dialog::backdrop {
 /* Markdown & Responsive Tables inside Detail */
 .markdown-body {
   display: grid;
-  gap: 0.75rem;
-  font-size: 0.96rem;
+  gap: 0.85rem;
+  font-size: 0.97rem;
+  line-height: 1.65;
 }
 
 .markdown-body h3,
@@ -740,9 +741,99 @@ dialog::backdrop {
 .markdown-body ul,
 .markdown-body ol {
   margin: 0;
-  padding-inline-start: 1.35rem;
+  padding-inline-start: 1.4rem;
   display: grid;
-  gap: 0.3rem;
+  gap: 0.45rem;
+}
+
+.markdown-body ul.rich-list li::marker {
+  color: var(--accent);
+}
+
+.ref-banner {
+  padding: 0.7rem 0.9rem;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-inline-start: 4px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  display: grid;
+  gap: 0.25rem;
+}
+
+.ref-banner-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.ruling-callout {
+  padding: 0.85rem 1rem;
+  background: var(--accent-soft);
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--border));
+  border-inline-start: 4px solid var(--accent);
+  border-radius: var(--radius-sm);
+  display: grid;
+  gap: 0.55rem;
+}
+
+.ruling-callout-head {
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--accent-text);
+}
+
+.ruling-callout-body {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.article-num-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.84em;
+  font-weight: 700;
+  padding: 0.08rem 0.42rem;
+  border-radius: 0.35rem;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  color: var(--accent-text);
+}
+
+q.rule-quote {
+  font-style: italic;
+  color: var(--accent-text);
+  quotes: none;
+}
+
+button.inline-ref-link {
+  display: inline;
+  padding: 0.02rem 0.32rem;
+  margin: 0;
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-radius: 0.3rem;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: start;
+}
+
+button.inline-ref-link:hover {
+  border-color: var(--accent);
+  text-decoration: underline;
+}
+
+mark.search-hl {
+  background: var(--warn-bg);
+  color: var(--warn-text);
+  padding: 0.02rem 0.04rem;
+  border-radius: 0.18rem;
+  font-weight: 600;
 }
 
 .markdown-body blockquote {
