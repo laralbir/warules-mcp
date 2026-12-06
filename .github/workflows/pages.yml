@@ -4,12 +4,6 @@ on:
   push:
     branches:
       - main
-    paths:
-      - "data/parsed/**"
-      - "data/manifest.json"
-      - "web/**"
-      - "src/warules_mcp/**"
-      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
 permissions:
