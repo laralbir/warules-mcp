@@ -312,3 +312,10 @@ def test_export_web_errors_and_default_web_src_resolution(
     result = export_web(data_dir=data_dir, out_dir=out_dir, web_src=None)
     assert Path(result["out_dir"]) == out_dir
     assert (out_dir / "index.html").exists()
+
+
+def test_web_styles_hides_hidden_attribute() -> None:
+    styles_path = Path(__file__).resolve().parent.parent / "web" / "styles.css"
+    css = styles_path.read_text(encoding="utf-8")
+    assert "[hidden]" in css
+    assert "display: none !important;" in css
