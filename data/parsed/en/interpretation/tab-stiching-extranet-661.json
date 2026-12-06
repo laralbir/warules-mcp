@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-661",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Article 22.3.8.1\nArchery Australia Inc. has requested an interpretation on whether the tab illustrated\nbelow is legal for all disciplines where tabs are permitted.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee after consultation with the\nField Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the majority opinion of the Technical Committee that the finger tab is legal in all\ndisciplines where finger tabs are acceptable.\nWorld Archery Technical Committee, 20 August 2012\nApproved by the World Archery C&R Committee, 22 August 2012\n22 September 2012\nINTERPRETATIONS OF RULES\n10376435.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-661",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 22.3.8.1"
+      ],
+      "section_id": "extranet-661#0000",
+      "status": "active",
+      "title": "Tab stiching"
+    }
+  ],
+  "sha256": "21aec301a2fb1503dae1ba5d0dc7a57428c96f8656fd64762a3cbd92572b4117",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk4_Art22.3.8.1_Tab_stiching.pdf",
+  "status": "active",
+  "title": "Tab stiching",
+  "uploaded_at": "2015-08-24 14:00",
+  "version_date": null
+}

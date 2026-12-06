@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-841",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 5, Chapter 11, Article 11.10.3.2.1\nA question was raised by a Council Member whether it would be permissible in the\nInstictive Bow Division under the 3D Rules to place a piece of material (plastic, felt or\nother material, as shown below) between the arrowrest and the riser which would cause\nthe arrow rest to be built-out from the riser in order to adust the center shot:\nThe Constitution and Rules Committee finds the question presented to be within terms of\nreference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation\nof the Technical Committee is not contrary to the existing rules or Congress decisions.\nResponse from the Technical Committee:\nIt is the majority opinion of the Technical Committee that building out the arrow rest to\nadjust center shot is legal within the Instinctive Bow Division (article 11.10.3.2.1) with\nthe following stipulation. The material (plastic, double stick tape, etc) must not extend\nbeyond the edges of the rest. That is, the material used to build out the rest and adhere the\nrest to the bow must be the same shape and dimension as the backing of the plastic rest. If\nthe build out material were to extend beyond the edges of the rest, then it would have to\nbe considered a protrusion providing an added means of aiming. Therefore, it is legal to\nbuild out the rest as long as the material used does not extend or protrude beyond the\nedges of the rests plastic backing. A good example is Hoyt offers two thicknesses of\ndouble stick tape to attach their Hoyt Super Rest. One double stick pad is about 1.5 mm\nthick and the other about 4 mm thick and are both the same external dimension as the\nplastic rest.\nFITA Technical Committee, 14 May 2009\nApproved by the FITA C&R Committee, 15 June 2009\nJune 15, 2009\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-841",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.10.3.2.1"
+      ],
+      "section_id": "extranet-841#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Longbow Arrow Rest"
+    }
+  ],
+  "sha256": "4544d8e2a2ee1efc13c98d5d70e3f59311ae6cfaee0191b1e109daad0cf979d2",
+  "source_dir_id": "98",
+  "source_path": "Interpretations/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2009-2011/Bk5_Art11.10.3.2.1_Longbow_Arrow_Rest.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Longbow Arrow Rest",
+  "uploaded_at": "2022-08-23 12:33",
+  "version_date": null
+}

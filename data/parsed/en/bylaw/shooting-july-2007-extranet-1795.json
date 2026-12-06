@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1795",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 4 July 2007\nEffective as of 1 January 2008\nBook 3, Article 8.4.2.3 :\n8.4.2.3\nAn arrow shot after the DOS has officially closed the practice\nsession on the competition field, (which is after the pulling of the\npractice arrows), or during the breaks between distances or\nrounds, will be considered as part of the next scoring end. It will\ncause the athlete to lose the highest scoring arrow of the next\nscoring end, which will be scored as a miss. (see also article\n8.6.2.2).\nJanuary 1st, 2008\nADDENDUM",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1795",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 8.4.2.3",
+        "8.4.2.3",
+        "8.6.2.2"
+      ],
+      "section_id": "extranet-1795#0000",
+      "status": "active",
+      "title": "Shooting (July 2007)"
+    }
+  ],
+  "sha256": "560a6c07ee1ec82d5742e8de5045bd4448b62e539515ace291bac7e73914f9ab",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk3_Art8.4.2.3_Shooting_July_2007.pdf",
+  "status": "active",
+  "title": "Shooting (July 2007)",
+  "uploaded_at": "2016-01-25 15:40",
+  "version_date": null
+}

@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1235",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 26 September\n2013\nEffective as of 1 April 2014\nBook 2, Article 8.2.1.2\n8.2.1.2\nScoring Values, Colour Specifications and Tolerances.\n| Diameter of faces and of scoring zones in cm |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- |\n| Colour | Score | Diameter |  |  |  | Tolerance ± (mm) |\n|  |  | 20 | 40 | 60 | 80 |  |\n| Yellow | 6 | 2 | 4 | 6 | 8 | 1 |\n| Yellow | 5 | 4 | 8 | 12 | 16 | 1 |\n| Black | 4 | 8 | 16 | 24 | 32 | 1 |\n| Black | 3 | 12 | 24 | 36 | 48 | 2 |\n| Black | 2 | 16 | 32 | 48 | 64 | 2 |\n| Black | 1 | 20 | 40 | 60 | 80 | 2 |\n26 September 2013\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1235",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 8.2.1.2",
+        "8.2.1.2"
+      ],
+      "section_id": "extranet-1235#0000",
+      "status": "active",
+      "title": "Field Face Tolerance"
+    }
+  ],
+  "sha256": "ebd401ee5cba30b9a37f4c6b708a5efcb965d3e2f6e97568763388a5e9da00a4",
+  "source_dir_id": "67",
+  "source_path": "Bylaws/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2013-2015/Bk2_Art8.2.1.2_Field_Face_Tolerance.pdf",
+  "status": "active",
+  "title": "Field Face Tolerance",
+  "uploaded_at": "2016-01-05 08:24",
+  "version_date": null
+}

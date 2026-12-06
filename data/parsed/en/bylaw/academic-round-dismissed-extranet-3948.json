@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-3948",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 3\nDecember 2016\nEffective as of 1 April 2017\nBook 5, Article 34.6 and under\nRemove all articles\n22 February 2017\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-3948",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 34.6"
+      ],
+      "section_id": "extranet-3948#0000",
+      "status": "active",
+      "title": "Academic Round dismissed"
+    }
+  ],
+  "sha256": "05843d4eb0255db09a56e52da283120bbc4aa8dcd19415f9f90c01a0085e2537",
+  "source_dir_id": "151",
+  "source_path": "Bylaws/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2015-2017/Bk5_Art34.6_Academic_Round_dismissed.pdf",
+  "status": "active",
+  "title": "Academic Round dismissed",
+  "uploaded_at": "2017-02-23 08:05",
+  "version_date": null
+}

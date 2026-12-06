@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-171",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11, Article 11.1.8\nBook 4, Chapter 22, Article 22.1.8\nThe question was asked if the extender by FIVICs can be attached to the Saker FIVICS\ntab. See enclosed picture.\nThe decision in 2012 of the Technical Committee was that the extension was legal since\nit provided no measurable or real additional support when drawing back the bow or\nduring release.  This conclusion was based on the assumption that the extension bar does\nnot project past the hand and is being used to brace the draw wrist. The Technical\nCommittee concluded that if the bar extends to the wrist but not beyond (extends at or\nbefore the contact point between the hand and the wrist), then the extension is legal.\nThis is to confirm that the C&R Committee determined that the interpretation referred to\nabove is not contrary to the existing rules or Congress decisions.\nWorld Archery C&R Committee, 22 September 2014\n22 September 2014\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-171",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.8",
+        "22.1.8"
+      ],
+      "section_id": "extranet-171#0000",
+      "status": "active",
+      "title": "Tab extender by FIVICS"
+    }
+  ],
+  "sha256": "3b33d44a53567052ae9cd510e8933fbfe9e8a1dda14f9849e9a19b610afa71f0",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk3_Art11.1.8_Bk4_22.1.8_Tab_extender_by_FIVICS.pdf",
+  "status": "active",
+  "title": "Tab extender by FIVICS",
+  "uploaded_at": "2015-07-22 08:32",
+  "version_date": null
+}

@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1296",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 2, Article 7.2.2.2\n7.2.2.2\nWhen using a triangular multiple-centre face (5 or 6 ring) set-up\nat 50m, 40m and 30m or the 4-centre face setup the maximum\ndistance above the ground of the centre of the upper face(s) will\nbe 172cm and the minimum distance above the ground of the\ncentre of the lower faces will be 90cm. The minimum distance\nbetween the scoring zones of 2 faces at the same height will be\n2cm 10cm. The 4-centre face setup cannot be used on round\nbutts.\n17 December 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1296",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.2.2.2",
+        "7.2.2.2"
+      ],
+      "section_id": "extranet-1296#0000",
+      "status": "active",
+      "title": "Distance between Scoring Zones"
+    }
+  ],
+  "sha256": "bcdb4d14e10a65453f508a67771bc21307a646b9f0b059c3bde808fa6dde7658",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk2_Art7.2.2.2_Distance_between_Scoring_Zones.pdf",
+  "status": "active",
+  "title": "Distance between Scoring Zones",
+  "uploaded_at": "2016-01-05 09:12",
+  "version_date": null
+}

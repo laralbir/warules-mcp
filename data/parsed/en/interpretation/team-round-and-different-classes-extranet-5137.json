@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-5137",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook  3, Chapter 21, Article 21.7.4\nThe Judges Committee has asked the following question: Can an athlete who has shot his or her\nqualification round in the W1 category be allowed to compete in the Compound Open Team\nevent in the same tournament?  If so, would the arrows scoring values from 1 to 4 in the QR\ncount to rank the team at the end of the QR?\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the\nterms of reference of the Para Archery Committee after consultation with the Target Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules or\nCongress decisions.\nResponse from the Para Archery Committee:\nAn athlete who has shot his or her qualification round in the W1 category can be allowed to\ncompete in the Compound Open Team event in the same tournament if his or her qualification\nround was at the same time and same field (for same conditions) than the Compound\nqualification round.\n-\nThe athlete must shoot with the equipment used in W1 category (no upgrade to CO)\n-\nThe arrows scoring values from 1 to 4 in the qualification round will count towards the\nranking of the team at the end of the QR.\nAfter analyzing results at the 2019 World Championships, the difference with or without the 1-4\nzone is not significant. It is not necessary to remove these scores to establish the teams’ brackets.\nThe level of performance shows there is no advantage to have a W1 who has scoring arrows in\nthe 1-4 zone in the teams instead of a CO, for both men or women’s teams.\n\\\nWorld Archery Para Archery Committee, July 23 2020\nApproved by the World Archery C&R Committee July 27, 2020\nJuly 30, 2020\nINTERPRETATIONS OF RULES\n37255426.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-5137",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "21.7.4"
+      ],
+      "section_id": "extranet-5137#0000",
+      "status": "active",
+      "title": "Team Round And Different Classes"
+    }
+  ],
+  "sha256": "ff1a720f163d5a4d81702e536fc670ccc181ea73d6e537cfd729d9c0218bf284",
+  "source_dir_id": "613",
+  "source_path": "Interpretations/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2019-2021/Bk3_Art21.7.4_Team_round_and_different_classes.pdf",
+  "status": "active",
+  "title": "Team Round And Different Classes",
+  "uploaded_at": "2020-07-30 09:45",
+  "version_date": null
+}

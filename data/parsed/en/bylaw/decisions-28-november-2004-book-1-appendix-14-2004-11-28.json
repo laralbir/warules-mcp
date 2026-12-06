@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1566",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2003-2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "APPEAL FORM /  FORMULAIRE D’APPEL\nThis is an intention of Appeal / Ceci est une intention de faire appel\nThis is an appeal from / Ceci est un appel\n(please tick appropriate box /cochez la case appropriée)\n the Team Captain of the following country :\n/ du capitaine d’équipe du pays suivant:\n---------------------------------------------------------------\nName of the Team Captain: / Nom du capitaine d’équipe:   ------------------------------------------------------\n a Team (please name country): / d’une équipe (précisez le pays): -------------------------------------------------\n an individual person (name) :\n/ d’une personne individuelle (nom):        ----------------------------------------------------------------------------\n  other  (please specifiy) / autre (précisez):-----------------------------------------------------------------------------\nThis appeal is against / cet appel est dirigé contre: ----------------------------------------------------------------------\nDescription of Appeal or Protest / Description de l’appel ou de la plainte:\n-----------------------------------------------------------------------------------------------------------------------------------\n-----------------------------------------------------------------------------------------------------------------------------------\n-----------------------------------------------------------------------------------------------------------------------------------\n-----------------------------------------------------------------------------------------------------------------------------------\nI believe this action is against the following rules (state article if known) :\n/ je pense que cette action viole les règles suivantes (citez l’article si connu): --------------------------------------\nSignature :\nName in printing / nom en capitales: ------------------------------------------------\nArticle 3.13.2.1:\nAn intention to appeal when it might affect the progression of an athlete from one stage of the competitoin to the next, must be\nexpressed in writing and lodged with the Chairperson of the Tournament Judge Commission and/or the Jury within 5 minutes of the\nend of the relevant round or match, whichever comes first. The written appeal must be lodged with the Jury within 15 minutes of the\nend of the relevant round or match, whichever comes first, to allow the Jury to come to a decision before the beginning of the next\nround of the competition.\nL’intention de faire appel dans le cas où cela pourrait affecter la progression d’un concurrent entre une phase de la compétition et\nla phase suivante doit etre exprimée par écrit au Président des Juges du Tournoi et/ou au Jury dans les 5 minutes suivant la fin de\nl’épreuve ou du match en question, peu importe celui qui arrive en premier.Cet appel écrit doit être présenté au Jury dans un délai\nde 15 minutes suivant la fin de l’épreuve ou du duel en question, peu importe celui qui arrive en premier, pour que le Jury prenne\nune décision avant le début de la phase suivante de la compétition.\nArticle 3.13.4:\nJury decisions shall be minuted and submitted to the appealer, the Chairperson of the Tournament Judge Commission and the\nOrganizers before the beginning of the next stage of the competition or before the awarding of prizes.\nLe procès-verbal des décisions du jury d’appel est soumis au requérant, au Président des Juges du Tournoi et aux organisateurs\navant le début de la phase suivante de la compétition ou avant la remise des prix.\nReceived on / reçu le: ---------------------------                               time / heure:--------------------------------------\nby Chairperson of the Tournament Judge Commission / par le Président des Juges du Tournoi:\nSignature:\nName in printing / nom en capitales: ------------------------------------------------",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1566",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "3.13.2.1",
+        "3.13.4"
+      ],
+      "section_id": "extranet-1566#0000",
+      "status": "active",
+      "title": "Decisions 28 November 2004 - Book 1, Appendix 14"
+    }
+  ],
+  "sha256": "eb835ee17125eea35c390cd4715a5b540162d0db5e4bcfee61d65c7fb32d7019",
+  "source_dir_id": "172",
+  "source_path": "Bylaws/English/2003-2005",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2003-2005/Bylaws_Decisions_2004-11-28_Bk1_App14.pdf",
+  "status": "active",
+  "title": "Decisions 28 November 2004 - Book 1, Appendix 14",
+  "uploaded_at": "2016-01-25 15:26",
+  "version_date": "2004-11-28"
+}

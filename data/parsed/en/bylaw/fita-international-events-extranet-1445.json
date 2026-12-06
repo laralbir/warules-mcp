@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1445",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 29 August 2009\nEffective as of 1 April 2010\nBook 1, Article 1.1 - Addendum\n“ International Events”  are defined as:\n•\nCompetition for World and Continental titles,\n•\nCompetition for Olympic and Paralympic titles,\n•\nCompetition for World Ranking,\n•\nOlympic and Paralympic Qualification Events (Continental Qualifying\nTournaments),\n•\nArchery events of Major Event Organisations,\n•\nAnd any other Event for which FITA is the ruling body or appoints technical\nofficials.\n30 October 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1445",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.1"
+      ],
+      "section_id": "extranet-1445#0000",
+      "status": "active",
+      "title": "FITA International Events"
+    }
+  ],
+  "sha256": "c7996ffc7dfb5a8640415451f8ec55971a05bc3eafa2f9eaf950d31c0bdaffa2",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk1_Art1.1_Addendum_FITA_International_Events.pdf",
+  "status": "active",
+  "title": "FITA International Events",
+  "uploaded_at": "2016-01-19 10:01",
+  "version_date": null
+}

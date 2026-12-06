@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-887",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Articles 23.1.2 and 23.1.3\nThe Swedish Archery Federation  has requested an interpretation as to the number of\nathletes who  shoot at each peg in 3D events and, if more than one, the shooting  position\nof the athletes at the peg in 3D events.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the  Field Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Field Archery Committee:\nIt is decision of the Field Archery Committee that Book 4, Article 23.1.3 provides that in\n3D events, the first two athletes of the group go forward to the pegs to shoot, the athlete\nwith the lowest competitor number on the left peg and the athlete with the higher number\nat the right peg.  Safety  requires that an athlete may only stand behind the peg as\npermitted in Book 4, Article 23.1.2 when the athlete is shooting alone at a peg and\nstanding behind the peg does not cause a safety concern with respect to any person.\nWorld Archery Field Archery Committee, 3 May 2013\nApproved by the World Archery C&R Committee, 26 May 2013\n26 May 2013\nINTERPRETATIONS OF RULES\n10927604.2",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-887",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "23.1.2",
+        "23.1.3",
+        "Book 4, 23.1.3",
+        "Book 4, 23.1.2"
+      ],
+      "section_id": "extranet-887#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Number of athletes shooting at peg"
+    }
+  ],
+  "sha256": "e567697f8335efd92075bfcba26ae8a9a1cef8faa44617ef2f92c3d84a1068c3",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk4_Art23.1.2_23.1.3_Number_of_athletes_shooting_at_peg.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Number of athletes shooting at peg",
+  "uploaded_at": "2022-08-23 12:04",
+  "version_date": null
+}

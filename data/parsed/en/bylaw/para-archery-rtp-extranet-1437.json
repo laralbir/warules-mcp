@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1437",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 8 November 2009\nEffective as of 1 April 2010\nBook 1, Appendix 5, Article 5.5.1.1 (bullets 6 and 8)\n5.5.1.1\nThe following are members of the FITA Registered Testing Pool:\n•\n........\n•\nIn the Paralympic years, the individual gold medallists at the Paralympic\nGames, being replaced by the next individual World Para-Archery Champions\nin the following years, in the Recurve ARW1, ARW2, ARST and Compound\nOpen classes;\n•\n........\n•\nIf an Athlete no longer fulfils any of the above criteria, he will remain in the\nregistered testing pool until the end of the Calendar year, with the exception\nof Athletes in bullet 1, 2, 3 and 6 of this article who will be removed from the\nRegistered Testing Pool after the next World Championships are over, and\nprovided that they are not subject to conditions in other bullets at this time or\nwere not at the beginning of the calendar year.\n26 November 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1437",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "5.5.1.1"
+      ],
+      "section_id": "extranet-1437#0000",
+      "status": "active",
+      "title": "Para Archery RTP"
+    }
+  ],
+  "sha256": "326449d02fda901d13bbdc950be14858fd88d96a7cd33536f3b936c72908fa2b",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk1_App5_Art5.5.1.1_Para_Archery_RTP.pdf",
+  "status": "active",
+  "title": "Para Archery RTP",
+  "uploaded_at": "2016-01-19 10:01",
+  "version_date": null
+}

@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-4439",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2017-2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 17 July\n2018\nEffective as of 1 April 2019\nBook 2, Chapter 7, Art. 7.1.1.7\nThere shall be a mark on the shooting line directly opposite each target butt. There shall\nalso be a number corresponding to that target butt between 1 and 2m 4 metres in front of\nthe shooting line. If two or more athletes are shooting at the same target butt at the same\ntime, the shooting positions shall be marked on the shooting line. A minimum space of\n80cm per athlete shall be guaranteed. Where athletes in wheelchairs are competing,\nadditional space shall be necessary. ( 21.11.4. )\n04 September 2018\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-4439",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.1.1.7",
+        "21.11.4"
+      ],
+      "section_id": "extranet-4439#0000",
+      "status": "active",
+      "title": "4-Metre Line"
+    }
+  ],
+  "sha256": "0ef40f6458c2f538500e6cd4c3570779ab1f92e1747422536d0d7925a284b082",
+  "source_dir_id": "566",
+  "source_path": "Bylaws/English/2017-2019",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2017-2019/Bylaw_Bk2_7.1.1.7_4-metre_line.pdf",
+  "status": "active",
+  "title": "4-Metre Line",
+  "uploaded_at": "2018-09-06 06:50",
+  "version_date": null
+}

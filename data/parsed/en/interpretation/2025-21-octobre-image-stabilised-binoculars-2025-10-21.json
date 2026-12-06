@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-7467",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2025-2027",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "CONSTITUTION AND RULES FORM\nInterpretation Request\nInterpretation for: Image Stabilised Binoculars\nSubmitted by: WA Technical Committee\nQuestion: Is the use of Image Stabilised Binoculars permitted in all bow divisions for target,\nfield and 3D (both marked and unmarked rounds)?\nDecision:\nIt is the decision of the Technical Committee that Image Stabilised Binoculars are legal for all\ndivisions and disciplines of archery.\nReferences and Reasoning:\n22.6. Accessories for all divisions\nFor athletes of all divisions, use of the equipment described below is restricted as follows:\n22.6.1.\nAny electronic or electrical device that can be attached to the athlete's equipment is not\npermitted.\nImage Stabilised Binoculars are battery powered and electronic but not attached to the\nathlete’s equipment.\n22.6.2.\nNo electronic communication devices are permitted at the following events: World Ranking\nEvents, Continental and World Championships. Dispensation may be given by the World\nArchery Medical Committee to permit the use for the monitoring of a medical condition. For\nother events, electronic communication devices are permitted on the course for the sole\nfunction of monitoring medical conditions or the promotion of the sport on social media.\nImage Stabilised Binoculars are not an electronic communication device.\n22.6.3.\nIt is not permitted to have any type of range finders or any other means of estimating distances\nor angles not covered by the current rules regarding athletes' equipment or any written\nmemoranda or electronic storage device for storing memoranda. An athlete may carry a copy of\nthe World Archery Rules, or any part thereof.\nImage Stabilised Binoculars are not range finders. The stabilising system has no ability to\ndetermine the distance to the target.\n22.7.Binoculars\nBinoculars and other visual aids may be used subject, to the following:\nBinoculars are permitted and Image Stabilised Binoculars are a specific type of binocular.\n22.7.1. Binoculars, scopes and other visual aids may not have any visible scales or marks that\ncan be used to range distances. Marks must be covered so that they cannot be seen or felt by\nthe athlete; this includes those placed by manufacturers if they move when the focus dial is\nturned.\nImage Stabilised Binoculars would be subject to the same examination by judges before\nshooting commences.\nSusanne Womersley\nChair, World Archery Technical Committee\n21 October 2025",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-7467",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.6",
+        "22.6.1",
+        "22.6.2",
+        "22.6.3",
+        "22.7",
+        "22.7.1"
+      ],
+      "section_id": "extranet-7467#0000",
+      "status": "active",
+      "title": "2025 - 21 Octobre - Image Stabilised Binoculars"
+    }
+  ],
+  "sha256": "0f03aac8dd2ee0bfc4335118ce3e5a055f438b64e8a480afe07b9f48749fc200",
+  "source_dir_id": "1325",
+  "source_path": "Interpretations/English/2025-2027",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2025-2027/2025_-_21_Octobre_-_Image_Stabilised_Binoculars.pdf",
+  "status": "active",
+  "title": "2025 - 21 Octobre - Image Stabilised Binoculars",
+  "uploaded_at": "2026-01-14 10:22",
+  "version_date": "2025-10-21"
+}

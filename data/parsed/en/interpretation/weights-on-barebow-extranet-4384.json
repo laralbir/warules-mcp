@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-4384",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2017-2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Chapter 11, Article 22.3.6.2\nFITARCO (Italian Archery Federation) has requested an interpretation as to whether the\nweights shown below are permitted under Book 4, Chapter 22, Article 22.3.6.2.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee after consultation with the\nField and 3D Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the weights below are legal\nfor use in the Barebow division of World Archery.  The weights conform to established\nrules pertaining to what is allowable in the Barebow division for attaching weight to the\nriser, Article 22.3.6.2.\nWorld Archery Technical Committee, May 8, 2018\nApproved by the World Archery C&R Committee, May 20, 2018\n20 May 2018\nINTERPRETATIONS OF RULES\n114911572.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-4384",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.3.6.2"
+      ],
+      "section_id": "extranet-4384#0000",
+      "status": "active",
+      "title": "Weights on barebow"
+    }
+  ],
+  "sha256": "3aa1e712ddba27ba6a40a7077523406cec32ce850fc06da709938239e5535c1b",
+  "source_dir_id": "546",
+  "source_path": "Interpretations/English/2017-2019",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2017-2019/Bk4_Art22.3.6.2_Weights_on_barebow.pdf",
+  "status": "active",
+  "title": "Weights on barebow",
+  "uploaded_at": "2018-06-07 07:46",
+  "version_date": null
+}

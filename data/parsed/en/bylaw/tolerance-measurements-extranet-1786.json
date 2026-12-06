@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1786",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 4,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BYLAW\nApproved by FITA Council on 29 November 2008\nEffective as of 1 April 2009\nBook 3, Article 8.2.2.1.3\n8.2.2.1.3\nSet-up of four (4), three (3) and two (2) 40 cm vertical triple faces:\nWhen using three (3) or four (4) vertical triple 40 cm faces, the centres of the\nmiddle faces will be 130 cm above the floor. The tolerance of measurement\nmust not exceed +/- 2 cm.\nWith four (4) vertical triple faces, there will be a space of at least 10 cm\nbetween the scoring zones of the second and third column, and a maximum\ndistance of 5 cm between the scoring zones of columns 1 and 2, and columns\n3 and 4.\nWith three vertical triple faces, there will be a space of minimum 10 cm\nbetween the scoring areas of each column.\nWith two vertical triple faces (individual and team event), there will be a\nspace of minimum 25 cm between the scoring areas of each column.\nWith one vertical triple face set-up horizontally (team shoot-off), the center of\nthe vertical triple face will be 130cm above the floor. The tolerance of\nmeasurement must not exceed +/- 2 cm.\nBook 3, Appendix 1\n3.\nINDOOR - VERTICAL TRIPLE FACES\nArticle 8.2.2.1.3\n1\n2\n3\n4\nA\nC\nB\nD\n130cm +/-2cm\nabove ground\nmin.10cm\nmax. 5cm\n4.\nINDOOR - VERTICAL TRIPLE FACES – INDIVIDUAL AND TEAM EVENT\nArticle 8.2.2.1.3\n1                              2\nmin.\n25 cm\n130cm +/-2cm\nabove the ground\n5.\nINDOOR - VERTICAL TRIPLE FACES - TEAM EVENT (shoot-off)\nArticle 8.2.2.1.3\nhorizontal set-up\n130cm +/-2cm\nabove the ground",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1786",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 4,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 8.2.2.1.3",
+        "8.2.2.1.3"
+      ],
+      "section_id": "extranet-1786#0000",
+      "status": "active",
+      "title": "Tolerance Measurements"
+    }
+  ],
+  "sha256": "0ef38c5dfd92effe14ee8fa09fc58fdde3713ee2c4164378038f9988bdbb510a",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk3_Art8.2.2.1.3_Tolerance_Measurements.pdf",
+  "status": "active",
+  "title": "Tolerance Measurements",
+  "uploaded_at": "2016-01-25 15:40",
+  "version_date": null
+}

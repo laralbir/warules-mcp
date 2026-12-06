@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1211",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 4, Article 9.3.1.2\nA question was raised by a Council member on the use of Spigarelli Revolution riser in\nBare Bow division of FITA.\nResponse from the Technical Committee:\nIt is the official opinion of the FITA Technical Committee that the current design of the\nSpigarelli Revolution riser is not allowed in the Bare Bow division of FITA.\nUnder 9.3.1.2, the riser contravenes this rule due to the half round cut out section within\nthe sight window.\nTechnical Committee, 25 October 2005\nApproved by C&R Committee, 25 October 2005\nOctober 25, 2005\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1211",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 9.3.1.2",
+        "9.3.1.2"
+      ],
+      "section_id": "extranet-1211#0000",
+      "status": "active",
+      "title": "Use of Spigarellis riser"
+    }
+  ],
+  "sha256": "3b102e558682099ca8606bd5afbb8cbbdb560a6f68dba668746dafbc0db5f636",
+  "source_dir_id": "142",
+  "source_path": "Interpretations/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2005-2007/Bk4_Art9.3.1.2_Use_of_Spigarellis_riser.pdf",
+  "status": "active",
+  "title": "Use of Spigarellis riser",
+  "uploaded_at": "2015-12-17 12:50",
+  "version_date": null
+}

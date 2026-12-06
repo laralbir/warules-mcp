@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1044",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 3, Chapter 21, Article 21.4.4\nArchery GB has requested an interpretation as to whether the sight shown below is\nallowed for use with a compound bow in the W1 division.  The sight does not have any\nlevel, nor does it have a lens, only plain glass.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee after consultation with the\nPara-Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nAfter consultation with an agreement by the Para-Archery Committee, it is the decision\nof the Technical Committee that the bow sight shown below is not legal in the W1\ndivision.  We believe the purpose of the W1 division equipment rules is to provide\nfairness within a very challenging division with multiple and different levels of physical\nability.  This division allows recurve and compound equipment, including release aids,\nbut with certain limitations (45lb draw weight limit and no peep sight, scope, or level).\nThe purpose of allowing this equipment is to address certain physical challenges of the\nathletes in this division.  However, this division is not intended to address different visual\nabilities.  The sight intended for this division is one allowed in the recurve division (see\nArticle 21.4.4 which prohibits use of a peep sight, scope (magnification), and level).\nAccordingly, the rules for bow sights in this division are those which govern in the\nrecurve division.  The scope hood shown in the photo exceeds the length limit under\nArticle 11.1.5.2, being longer than the 2 cm length limit and is therefore not legal in the\nW1 division.\nWorld Archery Technical Committee, 27 June 2015\nApproved by the World Archery C&R Committee, 27 June 2015\n27 June 2015\n27 June 2015",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1044",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "21.4.4",
+        "11.1.5.2"
+      ],
+      "section_id": "extranet-1044#0000",
+      "status": "active",
+      "title": "Para sight"
+    }
+  ],
+  "sha256": "6e5a8a9e0f6f1b7c86e842ae7c273e26a297c77b203c1769cffa969550b249d3",
+  "source_dir_id": "63",
+  "source_path": "Interpretations/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2015-2017/Bk3_Art21.4.4_Para_sight.pdf",
+  "status": "active",
+  "title": "Para sight",
+  "uploaded_at": "2015-11-09 09:54",
+  "version_date": null
+}

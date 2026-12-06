@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1579",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 20 August 2006\nEffective as of 1 January 2007\nBook 1, Articles 5.3.1.1 & 5.3.1.2\n5.3.1.1\nfor Outdoor Target Archery for Women, Men, Cadet Women,\nCadet Men, Junior Women and Junior Men, Masters’ Women\nand Masters’ Men in the Recurve and Compound Divisions as\napplicable:\n• Individual Outdoor FITA Round (144 arrows);\n• Individual 90 meters (36 arrows);\n• Individual 70 meters (36 arrows);\n• Individual 60 meters (36 arrows);\n• Individual 50 meters for Cadet Women (36 arrows on a\n122cm face);\n• Individual 50 meters (36 arrows on a 80cm face);\n• Individual 40 meters for Cadet Women (36 arrows);\n• Individual 30 meters (36 arrows);\nWorld Records for the above distances may only be shot as\npart of the Individual FITA Round (144 arrows).\n• Individual FITA 70 meters Round (72 arrows);\n• Individual FITA 60 meters Round for Cadets (72 arrows);\n• Individual Olympic Round match (12 arrows);\n• Individual Olympic Round for Cadets match (12 arrows);\n• Team FITA Round (3 X 144 arrows);\n• Team FITA 70 meters Round (3 X 72 arrows);\n• Team FITA 60 meters Round for Cadets (3 X 72 arrows);\n• Olympic Round Team match (24 arrows);\n• Olympic Round Team for Cadets match (24 arrows);\n5.3.1.2\nFor Indoor Target Archery for Women, Men, Cadet Women and\nCadet Men, Junior Women and Junior Men, Masters’ Women\nand Masters’ Men in the Recurve and Compound Divisions:\n• Individual 25 meters (60 arrows on any 60cm face);\n• Individual 18 meters (60 arrows on any 40cm face);\n• Individual Indoor Match Round match (12 arrows);\n• Indoor Match Round Team match (24 arrows);\nst, 2007\nADDENDUM\nJanuary 1\n25",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1579",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "5.3.1.1",
+        "5.3.1.2"
+      ],
+      "section_id": "extranet-1579#0000",
+      "status": "active",
+      "title": "Deletion of World Records"
+    }
+  ],
+  "sha256": "a57f58ebed35a61197034c9c16ef67e37a1aeb05ebad92fcce47523150193f99",
+  "source_dir_id": "171",
+  "source_path": "Bylaws/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2005-2007/Bk1_Art5.3.1.1_5.3.1.2_Deletion_of_World_Records.pdf",
+  "status": "active",
+  "title": "Deletion of World Records",
+  "uploaded_at": "2016-01-25 15:29",
+  "version_date": null
+}

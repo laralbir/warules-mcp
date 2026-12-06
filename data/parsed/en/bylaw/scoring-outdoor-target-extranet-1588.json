@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1588",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 8 October 2005\nEffective as of 1 April 2006\nBook 2, Article 7.6.4.1 new\n7.6.4.1\nFor Elimination Rounds, scorecards shall be signed by the two\nathletes in the match, denoting that both athletes agree with the\nvalue of each arrow, the total sum, the number of X’s and the\nresult of the match.\nADDENDUM\nApril 1st, 2006\n14",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1588",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.6.4.1",
+        "7.6.4.1"
+      ],
+      "section_id": "extranet-1588#0000",
+      "status": "active",
+      "title": "Scoring - Outdoor Target"
+    }
+  ],
+  "sha256": "e58254bd9867e1764250f259f84d31e26f9adc2e0064d9c5d3790fd8acd6dcca",
+  "source_dir_id": "171",
+  "source_path": "Bylaws/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2005-2007/Bk2_Art7.6.4.1_Scoring_-_Outdoor_Target.pdf",
+  "status": "active",
+  "title": "Scoring - Outdoor Target",
+  "uploaded_at": "2016-01-25 15:29",
+  "version_date": null
+}

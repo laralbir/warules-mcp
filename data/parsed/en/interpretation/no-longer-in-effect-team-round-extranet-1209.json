@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1209",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 2, Article 7.8.2.8\nA Member of Council raised the question whether the wording of article 7.8.2.8 still fully\ncovered the situation created by the rule changes and the changes of the team round as\ndecided by the Madrid Congress.\nResponse from the Judges Committee:\nThe Judge Committee unanimously agreed that in order to reach more consistency and to\nclarify the situation article 7.8.2.8 should read as follows:\nIf a member of the team shoots more than the required number of arrows in alternate\nshooting before returning behind the 1-meter line, the team will lose the highest scoring\narrow of that end. This violation is notified by a judge raising a red card.\nJudges Committee, March 2007\nApproved by C&R Committee, March 2007\nBook 2, Article 8.8.2.9\nA Member of Council raised the question whether the wording of article 8.8.2.9 still fully\ncovered the situation created by the rule changes and the changes of the team round as\ndecided by the Madrid Congress.\nResponse from the Judges Committee:\nThe Judge Committee unanimously agreed that in order to reach more consistency and to\nclarify the situation article 8.8.2.9 should read as follows:\nIf a member of the team shoots more than the required number of arrows in alternate\nshooting before returning behind the 1-meter line, the team will lose the highest scoring\narrow of that end. This violation is notified by a judge raising a red card.\nJudges Committee, March 2007\nApproved by C&R Committee, March 2007",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1209",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.8.2.8",
+        "7.8.2.8",
+        "Book 2, 8.8.2.9",
+        "8.8.2.9"
+      ],
+      "section_id": "extranet-1209#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Team Round"
+    }
+  ],
+  "sha256": "50e6d19c3491f97b64d7d0ce3d5cfe46403d8716895cd3c6de14d5e839faa7f7",
+  "source_dir_id": "142",
+  "source_path": "Interpretations/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2005-2007/Bk2_Art7.8.2.8_Bk3_8.8.2.9_Team_Round.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Team Round",
+  "uploaded_at": "2015-12-17 12:50",
+  "version_date": null
+}

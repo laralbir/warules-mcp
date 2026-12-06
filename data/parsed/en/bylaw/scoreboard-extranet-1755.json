@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1755",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 2, Articles 7.2.5.3 (replace) and 7.5.2.4 (remove)\n7.2.5.3\nA scoreboard for cumulative totals after each end, for at least\nthe first five athletes of each category and the scores for the\nqualification cut.\n7.2.5.4\nThe large scoreboard may be supplemented by displaying the\nprogressive scores of all athletes after each end.\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1755",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.2.5.3",
+        "7.5.2.4",
+        "7.2.5.4"
+      ],
+      "section_id": "extranet-1755#0000",
+      "status": "active",
+      "title": "Scoreboard"
+    }
+  ],
+  "sha256": "74bec3f36bfefb4dea95097502bbf89c2b5b147b28310c2e03bcff936de985a3",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk2_Art7.2.5.3_7.2.5.4_Scoreboard.pdf",
+  "status": "active",
+  "title": "Scoreboard",
+  "uploaded_at": "2016-01-25 15:39",
+  "version_date": null
+}

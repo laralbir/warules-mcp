@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1113",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2003-2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATION OF RULES – IR 04MAR03\n(refers to C&R Book 1, 1.16.7 to 1.16.10)\nBook 1, Art. 1.12.5\nThe question has been raised concerning Book 1, Art. 1.12.5, which reads:\n“Council decisions will be made by a simple majority of votes expressed”.\nHow can a tie be broken when a decision results in a tie ?\nC&R Committee response:\nThe C&R Committee is unanimous that in such cases it is normal democratic procedure\nto give the chairperson of a decision-making body a casting vote.\nC&R Committee, 23 March 2004\nINTERPRETATION DES REGLEMENTS – IR 04MAR03\n(se réfère au Livre 1 des C&R, 1.16.7 à 1.16.10)\nLivre 1, Art. 1.12.5\nUne question a été posée concernant le Livre 1, Art. 1.12.5, qui est rédigé ainsi:\n« Les décisions du conseil sont prises à la simple majorité des votes exprimés ».\nQue faire en cas d’égalité des votes ?\nRéponse du Comité C&R:\nLe Comité C&R est d’avis unanime que, dans de tels cas, la procédure démocratique\nnormale consiste à allouer au président de l’organe décisionnaire une voix\nprépondérante.\nLe Comité C&R, 23 mars 2004",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1113",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.16.7",
+        "1.16.10",
+        "Book 1, 1.12.5",
+        "1.16.7",
+        "1.12.5"
+      ],
+      "section_id": "extranet-1113#0000",
+      "status": "active",
+      "title": "Council decision results in a tie"
+    }
+  ],
+  "sha256": "7a142b9e8744b5faef3fc39b186d3b068a1145b8c4658572e629d50911298583",
+  "source_dir_id": "143",
+  "source_path": "Interpretations/English/2003-2005",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2003-2005/Bk1_Art1.12.5_Council_decision_results_in_a_tie.pdf",
+  "status": "active",
+  "title": "Council decision results in a tie",
+  "uploaded_at": "2015-12-14 15:59",
+  "version_date": null
+}

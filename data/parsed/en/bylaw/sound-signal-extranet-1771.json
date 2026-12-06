@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1771",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 2, Article 7.5.6.2 (replace)\n7.5.6.2\nWhen there is match play alternate shooting athletes competing will\ngo to the shooting line upon the 10 sec. alerting signal.  At the end of\nthe 10 seconds one sound signal will start the 30-second shooting\nperiod for the first athlete in the match.  As soon as the first arrow is\nshot and the score is posted, the countdown clock for the opponent\nathlete is started to indicate his or her 30 second period to shoot one\narrow.  The athletes of the match will continue to alternate their\nshots following the countdown clock visual signal until each athlete\nhas shot his or her three arrows.\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1771",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.5.6.2",
+        "7.5.6.2"
+      ],
+      "section_id": "extranet-1771#0000",
+      "status": "active",
+      "title": "Sound Signal"
+    }
+  ],
+  "sha256": "abac17a73b36c35475cd775bf93ceefadf18bde6275e5f409be79ab54131891c",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk2_Art7.5.6.2_Sound_Signal.pdf",
+  "status": "active",
+  "title": "Sound Signal",
+  "uploaded_at": "2016-01-25 15:39",
+  "version_date": null
+}

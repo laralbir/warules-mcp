@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1333",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 5, Article 11.10.4.2\n11.10.4.2 Athletes within a group will waiting well for their turn to shoot or having already\nshot are allowed to give shade when asked for (not in the finals rounds) otherwise\nthey will wait at a proper distance behind the athletes at in the shooting peg\nposition unless they are assisting the athletes at the shooting peg with shading.\n17 December 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1333",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 11.10.4.2",
+        "11.10.4.2"
+      ],
+      "section_id": "extranet-1333#0000",
+      "status": "active",
+      "title": "Shading"
+    }
+  ],
+  "sha256": "60943f21507f97573b78b17580e8192e05c91f2ed49ef11ee7b815ffec43e114",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk5_Art11.10.4.2_Shading.pdf",
+  "status": "active",
+  "title": "Shading",
+  "uploaded_at": "2016-01-05 09:14",
+  "version_date": null
+}

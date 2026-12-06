@@ -1,0 +1,41 @@
+{
+  "book": "1",
+  "category": "rulebook_diff",
+  "doc_id": "extranet-7775",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 3,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": null,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 1\nConstitution and Procedures\nDifferences\nDiﬀerences between Book 1, Versions 2026-03-13 and 2026-08-15\nVersion 2026-08-15\nGeneral Changes\nChanges made throughout Book 2, Events.\n1. General basic edits\n1.1. Corrected spelling, typographical errors, grammar, punctuation, consistent\nformatting, missing words, etc.\nSpeciﬁc Changes\nThe original article is in grey Calibri font, and the revised article is in black Calibri font.\nDeleted text is denoted by the strike-through font. New text is highlighted in green. Editorial\nchanges and changes to Article numbers are not highlighted.\nArticles that were not changed, only had the Article numbers changed, or only had basic\neditorial edits may not be included in the document.\nDisclaimer\nAny diﬀerence between the articles in the new Book 1 and those in this document, the\narticles in the new Book 1 take precedence.\n1.17.10\nA Gender Equity & Inclusion Committee (GE&I Committee) of seven shall consider matters\nrelating to gender equity and inclusion of all. Candidates for elected positions of the GE&I\nCommittee shall have specialist knowledge, networks and/or inﬂuence to promote gender\nequity and inclusion. Candidates for the appointed positions of the GE&I Committee shall\nhave represented their Member Association as an athlete, a judge/oﬃcial, or a coach on at\nleast one occasion during the previous four years, at the time of the appointment. Four\nmembers of the Committee will be elected at Congress, with three more members (one\narcher, one coach, one judge/oﬃcial) to be appointed by the Executive Board. At each\ncongress, the Executive Board must ensure that the gender balance is as equitable as\npossible when appointing its members (4:3). For the purpose of transition, for the elected\npositions, the two candidates with the highest numbers of votes will be elected in 2025 for a\nfour-year term, and the other two members for a two-year term.\n1.17.10\nA Gender Equity & Inclusion Committee (GE&I Committee) of seven will consider matters\nrelating to gender equity and inclusion of all. Candidates for elected positions of the GE&I\nCommittee will have specialist knowledge, networks and/or inﬂuence to promote gender\nequity and inclusion. Candidates for the appointed positions of the GE&I Committee will\nhave represented their Member Association as an athlete, a judge/oﬃcial, or a coach on at\nleast one occasion during the previous four years, at the time of the appointment. Four\nmembers of the Committee will be elected at Congress, with three more members (one\narcher, one coach, one judge/oﬃcial) to be appointed by the Executive Board. At each\ncongress, the Executive Board must ensure that the gender balance is as equitable as\npossible when appointing its members (4:3). For the purpose of transition, for the elected\npositions, the two candidates with the highest numbers of votes will be elected in 2025 for a\nfour-year term, and the other two members for a two-year term.",
+      "book": "1",
+      "category": "rulebook_diff",
+      "chapter": null,
+      "doc_id": "extranet-7775",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 3,
+      "page_start": 1,
+      "referenced_articles": [
+        "1.1",
+        "1.17.10"
+      ],
+      "section_id": "extranet-7775#0000",
+      "status": "reference",
+      "title": "EN-Book_1_-_Differences_-_2026-08-15_Version"
+    }
+  ],
+  "sha256": "5d1bf51e0b06dc45c9bbaa8a82a82a0dafc88631c14d135f007d8ac2b1f82503",
+  "source_dir_id": "1419",
+  "source_path": "Rule_Book_versions/2026-08-15/EN",
+  "source_url": "https://documents.worldarchery.sport/Rules/Rule_Book_versions/2026-08-15/EN/EN-Book_1_-_Differences_-_2026-08-15_Version.pdf",
+  "status": "reference",
+  "title": "EN-Book_1_-_Differences_-_2026-08-15_Version",
+  "uploaded_at": null,
+  "version_date": "2026-08-15"
+}

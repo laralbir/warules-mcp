@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-4739",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 3, Chapter 11, Article 11.1.1\nThe Field and 3D Committee has requested an interpretation as to whether the weights\nshown below are permitted in the Barebow division of World Archery.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nThe Barebow weights as shown in the photos below are all legal in the Barebow division\nof World Archery provided that the bow can pass through a 12.2 cm ring.  The Judges\nCommittee has decided that the 12.2 cm ring did not require the bow passing directly\nthrough the ring, but rather the bow is legal as long as the bow fit through the ring, even\nwith shuffling the ring from side to side to fit extended weights.\nWorld Archery Technical Committee, 12 August 2019\nApproved by the World Archery C&R Committee, 14 August 2019\n14 August  2019\n14 August  2019",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-4739",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.1"
+      ],
+      "section_id": "extranet-4739#0000",
+      "status": "active",
+      "title": "Barebow Weights"
+    }
+  ],
+  "sha256": "12f92fb8ca248802c9ffa3ce7c5d7e7e5b8a48ad0bd81a56675e5a61514f32e8",
+  "source_dir_id": "613",
+  "source_path": "Interpretations/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2019-2021/Bk3_Art11.1.1_Barebow_Weights.pdf",
+  "status": "active",
+  "title": "Barebow Weights",
+  "uploaded_at": "2019-09-09 13:23",
+  "version_date": null
+}

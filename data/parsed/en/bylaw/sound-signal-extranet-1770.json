@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1770",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 2, Article 7.5.5.4 (remove)\n7.5.5.4\nIf more than one match is held on the same field of play at the\nsame time with alternating shooting, no sound signal may be\ngiven to indicate the start of each shooting period except for the\nstart of the match.\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1770",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.5.5.4",
+        "7.5.5.4"
+      ],
+      "section_id": "extranet-1770#0000",
+      "status": "active",
+      "title": "Sound Signal"
+    }
+  ],
+  "sha256": "41c392af6cfab9c1f219c1710f5e8bb556eee2139291a6bc7e1c3d4391368a58",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk2_Art7.5.5.4_Sound_Signal.pdf",
+  "status": "active",
+  "title": "Sound Signal",
+  "uploaded_at": "2016-01-25 15:39",
+  "version_date": null
+}

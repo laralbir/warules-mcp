@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-3857",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Chapter 22, Article 22.1.5.3 (bullet point 2) and Article\nArticle 22.7.5\nThe German Shooting Sport and Archery Federation (DSB) has requested an\ninterpretation on whether multiple sight marks for a single distance to be used depending\non the angle of a shot are allowed in the Recurve or Compound division for 3D\ncompetition (see photo).\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Field and 3D Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Field and 3D Archery Committee:\nThe Field and 3D Archery Committee requested information as to the purpose of the\nmultiple marks.  The Committee was told that the purpose of the marks is to have three\ndifferent sight settings for the same distance depending on the angle to be shot.\nIt is the opinion of the Field and 3D Archery Committee that the use of multiple marks\nfor this purpose is not allowed since the additional marks on the sight are considered to\nbe additional memoranda which is not permitted.  The rules permit athletes to have a\nrecord of their sight marks. A sight mark is a single line/mark/position for each distance\nnot a range. The marks indicated are not a \"mark\" but a range alongside the athlete’s\nnormal sight mark.\n.\nApproved by the World Archery C&R Committee, 17 October 2016\n17 October 2016\nINTERPRETATIONS OF RULES\n112743599.2",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-3857",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.1.5.3",
+        "22.7.5"
+      ],
+      "section_id": "extranet-3857#0000",
+      "status": "active",
+      "title": "Multiple lines on sight"
+    }
+  ],
+  "sha256": "ff1357fda46562f7edde3337a45fae001ed8497f6f8d085b94ef5f976494a731",
+  "source_dir_id": "63",
+  "source_path": "Interpretations/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2015-2017/Bk4_Art22.1.5.3_Art22.7.5_Multiple_lines_on_sight.pdf",
+  "status": "active",
+  "title": "Multiple lines on sight",
+  "uploaded_at": "2016-11-08 09:42",
+  "version_date": null
+}

@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1816",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 4, Article 9.5.1.12, 1st bullet\n9.5.1.12\n•\nIn that case a time limit of  three (3) minutes per target will be\nallowed from the time the athlete takes his or her position at the\nshooting peg, which he or she must do as soon as possible after the\nshooting position becomes available;\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1816",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 9.5.1.12",
+        "9.5.1.12"
+      ],
+      "section_id": "extranet-1816#0000",
+      "status": "active",
+      "title": "Field Timing Control"
+    }
+  ],
+  "sha256": "51ed9086237e8dd0de1bdfe54c22ea285bd02a6a662cfc2ad0db8c3940118f47",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk4_Art9.5.1.12_Field_Timing_Control.pdf",
+  "status": "active",
+  "title": "Field Timing Control",
+  "uploaded_at": "2016-01-25 15:41",
+  "version_date": null
+}

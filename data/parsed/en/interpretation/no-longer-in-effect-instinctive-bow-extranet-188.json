@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-188",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Article 22.4.1\nThe Italian Archery Federation has requested an interpretation on whether the bow\ndisplayed below is allowed for the Instinctive Bow Divisions in Field and 3D.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee after consultation with the\nField Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the World Archery Technical Committee that the Instinctive\nBow displayed in the photos below is legal in the 3D and Field Instinctive Bow\nDivisions. The riser in question does not contravene Article 22.4.1. The riser has one\nadjustable limb pocket for tiller adjustment only and conforms to all other aspects of the\nrule. Although some discussion was made regarding the lateral adjustability of the limb\npockets, the rule does not preclude that feature.\nWorld Archery Technical Committee, 23 August 2013\nApproved by the World Archery C&R Committee, 26 August 2013\n26 September  2013\nINTERPRETATIONS OF RULES\n11238920.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-188",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 22.4.1",
+        "22.4.1"
+      ],
+      "section_id": "extranet-188#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Instinctive bow"
+    }
+  ],
+  "sha256": "c296d2dc78bc66fcc2b59ed27f1d8a8b5e17ba53d0ead7aab888a4678da043cc",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk4_Art22.4.1_Instinctive_bow.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Instinctive bow",
+  "uploaded_at": "2022-08-23 11:43",
+  "version_date": null
+}

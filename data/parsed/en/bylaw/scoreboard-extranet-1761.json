@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1761",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 2, Article 7.2.5.16 (removed)\n7.2.5.16\nA score board or some other such device with the athlete’s name and/ or\ntarget number (1A, 1B, lC or simply A, B, C and adding D if there are four\nathletes per target butt, etc.) may replace the name plate and the flip score\ndevice for displaying progressive total scores. When this device is being\nused, it will be placed on the ground below each butt. It must be pegged or\nfixed securely to prevent movement by wind. It will be changed by the\nappointed scorer, aided by the athletes on that target butt, after the arrows\nhave been scored and drawn, and before they leave the target butt.\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1761",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.2.5.16",
+        "7.2.5.16"
+      ],
+      "section_id": "extranet-1761#0000",
+      "status": "active",
+      "title": "Scoreboard"
+    }
+  ],
+  "sha256": "10f04b46079905db854c22d20014c84540442f84a58653b2ca9b7d7f48174a5c",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk2_Art7.2.5.16_Scoreboard.pdf",
+  "status": "active",
+  "title": "Scoreboard",
+  "uploaded_at": "2016-01-25 15:39",
+  "version_date": null
+}

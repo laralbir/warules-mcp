@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1287",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 1, Appendix 14, Article 3\n3 SCORING PROCEDURE\nSee Book 2, the following text replaces articles 7.6.1.5 to 7.6.1.7\nIn the Elimination and Finals of the Olympic Round, the value of the arrows will be\ndetermined and recorded by the Spotter and the Scorer in the order they are shot. These\nunofficially recorded values will be checked by the agents if required when the official\nscoring takes place at the target. The agent of the opposing athlete/team will check the value\nof close arrows on the opponent’s targets. In case of disagreement between the 2 athletes’\nagents or when the Target Judge has observed that a flagrant error has been made, the\nassigned Target Judge makes the final decision. To verify the scores the Target Judge calls\nthe arrow scores in descending order at the target, and he will. The Scorer and the athlete’s\nagent check the correctness of the arrow scores in the target on the scorecards. The Target\nJudge must sign any changed score.\n17 December 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1287",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.6.1.5",
+        "7.6.1.7"
+      ],
+      "section_id": "extranet-1287#0000",
+      "status": "active",
+      "title": "Scoring Procedure"
+    }
+  ],
+  "sha256": "0261cbc4636f877bb34b65535d3c7a33d18d0f4a96a6513278e9906f3b1eeaa9",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk1_App14_Art3_Scoring_Procedure.pdf",
+  "status": "active",
+  "title": "Scoring Procedure",
+  "uploaded_at": "2016-01-05 09:12",
+  "version_date": null
+}

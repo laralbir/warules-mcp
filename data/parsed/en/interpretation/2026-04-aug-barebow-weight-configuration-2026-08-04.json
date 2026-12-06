@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-7762",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2025-2027",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "13 March 2026 Rulebook\nBook 3, Chapter 9, Article 9.3.6\nBook 4, Chapter 19, Article 19.3.6\nThe World Archery Judge Committee needs clarification on whether the images below violate\nArticles 9.3.6 and 19.3.6. The new rules allow any kind of attachment/weights to the bow as\nlong as it passes through the 12.2cm ring, but they disallow the use of stabilisers. The\nfollowing bow configurations have been observed at various events, for which the Judge\nCommittee feels there is a need for clarification regarding the use of stabilisers as weights.\nThe Constitution and Rules Committee (“C&R”) finds that the question presented falls within\nthe Technical Committee terms of reference, in consultation with the Technical Committee\nC&R has determined that the following interpretation is consistent with the existing rules and\nwith Congress's decisions.\nResponse from the Technical Committee:\nThe Technical Committee has determined that the device is legal for the Barebow Division.\nIn line with the recent rule change, if the riser passes through the barebow inspection ring,\ndoes not enter the sight window, and cannot be used as an aiming reference, all attachments,\nincluding those shown in the images, should be considered legal, thereby reducing the need\nfor interpretation by judges at events.\nWorld Archery Technical Committee, 16 July 2026\nApproved by the World Archery C&R Committee: 03 August 2026\nPublished and effective: 04 August 2026\nPhotographs\nDD MONTH 2026\nDD MONTH 2026",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-7762",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.3.6",
+        "19.3.6"
+      ],
+      "section_id": "extranet-7762#0000",
+      "status": "active",
+      "title": "2026 - 04 Aug - Barebow Weight Configuration"
+    }
+  ],
+  "sha256": "6cf5d465b23a27b38ce8362f5684cff83c510e3b1cd69f56fdd74968090eaf77",
+  "source_dir_id": "1325",
+  "source_path": "Interpretations/English/2025-2027",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2025-2027/2026_-_04_Aug_-_Barebow_Weight_Configuration.pdf",
+  "status": "active",
+  "title": "2026 - 04 Aug - Barebow Weight Configuration",
+  "uploaded_at": "2026-08-05 18:30",
+  "version_date": "2026-08-04"
+}

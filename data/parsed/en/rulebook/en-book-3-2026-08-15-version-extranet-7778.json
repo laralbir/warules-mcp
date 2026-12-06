@@ -1,0 +1,3277 @@
+{
+  "book": "3",
+  "category": "rulebook",
+  "doc_id": "extranet-7778",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 39,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": null,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 3\nTarget Archery\nVersion 2026-08-15\nEffective from August 15, 2026\nTable of Contents",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": null,
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [],
+      "section_id": "extranet-7778#0000",
+      "status": "active",
+      "title": "Front Matter"
+    },
+    {
+      "article_ref": "9.1",
+      "body": "9.1. RECURVE DIVISION ...................................................................................................................................... 1",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT .............................................................................................................. 1",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 1,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "9.1"
+      ],
+      "section_id": "extranet-7778#9.1",
+      "status": "active",
+      "title": "RECURVE DIVISION ...................................................................................................................................... 1"
+    },
+    {
+      "article_ref": "9.2",
+      "body": "9.2. COMPOUND DIVISION ................................................................................................................................. 4",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT .............................................................................................................. 1",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 2,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "9.2"
+      ],
+      "section_id": "extranet-7778#9.2",
+      "status": "active",
+      "title": "COMPOUND DIVISION ................................................................................................................................. 4"
+    },
+    {
+      "article_ref": "9.3",
+      "body": "9.3. BAREBOW DIVISION .................................................................................................................................... 5",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT .............................................................................................................. 1",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 3,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "9.3"
+      ],
+      "section_id": "extranet-7778#9.3",
+      "status": "active",
+      "title": "BAREBOW DIVISION .................................................................................................................................... 5"
+    },
+    {
+      "article_ref": "9.4",
+      "body": "9.4. ACCESSORIES FOR ALL DIVISIONS ................................................................................................................ 7",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT .............................................................................................................. 1",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 4,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "9.4"
+      ],
+      "section_id": "extranet-7778#9.4",
+      "status": "active",
+      "title": "ACCESSORIES FOR ALL DIVISIONS ................................................................................................................ 7"
+    },
+    {
+      "article_ref": "9.5",
+      "body": "9.5. VISUAL AIDS ................................................................................................................................................. 8",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT .............................................................................................................. 1",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 5,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "9.5"
+      ],
+      "section_id": "extranet-7778#9.5",
+      "status": "active",
+      "title": "VISUAL AIDS ................................................................................................................................................. 8"
+    },
+    {
+      "article_ref": "9.6",
+      "body": "9.6. ..................................................................................................................................................................... 8",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT .............................................................................................................. 1",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 6,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "9.6"
+      ],
+      "section_id": "extranet-7778#9.6",
+      "status": "active",
+      "title": "..................................................................................................................................................................... 8"
+    },
+    {
+      "article_ref": "9.7",
+      "body": "9.7. EQUIPMENT INSPECTION ............................................................................................................................ 8",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT .............................................................................................................. 1",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 7,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "9.7"
+      ],
+      "section_id": "extranet-7778#9.7",
+      "status": "active",
+      "title": "EQUIPMENT INSPECTION ............................................................................................................................ 8"
+    },
+    {
+      "article_ref": "11.1",
+      "body": "11.1. ORDER OF SHOOTING ................................................................................................................................... 12",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL ........................................................................ 12",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 8,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "11.1"
+      ],
+      "section_id": "extranet-7778#11.1",
+      "status": "active",
+      "title": "ORDER OF SHOOTING ................................................................................................................................... 12"
+    },
+    {
+      "article_ref": "11.2",
+      "body": "11.2. TIMING ...................................................................................................................................................... 14",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL ........................................................................ 12",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 9,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "11.2"
+      ],
+      "section_id": "extranet-7778#11.2",
+      "status": "active",
+      "title": "TIMING ...................................................................................................................................................... 14"
+    },
+    {
+      "article_ref": "11.3",
+      "body": "11.3. VISUAL AND ACOUSTIC TIME CONTROL ............................................................................................................ 16",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL ........................................................................ 12",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 10,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "11.3"
+      ],
+      "section_id": "extranet-7778#11.3",
+      "status": "active",
+      "title": "VISUAL AND ACOUSTIC TIME CONTROL ............................................................................................................ 16"
+    },
+    {
+      "article_ref": "11.4",
+      "body": "11.4. PROCEDURES ............................................................................................................................................... 17",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL ........................................................................ 12",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 11,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "11.4"
+      ],
+      "section_id": "extranet-7778#11.4",
+      "status": "active",
+      "title": "PROCEDURES ............................................................................................................................................... 17"
+    },
+    {
+      "article_ref": "12.1",
+      "body": "12.1. GENERAL SCORING ....................................................................................................................................... 19",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING ................................................................................................................................ 19",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 12,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "12.1"
+      ],
+      "section_id": "extranet-7778#12.1",
+      "status": "active",
+      "title": "GENERAL SCORING ....................................................................................................................................... 19"
+    },
+    {
+      "article_ref": "12.2",
+      "body": "12.2. SCORING ARROWS ....................................................................................................................................... 20",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING ................................................................................................................................ 19",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 13,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "12.2"
+      ],
+      "section_id": "extranet-7778#12.2",
+      "status": "active",
+      "title": "SCORING ARROWS ....................................................................................................................................... 20"
+    },
+    {
+      "article_ref": "12.3",
+      "body": "12.3. ARROWS LEFT BEHIND .................................................................................................................................. 23",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING ................................................................................................................................ 19",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 14,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "12.3"
+      ],
+      "section_id": "extranet-7778#12.3",
+      "status": "active",
+      "title": "ARROWS LEFT BEHIND .................................................................................................................................. 23"
+    },
+    {
+      "article_ref": "12.4",
+      "body": "12.4. SCORECARDS ............................................................................................................................................... 23",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING ................................................................................................................................ 19",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 15,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "12.4"
+      ],
+      "section_id": "extranet-7778#12.4",
+      "status": "active",
+      "title": "SCORECARDS ............................................................................................................................................... 23"
+    },
+    {
+      "article_ref": "12.5",
+      "body": "12.5. TIES ........................................................................................................................................................... 24",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING ................................................................................................................................ 19",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 16,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "12.5"
+      ],
+      "section_id": "extranet-7778#12.5",
+      "status": "active",
+      "title": "TIES ........................................................................................................................................................... 24"
+    },
+    {
+      "article_ref": "12.6",
+      "body": "12.6. RANKING .................................................................................................................................................... 26",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING ................................................................................................................................ 19",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 17,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "12.6"
+      ],
+      "section_id": "extranet-7778#12.6",
+      "status": "active",
+      "title": "RANKING .................................................................................................................................................... 26"
+    },
+    {
+      "article_ref": "13.1",
+      "body": "13.1. ELIGIBILITY: ................................................................................................................................................. 27",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 13 CONSEQUENCES OF BREAKING RULES ..................................................................................... 27",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 18,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "13.1"
+      ],
+      "section_id": "extranet-7778#13.1",
+      "status": "active",
+      "title": "ELIGIBILITY: ................................................................................................................................................. 27"
+    },
+    {
+      "article_ref": "13.2",
+      "body": "13.2. DOPING AND ALCOHOL ................................................................................................................................. 27",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 13 CONSEQUENCES OF BREAKING RULES ..................................................................................... 27",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 19,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "13.2"
+      ],
+      "section_id": "extranet-7778#13.2",
+      "status": "active",
+      "title": "DOPING AND ALCOHOL ................................................................................................................................. 27"
+    },
+    {
+      "article_ref": "13.3",
+      "body": "13.3. LOSING THE SCORE OF AN ARROW: .................................................................................................................. 27",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 13 CONSEQUENCES OF BREAKING RULES ..................................................................................... 27",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 20,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "13.3"
+      ],
+      "section_id": "extranet-7778#13.3",
+      "status": "active",
+      "title": "LOSING THE SCORE OF AN ARROW: .................................................................................................................. 27"
+    },
+    {
+      "article_ref": "13.4",
+      "body": "13.4. WARNINGS: ................................................................................................................................................ 28",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 13 CONSEQUENCES OF BREAKING RULES ..................................................................................... 27",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 21,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "13.4"
+      ],
+      "section_id": "extranet-7778#13.4",
+      "status": "active",
+      "title": "WARNINGS: ................................................................................................................................................ 28"
+    },
+    {
+      "article_ref": "13.5",
+      "body": "13.5. DISQUALIFICATION: ...................................................................................................................................... 28",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 13 CONSEQUENCES OF BREAKING RULES ..................................................................................... 27",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 22,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "13.5"
+      ],
+      "section_id": "extranet-7778#13.5",
+      "status": "active",
+      "title": "DISQUALIFICATION: ...................................................................................................................................... 28"
+    },
+    {
+      "article_ref": "13.6",
+      "body": "13.6. TEAM ROUND TIME PENALTIES. ...................................................................................................................... 29",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 13 CONSEQUENCES OF BREAKING RULES ..................................................................................... 27",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 23,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "13.6"
+      ],
+      "section_id": "extranet-7778#13.6",
+      "status": "active",
+      "title": "TEAM ROUND TIME PENALTIES. ...................................................................................................................... 29"
+    },
+    {
+      "article_ref": "18.1",
+      "body": "18.1. DEFINITIONS ............................................................................................................................................... 34",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 18 DRESS REGULATIONS .............................................................................................................. 34",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 24,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "18.1"
+      ],
+      "section_id": "extranet-7778#18.1",
+      "status": "active",
+      "title": "DEFINITIONS ............................................................................................................................................... 34"
+    },
+    {
+      "article_ref": "18.2",
+      "body": "18.2. ADVERTISING .............................................................................................................................................. 35",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 18 DRESS REGULATIONS .............................................................................................................. 34",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 25,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [
+        "18.2"
+      ],
+      "section_id": "extranet-7778#18.2",
+      "status": "active",
+      "title": "ADVERTISING .............................................................................................................................................. 35"
+    },
+    {
+      "article_ref": "Appendix 1",
+      "body": "APPENDIX 1 ATHLETES’ EQUIPMENT .......................................................................................................... 36\nVersion 2026-08-15\ni",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 18 DRESS REGULATIONS .............................................................................................................. 34",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 26,
+      "page_end": 2,
+      "page_start": 2,
+      "referenced_articles": [],
+      "section_id": "extranet-7778#Appendix 1",
+      "status": "active",
+      "title": "ATHLETES’ EQUIPMENT .......................................................................................................... 36"
+    },
+    {
+      "article_ref": null,
+      "body": "This article lays down the type of equipment athletes are permitted to use when shooting in\narchery competitions. It is the athlete’s responsibility to use equipment that complies with\nthe rules. Any athlete found to be using equipment contravening World Archery Rules at\nany point during the tournament will be disqualified and will lose any position gained.\nDescribed below are the specific regulations that apply to each division, followed by the\nregulations that apply to all divisions.\nThe regulations set forth in Book 5 Para Archery will apply only to that discipline and take\nprecedence in any case of conflict.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 27,
+      "page_end": 3,
+      "page_start": 3,
+      "referenced_articles": [],
+      "section_id": "extranet-7778#0027",
+      "status": "active",
+      "title": "CHAPTER 9 ATHLETES’ EQUIPMENT"
+    },
+    {
+      "article_ref": "9.1",
+      "body": "9.1. RECURVE DIVISION\nIn the Recurve Division, the following items are permitted:",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 28,
+      "page_end": 3,
+      "page_start": 3,
+      "referenced_articles": [
+        "9.1"
+      ],
+      "section_id": "extranet-7778#0028",
+      "status": "active",
+      "title": "RECURVE DIVISION"
+    },
+    {
+      "article_ref": "9.1.1",
+      "body": "9.1.1. Bow\nA bow of any type, provided it complies with the common meaning of the word \"bow\" as\nused in target archery, that is, an instrument consisting of a handle/riser and grip (no shoot-\nthrough type) and two flexible limbs, each ending in a tip with a string nock. The bow is\nbraced for use by a single string attached directly between the two string nocks and, in\noperation, is held in one hand by its handle (grip) while the fingers of the other hand draw\nand release the string, unless an athlete is a classified Para Archer, in which case also see\nrules in Book 5 Para Archery.\n Multi-coloured bow risers and trademarks located on the inside of the upper and\nlower limbs or on the riser are permitted.\n Risers with a brace are permitted, provided the brace does not consistently touch any\npart of the athlete’s body while at full draw and during aiming.\nInterpretation: 2019 - 15 Aug - Bow Grip\nInterpretation: 2023 - 15 December - Touching Bow",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 29,
+      "page_end": 3,
+      "page_start": 3,
+      "referenced_articles": [
+        "9.1.1"
+      ],
+      "section_id": "extranet-7778#9.1.1",
+      "status": "active",
+      "title": "Bow"
+    },
+    {
+      "article_ref": "9.1.2",
+      "body": "9.1.2. Bowstring\nA bowstring may be of multi-coloured strands and serving. It may have a centre serving to\naccommodate the drawing fingers and one or two nocking points, to which may be added\nserving(s) to fit the arrow nock as necessary and to locate the nocking points. At each end of\nthe bowstring, there is a loop that is placed in the string nocks of the bow when braced. In\naddition, one attachment is permitted on the string to serve as a lip or nose mark. The end of\nthe serving on the string will not end within the athlete’s vision at full draw. The bowstring\nwill not in any way assist aiming through the use of a peephole, marking, or any other\nmeans.\nInterpretation: 2018 - 8 Dec - Nocking point\nInterpretation: 2024 - 13 Nov - Use of Thumb",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 30,
+      "page_end": 4,
+      "page_start": 3,
+      "referenced_articles": [
+        "9.1.2"
+      ],
+      "section_id": "extranet-7778#9.1.2",
+      "status": "active",
+      "title": "Bowstring"
+    },
+    {
+      "article_ref": "9.1.3",
+      "body": "9.1.3. Arrow Rest\nAn arrow rest is permitted.\n It can be adjustable and have more than one vertical support.\n Any movable pressure button, pressure point or arrow plate may be used on the bow,\nprovided they are not electric or electronic and do not offer any additional aid in\naiming.\n The pressure point may be placed no further back than 4 cm towards the athlete\nfrom the pivot point of the grip.\nInterpretation: 2016 - 16 Nov - Arrow Rest",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 31,
+      "page_end": 4,
+      "page_start": 4,
+      "referenced_articles": [
+        "9.1.3"
+      ],
+      "section_id": "extranet-7778#9.1.3",
+      "status": "active",
+      "title": "Arrow Rest"
+    },
+    {
+      "article_ref": "9.1.4",
+      "body": "9.1.4. Draw Check\nOne draw check indicator, audible, tactile, and/or visual, may be used, provided it is not\nelectric or electronic.\nInterpretation: 2023 - 15 Dec - Draw Check Indicator - Visual and Audible",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 32,
+      "page_end": 4,
+      "page_start": 4,
+      "referenced_articles": [
+        "9.1.4"
+      ],
+      "section_id": "extranet-7778#9.1.4",
+      "status": "active",
+      "title": "Draw Check"
+    },
+    {
+      "article_ref": "9.1.5",
+      "body": "9.1.5. Sight\nA bow sight or similar device is permitted, but at no time may more than one such device be\nused.\n It will not incorporate a prism, magnifying lens/lenses, or any magnifying device,\nlevel, electric or electronic devices.\n It will provide only one sighting point.\n The overall length of the sighting circle or point (hood, tunnel or tube, sighting pin or\nother corresponding extended component) will not exceed 2 cm in the athlete’s line\nof vision. Long fibre optic pins must bend after 2 cm, with the opposite end of the\nfibre optic pin outside the athlete’s line of vision.\n• A sight attached to the bow may have windage and elevation adjustment and is\nsubject to the following provisions:\no A bow sight extension is permitted.\no A scale and/or tape with distance markings may be mounted on the sight as a\nguide for distance markings, but will not in any way offer additional aid.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 33,
+      "page_end": 4,
+      "page_start": 4,
+      "referenced_articles": [
+        "9.1.5"
+      ],
+      "section_id": "extranet-7778#9.1.5",
+      "status": "active",
+      "title": "Sight"
+    },
+    {
+      "article_ref": "9.1.6",
+      "body": "9.1.6. Stabilisers\nStabilisers and vibration dampeners are permitted to be attached to the bow.\nThey will not:\n serve as a string guide;\n consistently touch any part of the athlete’s body while at full draw and during\naiming;\n present any danger or obstruction to other athletes.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 34,
+      "page_end": 5,
+      "page_start": 4,
+      "referenced_articles": [
+        "9.1.6"
+      ],
+      "section_id": "extranet-7778#9.1.6",
+      "status": "active",
+      "title": "Stabilisers"
+    },
+    {
+      "article_ref": "9.1.7",
+      "body": "9.1.7. Arrows\nArrows of any type may be used provided they comply with the common meaning of the\nword \"arrow\" as used in target archery and do not cause undue damage to target faces or\nbutts.\n An arrow consists of a shaft with a tip (point), nock, fletching, and, if desired,\ncresting.\n The maximum diameter of arrow shafts will not exceed 9.3 mm. Arrow wraps will not\nbe considered as part of this limitation, but will not extend further than 22 cm toward\nthe arrow point when measured from the nock groove where the bowstring sits to\nthe end of the wrap.\n The tips/points of the arrows will not exceed 9.4 mm in diameter.\n All arrows of every athlete will be marked with the athlete's name or initials on the\nshaft or the arrow wrap.\n All arrows used in any end will be identical in appearance and will carry the same\npattern and colour(s) of fletching, nocks and cresting, if any.\n Tracer nocks (electrically/electronically lighted nocks) are not allowed.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 35,
+      "page_end": 5,
+      "page_start": 5,
+      "referenced_articles": [
+        "9.1.7"
+      ],
+      "section_id": "extranet-7778#9.1.7",
+      "status": "active",
+      "title": "Arrows"
+    },
+    {
+      "article_ref": "9.1.8",
+      "body": "9.1.8. Finger Protection\nFinger protection in the form of finger tape, shooting glove (wrist strap allowed), finger tab\nor a combination of finger protection to draw and release the bowstring is permitted,\nprovided they do not incorporate any device that assists the athlete to draw and release the\nbowstring.\nFinger protection may incorporate the following:\no An anchor plate for anchoring.\no Thumb or finger rests for non-drawing fingers.\no Finger straps around fingers to secure finger protection to the hand.\no Finger separator between fingers to prevent pinching the arrow.\no Tab plates for securing tab materials/layers together.\no Plate extensions for consistent hand placement may be used.\n Finger protection may be made of any number of layers and materials.\n No part of the finger protection may extend around the hand between the thumb and\nfingers, beyond the wrist joint, or restrict wrist movement.\n On the bow hand, an ordinary glove, mitten or similar item may be worn but must\nnot be attached to the grip of the bow.\nInterpretation: 2021 - 15 Nov - Thumb Ring",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 36,
+      "page_end": 6,
+      "page_start": 5,
+      "referenced_articles": [
+        "9.1.8"
+      ],
+      "section_id": "extranet-7778#9.1.8",
+      "status": "active",
+      "title": "Finger Protection"
+    },
+    {
+      "article_ref": "9.2",
+      "body": "9.2. COMPOUND DIVISION\nIn the Compound Division, the following equipment is described. All types of additional\ndevices are permitted unless they are electric or electronic, compromise safety, or create\nunfair disturbance to other athletes.\nInterpretation: 2015 - 27 Jun - Anti-torque Hand Piece",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 37,
+      "page_end": 6,
+      "page_start": 6,
+      "referenced_articles": [
+        "9.2"
+      ],
+      "section_id": "extranet-7778#0037",
+      "status": "active",
+      "title": "COMPOUND DIVISION"
+    },
+    {
+      "article_ref": "9.2.1",
+      "body": "9.2.1. Bow\nA Compound Bow, which may be of a shoot-through type riser, is one where the draw is\nmechanically varied by a system of pulleys or cams. The bow is braced for use by cables or\nbowstring(s) attached directly to the cams, the string nocks of the bow limbs, cables or by\nother means as may be applicable to the design. In operation, the bow is held in one hand\nby its handle (grip), while the fingers of the other hand draw and release the string, unless\nan athlete is a classified Para Archer, in which case, also see rules in Book 5 Para Archery.\n The peak draw weight must not exceed 60 lbs.\n A riser brace or split cables are permitted, provided they do not consistently touch\nany part of the athlete’s body while at full draw and during aiming.\nInterpretation: 2023 - 15 December - Touching Bow",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 38,
+      "page_end": 6,
+      "page_start": 6,
+      "referenced_articles": [
+        "9.2.1"
+      ],
+      "section_id": "extranet-7778#9.2.1",
+      "status": "active",
+      "title": "Bow"
+    },
+    {
+      "article_ref": "9.2.2",
+      "body": "9.2.2. Bowstring\nA bowstring of any type, which may include:\n multiple servings to accommodate nocking points\n a lip mark (e.g., kisser button)\n a nose mark\n a peephole\n a peephole ‘hold-in-line’ device\n D-loop bowstring\n string silencers\n bowstring weights\nAny other attachments are permitted.\nInterpretation: 2021 - 30 Nov - Adjustable aperture peep sight",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 39,
+      "page_end": 6,
+      "page_start": 6,
+      "referenced_articles": [
+        "9.2.2"
+      ],
+      "section_id": "extranet-7778#9.2.2",
+      "status": "active",
+      "title": "Bowstring"
+    },
+    {
+      "article_ref": "9.2.3",
+      "body": "9.2.3. Arrow Rest\nThe arrow rest’s pressure point, which can be adjusted, will be placed no further back than 6\ncm towards the athlete from the pivot point of the grip.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 40,
+      "page_end": 6,
+      "page_start": 6,
+      "referenced_articles": [
+        "9.2.3"
+      ],
+      "section_id": "extranet-7778#9.2.3",
+      "status": "active",
+      "title": "Arrow Rest"
+    },
+    {
+      "article_ref": "9.2.4",
+      "body": "9.2.4. Stabilisers\nAny number of stabilisers are allowed, provided they do not:\n consistently touch any part of the athlete’s body while at full draw and during\naiming.\n present any danger or obstruction to other athletes.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 41,
+      "page_end": 7,
+      "page_start": 7,
+      "referenced_articles": [
+        "9.2.4"
+      ],
+      "section_id": "extranet-7778#9.2.4",
+      "status": "active",
+      "title": "Stabilisers"
+    },
+    {
+      "article_ref": "9.2.5",
+      "body": "9.2.5. Draw Check\nDraw check indicators, audible, tactile, and/or visual, may be used, provided they are not\nelectric or electronic.\nInterpretation: 2023 - 15 Dec - Draw Check Indicator - Visual and Audible",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 42,
+      "page_end": 7,
+      "page_start": 7,
+      "referenced_articles": [
+        "9.2.5"
+      ],
+      "section_id": "extranet-7778#9.2.5",
+      "status": "active",
+      "title": "Draw Check"
+    },
+    {
+      "article_ref": "9.2.6",
+      "body": "9.2.6. Sight\nA bow sight attached to the bow:\n Which may allow for windage and elevation adjustments and may also incorporate a\nlevelling device, magnifying lenses, and/or prisms.\n The sight points may be a fibre optic and, if desired, illuminated by a chemical glow\nstick. The glow stick will be encased so as not to disturb other athletes.\n \"Peep Elimination\" sights can be used, provided they do not incorporate anything\nelectric or electronic.\nInterpretation: 2019 - 14 Aug - Compound Sight",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 43,
+      "page_end": 7,
+      "page_start": 7,
+      "referenced_articles": [
+        "9.2.6"
+      ],
+      "section_id": "extranet-7778#9.2.6",
+      "status": "active",
+      "title": "Sight"
+    },
+    {
+      "article_ref": "9.2.7",
+      "body": "9.2.7. Release\nA release aid may be used, provided it is not permanently attached in any way to the bow.\nAny type of finger protection may be used.\nInterpretation: 2024 - 13 Nov - Use of Thumb",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 44,
+      "page_end": 7,
+      "page_start": 7,
+      "referenced_articles": [
+        "9.2.7"
+      ],
+      "section_id": "extranet-7778#9.2.7",
+      "status": "active",
+      "title": "Release"
+    },
+    {
+      "article_ref": "9.2.8",
+      "body": "9.2.8. Arrows\nSee Article 9.1.7. Arrows.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 45,
+      "page_end": 7,
+      "page_start": 7,
+      "referenced_articles": [
+        "9.2.8",
+        "9.1.7"
+      ],
+      "section_id": "extranet-7778#9.2.8",
+      "status": "active",
+      "title": "Arrows"
+    },
+    {
+      "article_ref": "9.3",
+      "body": "9.3. BAREBOW DIVISION\nEquipment permitted for the Barebow division is the same as for the Recurve division, with\nthe following stipulations:\n No sight is allowed.\n No stabilisers are allowed.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 46,
+      "page_end": 7,
+      "page_start": 7,
+      "referenced_articles": [
+        "9.3"
+      ],
+      "section_id": "extranet-7778#0046",
+      "status": "active",
+      "title": "BAREBOW DIVISION"
+    },
+    {
+      "article_ref": "9.3.1",
+      "body": "9.3.1. Bow\nThe bow, as described above, will be bare except for the arrow rest and free from\nprotrusions, sights or sight marks, marks or blemishes or laminated pieces (within the bow\nwindow area), which could be of use in aiming. Any markings within the aiming area that\ncould be used for aiming must be taped over.\nInterpretation: 2024 - 13 Nov - Use of Thumb",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 47,
+      "page_end": 8,
+      "page_start": 7,
+      "referenced_articles": [
+        "9.3.1"
+      ],
+      "section_id": "extranet-7778#9.3.1",
+      "status": "active",
+      "title": "Bow"
+    },
+    {
+      "article_ref": "9.3.2",
+      "body": "9.3.2. Bowstring\nA bowstring may be of multi-coloured strands and serving. It may have a centre serving to\naccommodate the drawing fingers and one or two nocking points, to which may be added\nserving(s) to fit the arrow nock as necessary and to locate the nocking points. At each end of\nthe bowstring, there is a loop that is placed in the string nocks of the bow when braced. No\nlip or nose marks or other attachments to the string are permitted. The end of the serving on\nthe string will not end within the athlete’s vision at full draw. The bowstring will not in any\nway assist aiming through the use of a peephole, marking, or any other means.\nInterpretation: 2018 - 8 Dec - Nocking Point",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 48,
+      "page_end": 8,
+      "page_start": 8,
+      "referenced_articles": [
+        "9.3.2"
+      ],
+      "section_id": "extranet-7778#9.3.2",
+      "status": "active",
+      "title": "Bowstring"
+    },
+    {
+      "article_ref": "9.3.3",
+      "body": "9.3.3. Arrow Rest\nAn adjustable pressure button, pressure point or arrow plate can be used on the bow,\nprovided they do not offer any additional aid in aiming. The pressure point may be placed no\nfurther back than 2 cm towards the athlete from the pivot point of the grip.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 49,
+      "page_end": 8,
+      "page_start": 8,
+      "referenced_articles": [
+        "9.3.3"
+      ],
+      "section_id": "extranet-7778#9.3.3",
+      "status": "active",
+      "title": "Arrow Rest"
+    },
+    {
+      "article_ref": "9.3.4",
+      "body": "9.3.4. Draw Check\nNo draw check device may be used.\nInterpretation: 2025 - May 4 - Barebow Draw Length Indication",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 50,
+      "page_end": 8,
+      "page_start": 8,
+      "referenced_articles": [
+        "9.3.4"
+      ],
+      "section_id": "extranet-7778#9.3.4",
+      "status": "active",
+      "title": "Draw Check"
+    },
+    {
+      "article_ref": "9.3.5",
+      "body": "9.3.5. Face and String Walking\nFace and string walking are permitted.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 51,
+      "page_end": 8,
+      "page_start": 8,
+      "referenced_articles": [
+        "9.3.5"
+      ],
+      "section_id": "extranet-7778#9.3.5",
+      "status": "active",
+      "title": "Face and String Walking"
+    },
+    {
+      "article_ref": "9.3.6",
+      "body": "9.3.6. Attachments\nThe bow (braced or unbraced and regardless of the bow’s orientation or angle), including\nany combination of weights, vibration dampeners, and other attachments, must pass\nthrough a ring with a diameter of 12.2 cm (+/- 0.5 mm) without moving, flexing or turning\nthe attachments. The attachments must not aid the athlete in aiming or ranging in any way.\nInterpretation: 2024 - Oct 15 - Powder Vibration Dampener Barebow\nInterpretation: 2026 - 04 Aug - Stability Optimisation System by AcuArchery - Barebow",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 52,
+      "page_end": 8,
+      "page_start": 8,
+      "referenced_articles": [
+        "9.3.6"
+      ],
+      "section_id": "extranet-7778#9.3.6",
+      "status": "active",
+      "title": "Attachments"
+    },
+    {
+      "article_ref": "9.3.7",
+      "body": "9.3.7. Finger Protection\nFinger protection in the form of finger stalls or tips, gloves, a shooting tab or tape to draw\nand release the string is permitted, provided they do not incorporate any device that assists\nthe athlete in holding, drawing, and releasing the string.\n A separator between the fingers to prevent pinching the arrow may be used.\n An anchor plate or similar device attached to the finger protection (tab) for the\npurpose of anchoring is permitted.\n The stitching must be uniform in size and colour.\n Marks or lines may be added directly to the tab or on tape placed on the face of the\ntab. These marks must be uniform in size, shape and colour and may have up to two\ndifferent lengths.\n Additional memoranda are not permitted.\n On the bow hand, an ordinary glove, mitten, or similar item may be worn but must\nnot be attached to the grip of the bow.\nInterpretation: 2021 - 15 Nov - Sear Tab\nInterpretation: 2021 - 15 Nov - Thumb Ring\nInterpretation: 2020 - 11 Aug - Barebow tab 1\nInterpretation: 2020 - 11 Aug - Barebow tab 2\nInterpretation: 2020 - 11 Aug - Barebow Tab 3",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 53,
+      "page_end": 9,
+      "page_start": 8,
+      "referenced_articles": [
+        "9.3.7"
+      ],
+      "section_id": "extranet-7778#9.3.7",
+      "status": "active",
+      "title": "Finger Protection"
+    },
+    {
+      "article_ref": "9.4",
+      "body": "9.4. ACCESSORIES FOR ALL DIVISIONS",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 54,
+      "page_end": 9,
+      "page_start": 9,
+      "referenced_articles": [
+        "9.4"
+      ],
+      "section_id": "extranet-7778#0054",
+      "status": "active",
+      "title": "ACCESSORIES FOR ALL DIVISIONS"
+    },
+    {
+      "article_ref": "9.4.1",
+      "body": "9.4.1\nAccessories permitted for all divisions are:\n arm guards\n chest protectors\n bow slings\n finger slings\n quivers (attached to the belt, hip, back or on the ground)\n Devices to raise a foot/feet or part thereof, attached or independent of the shoe, are\npermitted, provided they do not present an obstruction to other athletes at the\nshooting line/peg or protrude more than 2 cm past the footprint of the shoe.\n Wind indicators, non-electric or non-electronic, may be attached to the equipment\n(e.g., light ribbons). (Recurve and Compound Divisions only)\n Mobile devices, such as mobile phones, are permitted in front of the waiting line for\nrunning software that simply allows the athlete to plot arrow impacts on the target,\nas one would on printed paper used for the same purpose. They may also be used to\nphotograph the athlete’s arrows in the target and their scorecards.\n Electronic devices used to monitor physiological data, such as wrist-worn fitness\ntrackers, smartwatches, and heart rate chest bands, are permitted. Data can be\ncommunicated electronically to the paired electronic device, provided the monitoring\ndevice on the athlete is not visually intrusive (e.g., no eye-tracking devices, no head-\nmounted EEG devices, etc.).\nInterpretation: 2021 - 15 Nov - Fivics Elbow Device\nInterpretation: 2023 - 15 September - Kinesio Tape",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 55,
+      "page_end": 9,
+      "page_start": 9,
+      "referenced_articles": [
+        "9.4.1"
+      ],
+      "section_id": "extranet-7778#9.4.1",
+      "status": "active",
+      "title": "Article 9.4.1"
+    },
+    {
+      "article_ref": "9.4.2",
+      "body": "9.4.2.\nAccessories not permitted for all divisions are:\n Any electronic or electrical device that can be attached to the athlete's equipment.\n Use of any electronic voice communication device, headsets or noise reduction\ndevices in front of the waiting line.\n For mobile devices, no software that aids in bow sight adjustments may be used\nanywhere on the archery field (which includes any space either in front of or behind\nthe shooting line up to the spectator area).\nInterpretation: 2021 - 15 Nov - Mantis Training Tool\nInterpretation: 2023 - 15 April - Tablet Use as a Scope\nInterpretation: 2019 - 30-Mar - Loop Hearing Aid\nInterpretation: 2025 - Apr 08 - Noise Frequency Devices",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 56,
+      "page_end": 10,
+      "page_start": 10,
+      "referenced_articles": [
+        "9.4.2"
+      ],
+      "section_id": "extranet-7778#9.4.2",
+      "status": "active",
+      "title": "Article 9.4.2"
+    },
+    {
+      "article_ref": "9.4.2.1",
+      "body": "9.4.2.1.\nAthletes’ equipment will not include camouflage patterns of any kind.\nInterpretation: 2023 - 15 December - Camouflage",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 57,
+      "page_end": 10,
+      "page_start": 10,
+      "referenced_articles": [
+        "9.4.2.1"
+      ],
+      "section_id": "extranet-7778#9.4.2.1",
+      "status": "active",
+      "title": "Article 9.4.2.1"
+    },
+    {
+      "article_ref": "9.5",
+      "body": "9.5. VISUAL AIDS\nBinoculars, scopes and other visual aids may be used for spotting arrows:\n Provided they are not used for ranging or represent an obstruction to other athletes.\n The highest point of the scope will be below the armpit of the athlete(s) using it when\nat full draw.\n Prescription glasses, shooting spectacles and sunglasses may be used. None of these\nwill be fitted with micro-hole lenses or similar devices, nor will they be marked in any\nway that can assist in aiming.\n If the athlete needs to cover the non-sighting eye and/or glasses lens, film or tape\nmay be used to obscure vision, or an eye patch may be used. The type of coverage\nmust not create a clear reference line.\nInterpretation: 2019 - 19 Dec - Shooting Glasses\nInterpretation: 2025 – 21 Oct - Image Stabilised Binoculars",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 58,
+      "page_end": 10,
+      "page_start": 10,
+      "referenced_articles": [
+        "9.5"
+      ],
+      "section_id": "extranet-7778#0058",
+      "status": "active",
+      "title": "VISUAL AIDS"
+    },
+    {
+      "article_ref": "9.6",
+      "body": "9.6.\nAt the Olympic Games, no electronic communication device is allowed on the competition\nfield unless required by the Organising Committee.\nInterpretation: 2019 - 30-Mar - Loop Hearing Aid",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 59,
+      "page_end": 10,
+      "page_start": 10,
+      "referenced_articles": [
+        "9.6"
+      ],
+      "section_id": "extranet-7778#0059",
+      "status": "active",
+      "title": "Article 9.6"
+    },
+    {
+      "article_ref": "9.7",
+      "body": "9.7. EQUIPMENT INSPECTION\nOn the day before the first day of the competition, the organisers will arrange, on or near\nthe practice field, for the inspection by the judges of all the equipment, including spares and\naccessories that each athlete intends to use during the competition of World\nChampionships, Olympic Games, other Games and other International Events. Athletes\nwishing to have their equipment inspected will present their equipment (including spares)\nto the judges for inspection on the day before the first competition day.  The judges may\nconduct spot inspections of the athlete’s equipment at any time during the competition.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 60,
+      "page_end": 11,
+      "page_start": 10,
+      "referenced_articles": [
+        "9.7"
+      ],
+      "section_id": "extranet-7778#0060",
+      "status": "active",
+      "title": "EQUIPMENT INSPECTION"
+    },
+    {
+      "article_ref": "9.7.1",
+      "body": "9.7.1\nJudges may request that the equipment be modified if it is found to violate the equipment\nrules.\n2018-May-20: Judge's Right to Require Equipment Disassembly",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 61,
+      "page_end": 11,
+      "page_start": 11,
+      "referenced_articles": [
+        "9.7.1"
+      ],
+      "section_id": "extranet-7778#9.7.1",
+      "status": "active",
+      "title": "Article 9.7.1"
+    },
+    {
+      "article_ref": "9.8",
+      "body": "9.8 Equipment on the Final Field of Play\n Athletes can have two sets of bows, each with all accessories listed above, except\ntelescopes.\n Officials can carry a belt pack with team accessories, as well as a pair of binoculars or\na telescope.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 9 ATHLETES’ EQUIPMENT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 62,
+      "page_end": 11,
+      "page_start": 11,
+      "referenced_articles": [
+        "9.8"
+      ],
+      "section_id": "extranet-7778#9.8",
+      "status": "active",
+      "title": "Equipment on the Final Field of Play"
+    },
+    {
+      "article_ref": "10.1",
+      "body": "10.1.\nEach athlete will shoot arrows in ends of three or six arrows unless specified differently.\nInterpretation: 2023 - 15 Jan - Failure to Shoot Arrows",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 10 SHOOTING AND CONDUCT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 63,
+      "page_end": 12,
+      "page_start": 12,
+      "referenced_articles": [
+        "10.1"
+      ],
+      "section_id": "extranet-7778#10.1",
+      "status": "active",
+      "title": "Article 10.1"
+    },
+    {
+      "article_ref": "10.2",
+      "body": "10.2\nShooting on the competition field during byes, for individuals, will be limited to three\narrows per end, the first three sets for recurve and barebow, and five ends for\ncompound. In the case of teams, it will be limited to six arrows for teams and four\narrows for mixed teams (2 arrows per athlete) per end, a maximum of three sets for\nrecurve and barebow, and four ends for compound. If more than the mentioned\nnumber of arrows are shot by an athlete or a team in an end after being warned by a\njudge, the athlete or team may be denied further practice on the competition field, but\nany such violation will not affect the next match.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 10 SHOOTING AND CONDUCT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 64,
+      "page_end": 12,
+      "page_start": 12,
+      "referenced_articles": [
+        "10.2"
+      ],
+      "section_id": "extranet-7778#10.2",
+      "status": "active",
+      "title": "Article 10.2"
+    },
+    {
+      "article_ref": "10.3",
+      "body": "10.3.\nAthletes may not raise the bow arm until the signal to start shooting is given.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 10 SHOOTING AND CONDUCT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 65,
+      "page_end": 12,
+      "page_start": 12,
+      "referenced_articles": [
+        "10.3"
+      ],
+      "section_id": "extranet-7778#10.3",
+      "status": "active",
+      "title": "Article 10.3"
+    },
+    {
+      "article_ref": "10.4",
+      "body": "10.4.\nExcept for persons with disabilities, athletes will shoot from a standing position and without\nsupport, with their heads aligned over the shooting line at full draw.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 10 SHOOTING AND CONDUCT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 66,
+      "page_end": 12,
+      "page_start": 12,
+      "referenced_articles": [
+        "10.4"
+      ],
+      "section_id": "extranet-7778#10.4",
+      "status": "active",
+      "title": "Article 10.4"
+    },
+    {
+      "article_ref": "10.5",
+      "body": "10.5.\nUnder no circumstances may an arrow be re-shot.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 10 SHOOTING AND CONDUCT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 67,
+      "page_end": 12,
+      "page_start": 12,
+      "referenced_articles": [
+        "10.5"
+      ],
+      "section_id": "extranet-7778#10.5",
+      "status": "active",
+      "title": "Article 10.5"
+    },
+    {
+      "article_ref": "10.5.1",
+      "body": "10.5.1.\nAn arrow may be considered not to have been shot if:\n● the arrow falls from the bow or is mis-shot, and a part of the arrow shaft lies within\nthe zone between the shooting line and the 3 m line, provided the arrow has not\nrebounded;\n● the target face or butt blows over, and it is not possible for the judges to determine\nthe score of the arrows shot. The judges will take whatever measures they deem\nnecessary and allow adequate time for shooting the relevant number of arrows.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 10 SHOOTING AND CONDUCT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 68,
+      "page_end": 12,
+      "page_start": 12,
+      "referenced_articles": [
+        "10.5.1"
+      ],
+      "section_id": "extranet-7778#10.5.1",
+      "status": "active",
+      "title": "Article 10.5.1"
+    },
+    {
+      "article_ref": "10.6",
+      "body": "10.6.\nWhile an athlete is on the shooting line, the coach may give the athlete non-electronic\ncoaching information, provided it does not disturb the other athletes.\nInterpretation: 2019 - 30-Mar - Loop Hearing Aid",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 10 SHOOTING AND CONDUCT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 69,
+      "page_end": 12,
+      "page_start": 12,
+      "referenced_articles": [
+        "10.6"
+      ],
+      "section_id": "extranet-7778#10.6",
+      "status": "active",
+      "title": "Article 10.6"
+    },
+    {
+      "article_ref": "10.6.1",
+      "body": "10.6.1.\nIn the Team or Mixed Team Event, the athletes and the coach may assist each other verbally,\nwhether they are on the shooting line or not. During the shooting, the coach may only coach\nfrom the position decided by the LOC. Only one spotting scope will be allowed to be used by\nthe athletes and the coach.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 10 SHOOTING AND CONDUCT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 70,
+      "page_end": 13,
+      "page_start": 13,
+      "referenced_articles": [
+        "10.6.1"
+      ],
+      "section_id": "extranet-7778#10.6.1",
+      "status": "active",
+      "title": "Article 10.6.1"
+    },
+    {
+      "article_ref": "10.7",
+      "body": "10.7.\nNo athlete may touch another athlete’s equipment without the latter’s consent.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 10 SHOOTING AND CONDUCT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 71,
+      "page_end": 13,
+      "page_start": 13,
+      "referenced_articles": [
+        "10.7"
+      ],
+      "section_id": "extranet-7778#10.7",
+      "status": "active",
+      "title": "Article 10.7"
+    },
+    {
+      "article_ref": "10.8",
+      "body": "10.8.\nSmoking, vaping, or using electronic cigarettes is not allowed on the field of play or the\npractice field.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 10 SHOOTING AND CONDUCT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 72,
+      "page_end": 13,
+      "page_start": 13,
+      "referenced_articles": [
+        "10.8"
+      ],
+      "section_id": "extranet-7778#10.8",
+      "status": "active",
+      "title": "Article 10.8"
+    },
+    {
+      "article_ref": "10.9",
+      "body": "10.9.\nNo athlete may draw their bow except when standing on the shooting line. When drawing\nback the string of the bow, the bow must always point towards the athlete’s own target.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 10 SHOOTING AND CONDUCT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 73,
+      "page_end": 13,
+      "page_start": 13,
+      "referenced_articles": [
+        "10.9"
+      ],
+      "section_id": "extranet-7778#10.9",
+      "status": "active",
+      "title": "Article 10.9"
+    },
+    {
+      "article_ref": "10.10",
+      "body": "10.10\nNo athlete will use any technique that, in the judges’ opinion, if released, accidentally or\notherwise, could allow the arrow to fly beyond a safety zone or safety arrangements.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 10 SHOOTING AND CONDUCT",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 74,
+      "page_end": 13,
+      "page_start": 13,
+      "referenced_articles": [
+        "10.10"
+      ],
+      "section_id": "extranet-7778#10.10",
+      "status": "active",
+      "title": "Article 10.10"
+    },
+    {
+      "article_ref": "11.1",
+      "body": "11.1. Order of Shooting",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 75,
+      "page_end": 14,
+      "page_start": 14,
+      "referenced_articles": [
+        "11.1"
+      ],
+      "section_id": "extranet-7778#0075",
+      "status": "active",
+      "title": "Order of Shooting"
+    },
+    {
+      "article_ref": "11.1.1",
+      "body": "11.1.1.\nIf four athletes shoot in pairs on a target butt, the rotation will be AB-CD, CD-AB, AB-CD, etc.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 76,
+      "page_end": 14,
+      "page_start": 14,
+      "referenced_articles": [
+        "11.1.1"
+      ],
+      "section_id": "extranet-7778#11.1.1",
+      "status": "active",
+      "title": "Article 11.1.1"
+    },
+    {
+      "article_ref": "11.1.2",
+      "body": "11.1.2.\nExcept for match play, the position on the shooting line will be by mutual agreement,\nprovided that all athletes on that target butt inform a judge before the beginning of a\ndistance.\nIf there is no agreement, the positions will be as follows when two, three or four athletes\nshoot at the same target face:\n Athlete A will shoot on the left and athlete B on the right.\n Athlete A will shoot on the left, B in the middle and C on the right.\n Athletes A and C will shoot on the left and B and D on the right, where AB and CD will\nshoot alternately.\nIf there is no agreement, the positions will be as follows when shooting on multiple setups:\n When two athletes shoot at two faces, athlete A shoots at the left face, and athlete B\nshoots at the right face.\n When three athletes shoot at three faces, athlete A shoots at the bottom left face,\nathlete B shoots at the top face, and athlete C shoots at the bottom right face.\n When four athletes shoot at four faces, athlete A shoots at the top left face, athlete B\nshoots at the top right face, athlete C shoots at the bottom left face, and athlete D\nshoots at the bottom right face.\n When four athletes shoot on four vertical triple faces, athlete A shoots at the first\ncolumn, athlete B at the third column, athlete C at the second column and athlete D\nat the fourth column, where AB and CD shoot alternately.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 77,
+      "page_end": 14,
+      "page_start": 14,
+      "referenced_articles": [
+        "11.1.2"
+      ],
+      "section_id": "extranet-7778#11.1.2",
+      "status": "active",
+      "title": "Article 11.1.2"
+    },
+    {
+      "article_ref": "11.1.3",
+      "body": "11.1.3.\nThe position on the shooting line for individual and team matches will follow the match play\nchart.  The athlete or team on the top line of each pair (of the chart) will shoot on the left-\nhand side of that match.  The target allocation for each round of the competition is the choice\nof the organisers.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 78,
+      "page_end": 14,
+      "page_start": 14,
+      "referenced_articles": [
+        "11.1.3"
+      ],
+      "section_id": "extranet-7778#11.1.3",
+      "status": "active",
+      "title": "Article 11.1.3"
+    },
+    {
+      "article_ref": "11.1.4",
+      "body": "11.1.4\nAt World Championships, Archery World Cups and other International Competitions:",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 79,
+      "page_end": 14,
+      "page_start": 14,
+      "referenced_articles": [
+        "11.1.4"
+      ],
+      "section_id": "extranet-7778#11.1.4",
+      "status": "active",
+      "title": "Article 11.1.4"
+    },
+    {
+      "article_ref": "11.1.4.1",
+      "body": "11.1.4.1.\nIn the Match Play Individual competition with alternate shooting:\n● In the Finals Rounds, each athlete will shoot on a separate target butt and will not go\nto the target to score and collect the arrows. Each athlete will appoint an athlete's\nagent who will observe the scores recorded, mark the arrow holes, and withdraw the\narrows. The arrows will be returned to the athlete at the completion of every end/set\nafter the second end/set.\n● The higher-placed athlete in the Qualification Round will decide the order of shooting\nin the first end/set. The athlete with the lower set point score for recurve and\nbarebow, or lower cumulative score for compound, will shoot first in the next\nend/set. If the athletes are tied, the athlete who shot first in the first end/set will\nshoot first in the next end/set or in the shoot-off.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 80,
+      "page_end": 15,
+      "page_start": 15,
+      "referenced_articles": [
+        "11.1.4.1"
+      ],
+      "section_id": "extranet-7778#11.1.4.1",
+      "status": "active",
+      "title": "Article 11.1.4.1"
+    },
+    {
+      "article_ref": "11.1.4.2",
+      "body": "11.1.4.2.\nIn the Team or Mixed Team competition (both teams shooting at the same time):\n● Both teams will start each end of their match with the athletes behind the 1 m line.\n● The first athlete may only cross the 1 m line when the director of shooting has given\nthe signal to start the match.\n● The athletes in the team will shoot two arrows each in an order of their own\nchoosing.\n● One athlete will occupy the shooting line while the other athletes remain behind the\n1 m line. No more than one athlete at a time will be in front of the 1 m line.\n● When moving forward to shoot, athletes will not remove their arrows from their\nquivers until they are on the shooting line.\n● In compound team matches, athletes will not hook their release aids on the string\nuntil they are on the shooting line. Once the athlete is on the shooting line, the\nrelease aid may be hooked either before or after the arrow is nocked on the string.\n● Violations of the Team Event rules will be handled according to Chapter 13 -\nConsequences of Breaking Rules.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 81,
+      "page_end": 15,
+      "page_start": 15,
+      "referenced_articles": [
+        "11.1.4.2"
+      ],
+      "section_id": "extranet-7778#11.1.4.2",
+      "status": "active",
+      "title": "Article 11.1.4.2"
+    },
+    {
+      "article_ref": "11.1.4.3",
+      "body": "11.1.4.3.\nIn the Team or Mixed Team competition Finals Rounds (alternating shooting):\n● Both teams will start each end of their match with their athletes behind the 1 m line.\n● The higher-placed team in the Qualification Round will decide the order of shooting\nthe first end. The team with the lower set points score for recurve and barebow or\nlower cumulative score for compound will shoot first in the next end/set. If teams are\ntied, the team that started the match will shoot first.\n● Each team must alternate between their members after each shot so that each\nmember has shot one arrow in each phase of the rotation.\n● When all three members of the team (two for a mixed team) have shot one arrow\neach and the last athlete has returned behind the 1 m line, the clock of that team is\nstopped, displaying the time remaining.\n● When the clock of the second team is started, the first athlete of that team may cross\nthe 1 m line and start shooting.\n● This is repeated until both teams have shot six arrows (four for the Mixed Team) or\ntheir time has expired.\n● In case of a shoot-off, the team that shot first in the match will start shooting the\nshoot-off, and the alternation between the teams will take place after every shot.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 82,
+      "page_end": 16,
+      "page_start": 15,
+      "referenced_articles": [
+        "11.1.4.3"
+      ],
+      "section_id": "extranet-7778#11.1.4.3",
+      "status": "active",
+      "title": "Article 11.1.4.3"
+    },
+    {
+      "article_ref": "11.2",
+      "body": "11.2. Timing",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 83,
+      "page_end": 16,
+      "page_start": 16,
+      "referenced_articles": [
+        "11.2"
+      ],
+      "section_id": "extranet-7778#0083",
+      "status": "active",
+      "title": "Timing"
+    },
+    {
+      "article_ref": "11.2.1",
+      "body": "11.2.1.\nThe total time allowed to shoot an end will be determined by the total number of arrows to\nshoot in the end.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 84,
+      "page_end": 16,
+      "page_start": 16,
+      "referenced_articles": [
+        "11.2.1"
+      ],
+      "section_id": "extranet-7778#11.2.1",
+      "status": "active",
+      "title": "Article 11.2.1"
+    },
+    {
+      "article_ref": "11.2.1.1",
+      "body": "11.2.1.1.\nFor World Ranking Events and other national or international events in which the organisers\nannounce beforehand, the following will apply:\n● Twenty (20) seconds per arrow is the time allowed for individual alternate shooting\nand all team and mixed team rounds, including shoot-offs.\n● Thirty (30) seconds per arrow is the time allowed for individual shooting during\nqualifications and Match Play Rounds, where alternate shooting does not apply,\nincluding shoot-offs.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 85,
+      "page_end": 16,
+      "page_start": 16,
+      "referenced_articles": [
+        "11.2.1.1"
+      ],
+      "section_id": "extranet-7778#11.2.1.1",
+      "status": "active",
+      "title": "Article 11.2.1.1"
+    },
+    {
+      "article_ref": "11.2.1.2",
+      "body": "11.2.1.2.\nFor all other events:\n● Twenty (20) seconds per arrow is the time allowed for individual alternate shooting\nand for all team and mixed team rounds, including shoot-offs.\n● Forty (40) seconds per arrow is the time allowed for individual shooting during\nqualifications and Match Play Rounds, where alternate shooting does not apply,\nincluding shoot-offs. Organisers may reduce this time to 30 seconds per arrow by\nindicating so in the invitation.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 86,
+      "page_end": 16,
+      "page_start": 16,
+      "referenced_articles": [
+        "11.2.1.2"
+      ],
+      "section_id": "extranet-7778#11.2.1.2",
+      "status": "active",
+      "title": "Article 11.2.1.2"
+    },
+    {
+      "article_ref": "11.2.2",
+      "body": "11.2.2.\nThe time limit may be extended in exceptional circumstances.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 87,
+      "page_end": 17,
+      "page_start": 17,
+      "referenced_articles": [
+        "11.2.2"
+      ],
+      "section_id": "extranet-7778#11.2.2",
+      "status": "active",
+      "title": "Article 11.2.2"
+    },
+    {
+      "article_ref": "11.2.3",
+      "body": "11.2.3.\nNo athlete will occupy the shooting line except when the appropriate signal has been given.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 88,
+      "page_end": 17,
+      "page_start": 17,
+      "referenced_articles": [
+        "11.2.3"
+      ],
+      "section_id": "extranet-7778#11.2.3",
+      "status": "active",
+      "title": "Article 11.2.3"
+    },
+    {
+      "article_ref": "11.2.3.1",
+      "body": "11.2.3.1.\nWhen shooting is conducted in AB/CD detail, ten (10) seconds will be allowed for the athletes\nto leave and the next designated athletes to occupy the shooting line.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 89,
+      "page_end": 17,
+      "page_start": 17,
+      "referenced_articles": [
+        "11.2.3.1"
+      ],
+      "section_id": "extranet-7778#11.2.3.1",
+      "status": "active",
+      "title": "Article 11.2.3.1"
+    },
+    {
+      "article_ref": "11.2.3.2",
+      "body": "11.2.3.2.\nWhen there is individual alternating shooting, athletes competing will go to the shooting line\nupon the 10-second signal. At the end of the 10 seconds, one sound signal will start the 20-\nsecond shooting period for the first athlete in the match. As soon as the first arrow is shot or\nthe time runs out, the countdown clock for the opponent athlete is started to indicate the\nappropriate 20-second shooting period to shoot one arrow. The athletes of the match will\ncontinue to alternate their shots following the countdown clock visual signal until each\nathlete has shot the three arrows or the athlete is sure of the loss of the match. The losing\nathlete may then vacate the shooting line and congratulate the winner.\nIf the time runs out, a sound signal will indicate to the other athlete/team the start or the\nend of the end/set.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 90,
+      "page_end": 17,
+      "page_start": 17,
+      "referenced_articles": [
+        "11.2.3.2"
+      ],
+      "section_id": "extranet-7778#11.2.3.2",
+      "status": "active",
+      "title": "Article 11.2.3.2"
+    },
+    {
+      "article_ref": "11.2.4",
+      "body": "11.2.4.\nIf shooting is suspended during an end for any reason, the time limit will be adjusted. The\nshooting time will be determined by the number of arrows not shot, including the 10-\nsecond signal.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 91,
+      "page_end": 17,
+      "page_start": 17,
+      "referenced_articles": [
+        "11.2.4"
+      ],
+      "section_id": "extranet-7778#11.2.4",
+      "status": "active",
+      "title": "Article 11.2.4"
+    },
+    {
+      "article_ref": "11.2.4.1",
+      "body": "11.2.4.1\nIn the individual qualification or match play rounds, archers will be given 30 seconds per\narrow or 40 seconds per arrow, depending on the type of event (20 seconds in case of\nalternate match play).",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 92,
+      "page_end": 17,
+      "page_start": 17,
+      "referenced_articles": [
+        "11.2.4.1"
+      ],
+      "section_id": "extranet-7778#11.2.4.1",
+      "status": "active",
+      "title": "Article 11.2.4.1"
+    },
+    {
+      "article_ref": "11.2.4.2",
+      "body": "11.2.4.2.\nIn the team or mixed team event, if shooting is suspended and if the time remaining on the\nclock is more than the approximate total of 20 seconds per arrow for the remaining unshot\narrows by the team, as identified by the director of shooting or the judge, then shooting will\nresume from that time. Otherwise, the team will get 20 seconds per arrow for the remaining\nunshot arrows. In either case, shooting will resume from the shooting line.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 93,
+      "page_end": 17,
+      "page_start": 17,
+      "referenced_articles": [
+        "11.2.4.2"
+      ],
+      "section_id": "extranet-7778#11.2.4.2",
+      "status": "active",
+      "title": "Article 11.2.4.2"
+    },
+    {
+      "article_ref": "11.3",
+      "body": "11.3. Visual and Acoustic Time Control",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 94,
+      "page_end": 18,
+      "page_start": 18,
+      "referenced_articles": [
+        "11.3"
+      ],
+      "section_id": "extranet-7778#0094",
+      "status": "active",
+      "title": "Visual and Acoustic Time Control"
+    },
+    {
+      "article_ref": "11.3.1",
+      "body": "11.3.1.\nWhen the shooting is controlled by lights (except in the Finals Round of the Match Play\nRounds):\nRED The director of shooting will give two sound signals for all the designated athletes (AB,\nCD, or all three athletes as applicable) to occupy the shooting line (except for Team\nMatches).\nGREEN When the lights change to green 10 seconds later, the director of shooting will give\none sound signal for shooting to begin.\nYELLOW This warning signal will be given 30 seconds before the end of the time limit, except\nin the Finals Round when the athletes shoot alternately.\nRED This means the shooting time has finished, and two sound signals will be given to\nindicate that shooting is to stop, even if all arrows have not been shot. Any athlete still on\nthe shooting line will immediately go back behind the waiting line. When there are other\ndesignated athletes (if an AB-CD / CD-AB rotation is used), they will move up to the shooting\nline and wait for the green light and the shooting to begin. This whole procedure will be\nrepeated as above until all have shot. When the red light comes on after the required\nnumber of arrows have been shot, three sound signals will be given for the scoring to begin.\nBoth systems (lights and clocks) must be synchronised. If there is a discrepancy, the digital\nclock takes precedence.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 95,
+      "page_end": 18,
+      "page_start": 18,
+      "referenced_articles": [
+        "11.3.1"
+      ],
+      "section_id": "extranet-7778#11.3.1",
+      "status": "active",
+      "title": "Article 11.3.1"
+    },
+    {
+      "article_ref": "11.3.2",
+      "body": "11.3.2.\nWhenever the shooting line is clear, the appropriate signal for change or scoring will be\ngiven unless the judges have been informed that there are athletes who have not shot all\ntheir arrows.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 96,
+      "page_end": 18,
+      "page_start": 18,
+      "referenced_articles": [
+        "11.3.2"
+      ],
+      "section_id": "extranet-7778#11.3.2",
+      "status": "active",
+      "title": "Article 11.3.2"
+    },
+    {
+      "article_ref": "11.3.3",
+      "body": "11.3.3\nIn the event of an emergency, a series of at least 5 sound signals will be given to signal that\nall shooting must cease. If shooting is suspended during an end for any reason, one sound\nsignal will be given for shooting to continue.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 97,
+      "page_end": 18,
+      "page_start": 18,
+      "referenced_articles": [
+        "11.3.3"
+      ],
+      "section_id": "extranet-7778#11.3.3",
+      "status": "active",
+      "title": "Article 11.3.3"
+    },
+    {
+      "article_ref": "11.3.4",
+      "body": "11.3.4.\nIf more than one match is held on the same field of play at the same time with alternating\nshooting, no sound signal may be given to indicate the start of each shooting period except\nfor the start of the match.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 98,
+      "page_end": 18,
+      "page_start": 18,
+      "referenced_articles": [
+        "11.3.4"
+      ],
+      "section_id": "extranet-7778#11.3.4",
+      "status": "active",
+      "title": "Article 11.3.4"
+    },
+    {
+      "article_ref": "11.4",
+      "body": "11.4. Procedures",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 99,
+      "page_end": 19,
+      "page_start": 19,
+      "referenced_articles": [
+        "11.4"
+      ],
+      "section_id": "extranet-7778#0099",
+      "status": "active",
+      "title": "Procedures"
+    },
+    {
+      "article_ref": "11.4.1",
+      "body": "11.4.1. Equipment Failure and Medical\nIn the event (during the qualification round) of an equipment failure, verified by a judge, or a\nmedical issue, verified by medical personnel, extra time may be given to make the necessary\nrepairs, change the damaged equipment or for medical personnel to determine the problem\nand decide whether or not the athlete is fit to continue competing unassisted. However, the\nmaximum time or number of ends for make-up arrows to be shot is approximately 15\nminutes (following the regular order of shooting and timing), or two ends if shooting six\narrow ends and three ends if shooting three arrow ends. The athlete will make up the\nappropriate number of arrows at the earliest opportunity under the supervision of a judge.\nAt world ranking events or other international events, including World, Continental, or Youth\nChampionships, no extra time will be allowed for equipment failure or the treatment of\nmedical problems, but the athlete concerned may leave the shooting line to resolve the issue\nand return to shoot any remaining arrow(s) if the time limit permits. In the Team Event,\nother members of the team may shoot in the meantime.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 100,
+      "page_end": 19,
+      "page_start": 19,
+      "referenced_articles": [
+        "11.4.1"
+      ],
+      "section_id": "extranet-7778#11.4.1",
+      "status": "active",
+      "title": "Equipment Failure and Medical"
+    },
+    {
+      "article_ref": "11.4.2",
+      "body": "11.4.2. Forfeits and Byes\nThe arrows of individual athletes or teams with byes or forfeited matches will not be scored.\nThe athletes with byes will advance to the next round.  Athletes with byes may practise on\nthe practice field, an unused portion of the competition field, or at designated targets\nalongside the athletes who are shooting their matches, in accordance with Article 10.2.\nIn Match Play Rounds, a forfeited match is a match in which one of the two athletes/teams is\nnot present when the order of shooting is decided or in which one athlete/team is not present\nat the start of the match (both athletes/teams shooting at the same time).\nThe athlete/team present when the order of shooting is decided or present at the designated\ntarget at the start of the match will then be declared the winner of that match.\nInterpretation: 2023 - 15 December - Forfeit in Matches",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 101,
+      "page_end": 19,
+      "page_start": 19,
+      "referenced_articles": [
+        "11.4.2",
+        "10.2"
+      ],
+      "section_id": "extranet-7778#11.4.2",
+      "status": "active",
+      "title": "Forfeits and Byes"
+    },
+    {
+      "article_ref": "11.4.3",
+      "body": "11.4.3. Arriving late\nAn athlete arriving after shooting has started will forfeit the number of arrows already shot\nunless the chairperson of the Tournament Judges Commission or the chair's deputy is satisfied\nthat the athlete was delayed by circumstances beyond the athlete's control. In this case, the\nathlete will be allowed to make up the lost arrows after the distance being shot is completed,\nbut in no circumstances may that be more than 12 arrows.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 102,
+      "page_end": 19,
+      "page_start": 19,
+      "referenced_articles": [
+        "11.4.3"
+      ],
+      "section_id": "extranet-7778#11.4.3",
+      "status": "active",
+      "title": "Arriving late"
+    },
+    {
+      "article_ref": "11.4.4",
+      "body": "11.4.4. Shooting line\nWhile shooting is in progress, only those athletes whose turn it is to shoot may be on the\nshooting line.\n All other athletes, with their equipment, will remain behind the waiting line. After an\nathlete has shot the arrows, the athlete will immediately retire behind the waiting\nline. The athlete may leave the spotting scope on the shooting line between ends,\nprovided it does not create an obstacle for any other athlete.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 103,
+      "page_end": 20,
+      "page_start": 20,
+      "referenced_articles": [
+        "11.4.4"
+      ],
+      "section_id": "extranet-7778#11.4.4",
+      "status": "active",
+      "title": "Shooting line"
+    },
+    {
+      "article_ref": "11.4.5",
+      "body": "11.4.5. Team Substitutions\nFor match play, a team or mixed team will consist of the highest-ranked three (or two if a\nMixed Team) athletes from the Qualification Round. In case of a substitution, the team\nmanager will notify the officially approved results verifier or the chairperson of judges, in\nwriting, at least fifteen minutes before the start of official practice of the first match of the\nmatch play stage for the event concerned. The substitute athlete must have competed in the\nQualification Round. If a substitution is made, medals will only be awarded to the athletes\nwho shot the Team Match Play Round. A violation of the foregoing will result in the\ndisqualification of the team.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 11 ORDER OF SHOOTING AND TIMING CONTROL",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 104,
+      "page_end": 20,
+      "page_start": 20,
+      "referenced_articles": [
+        "11.4.5"
+      ],
+      "section_id": "extranet-7778#11.4.5",
+      "status": "active",
+      "title": "Team Substitutions"
+    },
+    {
+      "article_ref": "12.1",
+      "body": "12.1. General Scoring",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 105,
+      "page_end": 21,
+      "page_start": 21,
+      "referenced_articles": [
+        "12.1"
+      ],
+      "section_id": "extranet-7778#0105",
+      "status": "active",
+      "title": "General Scoring"
+    },
+    {
+      "article_ref": "12.1.1",
+      "body": "12.1.1.\nEach target will have two scorecards, one of which may be electronic. If there is a\ndiscrepancy in the arrow values between an electronic and a paper scorecard, the paper card\nwill take precedence.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 106,
+      "page_end": 21,
+      "page_start": 21,
+      "referenced_articles": [
+        "12.1.1"
+      ],
+      "section_id": "extranet-7778#12.1.1",
+      "status": "active",
+      "title": "Article 12.1.1"
+    },
+    {
+      "article_ref": "12.1.2",
+      "body": "12.1.2.\nScoring will take place after each end/set.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 107,
+      "page_end": 21,
+      "page_start": 21,
+      "referenced_articles": [
+        "12.1.2"
+      ],
+      "section_id": "extranet-7778#12.1.2",
+      "status": "active",
+      "title": "Article 12.1.2"
+    },
+    {
+      "article_ref": "12.1.3",
+      "body": "12.1.3.\nScorers will enter onto the scorecards the value of each arrow in descending order as called\nout by the athlete to whom the arrows belong (or the athlete’s agent). Other athletes on\nthat target will check the value of each arrow called out and, in case of disagreement, call\nthe assigned judge, who makes the final decision.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 108,
+      "page_end": 21,
+      "page_start": 21,
+      "referenced_articles": [
+        "12.1.3"
+      ],
+      "section_id": "extranet-7778#12.1.3",
+      "status": "active",
+      "title": "Article 12.1.3"
+    },
+    {
+      "article_ref": "12.1.4",
+      "body": "12.1.4. Set-play and Cumulative Scoring\nRecurve and Barebow will score using the set system, and Compound will be scored using a\ncumulative score.\nIn the Match Play Round, when shooting simultaneously, the value of the arrow will be called\nby the athlete. The opponent will check the value of each arrow and, in case of a\ndisagreement, call the assigned judge, who makes the final call.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 109,
+      "page_end": 21,
+      "page_start": 21,
+      "referenced_articles": [
+        "12.1.4"
+      ],
+      "section_id": "extranet-7778#12.1.4",
+      "status": "active",
+      "title": "Set-play and Cumulative Scoring"
+    },
+    {
+      "article_ref": "12.1.4.1",
+      "body": "12.1.4.1. Individual Set-play\n In each set, the athlete with the highest score of that end obtains two set points. In\ncase of a tied score, both athletes obtain one set point.\n As soon as an athlete reaches 6 set points, the athlete is declared the winner and\nadvances to the next round.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 110,
+      "page_end": 21,
+      "page_start": 21,
+      "referenced_articles": [
+        "12.1.4.1"
+      ],
+      "section_id": "extranet-7778#12.1.4.1",
+      "status": "active",
+      "title": "Individual Set-play"
+    },
+    {
+      "article_ref": "12.1.4.2",
+      "body": "12.1.4.2. Team Set-play\n In each Team or Mixed Team set, the team with the highest score of that set obtains\ntwo set points. In case of a tied score, both teams obtain one set point.\n As soon as a team reaches 5 set points, this team is declared the winner and\nadvances to the next round.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 111,
+      "page_end": 21,
+      "page_start": 21,
+      "referenced_articles": [
+        "12.1.4.2"
+      ],
+      "section_id": "extranet-7778#12.1.4.2",
+      "status": "active",
+      "title": "Team Set-play"
+    },
+    {
+      "article_ref": "12.1.4.3",
+      "body": "12.1.4.3. Individual Cumulative Scoring\n In each end, the total scores are recorded.\n At the end of 5 ends, the athlete with the highest total is the winner.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 112,
+      "page_end": 21,
+      "page_start": 21,
+      "referenced_articles": [
+        "12.1.4.3"
+      ],
+      "section_id": "extranet-7778#12.1.4.3",
+      "status": "active",
+      "title": "Individual Cumulative Scoring"
+    },
+    {
+      "article_ref": "12.1.4.4",
+      "body": "12.1.4.4. Team Cumulative Scoring\n In each end, the total scores are recorded.\n At the end of four ends, the team with the highest total is the winner.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 113,
+      "page_end": 22,
+      "page_start": 22,
+      "referenced_articles": [
+        "12.1.4.4"
+      ],
+      "section_id": "extranet-7778#12.1.4.4",
+      "status": "active",
+      "title": "Team Cumulative Scoring"
+    },
+    {
+      "article_ref": "12.1.5",
+      "body": "12.1.5\nFor alternating shooting, the value of the arrows will be noted down by the scorer in the\norder in which they are shot. These unofficial recorded values will be checked by the athlete's\nagent when the official scoring takes place at the target. To verify the scores, the target\njudge calls the arrow scores in descending order at the target, and the judge will sign any\nchanged score.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 114,
+      "page_end": 22,
+      "page_start": 22,
+      "referenced_articles": [
+        "12.1.5"
+      ],
+      "section_id": "extranet-7778#12.1.5",
+      "status": "active",
+      "title": "Article 12.1.5"
+    },
+    {
+      "article_ref": "12.1.6",
+      "body": "12.1.6\nAthletes may delegate authority to score and collect their arrows to their Team Manager,\ncoach, or to another athlete on their own target butt if they do not move up to the target\nbutt themselves.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 115,
+      "page_end": 22,
+      "page_start": 22,
+      "referenced_articles": [
+        "12.1.6"
+      ],
+      "section_id": "extranet-7778#12.1.6",
+      "status": "active",
+      "title": "Article 12.1.6"
+    },
+    {
+      "article_ref": "12.2",
+      "body": "12.2. Scoring Arrows\nAn arrow will be scored according to the position of the shaft in the target face. If the shaft\nof an arrow touches two colours or any dividing lines between two scoring zones, that arrow\nwill score the higher value of the two zones involved.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 116,
+      "page_end": 22,
+      "page_start": 22,
+      "referenced_articles": [
+        "12.2"
+      ],
+      "section_id": "extranet-7778#0116",
+      "status": "active",
+      "title": "Scoring Arrows"
+    },
+    {
+      "article_ref": "12.2.1",
+      "body": "12.2.1.\nNone of the arrows, the target face or the butt will be touched until the value of all the\narrows on that butt has been recorded.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 117,
+      "page_end": 22,
+      "page_start": 22,
+      "referenced_articles": [
+        "12.2.1"
+      ],
+      "section_id": "extranet-7778#12.2.1",
+      "status": "active",
+      "title": "Article 12.2.1"
+    },
+    {
+      "article_ref": "12.2.2",
+      "body": "12.2.2.\nIf more than the required number of arrows are found in the target butt or on the ground\nnear the butt, or in the shooting lanes, only the lowest three (or four or six, as the case may\nbe) in value will be scored.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 118,
+      "page_end": 22,
+      "page_start": 22,
+      "referenced_articles": [
+        "12.2.2"
+      ],
+      "section_id": "extranet-7778#12.2.2",
+      "status": "active",
+      "title": "Article 12.2.2"
+    },
+    {
+      "article_ref": "12.2.2.1",
+      "body": "12.2.2.1.\nFor the Team Compound Match Round, arrows may be shot in any order, but if more than\nthree arrows (two for Mixed Team) are shot into the same face, all arrows count as part of\nthat end, but only the three lowest (two lowest for Mixed Team) value arrows will score. The\nother arrow, or arrows in the same face, will be scored as a miss or as misses. Any arrow\nmissing the outermost blue 5-zone will be scored as a miss.  Arrows whose values are turned\ninto misses for the above-mentioned reason will still count as part of the end. If the total\nnumber of arrows shot by a team in one end is more than six (four for Mixed Teams), the six\nlowest values (four for Mixed Teams) (including the misses) will be entered in the scorecard.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 119,
+      "page_end": 22,
+      "page_start": 22,
+      "referenced_articles": [
+        "12.2.2.1"
+      ],
+      "section_id": "extranet-7778#12.2.2.1",
+      "status": "active",
+      "title": "Article 12.2.2.1"
+    },
+    {
+      "article_ref": "12.2.2.2",
+      "body": "12.2.2.2.\nFor short distance events in which double or triple faces are used, arrows may be shot in any\norder, but if more than one arrow is shot into the same 40cm 5-ring face (spot), both (or all)\narrows count as part of that end, but only the lowest value arrow will score. The other\narrow, or arrows in the same spot, will be scored as a miss or as misses. Any arrow missing\nthe outermost blue 6-zone will be scored as a miss. Arrows whose values are turned into\nmisses for the above-mentioned reason will still count as part of the end. If the total number\nof arrows shot by an athlete in one end/set is more than three (3), the three lower values\n(including the misses) will be entered in the scorecard. If the total number of arrows shot by\na team in one end/set is more than six (four for mixed teams), the six lowest values (four for\nMixed Teams) (including the misses) will be entered in the scorecard.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 120,
+      "page_end": 23,
+      "page_start": 23,
+      "referenced_articles": [
+        "12.2.2.2"
+      ],
+      "section_id": "extranet-7778#12.2.2.2",
+      "status": "active",
+      "title": "Article 12.2.2.2"
+    },
+    {
+      "article_ref": "12.2.2.3",
+      "body": "12.2.2.3.\nFor Team/Mixed Team match play, if any member fails to shoot two arrows in a set/end, all\nsuch unshot arrows will still form part of that set/end and will be scored as a miss (M). If the\ntotal number of arrows, including all unshot arrows in any set/end, exceeds six (or four)\narrows, Article 12.2.2. will apply.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 121,
+      "page_end": 23,
+      "page_start": 23,
+      "referenced_articles": [
+        "12.2.2.3",
+        "12.2.2"
+      ],
+      "section_id": "extranet-7778#12.2.2.3",
+      "status": "active",
+      "title": "Article 12.2.2.3"
+    },
+    {
+      "article_ref": "12.2.3",
+      "body": "12.2.3.\nIf a fragment of a target face is missing, including the dividing line or where two colours\nmeet, or if an arrow pushes aside the dividing line, then an imaginary circular line will be\nused for judging the value of any arrow that hits such a part.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 122,
+      "page_end": 23,
+      "page_start": 23,
+      "referenced_articles": [
+        "12.2.3"
+      ],
+      "section_id": "extranet-7778#12.2.3",
+      "status": "active",
+      "title": "Article 12.2.3"
+    },
+    {
+      "article_ref": "12.2.4",
+      "body": "12.2.4.\nAll arrow holes in the scoring zone will be suitably marked by the athletes or their agents\nevery time the arrows are scored and drawn from the target face. The length of the lines will\nnot exceed 5 mm.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 123,
+      "page_end": 23,
+      "page_start": 23,
+      "referenced_articles": [
+        "12.2.4"
+      ],
+      "section_id": "extranet-7778#12.2.4",
+      "status": "active",
+      "title": "Article 12.2.4"
+    },
+    {
+      "article_ref": "12.2.5",
+      "body": "12.2.5.\nArrows embedded in the butt and not showing on the face can only be scored by a judge.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 124,
+      "page_end": 23,
+      "page_start": 23,
+      "referenced_articles": [
+        "12.2.5"
+      ],
+      "section_id": "extranet-7778#12.2.5",
+      "status": "active",
+      "title": "Article 12.2.5"
+    },
+    {
+      "article_ref": "12.2.6",
+      "body": "12.2.6.\nAn arrow hitting:\n another arrow in the nock and remaining embedded therein will score the same value\nas the arrow struck;\n another arrow and deflecting into the target face will score according to the position\nof the shaft in the target face;\n another arrow, and then rebounding, will score the value of the struck arrow,\nprovided the damaged arrow can be identified;\n a target face other than an athlete’s own target face will be considered part of that\nend and score as a miss;\n outside the outermost scoring zone of the target face, it will score as a miss.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 125,
+      "page_end": 24,
+      "page_start": 23,
+      "referenced_articles": [
+        "12.2.6"
+      ],
+      "section_id": "extranet-7778#12.2.6",
+      "status": "active",
+      "title": "Article 12.2.6"
+    },
+    {
+      "article_ref": "12.2.6.1",
+      "body": "12.2.6.1.\nAn arrow hitting the target butt and rebounding will score according to the mark it makes on\nthe target face, provided that a mark can be identified. In the case of a hanging arrow, it will\nbe scored where the point of the arrow/shaft is in the target face.\nWhen a rebound or hanging arrow occurs:\n● All athletes on that target butt will stop shooting but remain on the shooting line,\ncalling a judge.\n● When all athletes on the shooting line for that end have finished shooting their\narrows or the time limit has expired, whichever is appropriate, the director of\nshooting will interrupt the shooting. The athlete with the rebound or hanging arrow\nwill go to the target butt together with a judge, who will decide the point of impact of\nthe rebound arrow or determine the value of the hanging arrow, note the value,\nremove the hanging arrow and mark the hole. The judge will later participate in\nscoring that end. The rebound or hanging arrow is to be left behind the target butt\nuntil the complete end has been scored. When the field is clear, the director of\nshooting will give the signal for those athletes on the target butt where the rebound\nor hanging arrow occurred to continue shooting.\n● These athletes will complete their end of three or six arrows before general shooting\nor scoring is resumed. No other athlete is to occupy the shooting line.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 126,
+      "page_end": 24,
+      "page_start": 24,
+      "referenced_articles": [
+        "12.2.6.1"
+      ],
+      "section_id": "extranet-7778#12.2.6.1",
+      "status": "active",
+      "title": "Article 12.2.6.1"
+    },
+    {
+      "article_ref": "12.2.6.2",
+      "body": "12.2.6.2.\nAn arrow hitting the target butt and passing completely through the butt, provided that the\njudge is satisfied that the position of the arrow on the ground behind the target suggests\nthat the arrow was actually a pass-through and that a hole through which the arrow could\nhave passed can be identified, will score according to the value of the hole identified by the\njudge.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 127,
+      "page_end": 24,
+      "page_start": 24,
+      "referenced_articles": [
+        "12.2.6.2"
+      ],
+      "section_id": "extranet-7778#12.2.6.2",
+      "status": "active",
+      "title": "Article 12.2.6.2"
+    },
+    {
+      "article_ref": "12.2.6.3",
+      "body": "12.2.6.3\nAn arrow found on the ground in the shooting lane or behind the target butt, which has been\nclaimed as a bouncer or pass-through, will, in the opinion of the judge(s), have first hit the\ntarget butt. If more than one unmarked hole is located in the scoring zone of the target face\nafter a bouncer or pass-through has occurred, the value of the lowest scoring hole will be\ngiven to the athlete unless physical evidence indicates the correct score of the arrow.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 128,
+      "page_end": 24,
+      "page_start": 24,
+      "referenced_articles": [
+        "12.2.6.3"
+      ],
+      "section_id": "extranet-7778#12.2.6.3",
+      "status": "active",
+      "title": "Article 12.2.6.3"
+    },
+    {
+      "article_ref": "12.2.7",
+      "body": "12.2.7.\nIn Match Play Rounds, arrows rebounding, passing through the butt or hanging from it will\nnot stop the competition.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 129,
+      "page_end": 25,
+      "page_start": 25,
+      "referenced_articles": [
+        "12.2.7"
+      ],
+      "section_id": "extranet-7778#12.2.7",
+      "status": "active",
+      "title": "Article 12.2.7"
+    },
+    {
+      "article_ref": "12.2.8",
+      "body": "12.2.8.\nA miss will be recorded as \"M\" in the scorecard.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 130,
+      "page_end": 25,
+      "page_start": 25,
+      "referenced_articles": [
+        "12.2.8"
+      ],
+      "section_id": "extranet-7778#12.2.8",
+      "status": "active",
+      "title": "Article 12.2.8"
+    },
+    {
+      "article_ref": "12.3",
+      "body": "12.3. Arrows Left Behind\nAthletes are responsible for ensuring that, following scoring, no arrows are left in the target\nbutts before any signal is given to continue shooting.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 131,
+      "page_end": 25,
+      "page_start": 25,
+      "referenced_articles": [
+        "12.3"
+      ],
+      "section_id": "extranet-7778#0131",
+      "status": "active",
+      "title": "Arrows Left Behind"
+    },
+    {
+      "article_ref": "12.3.1",
+      "body": "12.3.1.\nIf arrows are accidentally left in the target butt, the shooting will not be interrupted. An\nathlete may shoot that end with other arrows, provided a judge is informed before shooting\nbegins. The judge will participate in the scoring of that end, making sure that the arrows\nwhich have remained in the target butt from the previous end were entered in the athlete’s\nscorecard before any arrows are withdrawn from the target butt.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 132,
+      "page_end": 25,
+      "page_start": 25,
+      "referenced_articles": [
+        "12.3.1"
+      ],
+      "section_id": "extranet-7778#12.3.1",
+      "status": "active",
+      "title": "Article 12.3.1"
+    },
+    {
+      "article_ref": "12.4",
+      "body": "12.4. Scorecards\nScorecards must be signed by the scorer and the athlete, indicating that the athlete agrees\nwith the value of each arrow, the total, the number of 10s and the number of Xs (or 9s for\nshort distance events). If the scorer is participating in the shooting, the scorecard will be\nsigned by another athlete on the same target butt.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 133,
+      "page_end": 25,
+      "page_start": 25,
+      "referenced_articles": [
+        "12.4"
+      ],
+      "section_id": "extranet-7778#0133",
+      "status": "active",
+      "title": "Scorecards"
+    },
+    {
+      "article_ref": "12.4.1",
+      "body": "12.4.1.\nAthletes are ultimately responsible for their portion of the scorecards.\nEach target will have two scorecards, one of which may be electronic.\nIf there is a discrepancy in the arrow values:\n between two paper scorecards, the lower value will take precedence:\n between an electronic and a paper scorecard, the paper card will take precedence.\nIf there is a discrepancy between the total score of the two scorecards, where:\n two paper scorecards are used; the lower total score will be used for the final result.\no If the lower scorecard total is lower than the actual total, the lower total will\nbe used.\n one paper scorecard and one electronic scorecard are used. The total of the\nelectronic scorecard will be used for the total score, 10s and Xs (9s for short distance\nevents) on the following conditions:\no A total score has been entered on the paper scorecard, so verification is\npossible.\no If no 10s and Xs (9s for short distance events) are entered on the manual\nscorecard, no 10s and Xs (9s for short distance events) will be registered.\nIf there is a discrepancy between the total on the scorecards and the actual total when two\npaper scorecards are used, where:\n the scorecard total is lower than the actual total, the lower total will be used;\n the scorecard total is higher than the actual total, the actual total will be used.\nThe organisers or officials are not required to do so, but they may have a process for\nverifying the accuracy of any submitted scorecard. In case an error or omission is found, such\nas a missing signature or a total, the technical delegate or the results manager may ask the\nconcerned athlete/team to correct the error or omission before the next stage of the\ncompetition.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 134,
+      "page_end": 26,
+      "page_start": 25,
+      "referenced_articles": [
+        "12.4.1"
+      ],
+      "section_id": "extranet-7778#12.4.1",
+      "status": "active",
+      "title": "Article 12.4.1"
+    },
+    {
+      "article_ref": "12.5",
+      "body": "12.5. Ties\nIn the event of a tied score, the ranking of the qualification round results will be determined\nin the following order.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 135,
+      "page_end": 26,
+      "page_start": 26,
+      "referenced_articles": [
+        "12.5"
+      ],
+      "section_id": "extranet-7778#0135",
+      "status": "active",
+      "title": "Ties"
+    },
+    {
+      "article_ref": "12.5.1",
+      "body": "12.5.1.\nExcept for those ties as set out in Article 12.5.2., tied scores in all rounds are ranked using:\n● Individuals and Teams:\no Long distances:\n▪\nThe greatest number of Xs (inner 10s).\n▪\nIf still tied, the greatest number of 10s.\no Short distances:\n▪\nThe greatest number of 10s.\n▪\nIf still tied, the greatest number of 9s.\no After this, athletes still tied will be declared equal. However, for the position in\nthe match play chart, a disk toss will decide the position of those declared\nequal.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 136,
+      "page_end": 26,
+      "page_start": 26,
+      "referenced_articles": [
+        "12.5.1",
+        "12.5.2"
+      ],
+      "section_id": "extranet-7778#12.5.1",
+      "status": "active",
+      "title": "Article 12.5.1"
+    },
+    {
+      "article_ref": "12.5.2",
+      "body": "12.5.2.\nFor ties deciding the entrance to the Elimination Rounds, in Matches, or entrance to the top\n8 at events using Book 2, Appendix 3, Image 1: Match Play Chart 104 athletes, byes are\npermitted, or Book 2, Appendix 3, Image 3: Match Play Chart 24 athletes/teams, byes are\npermitted, there will be shoot-offs to break the ties. The system of Xs/10s and 10s/9s will not\nbe used.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 137,
+      "page_end": 26,
+      "page_start": 26,
+      "referenced_articles": [
+        "12.5.2"
+      ],
+      "section_id": "extranet-7778#12.5.2",
+      "status": "active",
+      "title": "Article 12.5.2"
+    },
+    {
+      "article_ref": "12.5.2.1",
+      "body": "12.5.2.1.\nTies deciding the entrance to the Elimination Round or entrance to the top 8 will be broken\non the distance shot last, as soon as the results of the Qualification Round have been made\nofficial.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 138,
+      "page_end": 27,
+      "page_start": 27,
+      "referenced_articles": [
+        "12.5.2.1"
+      ],
+      "section_id": "extranet-7778#12.5.2.1",
+      "status": "active",
+      "title": "Article 12.5.2.1"
+    },
+    {
+      "article_ref": "12.5.2.1.1",
+      "body": "12.5.2.1.1.\nThe target set-up for the shoot-offs at long distances will be as follows:\n● For individuals, there will be one athlete per target butt on neutral target butts in the\nmiddle of the field. For Compound, only one 80 cm six-ring target face will be placed\nin the middle of the target butt.\n● For each team, the following setup will be used on neutral target butts in the middle\nof the field:\no For Recurve, there will be one target butt with one 122 cm target face.\no For the Compound team, three 80 cm centres with a triangular setup.\no For the Compound Mixed Team, two 80 cm centres in a horizontal setup.\no When multiple centres are used, the team will need to shoot one arrow per\ncentre, with each team member free to decide which centre they will shoot at.\no All athletes from all the teams will shoot simultaneously.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 139,
+      "page_end": 27,
+      "page_start": 27,
+      "referenced_articles": [
+        "12.5.2.1.1"
+      ],
+      "section_id": "extranet-7778#12.5.2.1.1",
+      "status": "active",
+      "title": "Article 12.5.2.1.1"
+    },
+    {
+      "article_ref": "12.5.2.1.2",
+      "body": "12.5.2.1.2.\nThe target set-up for the shoot-off at short distances will be as follows:\n● For individuals, the shoot-off must take place on the same target face type (40 cm\nface, 40 cm vertical triple face, 40 cm vertical double face, 40 cm triangular triple\nface) on which the athletes involved have shot in the Qualification Round.\n● For individuals, there will be one athlete per target butt on neutral target butts in the\nmiddle of the field, with the target face in the middle of the butt. If space is limited,\nthen there may be two athletes per butt, with one target face for each athlete\npositioned left and right on the butt.\n● For individuals, if vertical triple faces are used, the athlete will shoot on the middle\nface. If a triangular triple face is used, the archers will shoot on the upper face.\n● For the team or mixed team shoot-off, there will be one butt per team. For a vertical\ntriple or double face, it will be turned horizontally. Each team member will decide at\nwhich centre the athlete shoots (one arrow per centre).",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 140,
+      "page_end": 27,
+      "page_start": 27,
+      "referenced_articles": [
+        "12.5.2.1.2"
+      ],
+      "section_id": "extranet-7778#12.5.2.1.2",
+      "status": "active",
+      "title": "Article 12.5.2.1.2"
+    },
+    {
+      "article_ref": "12.5.2.2",
+      "body": "12.5.2.2.\nIndividuals:\n● A single arrow shoot-off for score.\n● If the score is the same, the arrow closest to the centre of the target face will resolve\nthe tie. If the distance is the same, successive single arrow shoot-offs will be\nconducted until the tie is resolved.\n● If both athletes miss the scoring area of the target, both athletes will shoot an\nadditional arrow.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 141,
+      "page_end": 28,
+      "page_start": 27,
+      "referenced_articles": [
+        "12.5.2.2"
+      ],
+      "section_id": "extranet-7778#12.5.2.2",
+      "status": "active",
+      "title": "Article 12.5.2.2"
+    },
+    {
+      "article_ref": "12.5.2.3",
+      "body": "12.5.2.3.\nTeams:\n● A three-arrow (two-arrow for Mixed Team) shoot-off for score, a single arrow by\neach team member.\n● If the score is tied, the team with the arrow closest to the centre will win.\n● If still tied, the second arrow (or third) closest to the centre will determine the winner.\n● If the tie cannot be resolved, successive shoot-offs will be conducted until the tie is\nresolved.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 142,
+      "page_end": 28,
+      "page_start": 28,
+      "referenced_articles": [
+        "12.5.2.3"
+      ],
+      "section_id": "extranet-7778#12.5.2.3",
+      "status": "active",
+      "title": "Article 12.5.2.3"
+    },
+    {
+      "article_ref": "12.5.2.4",
+      "body": "12.5.2.4.\nUntil official information about shoot-offs is given, athletes will remain on the competition\nfield. An athlete/team that is not present when the official results are announced will forfeit\nthe shoot-off.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 143,
+      "page_end": 28,
+      "page_start": 28,
+      "referenced_articles": [
+        "12.5.2.4"
+      ],
+      "section_id": "extranet-7778#12.5.2.4",
+      "status": "active",
+      "title": "Article 12.5.2.4"
+    },
+    {
+      "article_ref": "12.6",
+      "body": "12.6. Ranking\nAt the completion of the event, all athletes/teams/mixed teams will be ranked.\n Qualification scores will be considered for athletes/teams/mixed teams that do not\nqualify for the Elimination rounds.\n Final ranking positions for athletes/teams/mixed teams eliminated during the\nelimination round will be determined by the arrow average (rounded to the third\ndecimal place) of the regulation arrows from the stage in which they were\neliminated.\no When athletes/teams/mixed teams are tied on the average arrow value of\nregulation arrows for that stage, they will be ranked among themselves, with\nthose athletes/teams/mixed teams who were eliminated in a shoot-off being\nranked in the higher positions according to the average arrow value from the\nshoot-off.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 12 SCORING",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 144,
+      "page_end": 28,
+      "page_start": 28,
+      "referenced_articles": [
+        "12.6"
+      ],
+      "section_id": "extranet-7778#0144",
+      "status": "active",
+      "title": "Ranking"
+    },
+    {
+      "article_ref": null,
+      "body": "Below is a summary of the penalties or sanctions applied to athletes or officials when rules\nare broken. A sanction against an athlete will automatically be applied to his/her coach or\nofficial.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 13 CONSEQUENCES OF BREAKING RULES",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 145,
+      "page_end": 29,
+      "page_start": 29,
+      "referenced_articles": [],
+      "section_id": "extranet-7778#0145",
+      "status": "active",
+      "title": "CHAPTER 13 CONSEQUENCES OF BREAKING RULES"
+    },
+    {
+      "article_ref": "13.1",
+      "body": "13.1. Eligibility\n An athlete found guilty of breaking any eligibility rule may be disqualified from the\ncompetition and, if so, will lose any position the athlete may have gained.\n An athlete is not eligible to compete in the World Championships if the athlete's\nMember Association does not meet the requirements laid down in Book 2, Article",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 13 CONSEQUENCES OF BREAKING RULES",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 146,
+      "page_end": 29,
+      "page_start": 29,
+      "referenced_articles": [
+        "13.1"
+      ],
+      "section_id": "extranet-7778#0146",
+      "status": "active",
+      "title": "Eligibility"
+    },
+    {
+      "article_ref": "3.6",
+      "body": "3.6. Entries.\n An athlete found competing in a class laid down in Book 2, Article 4.2. Classes in\nwhich the athlete does not fulfil the requirements will be disqualified from the\ncompetition and lose any position gained.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 13 CONSEQUENCES OF BREAKING RULES",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 147,
+      "page_end": 29,
+      "page_start": 29,
+      "referenced_articles": [
+        "3.6",
+        "Book 2, 4.2"
+      ],
+      "section_id": "extranet-7778#3.6",
+      "status": "active",
+      "title": "Entries."
+    },
+    {
+      "article_ref": "13.2",
+      "body": "13.2. Doping and Alcohol\n An athlete found to have committed an Anti-Doping Rules violation will be subject to\nsanctions as laid down in Book 7 Anti-Doping Rules.\n An athlete with a positive alcohol test will be disqualified, and the case will be\nforwarded to the Board of Justice and Ethics for further sanctions.\no Consequences are:\n Disqualification of the Event.\n 1 year of ineligibility for the first offence.\n 4 years of ineligibility for the second offence.\n Life ban for the third offence.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 13 CONSEQUENCES OF BREAKING RULES",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 148,
+      "page_end": 29,
+      "page_start": 29,
+      "referenced_articles": [
+        "13.2"
+      ],
+      "section_id": "extranet-7778#0148",
+      "status": "active",
+      "title": "Doping and Alcohol"
+    },
+    {
+      "article_ref": "13.3",
+      "body": "13.3. Losing the Score of an Arrow:\n An arrow shot before the start signal, after the stop signal, or out of sequence in\nalternating shooting will cause the athlete or team to lose the highest-scoring arrow\nof that end, which will be scored as a miss.\n In a team match, if any of the team's athletes shoots an arrow before or after the\nrelevant signal to start or finish the time period, that arrow will count as part of that\nend and cause the team to lose the highest-scoring arrow of that end, which will be\nscored as a miss.\n If an athlete, while drawing the bow with an arrow on the competition field after the\ndirector of shooting has officially closed the practice session (which is after the pulling\nof the practice arrows), before the shooting starts, or during the breaks between\ndistances or rounds and releases the arrow, intentionally or otherwise, this will cause\nthe athlete to lose the highest scoring arrow of the next scoring end.\n When double or triple faces are used, and more than one arrow is shot into the same\nscoring area, both (or all) arrows count as part of that end, but only the lowest-value\narrow will score.\n If a team member shoots more than the required number of arrows in alternating\nshooting before returning behind the 1 m line, the team will lose the highest-scoring\narrow(s) of that end.\n For the Team Compound Match Round, if more than three arrows (two for Mixed\nTeam) are shot into the same scoring area, only the three lowest (two lowest for\nMixed Team) value arrows will score. The other arrow, or arrows, in the same scoring\narea will be scored as a miss, or as misses.\nThe scorer will enter the values of all arrows of that end, but the highest-scoring arrow will\nbe forfeited. This entry on the scorecard will be initialled by a judge assigned to the target.\nInterpretation: 2015-Mar-26: Team Round Shooting Out of Sequence",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 13 CONSEQUENCES OF BREAKING RULES",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 149,
+      "page_end": 30,
+      "page_start": 29,
+      "referenced_articles": [
+        "13.3"
+      ],
+      "section_id": "extranet-7778#0149",
+      "status": "active",
+      "title": "Losing the Score of an Arrow:"
+    },
+    {
+      "article_ref": "13.4",
+      "body": "13.4. Warnings:\nAthletes may receive one warning for the following. After being warned, those who continue\nbreaking the rules or who do not follow the decisions and directives of the assigned judges\nwill be disqualified.\n No athlete may touch the equipment of another without the latter’s consent.\n No athlete may draw a bow, with or without an arrow, except when standing on the\nshooting line.\n Athletes or teams repeatedly found shooting more than the permitted number of\narrows per end.\n An athlete may not raise the bow arm until the signal is given to start.\n If an athlete repeatedly withdraws arrows from the target before they are scored.\n Athletes repeatedly touching arrows or the target face before or during scoring the\narrow values.\n While shooting is in progress, only those athletes whose turn it is to shoot may be on\nthe shooting line, except for athletes with a classified disability.\n Smoking, vaping, or using electronic cigarettes is not allowed on the field of play or\nthe practice field.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 13 CONSEQUENCES OF BREAKING RULES",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 150,
+      "page_end": 30,
+      "page_start": 30,
+      "referenced_articles": [
+        "13.4"
+      ],
+      "section_id": "extranet-7778#0150",
+      "status": "active",
+      "title": "Warnings:"
+    },
+    {
+      "article_ref": "13.5",
+      "body": "13.5. Disqualification:\nAthletes found to have broken the following rules when scoring has commenced will receive\nno warning. They will be disqualified and will lose any position gained.\n Any athlete found to be using equipment contravening World Archery Rules.\n An athlete who is proven to have knowingly broken any rules and regulations may be\ndeclared ineligible to participate in the competition.\n An athlete who, after being told to correct their drawing technique, persists in using a\ndangerous technique.\n Anyone who alters a score without authorisation, falsifies a score, or knowingly has a\nscore altered or falsified.\n Unsportsmanlike conduct from any athlete or any person deemed to be assisting the\nathlete. Unsportsmanlike conduct will not be tolerated.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 13 CONSEQUENCES OF BREAKING RULES",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 151,
+      "page_end": 31,
+      "page_start": 30,
+      "referenced_articles": [
+        "13.5"
+      ],
+      "section_id": "extranet-7778#0151",
+      "status": "active",
+      "title": "Disqualification:"
+    },
+    {
+      "article_ref": "13.6",
+      "body": "13.6. Team Round Time penalties.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 13 CONSEQUENCES OF BREAKING RULES",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 152,
+      "page_end": 31,
+      "page_start": 31,
+      "referenced_articles": [
+        "13.6"
+      ],
+      "section_id": "extranet-7778#0152",
+      "status": "active",
+      "title": "Team Round Time penalties."
+    },
+    {
+      "article_ref": "13.6.1",
+      "body": "13.6.1.\nA judge will raise a yellow card if any of the following occurs:\n If a member of a team crosses the 1 m line too soon.\n If a team member removes an arrow fully from the quiver before being on the\nshooting line.\n A compound archer has their release aid attached to the string before being on the\nshooting line.\nThe yellow card indicates that the athlete must return behind the 1 m line to start over again\nor be replaced by another athlete with arrows to shoot, who will start from behind the 1 m\nline.\nInterpretation: 2020 - 17 Jul - Judges and Yellow Card",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 13 CONSEQUENCES OF BREAKING RULES",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 153,
+      "page_end": 31,
+      "page_start": 31,
+      "referenced_articles": [
+        "13.6.1"
+      ],
+      "section_id": "extranet-7778#13.6.1",
+      "status": "active",
+      "title": "Article 13.6.1"
+    },
+    {
+      "article_ref": "13.6.2",
+      "body": "13.6.2.\nIf the team does not act upon the yellow card and the athlete shoots the arrow, the team\nwill lose the highest-scoring arrow for that end.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 13 CONSEQUENCES OF BREAKING RULES",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 154,
+      "page_end": 31,
+      "page_start": 31,
+      "referenced_articles": [
+        "13.6.2"
+      ],
+      "section_id": "extranet-7778#13.6.2",
+      "status": "active",
+      "title": "Article 13.6.2"
+    },
+    {
+      "article_ref": "14.1",
+      "body": "14.1.\nAt events, practice may take place on the tournament range.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 14 PRACTICE",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 155,
+      "page_end": 32,
+      "page_start": 32,
+      "referenced_articles": [
+        "14.1"
+      ],
+      "section_id": "extranet-7778#14.1",
+      "status": "active",
+      "title": "Article 14.1"
+    },
+    {
+      "article_ref": "14.1.1",
+      "body": "14.1.1.\nPractice will consist of 3 ends of practice.  Practice ends with the pulling of the practice\narrows. The practice targets will be set up at the first distance to be shot by each class.\nWhen shooting the Elimination Round and Finals Round, the organisers may decide on the\nlength of the practice period, considering the schedule for each day.\nAt non World Archery sanctioned events, the number of practice ends may be adjusted if the\ntournament organisers have published the information in advance.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 14 PRACTICE",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 156,
+      "page_end": 32,
+      "page_start": 32,
+      "referenced_articles": [
+        "14.1.1"
+      ],
+      "section_id": "extranet-7778#14.1.1",
+      "status": "active",
+      "title": "Article 14.1.1"
+    },
+    {
+      "article_ref": "14.1.1.1",
+      "body": "14.1.1.1.\nOther practice facilities will be made available to athletes at least three days before the\nbeginning of the competition.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 14 PRACTICE",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 157,
+      "page_end": 32,
+      "page_start": 32,
+      "referenced_articles": [
+        "14.1.1.1"
+      ],
+      "section_id": "extranet-7778#14.1.1.1",
+      "status": "active",
+      "title": "Article 14.1.1.1"
+    },
+    {
+      "article_ref": "14.1.2",
+      "body": "14.1.2.\nFor Match Play Rounds, a practice field will be made available where athletes still in the\ncompetition may practise during the Elimination and Finals Rounds. The organising\ncommittee is not required to provide practice facilities to athletes who have been eliminated.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 14 PRACTICE",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 158,
+      "page_end": 32,
+      "page_start": 32,
+      "referenced_articles": [
+        "14.1.2"
+      ],
+      "section_id": "extranet-7778#14.1.2",
+      "status": "active",
+      "title": "Article 14.1.2"
+    },
+    {
+      "article_ref": "14.2",
+      "body": "14.2.\nA director of shooting will oversee the official practice field at all times. The director of\nshooting will give the appropriate signals to start and stop shooting and move forward to\ncollect arrows. No athlete may shoot after the stop-shooting signal is given. Athletes\ncontravening this rule may be banned from the practice session.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 14 PRACTICE",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 159,
+      "page_end": 32,
+      "page_start": 32,
+      "referenced_articles": [
+        "14.2"
+      ],
+      "section_id": "extranet-7778#14.2",
+      "status": "active",
+      "title": "Article 14.2"
+    },
+    {
+      "article_ref": "14.3",
+      "body": "14.3.\nAny change in the distance at which targets are set will require the prior permission of the\ndirector of shooting, who may ask athletes to assist in moving and rearranging targets if\nnecessary.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 14 PRACTICE",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 160,
+      "page_end": 32,
+      "page_start": 32,
+      "referenced_articles": [
+        "14.3"
+      ],
+      "section_id": "extranet-7778#14.3",
+      "status": "active",
+      "title": "Article 14.3"
+    },
+    {
+      "article_ref": "15.1",
+      "body": "15.1.\nAny athlete on the target butt will refer any questions about the value of an arrow in the\ntarget face to a judge before any arrows are drawn.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 15 QUESTIONS AND DISPUTES",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 161,
+      "page_end": 33,
+      "page_start": 33,
+      "referenced_articles": [
+        "15.1"
+      ],
+      "section_id": "extranet-7778#15.1",
+      "status": "active",
+      "title": "Article 15.1"
+    },
+    {
+      "article_ref": "15.1.1",
+      "body": "15.1.1.\nA mistake on the scorecard may be corrected before the arrows are drawn, provided that all\nthe athletes or agents on the target agree on the correction. The correction will be witnessed\nand initialled by all the athletes/agents on the target. Any other disputes concerning entries\non a scorecard will be referred to a judge.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 15 QUESTIONS AND DISPUTES",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 162,
+      "page_end": 33,
+      "page_start": 33,
+      "referenced_articles": [
+        "15.1.1"
+      ],
+      "section_id": "extranet-7778#15.1.1",
+      "status": "active",
+      "title": "Article 15.1.1"
+    },
+    {
+      "article_ref": "15.1.2",
+      "body": "15.1.2.\nIf range equipment is defective or a target face becomes unreasonably worn or otherwise\ndamaged, an athlete or team manager may request the judges to have the defective item\nreplaced or remedied.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 15 QUESTIONS AND DISPUTES",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 163,
+      "page_end": 33,
+      "page_start": 33,
+      "referenced_articles": [
+        "15.1.2"
+      ],
+      "section_id": "extranet-7778#15.1.2",
+      "status": "active",
+      "title": "Article 15.1.2"
+    },
+    {
+      "article_ref": "15.2",
+      "body": "15.2.\nQuestions concerning the conduct of the shooting or the conduct of an athlete must be\nreferred to a judge before the next stage of the competition.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 15 QUESTIONS AND DISPUTES",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 164,
+      "page_end": 33,
+      "page_start": 33,
+      "referenced_articles": [
+        "15.2"
+      ],
+      "section_id": "extranet-7778#15.2",
+      "status": "active",
+      "title": "Article 15.2"
+    },
+    {
+      "article_ref": "15.2.1",
+      "body": "15.2.1.\nQuestions regarding any published results will be addressed with the judges without any\nundue delay and, in any event, will be addressed in time to allow corrections to be made\nbefore the prize giving.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 15 QUESTIONS AND DISPUTES",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 165,
+      "page_end": 33,
+      "page_start": 33,
+      "referenced_articles": [
+        "15.2.1"
+      ],
+      "section_id": "extranet-7778#15.2.1",
+      "status": "active",
+      "title": "Article 15.2.1"
+    },
+    {
+      "article_ref": "16.1",
+      "body": "16.1.\nAt International Events, each team participating will be represented by a Team Manager\nwho may or may not be participating in the event.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 16 TEAM OFFICIALS",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 166,
+      "page_end": 34,
+      "page_start": 34,
+      "referenced_articles": [
+        "16.1"
+      ],
+      "section_id": "extranet-7778#16.1",
+      "status": "active",
+      "title": "Article 16.1"
+    },
+    {
+      "article_ref": "16.1.1",
+      "body": "16.1.1.\nThe Team Manager will:\n● contact the organisers as soon as possible on arrival;\n● attend the team managers’ meetings called by the organisers, the judges, or the Jury\nof Appeal;\n● accompany the team at the equipment inspection;\n● approach, whenever necessary, the organisers, judges or the Jury of Appeal on behalf\nof the team athletes;\n● generally, represent the team in all matters pertaining to the event.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 16 TEAM OFFICIALS",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 167,
+      "page_end": 34,
+      "page_start": 34,
+      "referenced_articles": [
+        "16.1.1"
+      ],
+      "section_id": "extranet-7778#16.1.1",
+      "status": "active",
+      "title": "Article 16.1.1"
+    },
+    {
+      "article_ref": "16.1.2",
+      "body": "16.1.2.\nA Team Manager may be helped by other team officials (such as coaches, physiotherapists,\npsychologists, etc.). There may not be more than one team official on the field of play for\neach athlete competing at the time. However, the maximum number of team officials on the\nfield of play at the same time is four. This may be increased by one official per category if the\nMember Association has athletes competing in three or more categories at the same time.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 16 TEAM OFFICIALS",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 168,
+      "page_end": 34,
+      "page_start": 34,
+      "referenced_articles": [
+        "16.1.2"
+      ],
+      "section_id": "extranet-7778#16.1.2",
+      "status": "active",
+      "title": "Article 16.1.2"
+    },
+    {
+      "article_ref": "16.1.3",
+      "body": "16.1.3.\nThe team official, unless competing, can only be in the designated areas of the field of play\nas follows:\n● If an official's area has been designated on the Finals field of play, only one team\nofficial per athlete/team can be on the field of play and only in the official's area\nduring shooting.\n● In all other cases, the team officials can only be behind the equipment line unless\nthey are representing the athlete at the target.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 16 TEAM OFFICIALS",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 169,
+      "page_end": 34,
+      "page_start": 34,
+      "referenced_articles": [
+        "16.1.3"
+      ],
+      "section_id": "extranet-7778#16.1.3",
+      "status": "active",
+      "title": "Article 16.1.3"
+    },
+    {
+      "article_ref": "17.1",
+      "body": "17.1.\nIf an athlete is not satisfied with a ruling given by the judges, the athlete may, through their\nTeam Manager, appeal to the Jury of Appeal according to Book 2, Article 3.12. Jury of\nAppeal. Trophies or prizes that may be affected by a dispute will not be awarded until the\nJury’s ruling has been given.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 17 APPEALS",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 170,
+      "page_end": 35,
+      "page_start": 35,
+      "referenced_articles": [
+        "17.1",
+        "Book 2, 3.12"
+      ],
+      "section_id": "extranet-7778#17.1",
+      "status": "active",
+      "title": "Article 17.1"
+    },
+    {
+      "article_ref": "17.2",
+      "body": "17.2.\nThe judge’s decision on the value of an arrow before it is withdrawn from the target face is\nfinal and cannot be appealed.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 17 APPEALS",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 171,
+      "page_end": 35,
+      "page_start": 35,
+      "referenced_articles": [
+        "17.2"
+      ],
+      "section_id": "extranet-7778#17.2",
+      "status": "active",
+      "title": "Article 17.2"
+    },
+    {
+      "article_ref": "17.3",
+      "body": "17.3.\nThe decision made by a judge in the team round event concerning the use of the yellow card\nto signal the violations described in Article 13.3. is final and cannot be appealed.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 17 APPEALS",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 172,
+      "page_end": 35,
+      "page_start": 35,
+      "referenced_articles": [
+        "17.3",
+        "13.3"
+      ],
+      "section_id": "extranet-7778#17.3",
+      "status": "active",
+      "title": "Article 17.3"
+    },
+    {
+      "article_ref": "18.1",
+      "body": "18.1. Definitions\nOlympic Games, World Championships, World Ranking Events and World Cup Events are\nmajestic occasions honoured by the attendance of many dignitaries. All athletes, Team\nManagers and Officials participating in the Opening and Closing Ceremonies must be\ndressed in the uniform of their respective Member Associations.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 18 DRESS REGULATIONS",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 173,
+      "page_end": 36,
+      "page_start": 36,
+      "referenced_articles": [
+        "18.1"
+      ],
+      "section_id": "extranet-7778#0173",
+      "status": "active",
+      "title": "Definitions"
+    },
+    {
+      "article_ref": "18.1.1",
+      "body": "18.1.1.\nDuring the Olympic Games, World Championships, World Ranking Events and World Cup\nEvents, athletes and team officials will wear sports clothing on the field of play.\n● All members of one team, by category, will be dressed in the same team uniform. The\nteams of one country may wear different designs and colours of uniforms. Team\nofficials may wear a different style but must wear the same colours and be easily\nidentified as the officials of their team.\n● Athletes will wear trousers, shorts, dresses, skirts or divided skirts of their choice.\nHowever, this legwear may not be shorter than the athlete’s fingertips when the\narms and fingers are extended at the athlete’s side. They will wear long or short-\nsleeved shirts, blouses or tops.  However, the upper body clothing must be fixed over\neach shoulder, covering the front and back of the body while still covering the midriff\nwhen the athlete is at full draw.\n● No denim or jeans, regardless of colour, camouflage clothes and equipment may be\nworn, nor oversized or baggy pants or shorts.\n● During the Team and Mixed Team match play competition, the same colour and style\nshirt/blouse/top and the same colour pants/shorts/skirts will be worn.\n● Due to weather conditions, protective clothing such as sweaters, track-suits,\nraingear, etc., may be worn following approval by the event’s Technical Delegate or,\nin the Technical Delegate's absence, the chairperson of the Tournament Judge\nCommission.\n● Headwear is optional.\n● During finals with TV coverage, undershirts, compression shirts, or sleeves may be\nused on condition that they match the predominant colour of the team shirt or are\nwhite (they may include designs, names, or markings, but the predominant colour\nmust be white).\n● During the World Archery Events, each athlete or team will register at least two\ndifferent uniform tops during the official equipment inspection for use at all Finals\nVenue elimination matches. The registered tops must be of clearly distinguishable\ncolours or designs to ensure adequate visual contrast for spectators, media and\nbroadcast production.\no The choice of the uniform will be coordinated by the Team Manager or acting\nTeam Manager/coach and confirmed by the Line Judge before each match,\nwith the higher-seeded athlete or team having first choice.\no In exceptional circumstances (uniform damage, loss or logistic delays), the\nTechnical Delegate may authorise use of a less visually distinguishable\nuniform. Failure to register two uniforms will result in an official warning.\nInterpretation: 2023 - 15 November - Sport Leggings\nInterpretation: 2023 - 15 December - Camouflage",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 18 DRESS REGULATIONS",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 174,
+      "page_end": 37,
+      "page_start": 36,
+      "referenced_articles": [
+        "18.1.1"
+      ],
+      "section_id": "extranet-7778#18.1.1",
+      "status": "active",
+      "title": "Article 18.1.1"
+    },
+    {
+      "article_ref": "18.1.2",
+      "body": "18.1.2.\nSports shoes will be worn by all athletes and officials except for disabled athletes, when\nincluded in their classification card. Sports shoes may be of different styles, but they will\ncover the entire foot.\nInterpretation: 2010 - 2 Mar - Sport Shoes Definition",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 18 DRESS REGULATIONS",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 175,
+      "page_end": 37,
+      "page_start": 37,
+      "referenced_articles": [
+        "18.1.2"
+      ],
+      "section_id": "extranet-7778#18.1.2",
+      "status": "active",
+      "title": "Article 18.1.2"
+    },
+    {
+      "article_ref": "18.1.3",
+      "body": "18.1.3.\nAthlete numbers are to be prominently displayed on the athlete’s quiver or thigh and always\nvisible from behind the shooting line.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 18 DRESS REGULATIONS",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 176,
+      "page_end": 37,
+      "page_start": 37,
+      "referenced_articles": [
+        "18.1.3"
+      ],
+      "section_id": "extranet-7778#18.1.3",
+      "status": "active",
+      "title": "Article 18.1.3"
+    },
+    {
+      "article_ref": "18.1.4",
+      "body": "18.1.4.\nAt the Olympic Games, World Championships, World Cup Events and other World Ranking\nEvents, all athletes will have their name across the back on the shoulder area in combination\nwith the name of their country (or three-letter acronym). The name across the back of the\nuniform must entirely or partially match the name printed on the athlete's accreditation\ncard. Team officials will have their country’s name on the back of their shirts. The name and\nfunction of the team official are optional.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 18 DRESS REGULATIONS",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 177,
+      "page_end": 37,
+      "page_start": 37,
+      "referenced_articles": [
+        "18.1.4"
+      ],
+      "section_id": "extranet-7778#18.1.4",
+      "status": "active",
+      "title": "Article 18.1.4"
+    },
+    {
+      "article_ref": "18.1.5",
+      "body": "18.1.5.\nAthletes and team officials will conform to the dress regulations during the Official Practice.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 18 DRESS REGULATIONS",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 178,
+      "page_end": 37,
+      "page_start": 37,
+      "referenced_articles": [
+        "18.1.5"
+      ],
+      "section_id": "extranet-7778#18.1.5",
+      "status": "active",
+      "title": "Article 18.1.5"
+    },
+    {
+      "article_ref": "18.2",
+      "body": "18.2. Advertising\nNo advertising of any kind will appear on clothing worn at any time during the tournament\nexcept as specified in the eligibility rules. In addition to the eligibility rules, there is an option\nof having World Archery sponsors.",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 18 DRESS REGULATIONS",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 179,
+      "page_end": 37,
+      "page_start": 37,
+      "referenced_articles": [
+        "18.2"
+      ],
+      "section_id": "extranet-7778#0179",
+      "status": "active",
+      "title": "Advertising"
+    },
+    {
+      "article_ref": "Appendix 1",
+      "body": "Appendix 1 Athletes’ Equipment\nImage 1: Recurve Bow Description\nImage 2: Compound Bow Description\nImage 3: Arrow Description",
+      "book": "3",
+      "category": "rulebook",
+      "chapter": "CHAPTER 18 DRESS REGULATIONS",
+      "doc_id": "extranet-7778",
+      "language": "en",
+      "order_index": 180,
+      "page_end": 39,
+      "page_start": 38,
+      "referenced_articles": [],
+      "section_id": "extranet-7778#0180",
+      "status": "active",
+      "title": "Athletes’ Equipment"
+    }
+  ],
+  "sha256": "8529ee3e4e8180d1d9be967c0acf75139f704c65095d6aa1610341a13abf7477",
+  "source_dir_id": "1419",
+  "source_path": "Rule_Book_versions/2026-08-15/EN",
+  "source_url": "https://documents.worldarchery.sport/Rules/Rule_Book_versions/2026-08-15/EN/EN-Book_3_-_2026-08_15_Version.pdf",
+  "status": "active",
+  "title": "EN-Book_3_-_2026-08_15_Version",
+  "uploaded_at": null,
+  "version_date": "2026-08-15"
+}

@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1744",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 1, Article 4.5.3.6.4\n4.5.3.6.4 In the Finals Round the athletes or teams ranked one and two\nwill shoot from the left shooting position.\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1744",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 4.5.3.6.4",
+        "4.5.3.6.4"
+      ],
+      "section_id": "extranet-1744#0000",
+      "status": "active",
+      "title": "Shooting Positions in Finals Round"
+    }
+  ],
+  "sha256": "9924fb8035fd0ef3e9be949c70325fc09083c5383f3c4e314f19a8ccffd4ebe2",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk1_Art4.5.3.6.4_Shooting_Positions_in_Finals_Round.pdf",
+  "status": "active",
+  "title": "Shooting Positions in Finals Round",
+  "uploaded_at": "2016-01-25 15:39",
+  "version_date": null
+}

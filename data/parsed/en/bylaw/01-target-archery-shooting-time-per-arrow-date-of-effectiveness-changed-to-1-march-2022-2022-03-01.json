@@ -1,0 +1,53 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-5768",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Please send to World Archery Office, attention Siret LUIK,\nsluik@archery.org\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**) Editorial Change |\n| --- | --- |\n| 2. Submitted by: | Target Archery Committee |\n| 3. Capacity: | World Archery President Executive Board Member Member Association Continental Association Permanent Committee X |\n| 4. Date Submitted to WA Office: | 06 April 2021 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 3, Chapter 12, Article 12.2.1 Book 3, Chapter 13, Article 13.4 Book 3, Chapter 13, Article 13.7 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) 12.2.1 The maximum time permitted for an athlete to shoot an end of three arrows is two minutes. The maximum time permitted for an athlete to shoot an end of six arrows is four minutes. 13.4 Shooting Time and Time Limits: 13.4.1 120 seconds is the time allowed for an athlete to shoot one arrow (including shoot-off) when shooting alternately in the Olympic, Compound and Indoor Match Round matches. 13.4.2 30 seconds is the time allowed for a para-athlete to shoot one arrow (including shoot-off) when shooting alternately in match play in a Para Archery Event 13.4.3 40 seconds is the time allowed: • To make up one arrow; • For an athlete to shoot one arrow in order to break ties; • For the Mixed Team to shoot their two arrows for the purpose of breaking ties. 13.4.4 One minute is allowed for a team to shoot three arrows, |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\nPlease send to World Archery Office, attention Siret LUIK,\nsluik@archery.org\nAcknowledgement with date of receipt will be sent in return.\none per athlete in the Team Round for the purpose of\nbreaking ties.\n13.4.5 80 seconds is allowed for a Mixed Team to shoot four\narrows, two per athlete.\n13.4.6 Two minutes is the time allowed for an athlete to shoot an\nend of three arrows or for a team to shoot six arrows.\n13.4.7 Four minutes is the time allowed for an athlete to shoot an\nend of six arrows.\n13.4.1 The total time allowed to shoot an end shall be\ndetermined by the total number of arrows to shoot in\nan end, where:\n•\n20 seconds per arrow is the time allowed for individual\nalternate shooting, and for all team and mixed team\nrounds including shoot-offs;\n•\n30 seconds per arrow is the time allowed for individual\nshooting during qualifications, Olympic round and\nCompound rounds where alternate shooting does not\napply, including shoot-offs;\n•\nFor all para-archery rounds, the time per arrow shall\nbe\nextended\nby\n10\nseconds\nfor\nall\nsituation\naforementioned\n13.4.8 2 The time limit may be extended in exceptional\ncircumstances.\n13.7.1 In the Individual Event 40 30 seconds per arrow (20\nseconds when alternating) shall be given in the Olympic,\nCompound and Indoor  Match Rounds.\n7. Reason(s):\n12.2.1 is redundant with article 13.4 which described the time\nallowed for shooting.\nSimplify the timing rules for our events by standardizing the time to\nshoot an arrow.\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-5768",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "2.1",
+        "12.2.1",
+        "13.4",
+        "13.7",
+        "13.4.1",
+        "13.4.2",
+        "13.4.3",
+        "13.4.4",
+        "6.6",
+        "13.4.5",
+        "13.4.6",
+        "13.4.7",
+        "13.4.8",
+        "13.7.1"
+      ],
+      "section_id": "extranet-5768#0000",
+      "status": "active",
+      "title": "01 - Target Archery - Shooting time per arrow - DATE OF EFFECTIVENESS CHANGED TO 1 MARCH 2022"
+    }
+  ],
+  "sha256": "e364172b06d08848644118104f26ef15940e49573bc0fafae15ead705324bf77",
+  "source_dir_id": "841",
+  "source_path": "Bylaws/English/2021-2023/02_-_18_September_2021_-_effective_15_January_2022",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2021-2023/02_-_18_September_2021_-_effective_15_January_2022/01_-_Target_Archery_-_Shooting_time_per_arrow.pdf",
+  "status": "active",
+  "title": "01 - Target Archery - Shooting time per arrow - DATE OF EFFECTIVENESS CHANGED TO 1 MARCH 2022",
+  "uploaded_at": "2021-10-19 12:20",
+  "version_date": "2022-03-01"
+}

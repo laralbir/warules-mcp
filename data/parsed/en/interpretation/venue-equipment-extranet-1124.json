@@ -1,0 +1,38 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1124",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2003-2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 2, Appendix 1, venue equipment -2, Range layout (FITA Info February 2005)\nCan archers shoot under shade in outdoor FITA archery events ?\nNo. The reason is anybody taking up this sport does so because he/she wants to.\nHe/she knows the risks involved when practising this sport and has to take adequate\nprecautions individually or choose a different sport. Organizers cannot be held\nresponsible for the choice of the archers.\nKlaus-Dietrich Schulz, Chairman C&R\nLivre 2, Appendice 1, équipement des sites -2, situation du pas de tir (FITA Info\nFebruary 2005)\nLes archers sont-ils autorisés à être à l’ombre pour tirer lors de compétitions FITA de tir\nà l’arc en plein air?\nNon. La raison en est que tout individu qui commence ce sport le fait parce qu’il le veut\nbien. Chacun connaît les risques encourus durant la pratique de ce sport et des\nprécautions adéquates doivent être prises individuellement ou bien il faut changer de\nsport. Les organisateurs ne peuvent pas être tenus pour responsables du choix des\narchers.\nKlaus-Dietrich Schulz, Président du C&R",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1124",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [],
+      "section_id": "extranet-1124#0000",
+      "status": "active",
+      "title": "Venue Equipment"
+    }
+  ],
+  "sha256": "e677cc69fad23abf70e62e85426964662c4935e04859566262f8a7dcdf1641a3",
+  "source_dir_id": "143",
+  "source_path": "Interpretations/English/2003-2005",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2003-2005/Bk2_App1_Venue_Equipment.pdf",
+  "status": "active",
+  "title": "Venue Equipment",
+  "uploaded_at": "2015-12-14 15:59",
+  "version_date": null
+}

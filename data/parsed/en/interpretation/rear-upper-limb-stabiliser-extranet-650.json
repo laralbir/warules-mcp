@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-650",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 5,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 3, Article 11.1.6.1\nA question was raised by the World Archery Secretary General on whether a stabiliser\nplaced on the upper back of the riser in the manner shown in the attached pictures is\nlegal.\nThe Constitution and Rules Committee finds the question presented to be within the\nterms of reference of the Technical Committee. The Constitution and Rules Committee\nhas determined that the following Interpretation of the Technical Committee is not\ncontrary to the existing rules or Congress decisions.\nResponse from the Technical Committee:\nIt is the unanimous opinion of the Technical Committee that the stabiliser and attachment\nsystem shown in the attached photos is legal for the recurve division. Although the\nsystem is fitted to the upper inside section of the riser, the stabiliser is not within the\nathlete's vision and projects outside the centre line of the bow. In this location, it cannot\nbe used as a string guide or any additional aid in aiming. Additionally, there is no rule\nprecluding the use of a stabiliser in this location. The upper V-bar bracket was\ndetermined to be no more of an advantage in string alignment than the bow’s stabiliser\nhole. It was also felt that due to the attachment location not within the sight window of\nthe bow, it would require the athlete to look up to see string alignment then look back to\nthe sight for sighting and aiming. The Technical Committee considered this to be less\nefficient than using the inside of the sight window (which creates a straight line) or to line\nup the string next to the sight aperture. The only item that was discussed as any possible\naid in refining the string alignment picture is the particular bolt chosen as the stabiliser\nattachment bolt, due to the slot in that particular style of bolt. The fact that the system is\noutside the sight window does not make it a particularly good choice as a string\nalignment guide in their opinion. As a recommendation, the athlete may wish to change\nthe bolt to a more conventional attachment bolt to help eliminate any possible\ncontroversy.\nWorld Archery Technical Committee, 23 April 2012\nApproved by the World Archery C&R Committee, 23 April 2012",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-650",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 11.1.6.1"
+      ],
+      "section_id": "extranet-650#0000",
+      "status": "active",
+      "title": "Rear upper limb stabiliser"
+    }
+  ],
+  "sha256": "bbbc0576e8445d3a2b998bff9b86db3a16c039bd167858103c7d72c8822fcb8b",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk3_Art11.1.6.1_Rear_upper_limb_stabiliser.pdf",
+  "status": "active",
+  "title": "Rear upper limb stabiliser",
+  "uploaded_at": "2015-08-24 13:58",
+  "version_date": null
+}

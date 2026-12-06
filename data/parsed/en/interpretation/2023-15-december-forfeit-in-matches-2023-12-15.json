@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-6472",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Article 13.8;Book 4; Article 24.1\nThe Judge Committee has requested an interpretation with respect to the following wording:\n“13.8 ... In the Olympic, Compound or Indoor Match Rounds, for alternate shooting, a forfeited\nmatch is a match in which one of the two athletes/teams is not present when the order of shooting\nis decided, or in which one athlete/team is not present at the start of the match (both athletes/teams\nshooting at the same time). The athlete/team present when the order of shooting is decided or\npresent at the designated target at the start of the match then shall be declared the winner of that\nmatch..\nWhat does the definition of “not present” covers? Will being physically present but without\nequipments or not being able to shoot due to some condition, allow the archer/team to participate\nin the match?\nAlso, given the televised finals, is there going to be any difference on the enforcing of the rule\nbetween simultaneous shooting or alternate shooting? And in such cases, is there a need to consult\nwith the WA events / media team by the chair of judges before taking a decision?\nThe Constitution and Rules Committee finds the question presented to be within the terms of\nreference of the Target Committee.\nThe Constitution and Rules Committee has determined that the following interpretation is not\ncontrary to the existing rules or Congress decisions.\nThe following is the decision of the Target Committee:\nThere is a difference between being present at simultaneous shooting where there is no\ndetermination of “who shoots first” and alternating shooting where determining and notifying the\ndifferent areas of responsibilities of the order of shooting in a timely manner is essential.\nFor simultaneous match events,  the athletes/teams must be visually recognized as being in the\ndesignated shooting position area by the event officials and judges.  This can be at the waiting\nline, in the archers seating area or perhaps a nearby drinking water station where the\nathletes/teams are in sight of their shooting line position.  At simultaneous shooting matches,\nbeing adequately “present” means that athletes/teams are ready to perform as an archer/team,\nwhich includes being with their shooting equipment, when the start of the match shooting time\nperiod begins.\nFor alternate shooting, finals events, the intent of being “present” at the “designated time” is for\nthe athletes/teams to be able to participate in person with the order of shooting determination and\ncommunication, which takes place at the “designated area” such as the call room.  Archers do not\nneed to have their equipment with them to determine and communicate of who shoots first.  The\n15 December 2023\nINTERPRETATIONS OF RULES\nathletes/teams must be present with their shooting equipment when the time comes to enter and\ncomplete at the alternate shooting, finals competition venue.\nIt is best practice for the sports presentation program to discuss the timing and protocols with the\nevent officials and judges.  The Local Organization Committee, which is involved in many\ninterrelated work areas that are affected by schedule can be impacted and should also participate\nin the discussion.\nField & 3D Committee agrees with the text prepared by Target Archery Committee, however for\nField and 3D events only the paragraph on the Finals would be applicable. For elimination rounds\nand semifinals in Field or 3D events, Field & 3D Committee is of the opinion, that being present\nmeans an archer/ a team is at his/her/their first target of that particular elimination round/semifinal\nat the time the responsible judge checks this before the shooting starts.\nTarget Committee: 30 November 2023\nApproved by the Constitution and Rules Committee: 6 December 2023\nPublished and effective: 15 December 23\n-2-",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-6472",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 13.8",
+        "Book 4, 24.1",
+        "13.8"
+      ],
+      "section_id": "extranet-6472#0000",
+      "status": "active",
+      "title": "2023 - 15 December - Forfeit in  matches"
+    }
+  ],
+  "sha256": "0fda1fd1196976e29c170ce00da114a377d0e8b87ba5bb30937cd49d1cec4c06",
+  "source_dir_id": "1073",
+  "source_path": "Interpretations/English/2023-2025",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2023-2025/2023_Dec_15_Forfeit_in_matches.pdf",
+  "status": "active",
+  "title": "2023 - 15 December - Forfeit in  matches",
+  "uploaded_at": "2023-12-12 15:55",
+  "version_date": "2023-12-15"
+}

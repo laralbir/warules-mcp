@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-186",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Article 22.3.8.1\nThe Finnish Archery Federation has requested has requested an interpretation on\nwhether a finger tab on which markings (uniform in size shape and color) have been added by the athlete\nis permitted in the barebow division.  See below for pictures of the tabs.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee after consultation with the\nField and 3D Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the use of tape or other such\ntemporarily applied material for producing marks or lines on a tab is not legal in the\nbarebow division.\nIn this particular case, the use of tape on each of the tabs in the attached photos represents\nmemoranda. Since the tape it is not a permanent part of the tab, but simply a strip of\nadhesive, it is not physically part of the tab construction. The tape as used in the sample\ntabs is similar to bow sight tape which is placed on the bows sight bar where athletes\nmark in the distance.\nWorld Archery Technical Committee, 22 May 2014\nApproved by the World Archery C&R Committee, 8 June 2014\n8 June 2014\nINTERPRETATIONS OF RULES\n11747185.2\n6/9/2014",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-186",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 22.3.8.1"
+      ],
+      "section_id": "extranet-186#0000",
+      "status": "active",
+      "title": "Tab marking"
+    }
+  ],
+  "sha256": "5680dd79809c71d1ee97b5c8955c62cd3203e344fb927ba083c85fe9139d3b70",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk4_Art22.3.8.1_Tab_marking.pdf",
+  "status": "active",
+  "title": "Tab marking",
+  "uploaded_at": "2015-07-22 08:33",
+  "version_date": null
+}

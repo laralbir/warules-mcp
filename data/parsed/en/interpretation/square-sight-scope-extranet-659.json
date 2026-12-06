@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-659",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book  4, Article 22.1.5.4 (Recurve division) and 22.2.3.4\n(Compound division)\nAn interpretation was raised by Archery Association of the Netherlands on whether the\nsquare sight/scope shown in the pictures is legal to be used in unmarked Field Archery\ncompetition.\nThe Constitution and Rules Committee finds the question presented to be within the\nterms of reference of the Technical Committee after consultation with the Field Archery\nCommittee.\nThe Constitution and Rules Committee has determined that the following interpretation is\nnot contrary to the existing rules or Congress decisions.\nResponse from the Technical Committee:\nIt is the majority opinion of the Technical Committee that the Square Sight/Scope is legal\nfor the Compound and Recurve divisions in Field Archery competitions on both marked\nand unmarked courses.  There has been ample precedence set for similar sight types in\nprevious field competitions. We see no reason that the examples shown in the requesting\ndocument should not be legal.\nWorld Archery Technical Committee, 13 July 2012\nApproved by the World Archery C&R Committee, 15 July 2012",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-659",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 22.1.5.4",
+        "22.2.3.4"
+      ],
+      "section_id": "extranet-659#0000",
+      "status": "active",
+      "title": "Square sight scope"
+    }
+  ],
+  "sha256": "00439d0c59909794ddf18718468995532faf9589e72a550180218d5f150fb597",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk4_Art22.1.5.4_22.2.3.4_Square_sight_scope.pdf",
+  "status": "active",
+  "title": "Square sight scope",
+  "uploaded_at": "2015-08-24 13:58",
+  "version_date": null
+}

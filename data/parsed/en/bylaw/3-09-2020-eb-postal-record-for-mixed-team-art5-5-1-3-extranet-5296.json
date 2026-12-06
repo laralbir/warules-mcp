@@ -1,0 +1,46 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-5296",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "CONSTITUTION AND RULES FORM\nRequest for Bylaw, Interpretation or Editorial Change.\nPlease send to World Archery Office, attention Thomas AUBERT,\ntaubert@archery.org\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**) Editorial Change |\n| --- | --- |\n| 2. Submitted by: | Judges’ Committee |\n| 3. Capacity: | World Archery President Executive Board Member Member Association Continental Association Permanent Committee X |\n| 4. Date Submitted to WA Office: | 07.08.2020 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 2, Chapter 5, Article 5.5.1.3 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) For Mixed Team 70m Round. If two athletes of the same gender shoot the same Qualification Round score, the athlete having a higher number of 10’s and/or X’s will be the record holder. In case the two have the same number of 10’s and X’s they will be joint record holder with the athlete from the other gender. For Men or Women Teams at events where four archers from the same country compete in the Qualification Round in one category, if the third and fourth ranked archers in the team shoot the same Qualification Round score, the athlete having a higher number of 10’s and/or X’s will be the record holder. In case the two have the same number of 10´s and X´s, they will be joint record holders with the other two archers in their team. |\n| 7. Reason(s): | Currently the rule mentions about only the Mixed Team 70M round, while the same concept should be applied to Compound Mixed Team 50M round or the 60M Round for Cadets & Masters.Also, when we look at Para World Records in Book3 Art.21.9.3 – it refers back to Book 2 Art 5.5 for the details of the classification of the records and having the “70M” actually removes the Compound Para and W1 Mixed Teams. Removing the “70M” word will add to the universality of the above mentioned article The same rule should be applied to same-gender teams at events where four archers make up a team during the Qualification Round. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\n** According to World Archery Constitution and Rules, Book 1 Chapter 1 Articles 1.16.7 to 1.16.10  – A 100.00 USD (one hundrerd US dollars) fee will be\ninvoiced according to World Archery Constitution and Rules, Book 1, Article 1.16.8. Fee will be added to yearly Member Association Fee invoice.",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-5296",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "5.5.1.3",
+        "2.1",
+        "Book 2, 5.5",
+        "6.6",
+        "1.16.7",
+        "1.16.10",
+        "Book 1, 1.16.8"
+      ],
+      "section_id": "extranet-5296#0000",
+      "status": "active",
+      "title": "3.09.2020 EB postal - Record for Mixed Team - Art5.5.1.3"
+    }
+  ],
+  "sha256": "ae3d02b8b3dbfafa589f02b7a4313293a92b73c3f482a01dea73b61b0cb5a00d",
+  "source_dir_id": "643",
+  "source_path": "Bylaws/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2019-2021/3.09.2020_EB_postal_-_Record_for_Mixed_Team_-_Art5.5.1.3.pdf",
+  "status": "active",
+  "title": "3.09.2020 EB postal - Record for Mixed Team - Art5.5.1.3",
+  "uploaded_at": "2020-12-11 14:03",
+  "version_date": null
+}

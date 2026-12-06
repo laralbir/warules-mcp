@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-7415",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11, Article 11.3.2.\nArchery Canada has requested an interpretation regarding the use of noise/frequency reduction\ndevices.\nThe Constitution and Rules Committee finds the question presented to be within the terms of\nreference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation is not\ncontrary to the existing rules or Congress decisions.\nThe following is the decision of the Technical Committees:\nAny device worn by an athlete must be presented to a judge for inspection so that it may be\nconfirmed that the device does not reduce decibel levels and is legal.  An athlete wearing such\ndevices should keep with them evidence from the device manufacturer to show the device does\nnot reduce decibel levels.  Failure to present the manufacturer’s evidence may lead to a situation\nwhere the judge present can consider the device to be illegal resulting in the athlete receiving a\npenalty which may include losing all arrow values or disqualification.\n4 April 2025\nApproved by the Constitution and Rules Committee: 7 April 2025\nPublished and effective: 8 April 2025\n15 August 2022\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-7415",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.3.2"
+      ],
+      "section_id": "extranet-7415#0000",
+      "status": "active",
+      "title": "2025 - 8 April - Noise/frequency reduction devices"
+    }
+  ],
+  "sha256": "053663fd8c5320f00fa1284222d619f146c36a58afbf1b9ee06cbe4f6fcbd3b6",
+  "source_dir_id": "1073",
+  "source_path": "Interpretations/English/2023-2025",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2023-2025/2025_Apr_08_noise_frequency_devices.pdf",
+  "status": "active",
+  "title": "2025 - 8 April - Noise/frequency reduction devices",
+  "uploaded_at": "2025-12-08 06:56",
+  "version_date": "2025-04-08"
+}

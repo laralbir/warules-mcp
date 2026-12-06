@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-2348",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 3, Article 11.1.8, Book 4, Articles, 22.1.8, 22.3.8, 22.4.7, and\n22.5.7\nNorges Bueskytterforbund has requested an interpretation on whether a tab with a small\nmetal thumb rest extension as shown below is permitted.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the unanimous decision of the World Archery Technical Committee that the finger\ntab with the small metal thumb rest extension (as depicted in the attached photos) is fully\nlegal in all Divisions.\nWorld Archery Technical Committee, 21 December 2015\nApproved by the World Archery C&R Committee, 25 December 2015\n25 December 2015\n25 December 2015",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-2348",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 11.1.8",
+        "22.1.8",
+        "22.3.8",
+        "22.4.7",
+        "22.5.7"
+      ],
+      "section_id": "extranet-2348#0000",
+      "status": "active",
+      "title": "Tab sear"
+    }
+  ],
+  "sha256": "904dc6d5e21dd65c581a7f385fd4d8dcbdecf9e67a2c5fad38f76213c0c119b8",
+  "source_dir_id": "63",
+  "source_path": "Interpretations/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2015-2017/Bk3_Art11.1.8_Bk4_Art22.1.8_22.3.8_22.4.7_22.5.7_Tab_sear.pdf",
+  "status": "active",
+  "title": "Tab sear",
+  "uploaded_at": "2016-02-29 08:45",
+  "version_date": null
+}

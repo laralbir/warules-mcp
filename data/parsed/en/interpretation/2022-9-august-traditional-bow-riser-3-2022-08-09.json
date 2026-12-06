@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-6012",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Chapter 22, Article 22.4.1 as supplemented by Interpretations\ndated 21 January 2022 and 30 May 2022\nThe Technical Committee and the Field and 3D Archery Committee have requested to issue a\nclarification as to what risers are permitted in the Traditional Division.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the\nterms of reference of the Technical Committee with consultation with the Field and 3D Archery\nCommittee.\nC&R has determined that the following interpretation is not contrary to the existing rules or\nCongress decisions.\nThe following is the decision of the Technical Committee after consultation with the Field\nand 3D Archery Committee:\nThe Technical Committee and Field & 3D Committee are aware that the Traditional Bow division\nrules are causing confusion as to which risers conform to the rules and are legal.\nBook 4, Chapter 22, Article 22.4.1 contains this statement, “The riser is of laminated construction\nand includes wooden laminates or made of one piece of wood.” This clearly means that if the riser\nis not made of wood, then it must contain some wood laminated into it during the manufacturing\nprocess.\nQuestions were raised as to what is the definition of wooden laminates. Therefore, the Technical\nand Field & 3D Committees issued a clarification approved by C&R which was released on 21\nJanuary 2022.\nArticle 22.4.1 mentions wooden laminates, plural meaning more than one.\nIn the clarification this statement was written, “If the riser includes wood laminates, the riser must\ncontain at least two wood laminates within the original construction of the riser.” However, it is\nnow realised that insisting on two wood laminates within the construction of the riser is not in the\nbest interest of the Traditional Bow division. This statement could unintentionally limit the number\nof risers that would be legal. As an example, it would be possible to have two almost identical\nrisers, one containing a piece of plywood and the other a single piece of wood and both laminated\nwith other materials. Since plywood is a laminated wood, it would be legal, however the almost\nidentical riser containing a single piece of wood would not be legal. This is not logical and a\nscenario that the committees wish to avoid.\n9 August 2022\nINTERPRETATIONS OF RULES\nThe committees wish to retract the statement referring to the requirement for two wood\nlaminates to be in the riser.\nFor the avoidance of any doubt:\nIf the riser is not made entirely from wood, then it must contain a minimum of one wood laminate\nthat runs the entire length of the riser. For the wood laminate to be considered as running through\nthe entire length of the riser, the wood laminate must begin and end where the limbs are mounted.\nThe wood laminate may be broken by the shaping and cutting out of the grip. The wood laminate\nmust be an integral part of the original construction of the riser and cannot be a cosmetic addition.\nWorld Archery Technical Committee, 31 July 2022\nApproved by the World Archery C&R Committee, 31 July 2022\nPublished and effective: 9 August 2022.\n-2-",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-6012",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.4.1"
+      ],
+      "section_id": "extranet-6012#0000",
+      "status": "active",
+      "title": "2022 - 9 August - Traditional bow riser 3"
+    }
+  ],
+  "sha256": "4e17b6210ba2875c476ad40861d26b4560ee4fa13473bfa219a701052aed9e18",
+  "source_dir_id": "846",
+  "source_path": "Interpretations/English/2021-2023",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2021-2023/2022_-_9_August_-_Traditional_bow_riser_3.pdf",
+  "status": "active",
+  "title": "2022 - 9 August - Traditional bow riser 3",
+  "uploaded_at": "2022-08-09 14:57",
+  "version_date": "2022-08-09"
+}

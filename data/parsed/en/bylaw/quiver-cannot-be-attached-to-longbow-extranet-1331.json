@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1331",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 31 January 2012\nEffective as of 1 April 2012\nBook 5, Article 11.10.3.4.6\n11.10.3.4.6\nNo weights, stabilisers or torqueflight compensators are allowed. A bow\nquiver cannot be attached to the bow.\n31 January 2012\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1331",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 11.10.3.4.6",
+        "11.10.3.4.6"
+      ],
+      "section_id": "extranet-1331#0000",
+      "status": "active",
+      "title": "Quiver cannot be attached to Longbow"
+    }
+  ],
+  "sha256": "c152e9ee208891718348ef5757c79e5dc4dc655f581525fdf065f9466a75c485",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk5_Art11.10.3.4.6_Quiver_cannot_be_attached_to_Longbow.pdf",
+  "status": "active",
+  "title": "Quiver cannot be attached to Longbow",
+  "uploaded_at": "2016-01-05 09:14",
+  "version_date": null
+}

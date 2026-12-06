@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1320",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 5, Article 11.10.3.2.1.1\n11.10.3.2.1.1 Multi-coloured bow risers, and trademarks located on\nthe inside of the upper and lower limb are permitted.\nHowever if the area within the sight window is\ncoloured in such a way that it could be used for\naiming, then it must be taped over.\n17 December 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1320",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 11.10.3.2.1"
+      ],
+      "section_id": "extranet-1320#0000",
+      "status": "active",
+      "title": "Multicoloured Riser in Instinctive Bow"
+    }
+  ],
+  "sha256": "367ce03f47e3a755552e8dd397f1c0fe0df19751317e7137b08124a752f14ffc",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk5_Art.11.10.3.2.1.1_Multicoloured_Riser_in_Instinctive_Bow.pdf",
+  "status": "active",
+  "title": "Multicoloured Riser in Instinctive Bow",
+  "uploaded_at": "2016-01-05 09:14",
+  "version_date": null
+}

@@ -1,0 +1,46 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1342",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 4,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 2, Article 7.2.4.2 and 7.5.6.2\n7.2.4.2\nThe following equipment can be used:\nLights;\n- The colours of the lights will be red, yellow and green in that\norder with the red at the top. The lights must be synchronized\nand at no time will 2 different colours be on at the same time.\nIn Championships, the lights must be linked with the acoustic\nequipment so that the first sound of the acoustic equipment is\nsimultaneous with the light turning red and the digital clock\nreaching zero.\nDigital Clocks;\n- When timing is controlled by the use of digital clocks the\nfigures on the clock will be a minimum of 20cm in height and\nmust be able to be clearly read at a distance of 100m. They\nmust be able to be stopped and reset very quickly as and\nwhen required. The clock must function on a countdown\nprinciple. All other requirements will be the same as for\nlights.\n- When digital clocks are used, lights are not mandatory.\n- If both systems are used they must be synchronized. If there is\na discrepancy the digital clock takes precedence.\nThe visual signals are to be placed on both sides of the field\nand, if necessary, in a clear lane between target butts, at any\ndistance shorter than 30m, so they are visible to all athletes,\nboth left and right-handed, on the shooting line;\nMatch play indicators;\n- When shooting the alternating match play there will be\nseparate green/red lights, countdown clocks, or other visual\nsignals for each athlete to indicate whose turn it is to shoot.\nEmergency Equipment.\n- When the time limit is controlled by electrical equipment,\nplates, flags or other manual indicators must be available in\ncase the electrical equipment fails. Lights or digital clocks\nand emergency equipment are mandatory for Championships\n(Book 1, article 3.1).\n- When the time limit is controlled manually by means of plates,\nthese are a minimum of 120cm by 80cm in size. They must be\nsecurely mounted to resist any wind and must be easy to turn\nquickly to show either side. 1 side of each plate will be have\n20-25cm wide stripes alternating in black green and yellow.\nThe stripes will be at an angle of about 45 degrees to the\nground. The the reverse side of each plate will be all yellow.\n7.5.6.2\nWhen the shooting is controlled by plates: 2 plates are essential\nin the clear lane displayed so that the same side of the plates (all\nyellow or black/yellow stripes green) is displayed seen\nsimultaneously to on both men and women athletes sides of the\nfield. The BLACK and YELLOW striped side will be turned\ntowards the athletes as a warning that only 30 seconds are left\nof the time limit. The YELLOW  GREEN side of the plate will be\nturned toward the athletes at all other times.\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 3, Article 8.2.4.2 and 8.5.4.2\n8.2.4.2\nThe following equipment can be used:\nLights;\n- The colours of the lights will be red, yellow and green in that\norder with the red at the top. The lights must be synchronized\nand at no time will 2 different colours be on at the same time.\nIn Championships, the lights must be linked with the acoustic\nequipment so that the first sound of the acoustic equipment is\nsimultaneous with the light turning red and the digital clock\nreaching zero.\nDigital Clocks;\n- When timing is controlled by the use of digital clocks the\nfigures on the clock will be a minimum of 20cm in height and\nmust be able to be clearly read at a distance of 100m. They\nmust be able to be stopped and reset very quickly as and\nwhen required. The clock must function on a countdown\nprinciple. All other requirements will be the same as for\nlights.\n- When digital clocks are used, lights are not mandatory.\n- If both systems are used they must be synchronized. If there is\na discrepancy the digital clock takes precedence.\nThe visual signals are to be placed on both sides of the field\nand, if necessary, in a clear lane between target butts, at any\ndistance shorter than 30m, so they are visible to all athletes,\nboth left and right-handed, on the shooting line;\nMatch play indicators;\n- When shooting the alternating match play there will be\nseparate green/red lights, countdown clocks, or other visual\nsignals for each athlete to indicate whose turn it is to shoot.\nEmergency Equipment.\n- When the time limit is controlled by electrical equipment,\nplates, flags or other manual indicators must be available in\ncase the electrical equipment fails. Lights or digital clocks\nand emergency equipment are mandatory for Championships\n(Book 1, article 3.1).\n- When the time limit is controlled manually by means of plates,\nthese are a minimum of 120cm by 80cm in size. They must be\nsecurely mounted to resist any wind and must be easy to turn\nquickly to show either side. 1 side of each plate will be have\n20-25cm wide stripes alternating in black green and yellow.\nThe stripes will be at an angle of about 45 degrees to the\nground. The the reverse side of each plate will be all yellow.\n8.5.4.2\nWhen the shooting is controlled by plates: 2 plates are essential\nin the clear lane displayed so that the same side of the plates (all\nyellow or black/yellow stripes green) is displayed seen\nsimultaneously to on both men and women athletes sides of the\nfield. The BLACK and YELLOW striped side will be turned\ntowards the athletes as a warning that only 30 seconds are left\nof the time limit. The YELLOW  GREEN side of the plate will be\nturned toward the athletes at all other times.",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1342",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 4,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.2.4.2",
+        "7.5.6.2",
+        "7.2.4.2",
+        "Book 1, 3.1",
+        "Book 3, 8.2.4.2",
+        "8.5.4.2",
+        "8.2.4.2"
+      ],
+      "section_id": "extranet-1342#0000",
+      "status": "active",
+      "title": "Emergency Equipment Consistency"
+    }
+  ],
+  "sha256": "ccd1b4a61e111bc4dbdd11e7f2655a900f332ba030c522cb16092fc070586fed",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk2_Art7.2.4.2_7.5.6.2_Bk3_Art8.2.4.2_8.5.4.2_Emergency_Equipment_Consistency.pdf",
+  "status": "active",
+  "title": "Emergency Equipment Consistency",
+  "uploaded_at": "2016-01-05 09:46",
+  "version_date": null
+}

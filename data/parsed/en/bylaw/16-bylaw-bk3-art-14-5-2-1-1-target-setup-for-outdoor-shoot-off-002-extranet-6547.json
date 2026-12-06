@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-6547",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Please send to World Archery Office, attention Siret LUIK,\nsluik@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**)  Editorial Change  |\n| --- | --- |\n| 2. Submitted by: | Judges Committee |\n| 3. Capacity: | World Archery President  Executive Board Member  Member Association  Continental Association  Permanent Committee X |\n| 4. Date Submitted to WA Office: | 17 September, 2023 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 3, Article 14.5.2.1.1 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) 14.5.2.1.1 Outdoors the target set-up for the shoot-off shall be as follows: • For individuals there shall be one athlete per target butt on neutral target butts in the middle of the field. For Compound, only one 80cm six ring target face for compounds will be placed in the middle of the target butt; • For each team the following setup will be used on neutral target butts in the middle of the field: o For recurve or W1 (para), there will be one target butt with one single target face o For Compound team, three 80cm-centres with triangular set-up. o For Compound Mixed team or Para Doubles, two 80cm- centres with horizontal setup o The individual team members shall decide which centre they shall shoot at when multiple centres are used. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\nPlease send to World Archery Office, attention Siret LUIK,\nsluik@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n7. Reason(s):\nThe existing rule did not clearly call out about the face setup that\nwas to be followed for Mixed teams or Doubles for the Compound\ncategory. The same has been added basis the practice which is\nfollowed today in tournaments.\nAlso the way the previous text was written, had earlier created some\nconfusion with the non-native english speaking judges, hence a\nslight re-arrangement of the article is being done to make the\nwording more clear.\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-6547",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "14.5.2.1.1",
+        "2.1",
+        "Book 3, 14.5.2.1.1",
+        "6.6"
+      ],
+      "section_id": "extranet-6547#0000",
+      "status": "active",
+      "title": "16 Bylaw - Bk3 Art 14.5.2.1.1 - Target Setup for Outdoor Shoot off (002)"
+    }
+  ],
+  "sha256": "76c77e0e697780b53eec750ca394ac76d474fbd13063ebec35cdbfd03a1cc3af",
+  "source_dir_id": "1107",
+  "source_path": "Bylaws/English/2023-2025/02_EB_Antalya_16_December_2023",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2023-2025/02_EB_Antalya_16_December_2023/16_Bylaw_-_Bk3_Art_14.5.2.1.1_-_Target_Setup_for_Outdoor_Shoot_off_002.pdf",
+  "status": "active",
+  "title": "16 Bylaw - Bk3 Art 14.5.2.1.1 - Target Setup for Outdoor Shoot off (002)",
+  "uploaded_at": "2024-01-31 21:31",
+  "version_date": null
+}

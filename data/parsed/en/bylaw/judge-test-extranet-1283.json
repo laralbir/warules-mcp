@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1283",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 1, Appendix 4, Article 9.1.4\n9.1.4\nPass a renewal evaluation run by the Judges’ Committee. The\nevaluation consists of 2 three parts:\nA written open-book test to be taken in the last year second\nhalf of the accreditation period and at least 60 days year\nbefore the accreditation expires. This part is aimed to verify\nthat the judge has up-to-date knowledge of the FITA Rules\nand that the judge is able to enforce them in real situations\nand according to the Judges’ Committee approved\nprocedures;\n\nThe analysis of the reports by the chairperson of the\nTournament Judge Commissions where the judge was on duty\nand by the Judge Observer when present; this part is aimed\nto verify the actual performance of the judge in competition.\n A written timed close-book test to be taken at the first\nconference of participation within the accreditation period.\nThis part is aimed to verify that the judges has an ability to\nhandle stress situations in line with the rules and established\njudging procedures.\n17 December 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1283",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.1.4"
+      ],
+      "section_id": "extranet-1283#0000",
+      "status": "active",
+      "title": "Judge Test"
+    }
+  ],
+  "sha256": "c2a674afb284adebc5bc61ad164f446422ac1701a61c85806c0f602aec8843c7",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk1_App4_Art9.1.4_Judge_Test.pdf",
+  "status": "active",
+  "title": "Judge Test",
+  "uploaded_at": "2016-01-05 09:12",
+  "version_date": null
+}

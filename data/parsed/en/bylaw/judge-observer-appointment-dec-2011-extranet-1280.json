@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1280",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 1, Appendix 4, Article 6.1.5\n6.1.5\nThe Judges Committee may delegate other experienced persons\nto act as Judge Observer in agreement with the Executive\nCommittee. These delegates shall be a member of the Judges\nCommittee shall not be FITA Judges.\n17 December 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1280",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "6.1.5"
+      ],
+      "section_id": "extranet-1280#0000",
+      "status": "active",
+      "title": "Judge Observer Appointment (Dec 2011)"
+    }
+  ],
+  "sha256": "e520b4ea1189aada1f635140e1612d234bf091cc2486fcc1f06dfaf3e6c944ea",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk1_App4_Art6.1.5_Judge_Observer_Appointment_Dec_2011.pdf",
+  "status": "active",
+  "title": "Judge Observer Appointment (Dec 2011)",
+  "uploaded_at": "2016-01-05 09:12",
+  "version_date": null
+}

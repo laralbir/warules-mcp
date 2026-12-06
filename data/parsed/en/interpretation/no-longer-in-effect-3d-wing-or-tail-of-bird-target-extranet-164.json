@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-164",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 2, Chapter 9, Article 9.2.2\nThe Italian Archery Federation has requested an interpretation as to whether an arrow\nhitting the wings or tail of a bird target is a scoring arrow or a miss.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Field Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Field Committee:\nArticle 9.2.2 allows arrows hitting the tail and wings of a bird target to score.\nWorld Archery Field Committee, 21 February 2014\nApproved by the World Archery C&R Committee, 23 February 2014\n23 February  2014\nINTERPRETATIONS OF RULES\n11509621.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-164",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.2.2"
+      ],
+      "section_id": "extranet-164#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - 3D wing or tail of bird target"
+    }
+  ],
+  "sha256": "5715d175549aceb78ec541deddf91a09cbc96b3caa4585cb40f02e0d48fe2002",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk2_Art9.2.2_3D_wing_or_tail_of_bird_target.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - 3D wing or tail of bird target",
+  "uploaded_at": "2022-08-23 08:08",
+  "version_date": null
+}

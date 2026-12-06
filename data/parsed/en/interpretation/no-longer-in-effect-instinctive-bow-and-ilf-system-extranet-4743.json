@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-4743",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 4, Chapter 22, Article 22.4.1\nThe Field & 3D Archery Committee has requested an interpretation as to what\nconstitutes an appropriate limb locking system for the second limb on bows used in the\nInstinctive Bow Division and whether a bow with international limb fittings (“ILF”) may\nbe used in the Instinctive Bow Division.  Article 22.4.1 provides, in part: “The bow may\ninclude a single adjustable limb for tiller adjustment only, but may not have adjustable\nlimb pockets for bow weight adjustment.”\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nThe question of what constitutes an appropriate limb locking system for the second limb\nin the Instinctive Bow Division is subjective. Article 22.4.1 states that the bow may not\nhave adjustable limb pockets. However, as long as one pocket is locked down and cannot\nbe adjusted during competition, the Technical Committee believes that this is an adequate\nsolution for the Instinctive Bow Division.\nAdjustable limb pockets would not be allowable if we follow the absolute definition of\nthe rule.  However, and this is a critical point, there are almost no bows on the market\nthat could truly follow this rule to the letter.\nWe understand there is not any one best solution for locking down a limb on an\nadjustable limb pocket. The judges, at their discretion, will determine if the “fix” of one\nlimb is adequately secured and cannot be moved during competition. In this case, ILF\nlimbs would be legal as long as one limb is satisfactorily locked down to a point that the\njudges are satisfied it cannot be altered during competition.\nOne alternative to locking down the limb is as follows: Although the two risers in the\nphotos below are not bows permitted in the Instinctive Bow Division, the weight\nadjustment bolt is virtually the same. There are other types of limb bolts and limb locking\nmethods, but the idea of locking one limb down so it cannot be adjusted further is the\nsame. The concept is to place metal or hard plastic spacer/washers between the riser and\nthe limb adjustment bolt flange (where the blue arrows point). The limb would then be\ntightened down on top of the spacer/washers until it can’t go any further, providing a\nhard, non-adjustable stop. If during competition a judge found space between the\nspacer/washers and riser or flange, then the judge would know that the bolt was tampered\nwith.  This solution gives the athlete the opportunity to set the bow weight he or she\nwants, find or make hard spacers that fill that section and lock the limb down securely.\nOr, the athlete could turn the one limb bolt to maximum with no spacer as long as it could\n26  August  2019\nnot be adjusted further. If the judge requests, the athlete must demonstrate that the bolt\ncannot be tightened further on the spacer/washers.  By using this application to lock\ndown a limb, no bows are ruined and it works as a solid, non-adjustable limb.\nNote: The spacers or washers must be made of a hard material that cannot be compressed\nwhen tightening down the weight adjustment bolt. The judges can test the spacers or\nwashers with the tip of a pin to make sure they are not rubber tubing or other material that\ncan be compressed.\nThe above alternative is only one possible method and other methods which are\nsatisfactory to judges to lock down a limb on an adjustable limb pocket solution are also\npermitted.\nWorld Archery Technical Committee, 22 August 2019\nApproved by the World Archery C&R Committee, 26 August 2019\n26  August  2019",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-4743",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.4.1"
+      ],
+      "section_id": "extranet-4743#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Instinctive Bow and ILF System"
+    }
+  ],
+  "sha256": "66b10d6dead2ada2a1b494259cb21ddf032d16eb60a7cff250980c8fd5e1acb7",
+  "source_dir_id": "613",
+  "source_path": "Interpretations/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2019-2021/Bk4_Art22.4.1_Instinctive_Bow_ILF_System.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Instinctive Bow and ILF System",
+  "uploaded_at": "2022-08-23 07:59",
+  "version_date": null
+}

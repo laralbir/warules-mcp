@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-644",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 2, Chapter 7, Article 7.3.1.5\nBook 3, Chapter 8, Article 8.3.1.5\nBook 4, Chapter 9, Article 9.3.5.1\nArchery Australia Inc. has requested an interpretation on whether the bow sight pictured\nbelow is legal in the Recurve Division.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the majority opinion of the Technical Committee that the sight pin submitted by\nArchery Australia, (see photo) is not legal for competition in the Recurve Division. The\nTechnical Committee feels that the sight as currently designed violates rules 7.3.1.5 and\n7.3.1.5.1, Book 2.\nRecurve Sight\nWorld Archery Technical Committee, 30 August 2011\nApproved by the World Archery C&R Committee, 6 September 2011\n6 September 2011\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-644",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3.1.5",
+        "8.3.1.5",
+        "9.3.5.1",
+        "7.3.1.5.1"
+      ],
+      "section_id": "extranet-644#0000",
+      "status": "active",
+      "title": "Recurve bow sight pin"
+    }
+  ],
+  "sha256": "cfd1d00250a219f03c9623e3e168f54b33a48b4f9969502a4f3fbd0d3a6db64a",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk2_Art7.3.1.5_Bk4_Art8.3.5.1_Bk4_Art9.3.5.1_Recurve_bow_sight_pin.pdf",
+  "status": "active",
+  "title": "Recurve bow sight pin",
+  "uploaded_at": "2015-08-24 13:58",
+  "version_date": null
+}

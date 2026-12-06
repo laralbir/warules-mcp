@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1319",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 31 January 2012\nEffective as of 1 April 2012\nBook 5, Chapter 11, Appendix 1, Article 1.2\n1.2.2\nProgramme of World Championships:\n1st day\nOfficial Training, Equipment inspection,\nTeam Captains’ meeting, Opening Ceremony\n2nd day\n2 1st  Qualification Rounds.\n3rd day\n2nd Elimination Round.\n4th day\nElimination Rounds, Individuals and Teams.\nOrder of shooting:\n 1st Elimination Round Individuals;\n Elimination Round Team;\n 2nd Elimination Round Individuals.\n5th day\nSemi-finals and finals rounds individual and teams;\nMedal/Closing ceremony; Banquet.\n31 January 2012\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1319",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "1.2",
+        "1.2.2"
+      ],
+      "section_id": "extranet-1319#0000",
+      "status": "active",
+      "title": "3D World Championships Programme"
+    }
+  ],
+  "sha256": "e102610389af741b4a2d8c6d43901c72307052aa95c512b4e43ada9dbc0e22fe",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk5_App1_Art1.2_3D_World_Championships_Programme.pdf",
+  "status": "active",
+  "title": "3D World Championships Programme",
+  "uploaded_at": "2016-01-05 09:14",
+  "version_date": null
+}

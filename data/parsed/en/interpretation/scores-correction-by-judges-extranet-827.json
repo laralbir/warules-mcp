@@ -1,0 +1,46 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-827",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 1, Appendix 14.3\nBook 2, Chapter 7, Article 7.6.1.4\nBook 2, Chapter 7, Article 7.6.1.5\nBook 2, Chapter 7, Article 7.9.1\nBook 2, Chapter 7, Article 7.9.1.6\nBook 2, Chapter 7, Article 7.9.1.12\nBook 2, Chapter 7, Article 7.10.1\nThe Judges’ Committee has requested an interpretation of whether or not a Judge may\ncorrect a flagrant scoring error of two or more athletes or their agents in outdoor target\narchery events. Specifically, the question is the authority of a Judge to require an arrow\nvalue to be changed on the score card because the Judge believes that the athletes or\ntheir agents have incorrectly determined an arrow value even though there is no dispute\namong the athletes or their agents and no one has requested the Judge’s involvement.\nThe Constitution and Rules Committee finds the question presented to be within terms of\nreference of the Constitution and Rules Committee.\nThe Constitution and Rules Committee has determined that the following interpretation\nof the Constitution and Rules Committee is not contrary to the existing rules or Congress\ndecisions.\nResponse from the Constitution and Rules Committee:\nThe Constitution and Rules Committee (“C&R”) is unanimous in concluding that while\nathletes or their agents normally determine the value of arrows and a judge normally\ndetermines an arrow’s value only where there is a disagreement between the athletes or\ntheir agents (Appendix 14.3, 7.6.1.4 and 7.6.1.5), a Judge has the authority to require the\nathletes or their agents to change the value of an arrow on a score card where the Judge\nhas observed that a flagrant error has occurred.  In C&R’s opinion, Judges have this\nauthority based on (i) their duty to ensure fairness to all athletes and that tournaments are\nconducted in accordance with the FITA Rules and Constitution (the “FITA Rules”)\n(7.9.1) and (ii) their authority to control the conduct of the scoring (7.9.1.6).\nSince the FITA Rules assign scoring to athletes/agents generally, C&R believes that a\nJudge should intervene without being requested and require athletes or their agents to\nchange an arrow value only when the Judge has observed a flagrant error, meaning that\nthe Judge has observed a clear error using only his or her naked eye (as opposed to an\narrow whose value may not be determined without close review).\nUnder FITA Rules, the decision of the assigned Judge as to the arrow value is final\n(7.6.1.5) and may not be appealed (7.10.1).\nFITA C&R Committee, 18 July 2009\nApproved by the FITA C&R Committee, 18 July 2009\n18 July 2009\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-827",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "14.3",
+        "7.6.1.4",
+        "7.6.1.5",
+        "7.9.1",
+        "7.9.1.6",
+        "7.9.1.12",
+        "7.10.1"
+      ],
+      "section_id": "extranet-827#0000",
+      "status": "active",
+      "title": "Scores Correction by Judges"
+    }
+  ],
+  "sha256": "9389a44f4742964e8c869c6121b6f13f8365c0c4ae83dda68a51199030a13248",
+  "source_dir_id": "98",
+  "source_path": "Interpretations/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2009-2011/Bk1_App14.3_Bk2_Art7.6.1.4_7.6.1.5_7.9.1_7.9.1.6_7.9.1.12_7.10.1_Scores_Correction_by_Judges.pdf",
+  "status": "active",
+  "title": "Scores Correction by Judges",
+  "uploaded_at": "2015-08-20 13:32",
+  "version_date": null
+}

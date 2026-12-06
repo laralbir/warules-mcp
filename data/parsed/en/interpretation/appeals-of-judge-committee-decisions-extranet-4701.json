@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-4701",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 1, Appendix 4, Article 11.1.\nThe Secretary General has requested clarification as to appealing decisions of the Judges\nCommittee under Book 1, Appendix 4, Article 11.1 which provides that the Judges\nCommittee may at any time withdraw or suspend for a period a judge’s accreditation if in\nthe opinion of the committee he is not handling judging issues to the required standard.\nHe will be notified of the reasons for his accreditation being withdrawn or suspended.\nCopies of this letter will be sent to his Member Association and Continental Association.\nThe question asked is to whom may the Judge appeal a decision of the Judges\nCommittees under Book 1, Appendix 4, Article 11.1.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of C&R and that the following response is not contrary to\nthe existing rules or Congress decisions.\nResponse from the Constitution and Rules Committee:\nIt is the majority opinion of C&R that the appropriate body to refer an appeal regarding a\nsuspension pursuant to Book 1, Appendix 4, Article 11.1 is the Board of Justice and\nEthics (“BOJ&E”).\nBased on the information provided to C&R, it appears that the appeal will involve an\nalleged breach of the World Archery Constitution and Rules which is under the\njurisdiction of the BOJ&E pursuant to Book 1, Article 1.14.1.  Under Book 1, Article\n1.14.4, cases may be submitted through the Secretary General to the BOJ&E by a Judge,\nfor cases arising in tournaments under his or her supervision, which appears to be the\ncase here.\nWorld Archery C&R Committee, June 11, 2019\n11 June  2019\nINTERPRETATIONS OF RULES\n35561908.2",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-4701",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1",
+        "Book 1, 1.14.1",
+        "Book 1, 1.14.4"
+      ],
+      "section_id": "extranet-4701#0000",
+      "status": "active",
+      "title": "Appeals of Judge Committee decisions"
+    }
+  ],
+  "sha256": "1833c3bc136569f47d3ad00a106307f99b6ebb023a93f0bd7d1e4f2d1a831279",
+  "source_dir_id": "613",
+  "source_path": "Interpretations/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2019-2021/Bk1_Art11.1_Appeals_of_Judge_Committee_Decisions.pdf",
+  "status": "active",
+  "title": "Appeals of Judge Committee decisions",
+  "uploaded_at": "2019-07-02 12:09",
+  "version_date": null
+}

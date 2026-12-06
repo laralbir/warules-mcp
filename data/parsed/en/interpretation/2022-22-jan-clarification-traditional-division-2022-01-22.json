@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-5849",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Chapter 22, Articles 22.2.4.1 and 22.4.7.1\nAt the 2021 World Archery Congress, Congress voted to approve Motion 15 creating a Traditional\nDivision which will take effect on January 15, 2022.  Since approval of this Motion,  several common\nquestions have been raised in response to the new Rule. Therefore, the Technical Committee and the\nField & 3D Archery Committee would like to issue an interpretation to clarify the new Rule regarding the\nTraditional Division.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the\nterms of reference of the Technical Committee and the Field and 3D Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules or\nCongress decisions.\nJoint response from the Technical Committee and the Field and 3D Archery Committee:\n[Book 4, Chapter 22, Article 22.4.1] – “The riser is of laminated construction and includes\nwooden laminates or made of one piece of wood.”\nIf the riser includes wood laminates, the riser must contain at least two wood laminates within\nthe original construction of the riser. The wood laminates must be present through the entire\nlength of the riser to be legal. Any wood laminates must be visible and easily verified as wood\nby a judge. Painting, or coating the riser so that the wood laminates are not visible may lead to\ndisqualification of the bow.  There is no restriction on the length of the riser.\nBook 4, Chapter 22, Article 22.4.1 – “Bows may have adjustable limbs for poundage and tiller\nadjustment.”\nThe limb pockets at each end of the riser may allow for adjustment of poundage (draw weight), tiller and\nlateral alignment.\nBook 4, Chapter 22, Article 22.4.7.1 –  “When shooting, the index finger or middle finger must be\nwithin 3 mm of the nock or touch the nock (split finger or 3 fingers under). When shooting split finger,\na finger separator between the fingers to prevent pinching may be used. A single anchor or face\nwalking is permitted. String walking is not permitted.”\nThe athlete may choose to shoot with either three fingers under the nock or with one finger above the\nnock and the remaining finger(s) below the nock. The athlete may not change finger position on the string\nduring the competition as this is string walking and is not permitted.\nWorld Archery Technical Committee and Field and 3D Archery Committee\nNovember 22, 2021\nApproved by the World Archery C&R Committee December 31,  2021\nJanuary 21, 2022\nINTERPRETATIONS OF RULES\n39341641.4",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-5849",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.2.4.1",
+        "22.4.7.1",
+        "22.4.1"
+      ],
+      "section_id": "extranet-5849#0000",
+      "status": "active",
+      "title": "2022 - 22 Jan - Clarification traditional division"
+    }
+  ],
+  "sha256": "c3830f2572d80c5955b47cc231eee7e3f7345ae7dc1d01f29c71432c15d8d51b",
+  "source_dir_id": "846",
+  "source_path": "Interpretations/English/2021-2023",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2021-2023/2022_-_22_Jan_-_Clarification_traditional_division.pdf",
+  "status": "active",
+  "title": "2022 - 22 Jan - Clarification traditional division",
+  "uploaded_at": "2022-01-21 14:53",
+  "version_date": "2022-01-22"
+}

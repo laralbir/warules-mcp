@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1215",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 4, Art. 9.3\nA question has been raised concerning supports and taping of various joints, especially\nreferring to wrist, elbow and shoulder areas.\nResponse from the C&R Committee, after consultation with the Medical\nCommittee and the Technical Committee:\nThe taping of human joints, i.e. fingers, wrists, elbows, shoulders, knees etc. is legal\nwithin the rules of FITA. Although no rule supports this question, in the same regard no\nrule disallows it. Furthermore, the taping of joints has been a long time practice for many\ndecades and therefore falls under a widely accepted and allowable framework of\nacceptable equipment. Within the last 50 plus years, no judge to our knowledge has\nproposed that taping is not legal. Therefore, we have to assume that under these\ncircumstances, it is legal.\nHowever, it is to be stipulated that no such taping may contain a firm, \"stiff\" brace that\nwould in any way help support the bow arm or drawing fingers in regard to any\nassistance in drawing and releasing the bowstring.\nC&R Committee, 28 August 2005\nAugust 28, 2005\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1215",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 9.3"
+      ],
+      "section_id": "extranet-1215#0000",
+      "status": "active",
+      "title": "Joints supports and taping"
+    }
+  ],
+  "sha256": "3a0061913950850939f4dc17d1a4c18aba17bf5c804f72c520025e0f4ec2ae14",
+  "source_dir_id": "142",
+  "source_path": "Interpretations/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2005-2007/Bk4_Art9.3_Joints_supports_and_taping.pdf",
+  "status": "active",
+  "title": "Joints supports and taping",
+  "uploaded_at": "2015-12-17 12:50",
+  "version_date": null
+}

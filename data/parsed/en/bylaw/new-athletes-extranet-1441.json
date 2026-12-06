@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1441",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BYLAW\nApproved by FITA Council on 29 August 2009\nEffective as of 1 April 2010\nBook 1, Appendix 5, Article 5.9 (new)\n5.9\nAn athlete who is not regular member of one of its Member Associations will not\nbe permitted to compete unless he is available for Sample collection and where\napplicable, he provides accurate and up-to-date whereabouts information as part\nof the RTP at least three months before he expects to compete. In addition at the\ntime of the FITA competition, he needs to be a member of the Member Association\nconcerned.\nBook 3, Appendix 1\n6.\nINDOOR – 4 x 40cm SINGLE AND TRIANGULAR TRIPLE FACES\nArticle 8. 8.2.2.1.2\nmax. 162cm\nabove ground\n+/-2cm\n130cm\nabove ground\n+/-2cm\nmin. 100cm\nabove ground\n+/-2cm\nmin. 10cm\nmax. 162cm\nabove ground\n+/-2cm\n130cm\nabove ground\n+/-2cm\nmin. 100cm\nabove ground\n+/-2cm\nmin. 10cm",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1441",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "5.9",
+        "8.2.2.1.2"
+      ],
+      "section_id": "extranet-1441#0000",
+      "status": "active",
+      "title": "New Athletes"
+    }
+  ],
+  "sha256": "c2f12c14caeaf81073b0a58b390e11e27e6a3526e8ea83dc5e23f02809e12861",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk1_App5_Art5.9_New_Athletes.pdf",
+  "status": "active",
+  "title": "New Athletes",
+  "uploaded_at": "2016-01-19 10:01",
+  "version_date": null
+}

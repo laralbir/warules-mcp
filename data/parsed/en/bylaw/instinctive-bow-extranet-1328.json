@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1328",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 5, Article 11.10.3.2\n11.10.3.2\nFor the Instinctive Bow Division the following items are permitted:\n11.10.3.2.1 A bow of any type provided it subscribes to the accepted principle and meaning\nof the bow used in target archery, e.g. an instrument consisting of a handle\n(grip), riser (no shoot-through styles are permitted), and 2 flexible limbs each\nending in a tip with a string nock of which the riser is of a natural material such\nas wood, horn or bamboo. The bow can be of a take-down type but should not\ncontain any mechanism to change the weight of the bow.\nThe bow is braced for use with a single string attached directly between the 2\nstring nocks, and in operation it is held in one hand by its handle (grip) and\nwhile the fingers of the other hand, draw, hold back and release the string.\nThe bow as described above must be bare, except for a simple plastic industry\nstandard glued arrow rest (see article 11.10.3.2.3) and free from protrusions,\nsightmarks, marks or blemishes or laminated pieces (within the bow window\narea) which could be of use in aiming.\nMax. bow weight for men and women is 60 lbs measured at the athlete’s draw\nlength.\n17 December 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1328",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 11.10.3.2",
+        "11.10.3.2",
+        "11.10.3.2.1",
+        "11.10.3.2.3"
+      ],
+      "section_id": "extranet-1328#0000",
+      "status": "active",
+      "title": "Instinctive Bow"
+    }
+  ],
+  "sha256": "0d4aa998f6a4a132d04bb261c7245523ca5683d4d56b039c06a9183d06c0dac3",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk5_Art11.10.3.2_Instinctive_Bow.pdf",
+  "status": "active",
+  "title": "Instinctive Bow",
+  "uploaded_at": "2016-01-05 09:14",
+  "version_date": null
+}

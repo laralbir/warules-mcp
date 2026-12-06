@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-3851",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 3,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 3, Chapter  11, Articles 11.1.1, 11.1.1.2,  Book 4, Chapter\n22, Articles 22.2.1, 22.1.1.2\nArchery Canada (Federation of Canadian Archers Inc.) has requested an interpretation\nas to whether the riser shown below is allowed in the Recurve Division.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the unanimous decision of the Technical Committee that the bow riser shown below\nis legal in all sighted Divisions. It is however not legal for Barebow or other non-sighted\nDivisions.\nAdditionally, the Technical Committee has also determined this riser to be illegal for use\non unmarked field courses due to the ease of framing and possible ranging by using the\nsecond (“look through”) sight window created by the specific riser design.\nNote: This interpretation is limited to this specific riser and is not intended to be used to\nexclude other risers.\nWorld Archery Constitution and Rules Committee, 25 September 2016\n25 September  2016\n25 September  2016\n25 September  2016",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-3851",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 3,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.1",
+        "11.1.1.2",
+        "22.2.1",
+        "22.1.1.2"
+      ],
+      "section_id": "extranet-3851#0000",
+      "status": "active",
+      "title": "Bow riser"
+    }
+  ],
+  "sha256": "9d5cc3fc8f870d51e10c029f36d817a0ecbc92ac36015bd9688f42df7983faed",
+  "source_dir_id": "63",
+  "source_path": "Interpretations/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2015-2017/Bk3_Art11.1.1_11.1.1.2_Bk4_Art22.2.1_22.1.1.2_Bow_riser.pdf",
+  "status": "active",
+  "title": "Bow riser",
+  "uploaded_at": "2016-11-03 08:35",
+  "version_date": null
+}

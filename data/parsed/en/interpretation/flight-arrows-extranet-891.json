@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-891",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 5, Articles 33.5.7.1 and 33.5.7.6\nArchery Great Britain has requested an interpretation whether in the Recurve Target\nBow and Compound Target Bow classes of flight archery, an athlete may use custom\nmade arrows or lightweight composite arrows similar to those used with Flight Recurve\nand Flight Compound bows?\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the Compound Target Bow\nDivision and the Recurve Target Bow Division in World Archery, Flight Archery events\nmust use “their own standard length target arrows” as described in Book 5, Article\n33.5.7.1, bullet point #7 and Article 33.5.7.6, bullet point #3 (“standard target arrows\nonly are allowed without restriction in vane selection”).  Both rules are clear and\ncompatible in their statement that only normal target arrows used for the purpose of target\narchery are allowed in these specific divisions.  Arrows for both divisons must be\ncommercially available target arrows, including commercially available arrow points,\nalthough point weight is not restricted.\nWorld Archery Technical Committee, 24 April 2013\nApproved by the World Archery C&R Committee, 28 April 2013\n28 April 2013\nINTERPRETATIONS OF RULES\n10915506.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-891",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "33.5.7.1",
+        "33.5.7.6",
+        "Book 5, 33.5.7.1"
+      ],
+      "section_id": "extranet-891#0000",
+      "status": "active",
+      "title": "Flight arrows"
+    }
+  ],
+  "sha256": "620432cb9c38496c1651b019c7734276279b04117c60cc75926f07157e01a8ac",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk5_Art33.5.7.1_33.5.7.6_Flight_arrows.pdf",
+  "status": "active",
+  "title": "Flight arrows",
+  "uploaded_at": "2015-08-24 14:00",
+  "version_date": null
+}

@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-197",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Chapter 22, Articles 22.3.2.1\nWorld Archery Norway has requested an interpretation as to whether the flemish string\nwith the loose ends as shown below is allowed in the barebow bow division.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the decision of the Technical Committee that the flemish bowstring  shown below is\nlegal in the barebow division. The loose ends in the serving is part of the bowstring and\nnot an addition to the bowstring. In this application, the long ends may act as a string\nsilencer, but in reality they are simply loose ends of the actual bowstring itself.  Since the\nstrands are the actual pieces of the string, they cannot be considered a separate\n“string silencer” which would be an addition to the bowstring.\nWorld Archery Technical Committee, 29 April 2015\nApproved by the World Archery C&R Committee, 3 May 2015\n3 May 2015\nINTERPRETATIONS OF RULES\n112404590.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-197",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.3.2.1"
+      ],
+      "section_id": "extranet-197#0000",
+      "status": "active",
+      "title": "Flemish string silencer"
+    }
+  ],
+  "sha256": "a53d644c077dbdbff34a5d452fd4e8d39e412ffc13815f707dae62b95d4701d9",
+  "source_dir_id": "63",
+  "source_path": "Interpretations/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2015-2017/Bk4_Art22.3.2.1_Flemish_string_silencer.pdf",
+  "status": "active",
+  "title": "Flemish string silencer",
+  "uploaded_at": "2015-07-22 08:35",
+  "version_date": null
+}

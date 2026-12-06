@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-176",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3,  Chapter  12,  Article 12.8 and  Book 4, Chapter 28,\nArticle 28.4\nArchery Austria has requested an interpretation on whether electronic cigarettes are\nprohibited.\nThe Constitution and Rules Committee finds the question presented to be within the\nterms of reference of its committee after consultation with the Medical and Sports\nSciences Committee.\nThe Constitution and Rules Committee has determined that the following interpretation is\nnot contrary to the existing rules or Congress decisions.\nResponse from the Constitution and Rules Committee:\nIt is the unanimous opinion of the Constitution and Rules Committee that electronic\ncigarettes are prohibited in all locations where smoking is otherwise prohibited under the\nRules (see Book 3, Article 12.8: “No smoking is allowed in or in front of the athletes’\narea” and see Book 4, Article 28.4: “No smoking is allowed on the courses, in the\npractice or warm-up areas”).\nAfter consultation with the Medical and Sport Sciences Committee, the reasons for the\nabove interpretation are that (i) the health consequences of electronic cigarettes are not\nyet known, (ii) World Archery does not want to encourage smoking of any kind, and (iii)\nif permitted, the use of electronic cigarettes could cause confusion if smoking tobacco\ncigarettes is permitted or not.\nApproved by World Archery C&R Committee, 10 August 2014\n10 August 2014\nINTERPRETATIONS OF RULES\n111720329.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-176",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "12.8",
+        "28.4",
+        "Book 3, 12.8",
+        "Book 4, 28.4"
+      ],
+      "section_id": "extranet-176#0000",
+      "status": "active",
+      "title": "Electronic cigarettes"
+    }
+  ],
+  "sha256": "d6a79cc4d701e89cce32a237460bab7797613ff60d05de7f87c78924304d9f55",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk3_Art12.8__Bk4_Art_28.4_Electronic_cigarettes.pdf",
+  "status": "active",
+  "title": "Electronic cigarettes",
+  "uploaded_at": "2015-07-22 08:32",
+  "version_date": null
+}

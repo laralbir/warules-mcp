@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-893",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Article 21.6.2 _______\nA question was raised by one of the World Archery Executive Board Members on whether\nthe blocks or chocks are legal to be used by athletes in order to prevent wheelchairs from\nrolling.\nThe Constitution and Rules Committee finds the question presented to be within the\nterms of reference of the Technical Committee. The Constitution and Rules Committee\nhas determined that the following Interpretation is not contrary to the existing rules or\nCongress decisions.\nResponse from the Technical Committee:\nIt is the majority opinion of the Technical Committee that for the athletes in wheel chairs,\nit is allowed to use chocks/blocks abutting wheels as anti-roll devices.\nWorld Archery Technical Committee, 27 July 2012\nApproved by the World Archery C&R Committee, 7 August 2012\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-893",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 21.6.2"
+      ],
+      "section_id": "extranet-893#0000",
+      "status": "active",
+      "title": "Para blocks and chocks for anti-rolling"
+    }
+  ],
+  "sha256": "cc7d3adb7c9c149e770c635ee0c31b7acd70b2b99dc898aad3442f0c99c93a5c",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk3_Art21.6.2_Para_blocks_and_chocks_for_anti-rolling.pdf",
+  "status": "active",
+  "title": "Para blocks and chocks for anti-rolling",
+  "uploaded_at": "2015-08-24 14:03",
+  "version_date": null
+}

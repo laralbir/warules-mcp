@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-173",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 3,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 3, Article 11.1\nUSA Archery has requested an interpretation on whether the limb vibration dampening\ndevice shown below is permitted in the Recurve Division.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the unanimous decision of the Technical Committee that the limb vibration\ndampening device in question is legal for the Recurve Division.\nAdditionally, should the question arise, the Technical Committee believes the device\ndoes not provide any additional aid in offering bowstring alignment.  This decision\nfollows the interpretation of the Technical Committee interpretation dated April 23, 2012\nconcerning the location of a stabilizer on the upper inside of the riser.\nThe only stipulation is that the bowstring of the bow may not touch the dampening device\nor devices when the bow is at its static resting brace height. That is, when the bow is\nstrung, but not being shot, the bowstring may not be in contact with the dampening\ndevice/s at brace height.\nWorld Archery Technical Committee, 27 November 2013\nApproved by the World Archery C&R Committee, 11 December, 2013\n11 December 2013\n11 December 2013\n11 December 2013",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-173",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 3,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 11.1"
+      ],
+      "section_id": "extranet-173#0000",
+      "status": "active",
+      "title": "Limb vibration dampening device"
+    }
+  ],
+  "sha256": "3bf8b415f5b3ec9baea7c41b9839ceedc1d081eb98ef00ea9745f1470374ff0b",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk3_Art11.1_Limb_vibration_dampening_device.pdf",
+  "status": "active",
+  "title": "Limb vibration dampening device",
+  "uploaded_at": "2015-07-22 08:32",
+  "version_date": null
+}

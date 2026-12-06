@@ -1,0 +1,38 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-986",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Article 20\nWorld Archery Norway has requested an interpretation as to the applicability of the\ndress rules set forth in Book 3, Article 20.\nThe Constitution and Rules Committee (“C&R”) has concluded that the question asked is\nwithin its own terms of reference.  C&R consulted with the Executive Board in reaching\nits conclusion.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from C&R:\nIt is the opinion of C&R the dress rules set forth in Book 3, Article 20, apply at the\nfollowing events:\n\nCompetition for World and Continental titles;\n\nCompetition for Olympic and Paralympic titles (which may be more restrictive\nthan World Archery clothing rules);\n\nCompetition at Outdoor World Cups;\n\nCompetition for Outdoor World Ranking; and\n\nArchery events of Major Event Organisations (any international multi-sport\norganisation that acts as the ruling body for any continental, regional or other\nInternational Event).\nProvided, that such dress rules do not apply at (i) events which are organized at the\nMember Association or lower level, in which case the applicable Member Association’s\ndress rules shall apply or (ii) Indoor World Cup events except to the extent that World\nArchery Executive Board otherwise determines appropriate.\nWorld Archery Constitution and Rules Committee, 10 September 2015\n10 September 2015\nINTERPRETATIONS OF RULES\n112599158.2",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-986",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [],
+      "section_id": "extranet-986#0000",
+      "status": "active",
+      "title": "Clothing rules at events"
+    }
+  ],
+  "sha256": "aba1e4d1e59de144107fdb12e3f2f9f7840972095f5aa8a6f6ba331b3978d869",
+  "source_dir_id": "63",
+  "source_path": "Interpretations/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2015-2017/Bk3_Art20_Clothing_rules_at_events.pdf",
+  "status": "active",
+  "title": "Clothing rules at events",
+  "uploaded_at": "2015-09-30 06:32",
+  "version_date": null
+}

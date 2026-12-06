@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-2457",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 4, Chapter 11, Article 22.3.6.2\nAustria Archery has requested an interpretation as to whether the following are\nprohibited as shock-absorbing devices under Book4, Article 22.3.6.2: (i) the bow sling\nshown below between the bow and the weight and (ii) a hard plastic washer between the\nbow and the weight.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee after consultation with the\nField and 3D Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the bow sling and hard washer\nshown in the photos below are legal in the Barebow division. A hard washer is not a\nshock absorbing device.  By examining the bow sling, there is a steel grommet in which\nthe stabilizer weight connecting bolt passes through. This grommet acts as a washer\nproviding a solid bearing surface between the weight and the bow riser, the same as a\ntypical washer would do. Even if the bow sling were solid leather, once the weight is\nscrewed tightly to the bow, the material is compressed sufficiently to produce a solid\nbearing surface where no vertical or lateral displacement of the weight can be achieved.\nA shock absorbing device allows for dampening of vibration produced in the bow at the\nmoment of release and throughout the power stroke. Technically, we can see no evidence\nwhere this bow sling would act to dampen vibration or produce some type of advantage.\nAdditionally, neither the bow sling nor the hard washer contravenes any other rule under\n22.3.6.2 (or corresponding rules in Book 3). It does not provide a rod, extension or\nmounting connection.\nWorld Archery Technical  Committee, 14 April 2016\nApproved by the World Archery C&R Committee, 17 April 2016\n17 April 2016\n17 April 2016",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-2457",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.3.6.2"
+      ],
+      "section_id": "extranet-2457#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Shock absorbing material in barebow"
+    }
+  ],
+  "sha256": "9c225ffff1356b7ad20134afc0812112561ce33b7cb768bd9c399b94f53c9f38",
+  "source_dir_id": "63",
+  "source_path": "Interpretations/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2015-2017/Bk4_Art22.3.6.2_Shock_absorbing_material_in_barebow.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Shock absorbing material in barebow",
+  "uploaded_at": "2022-08-23 08:04",
+  "version_date": null
+}

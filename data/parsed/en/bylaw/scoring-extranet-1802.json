@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1802",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 4 July 2007\nEffective as of 1 January 2008\nBook 3, Article 8.6.4.1 (replace) :\n8.6.4.1\nIn tournaments where there are no official scorers and the\nathletes score themselves, the signing of the score card also\ndenotes that the athlete agrees with the sum total (identical on\nboth score cards), the number of 10’s and the number of 9’s.\nShould a discrepancy be found in the sum total, the sum total of\nthe lowest arrow scores will become final.\nThe organisers are not obligated to accept or record scorecards\nthat are submitted without signatures, the total sum, the number\nof 10’s and the number of 9’s.\nJanuary 1st, 2008\nADDENDUM",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1802",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 8.6.4.1",
+        "8.6.4.1"
+      ],
+      "section_id": "extranet-1802#0000",
+      "status": "active",
+      "title": "Scoring"
+    }
+  ],
+  "sha256": "185e6dbcb637dab78ea84d373719c1da46864a18c1b04b678b90182104bd1576",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk3_Art8.6.4.1_Scoring.pdf",
+  "status": "active",
+  "title": "Scoring",
+  "uploaded_at": "2016-01-25 15:40",
+  "version_date": null
+}

@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-654",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Article 14.5.2.2\nArchery Canada has requested an interpretation as to the result if both athletes miss the\nscoring face during a shoot-off tie breaker.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Target Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Target Committee:\nIt is the opinion of the Target Committee that if both athletes miss the scoring area of the\ntarget face during a shoot-off tie breaker, both athletes will shoot an additional arrow.\nWorld Archery Technical Committee, 15 September 2012\nApproved by the World Archery C&R Committee, 22 September 2012\n22 September 2012\nINTERPRETATIONS OF RULES\n10376428.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-654",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 14.5.2.2"
+      ],
+      "section_id": "extranet-654#0000",
+      "status": "active",
+      "title": "Missing scoring face in shoot-off"
+    }
+  ],
+  "sha256": "6333b3079f8b75241061fa168da8269889697472fbdd9e49c1b8818c06ef0dd1",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk3_Art14.5.2.2_Missing_scoring_face_in_shoot-off.pdf",
+  "status": "active",
+  "title": "Missing scoring face in shoot-off",
+  "uploaded_at": "2015-08-24 13:58",
+  "version_date": null
+}

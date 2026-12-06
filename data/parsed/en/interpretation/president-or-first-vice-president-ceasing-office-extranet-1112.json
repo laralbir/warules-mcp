@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1112",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2003-2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATION OF RULES – IR 04JAN01\n(refers to C&R Book 1, 1.16.7 to 1.16.10)\nBook 1, Art. 1.5.7.1\nThe question has been raised concerning the eventuality of the President or First Vice-President ceasing\nhis office.\nC&R Committee response:\nIf the President ceases to hold this office or in the event of his or her inability or refusal to act, the First\nVice President shall perform the duties of the President for the remainder of his or her term, in the case of\nthe President ceasing to hold office, or during such period of his inability or refusal to act, as applicable.\nIf the First Vice President ceases to hold this office or in the event of his or her inability or refusal to act,\nthe Vice President (selected as determined in the following sentence), shall perform the duties of the First\nVice President for the remainder of his or her term, in the case of the First Vice President ceasing to hold\noffice, or during such period of his or her inability or refusal to act, as applicable.  The Vice President to\nassume such duties shall be the then acting Vice President with the longest continuous period of service\nin that office (with only the period of continual service counted in reverse from the date of the vacancy to\nbe filled being considered). If two or more then acting Vice President's have the same periods of continual\nservice, the Vice President who received the highest number of votes in the first ballot at the Congress\nwhen both Vice President's were elected shall assume such duties.\nC&R Committee, January 2004\nINTERPRETATION DES REGLEMENTS – IR 04JAN01\n(se réfère au Livre 1 des C&R, 1.16.7 à 1.16.10)\nLivre 1, Art. 1.5.7.1\nUne question a été posée concernant l’éventualité d’une incapacité du Président ou du premier Vice-\nPrésident à exercer leur office.\nRéponse du Comité C&R:\nSi le Président cesse son activité ou dans l’éventualité de son incapacité ou refus d’agir, le Premier Vice-\nPrésident doit s’acquitter des obligations du Président pour le restant de son mandat dans le cas où le\nPrésident cesse son activité, ou durant la période de son incapacité ou refus d’agir, le cas échéant.\nSi le Premier Vice-Président cesse son activité ou dans l’éventualité de son incapacité ou refus d’agir, le\nVice-Président (tel que défini dans la phrase qui suit), doit s’acquitter des obligations du Premier Vice-\nPrésident pour le restant de son mandat dans le cas où le Premier Vice-Président cesse son activité, ou\ndurant la période de son incapacité ou refus d’agir, le cas échéant. Pour s’acquitter de telles obligations,\nle Vice-Président doit être celui qui à ce moment-là se trouve à ce poste depuis la plus longue période\ncontinue (seule est prise en compte la période de service continu jusqu’à la date de vacance du poste à\nrepourvoir). Si deux ou plus des Vice-Présidents en fonction à ce moment-là ont la même période de\nservice continu, le Vice-Président qui a reçu le plus grand nombre de votes dans le premier scrutin du\nCongrès au cours duquel ces deux Vice-Présidents ont été élus devra s’acquitter de telles obligat ions.\nLe Comité C&R, janvier 2004",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1112",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.16.7",
+        "1.16.10",
+        "Book 1, 1.5.7.1",
+        "1.16.7",
+        "1.5.7.1"
+      ],
+      "section_id": "extranet-1112#0000",
+      "status": "active",
+      "title": "President or First Vice-President ceasing office"
+    }
+  ],
+  "sha256": "d0e2ea3f504b968ad174d3ce9b9fee26e443d02dac334a4582d56087bcb44ca5",
+  "source_dir_id": "143",
+  "source_path": "Interpretations/English/2003-2005",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2003-2005/Bk1_Art1.5.7.1_President_or_First_Vice-President_ceasing_office.pdf",
+  "status": "active",
+  "title": "President or First Vice-President ceasing office",
+  "uploaded_at": "2015-12-14 15:59",
+  "version_date": null
+}

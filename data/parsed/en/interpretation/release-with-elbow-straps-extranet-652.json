@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-652",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 3, Article 11.2.6\nThe Compound Archery Federation of Ukraine Association has requested an\ninterpretation on whether or not a release which uses elbow straps (see picture below) is\nlegal in the Compound Division.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nThe Technical Committee has previously determined that a release which uses elbow straps as shown\nin the picture below is legal in the Compound Division.  Relying on this prior determination, the\nrelease shown below is legal in the Compound Division.\nDon Rabska, Chair, Archery Technical Committee\nArchery Technical Committee, 20 February 2013\nApproved by the World Archery C&R Committee, 21 February 2013\n20 February  2013\n20 February  2013",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-652",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 11.2.6"
+      ],
+      "section_id": "extranet-652#0000",
+      "status": "active",
+      "title": "Release with elbow straps"
+    }
+  ],
+  "sha256": "84ce9ee52c8c9cde68cd1bdb1c90d65333ce0b3be94688d1b19bd14ba8896a03",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk3_Art11.2.6_Release_with_elbow_straps.pdf",
+  "status": "active",
+  "title": "Release with elbow straps",
+  "uploaded_at": "2015-08-24 13:58",
+  "version_date": null
+}

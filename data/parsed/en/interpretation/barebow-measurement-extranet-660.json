@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-660",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book - 4, - Article - 22.3.1.\nA question was raised by the World Archery Judge Committee on whether the 12.2 cm\nring to measure the width of the barebow shown in the attached photo has to be moved\nalong the bow straightly or it can be tilt.\nThe Constitution and Rules Committee finds the question presented to be within the\nterms of reference of the Technical Committee and also the Field Archery Committee.\nThe Constitution and Rules Committee has determined that the following Interpretation\nof the Technical Committee is not contrary to the existing rules or Congress decisions.\nResponse from the Technical and Field Archery Committees:\nIt is the opinion of the Technical and Field Archery Committees that the measurement of\nthe barebow’s width shown in the attached photo is allowed in any way, as long as the\nbow passes through the ring.\nWorld Archery Technical Committee, 19 June 2012\nApproved by the World Archery C&R Committee, 19 June 2012",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-660",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.3.1"
+      ],
+      "section_id": "extranet-660#0000",
+      "status": "active",
+      "title": "Barebow measurement"
+    }
+  ],
+  "sha256": "2ab7c8119ef21d0615e86538a2bf7326133dcfb2cead19004abafaf8d158166d",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk4_Art22.3.1_Barebow_measurement.pdf",
+  "status": "active",
+  "title": "Barebow measurement",
+  "uploaded_at": "2015-08-24 13:58",
+  "version_date": null
+}

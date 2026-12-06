@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-838",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 4, article 9.3.6.1\nThe Austrian Archery Federation has requested an interpretation on whether it would be\nlegal to use an adjustable rear stabiliser in Field Archery.\nThe Constitution and Rules Committee finds the question presented to be within terms of\nreference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation\nof the Technical Committee is not contrary to the existing rules or Congress decisions.\nResponse from the Technical Committee:\nIt is the majority opinion of the Technical Committee that a rear stabiliser is legal in all\ndivisions where stabilisers without a length restriction are legal.\nFITA Technical Committee, 31 March 2010\nApproved by the FITA C&R Committee, 7 April 2010\n7 April 2010\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-838",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 9.3.6.1"
+      ],
+      "section_id": "extranet-838#0000",
+      "status": "active",
+      "title": "Rear Stabiliser"
+    }
+  ],
+  "sha256": "93c3cab205f057c804c2670c9030d19d79f40b4ae079161b724e00e2a90f3a70",
+  "source_dir_id": "98",
+  "source_path": "Interpretations/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2009-2011/Bk4_Art9.3.6.1_Rear_Stabiliser.pdf",
+  "status": "active",
+  "title": "Rear Stabiliser",
+  "uploaded_at": "2015-08-20 13:32",
+  "version_date": null
+}

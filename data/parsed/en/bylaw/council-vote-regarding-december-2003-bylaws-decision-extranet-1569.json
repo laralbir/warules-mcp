@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1569",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2003-2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "IMPORTANT COUNCIL VOTE – CV 04MAR01\nAs a consequence of the C&R Interpretation concerning Book 1, Appendix 1, Art. 6.6.2.2\n(see above), the intention of the Dress Regulations bylaws (Book 1, Art. 3.22.1.1 to\n3.22.1.5) was reviewed and Council Members have been requested to vote on the\nfollowing:\nThe bylaws Book 1, 3.22.1.1 to 3.22.1.5 inclusive, passed in December 2003 Council\nmeeting, will be effective for the Athens Olympic Games only and will be subject to\nfurther discussion and voting by Council for other events.\nThis proposal has obtained a majority of the votes requested on 29th March 2004, and is\ntherefore adopted. For other events than Olympic Games the rules in force prior to the\nDecember 2003 bylaws shall be applied.\nVOTE IMPORTANT DU CONSEIL – CV 04MAR01\nSuite à l’interprétation rendue par le Comité C&R au sujet du Livre 1, Appendice 1,\nArt.6.6.2.2 (voir plus haut) l’intention concernant les règles d’habillement a été\nreconsidérée, et il a été demandé aux Membres du Conseil de voter sur le texte suivant:\nLes textes d’application du Livre 1, 3.22.1.1 à 3.22.1.5 inclus, adoptés lors de la réunion\ndu Conseil en décembre 2003, sont applicables pour les Jeux Olympiques d’Athènes\nseulement, et feront l’objet de futurs discussions et votes par le Conseil pour les autres\ncompétitions..\nCette proposition a obtenu la majorité requise des votes le 29 mars 2004, et se trouve\ndonc adoptée. Pour les compétitions autres que les Jeux Olympiques, les règles en\nvigueur avant les texts d’application de décembre 2003 doivent s’appliquer.",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1569",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "6.6.2.2",
+        "Book 1, 3.22.1.1",
+        "3.22.1.5",
+        "3.22.1.1"
+      ],
+      "section_id": "extranet-1569#0000",
+      "status": "active",
+      "title": "Council vote regarding December 2003 Bylaws decision"
+    }
+  ],
+  "sha256": "a73af1c785df15875d796dc7d225c2d524c69e318b218c04c7180ec4adf6f627",
+  "source_dir_id": "172",
+  "source_path": "Bylaws/English/2003-2005",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2003-2005/Council_vote_regarding_December_2003_Bylaws_decision_2004-03-29.pdf",
+  "status": "active",
+  "title": "Council vote regarding December 2003 Bylaws decision",
+  "uploaded_at": "2016-01-25 15:26",
+  "version_date": null
+}

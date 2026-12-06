@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-4741",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 3, Chapter 11, Article 11.2.3\nThe Judges Committee has requested clarification as to whether the sight shown below is\npermitted in the Compound Division. The sight pictured below has a bright green dot\nand a circle around it which lies in 2 different vertical planes – the circle is in the front\nside of the scope tunnel while the glowing point is at the back end of the scope tunnel.\nThis is so done that they will line up to form a single aiming point when aligned properly.\nThe reason for this clarification is since the rule book does not say anything about\nnumber of planes in which the sighting pins can be present.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee with consultation with the Field\nand 3D Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nThe bow sight shown in the photo below is legal in the Compound Division of World\nArchery. The Compound Division is basically an unlimited division with few exceptions.\nWorld Archery Technical Committee, 15 July 2019\nApproved by the World Archery C&R Committee, 14 August 2019\n14 August  2019\n14 August  2019",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-4741",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.2.3"
+      ],
+      "section_id": "extranet-4741#0000",
+      "status": "active",
+      "title": "Compound Sight"
+    }
+  ],
+  "sha256": "00dd7f7dd0d45f31a2b1d1b0204919bf2eede00e06a030cb9d6e5d1ff64c433d",
+  "source_dir_id": "613",
+  "source_path": "Interpretations/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2019-2021/Bk3_Art11.2.3_Compound_Sight.pdf",
+  "status": "active",
+  "title": "Compound Sight",
+  "uploaded_at": "2019-09-09 13:23",
+  "version_date": null
+}

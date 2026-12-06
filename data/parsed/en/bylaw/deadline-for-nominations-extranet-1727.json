@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1727",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 29 November 2008\nEffective as of 1 April 2009\nBook 1, Article 1.6.18.1\n1.6.18.1\nNominations with a postmark of fewer than ninety (90) days prior to the date\nof Congress must be received by the Secretary General at least 21 days\nbefore the start of Congress.\nApril 1st, 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1727",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.6.18.1",
+        "1.6.18.1"
+      ],
+      "section_id": "extranet-1727#0000",
+      "status": "active",
+      "title": "Deadline for Nominations"
+    }
+  ],
+  "sha256": "50dda9eb2d09b0ad845ba7d3a83f15202618eb7cc2bd861c124a6f8ca512be06",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk1_Art1.6.18.1_Deadline_for_Nominations.pdf",
+  "status": "active",
+  "title": "Deadline for Nominations",
+  "uploaded_at": "2016-01-25 15:38",
+  "version_date": null
+}

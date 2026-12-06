@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-889",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 5, Article 11.10.3.2\nAustrian Archery Association has requested an interpretation on instinctive bow riser\nwhether it is legal to work another material into the riser than wood, horn, bamboo etc.\nwhat is not a natural material.\nThe Constitution and Rules Committee finds the question presented to be within the\nterms of reference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation is\nnot contrary to the existing rules or Congress decisions.\nResponse from the Technical Committee:\nThe Technical Committee unanimously agrees that the riser may incorporate metal\nfittings for use in the limb attachment system and include a single adjustable limb for\ntiller adjustment only. The riser may not have adjustable limb pockets for bow weight\nadjustment. The riser may also include thin synthetic laminates up to 2 mm in width to\nuse for limb/pocket protection or for structural use within the riser, but the vast majority\nof the riser construction must be of natural material.\nWorld Archery Technical Committee, 13 January 2012\nApproved by the World Archery C&R Committee, 13 January 2012\n13 January 2012\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-889",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 11.10.3.2"
+      ],
+      "section_id": "extranet-889#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Instinctive bow material (January 2012)"
+    }
+  ],
+  "sha256": "c13858c7d33c350ec32efb8d20113db79ee793c518008c0cf765aea697a0ac24",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk5_Art11.10.3.2_Instinctive_bow_material_Jan12.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Instinctive bow material (January 2012)",
+  "uploaded_at": "2022-08-23 12:06",
+  "version_date": null
+}

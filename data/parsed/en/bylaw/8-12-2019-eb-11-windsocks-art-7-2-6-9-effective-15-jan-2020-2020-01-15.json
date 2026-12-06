@@ -1,0 +1,46 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-4813",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "CONSTITUTION AND RULES FORM\nRequest for Bylaw, Interpretation or Editorial Change.\nPlease send to World Archery Office, attention Siret LUIK,\nsluik@archery.org\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**) Editorial Change |\n| --- | --- |\n| 2. Submitted by: | Target Archery Committee |\n| 3. Capacity: | World Archery President Executive Board Member Member Association Continental Association Permanent Committee X |\n| 4. Date Submitted to WA Office: | 18 November 2019 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 2, Chapter 7. Articles 7.2.6.9 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) 7.2.6.9. Outdoors windsocks on both sides of the field and one in the middle when there is a split between the two sides. The windsocks are to be placed between 2.5 and 3.5m above the ground, between the shooting line and the line of targets, and shall be official World Archery windsocks. |\n| 7. Reason(s): | Many arguments arose during the season on the position of the windsock, and some of them were placed behind the targets (75m to 80m from the shooting line) which does not help in giving the athlete a reliable reading of the wind. Athletes Committee approved this bylaw change. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\n** According to World Archery Constitution and Rules, Book 1 Chapter 1 Articles 1.16.7 to 1.16.10  – A 100.00 USD (one hundrerd US dollars) fee will be\ninvoiced according to World Archery Constitution and Rules, Book 1, Article 1.16.8. Fee will be added to yearly Member Association Fee invoice.",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-4813",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.2.6.9",
+        "2.1",
+        "2.5",
+        "6.6",
+        "1.16.7",
+        "1.16.10",
+        "Book 1, 1.16.8"
+      ],
+      "section_id": "extranet-4813#0000",
+      "status": "active",
+      "title": "8.12.2019 EB 11 - Windsocks - Art 7.2.6.9 - Effective 15 Jan 2020"
+    }
+  ],
+  "sha256": "3a69f2deb2b7e20f1205182a0e780942c2ddc1cef1e994337143fb9db37db616",
+  "source_dir_id": "643",
+  "source_path": "Bylaws/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2019-2021/8.12.2019_EB_11_-_Windsocks_-_Art_7.2.6.9_-_Effective_15_Jan_2020.pdf",
+  "status": "active",
+  "title": "8.12.2019 EB 11 - Windsocks - Art 7.2.6.9 - Effective 15 Jan 2020",
+  "uploaded_at": "2019-12-09 11:59",
+  "version_date": "2020-01-15"
+}

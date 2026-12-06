@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1461",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BYLAW\nApproved by FITA Council on 29 August 2009\nEffective as of 1 April 2010\nBook 2 Article 7.2.2.2\n7.2.2.2\nWhen using a triangular multiple-centre face (5 or 6 ring) set-up\nat 50m and 30m or the four-centre face setup the maximum\ndistance above the ground of the centre of the upper face(s) will\nbe 172cm and the minimum distance above the ground of the\ncentre of the lower faces will be 90cm. The minimum distance\nbetween the scoring zones of two faces at the same height will be\n10cm.\nmax. 172cm\nabove ground\nmax. 172cm\n130cm +/- 5cm\nabove ground\nmin. 90cm\nabove ground\nmin. 10cm\n3 x 80cm 5-ring faces  with  scoring zones 6-10\n--------------------------------------------------------------------------------------------------------\nmax.\nabove ground\nmax. 172cm\nabove ground\n130cm\nabove ground\nmin. 90cm\nabove ground\nmin. 10cm\n3 x 80 cm 6-ring faces with the scoringzones 5-10",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1461",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.2.2.2",
+        "7.2.2.2"
+      ],
+      "section_id": "extranet-1461#0000",
+      "status": "active",
+      "title": "Target Faces"
+    }
+  ],
+  "sha256": "89058ba572b59b831de6fdfdff2f68336b33a8da70168be2128a109d7759568c",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk2_Art7.2.2.2_Target_Faces.pdf",
+  "status": "active",
+  "title": "Target Faces",
+  "uploaded_at": "2016-01-19 10:02",
+  "version_date": null
+}

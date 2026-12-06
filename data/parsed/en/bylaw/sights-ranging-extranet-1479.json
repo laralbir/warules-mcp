@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1479",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 29 August 2009\nEffective as of 1 April 2010\nBook 4, Article 9.3.5.3.2\n9.3.5.3.2 Multiple sight pins are not acceptable for marked rounds.\n26 November 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1479",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 9.3.5.3.2",
+        "9.3.5.3.2"
+      ],
+      "section_id": "extranet-1479#0000",
+      "status": "active",
+      "title": "Sights Ranging"
+    }
+  ],
+  "sha256": "36a9f8caa573a7ab4b423bf48be2dc8dc737f0e8a8481aa242553354b3b20561",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk4_Art9.3.5.3.2_Sights_Ranging.pdf",
+  "status": "active",
+  "title": "Sights Ranging",
+  "uploaded_at": "2016-01-19 10:04",
+  "version_date": null
+}

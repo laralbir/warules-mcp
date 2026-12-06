@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-6019",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "CONSTITUTION AND RULES FORM\nRequest for Bylaw, Interpretation or Editorial Change.\nPlease send to World Archery Office, attention Siret LUIK,\nsluik@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) x Interpretation (**) Editorial Change |\n| --- | --- |\n| 2. Submitted by: | Field and 3D committee |\n| 3. Capacity: | World Archery President Executive Board Member Member Association Continental Association Permanent Committee x |\n| 4. Date Submitted to WA Office: | 22 July 2022 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 4 ch 25 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) 25.3.3.3. Mixed Team shoot-offs: • An end of two arrows (one by each athlete) shoot-off for score; • Athletes in the team will shoot alternately; • If the score is still tied, the team with the arrow closest to the centre shall win; and, if still tied, the second closest to the centre arrow shall determine the winner; • The time limit shall be two minutes 80 seconds for Field rounds and 90 seconds for 3D rounds; • This shoot-off will take place on the course where the match occurred. |\n| 7. Reason(s): | World games identified discrepancies in the timings written in the rules. This fixes it. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\n** According to World Archery Constitution and Rules, Book 1 Chapter 1 Articles 1.16.7 to 1.16.10  – A 100.00 USD (one hundrerd US dollars) fee will be\ninvoiced according to World Archery Constitution and Rules, Book 1, Article 1.16.8. Fee will be added to yearly Member Association Fee invoice.\n40312925.1",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-6019",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "25.3.3.3",
+        "2.1",
+        "6.6",
+        "1.16.7",
+        "1.16.10",
+        "Book 1, 1.16.8"
+      ],
+      "section_id": "extranet-6019#0000",
+      "status": "active",
+      "title": "03 - 25.3.3.3 - shoot off timing"
+    }
+  ],
+  "sha256": "ebdc9fef549be9d98c6645c9bc25f0c2733e66cf375f40a61f24c8d528af80c5",
+  "source_dir_id": "965",
+  "source_path": "Bylaws/English/2021-2023/08_-_August_postal_vote_-_effective_1_September_22",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2021-2023/08_-_August_postal_vote_-_effective_1_September_22/03_-_25.3.3.3_-_shoot_off_timing.pdf",
+  "status": "active",
+  "title": "03 - 25.3.3.3 - shoot off timing",
+  "uploaded_at": "2022-08-15 09:56",
+  "version_date": null
+}

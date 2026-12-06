@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-7686",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Please send to World Archery Office, attention Constance TERRIER,\ncterrier@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**)  Editorial Change  |\n| --- | --- |\n| 2. Submitted by: |  |\n| 3. Capacity: | World Archery President  Executive Board Member  Member Association  Continental Association  Permanent Committee x |\n| 4. Date Submitted to WA Office: | 02.12.2024 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 2, Chapter 7, Article 7.1.1.2 – 7.1.1.9 – 7.1.1.13 – 7.1.1.14 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) 7.1.1.2: A waiting line shall be marked at least 3m behind the shooting line outdoors and indoors. A media line shall be marked one meter in front of the waiting line. The Coaching line shall be marked at least 7m behind the shooting line and the area between waiting line and coaching shall be marked as Equipment area. A line parallel to the shooting line shall be marked 3m in front of the shooting line. This line shall be thinner than 3cm. 7.1.1.9: No need anymore. Better to be removed. 7.1.1.13: For the Team Rounds a clearly visible line shall be marked 1 m behind the shooting line. This line shall be at least 5cm wide. Behind the 1m line shall be an athletes’ area for giving reasonable space for three athletes, one coach and their equipment. If space allows, there shall be a small area marked for the judge between the two competing teams. 7.1.1.14: No need anymore. Better to be removed. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\nPlease send to World Archery Office, attention Constance TERRIER,\ncterrier@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n| 7. Reason(s): | 7.1.1.2: According to the new shooting time limits and removing the equipment failure rule the athletes need more space to be able to reach their spare equipment. Because of this the coaches shall be stand behind the equipment area for to giving the reasonable space to athletes between shooting line to equipment area. Also, it would be better to have all necessary lines about the shooting in same Article. 7.1.1.9: It is better to merge this article with Article 7.1.1.2 due to make it clearer and more comprehensible. 7.1.1.13: During the Team Rounds the coach has to be considered as part of the team and shall be available to stand at same area with athletes during the competition. 7.1.1.14: It is better to merge this article with Article 7.1.1.13 due to make it clearer and more comprehensible. |\n| --- | --- |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-7686",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "2.1",
+        "7.1.1.2",
+        "7.1.1.9",
+        "7.1.1.13",
+        "7.1.1.14",
+        "6.6"
+      ],
+      "section_id": "extranet-7686#0000",
+      "status": "active",
+      "title": "02-Bylaw_Coaches-Committee_Waiting_line"
+    }
+  ],
+  "sha256": "e782be828ee9e5f9c5e36b01ae336add53ab77d7407f370456cfb7ac6149619c",
+  "source_dir_id": "1385",
+  "source_path": "Bylaws/English/2023-2025/03_EB_Istanbul_15_December_2024",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2023-2025/03_EB_Istanbul_15_December_2024/02-Bylaw_Coaches-Committee_Waiting_line.pdf",
+  "status": "active",
+  "title": "02-Bylaw_Coaches-Committee_Waiting_line",
+  "uploaded_at": "2026-04-23 14:06",
+  "version_date": null
+}

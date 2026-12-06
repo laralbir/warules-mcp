@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-5763",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Please send to World Archery Office, attention Thomas AUBERT,\ntaubert@archery.org\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**) Editorial Change |\n| --- | --- |\n| 2. Submitted by: | World Archery Judge Committee |\n| 3. Capacity: | World Archery President Executive Board Member Member Association Continental Association Permanent Committee X |\n| 4. Date Submitted to WA Office: | 27th July 2021 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 1 – Appendix 4 Articles 9.5, 10.2.1 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) Replace existing wording with the following: Article 9.5: Accreditation as a World Archery Youth Judge will also confer the status of Continental Judge to the individual concerned. A WA Youth Judge seeking accreditation as WA IJc shall be required to comply with the full requirements of this Appendix 4 for any such accreditation. Article 10.2.1: The same applies to World Archery-IJCs and World Archery-YJs. |\n| 7. Reason(s): | The Judge Committee are concerned that under the current rules, a WA Youth Judge will, upon reaching the age of 30, then be removed from the International list of Judges and have to approach their Continental Association for further accreditation towards then becoming an International Judge Candidate. The Youth Judges follow the same training as IJc’s, and have the same reaccreditation process. In order to facilitate the move from being a Youth Judge to an International Judge Candidate more efficiently, the Judge Committee |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\nPlease send to World Archery Office, attention Thomas AUBERT,\ntaubert@archery.org\nAcknowledgement with date of receipt will be sent in return.\nfeel it would be appropriate for Youth Judges to be accorded\nContinental Judge Status when becoming Youth Judges. This would\nenable them to apply to become an International Judge Candidate\nimmediately upon reaching the maximum age for a Youth Judge and\nensure they can continue to operate in the International arena.\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-5763",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "2.1",
+        "9.5",
+        "10.2.1",
+        "6.6"
+      ],
+      "section_id": "extranet-5763#0000",
+      "status": "active",
+      "title": "04_Book1 - Appendix 4 - YC becoming IJC"
+    }
+  ],
+  "sha256": "e7ec3ecb49c20113cdebd1c69fe54116109878bb7e59d42f571eb8647afdd7cf",
+  "source_dir_id": "840",
+  "source_path": "Bylaws/English/2021-2023/01_-_16_September_2021_-_effective_15_January_2022",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2021-2023/01_-_16_September_2021_-_effective_15_January_2022/04_Book1_-_Appendix_4_-_YC_becoming_IJC.pdf",
+  "status": "active",
+  "title": "04_Book1 - Appendix 4 - YC becoming IJC",
+  "uploaded_at": "2021-10-19 12:16",
+  "version_date": null
+}

@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1783",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 29 November 2008\nEffective as of 1 April 2009\nBook 3, Article 8.2.2.1.1\n8.2.2.1.1\nThe set-up for a single face or a pair of faces:\nThe centre of the single face or the centre of the middle face of\nthe vertical triple face will be 130cm above the floor. The\ntolerance measurement must not exceed +/- 2 cm. When using\ntriangular triple faces the height refers to the two lower centres\nof the triple faces. When using a pair of faces, the minimum\ndistance between scoring areas of the 2 faces will be 10cm. For\n60cm faces the distance will be a minimum of 2cm between the\ntwo scoring zones.\nApril 1st, 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1783",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 8.2.2.1.1",
+        "8.2.2.1.1"
+      ],
+      "section_id": "extranet-1783#0000",
+      "status": "active",
+      "title": "Tolerance Measurements"
+    }
+  ],
+  "sha256": "a3e02aa251f70535f620dc6019a5f4c38e4f7141d9b710df14c38760eb662fc5",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk3_Art8.2.2.1.1_Tolerance_Measurements.pdf",
+  "status": "active",
+  "title": "Tolerance Measurements",
+  "uploaded_at": "2016-01-25 15:40",
+  "version_date": null
+}

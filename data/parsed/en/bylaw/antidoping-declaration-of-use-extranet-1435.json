@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1435",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 14 November 2010\nEffective as of 1 January 2011\nBook 1, Appendix 5, Article 4.4.3\n4.4.3\nThe Prohibited List can identify certain substances, methods or routes of\nadministration that are not prohibited, but for which an athlete is required to file a\nDeclaration of Use, in accordance with the specific procedures outlined in the\nInternational Standard for Therapeutic Use Exemptions. Any such use should be\ndeclared on the Doping Control Form, and when available, through ADAMS. An\nathlete’s failure to declare use on the Doping Control Form and through ADAMS\nwhen available shall not be an anti-doping rule violation, but may be subject to a\nwritten warning.\n14 November 2010\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1435",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "4.4.3"
+      ],
+      "section_id": "extranet-1435#0000",
+      "status": "active",
+      "title": "Antidoping - Declaration of Use"
+    }
+  ],
+  "sha256": "11f7380988f6f5044dade74763257f2edf8acf32577c999ba7e9db82549ab3f9",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk1_App5_Art4.4.3_Antidoping_-_Declaration_of_Use.pdf",
+  "status": "active",
+  "title": "Antidoping - Declaration of Use",
+  "uploaded_at": "2016-01-19 10:01",
+  "version_date": null
+}

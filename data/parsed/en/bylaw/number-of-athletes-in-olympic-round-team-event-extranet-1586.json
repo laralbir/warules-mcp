@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1586",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 18 November 2006\nEffective as of 1 January 2007\nBook 1, Article 7.5.3.2 :\n7.5.3.2\nOlympic Round Team Event\n• A team consists of three (3) athletes.\n• All members of a team must be announced prior to the\nstart of the Qualification Round. Such members must take\npart in the Qualification Round and cannot be changed.\nADDENDUM\nJanuary 1\nst, 2007\n32",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1586",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 7.5.3.2",
+        "7.5.3.2"
+      ],
+      "section_id": "extranet-1586#0000",
+      "status": "active",
+      "title": "Number of athletes in Olympic Round Team Event"
+    }
+  ],
+  "sha256": "44d90b0daf0c509ba3055fccb61386732d09991291777c73c0edf66d55460fa3",
+  "source_dir_id": "171",
+  "source_path": "Bylaws/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2005-2007/Bk2_Art7.5.3.2_Number_of_athletes_in_Olympic_Round_Team_Event.pdf",
+  "status": "active",
+  "title": "Number of athletes in Olympic Round Team Event",
+  "uploaded_at": "2016-01-25 15:29",
+  "version_date": null
+}

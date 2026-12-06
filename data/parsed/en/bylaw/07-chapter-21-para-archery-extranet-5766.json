@@ -1,0 +1,46 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-5766",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Please send to World Archery Office, attention Thomas AUBERT,\ntaubert@archery.org\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**) Editorial Change |\n| --- | --- |\n| 2. Submitted by: | Para-Archery Committee |\n| 3. Capacity: | World Archery President Executive Board Member Member Association Continental Association Permanent Committee X |\n| 4. Date Submitted to WA Office: |  |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 3 Chapter 21, Articles: |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) 21.2 Classifiers Classification 21.3.1 Visually Impaired athletes classified as VI1 shall wear a blindfold when shooting. Other athletes classified as VI2 or VI3 will not wear blindfolds. All the VI athletes are classified by specific, trained VI classifiers. Athletes with a visual impairment are classified according to the procedure laid out in the classifiers’ handbook 21.5.2 This international classification card is the plastic type or the paper sheet which is issued until the plastic card is ready. 21.6.3. Wheelchair: • A wheelchair of any type (provided that it does not have more than four wheels) may be used provided it subscribes to the accepted principle and meaning of the word “wheelchair”; • No part of the wheelchair may support the bow arm while shooting; For wheelchair athletes, the sides of the back support of the chair may not be further forward than half the width of the athlete’s body at each side as measured from the furthest point of the backrest. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\nPlease send to World Archery Office, attention Thomas AUBERT,\ntaubert@archery.org\nAcknowledgement with date of receipt will be sent in return.\n|  | 21.11.4 For all Para-Archery Events the ground shall be marked as set out in the World Archery Rules except: Each athlete shall be allocated a minimum of 1.25m; Lanes for individual events shall be a minimum of 2.60m 2,5m (or 3.90m 3,75m); Lanes for doubles or mixed teams events shall be a minimum of 3,75m. 3.90m. |\n| --- | --- |\n| 7. Reason(s): | Some part of the rules need updating to conform with information held elsewhere, for example in the Classifier’s Handbook, or with other parts of the Rulebook. None of these changes alter the spirit of the rules. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-5766",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "2.1",
+        "21.2",
+        "21.3.1",
+        "21.5.2",
+        "21.6.3",
+        "6.6",
+        "21.11.4"
+      ],
+      "section_id": "extranet-5766#0000",
+      "status": "active",
+      "title": "07_Chapter 21 - Para Archery"
+    }
+  ],
+  "sha256": "19f3dca1f58058e8f79f65140d58af34aa3f88b3f32c9dbb780582bd7819b9ed",
+  "source_dir_id": "840",
+  "source_path": "Bylaws/English/2021-2023/01_-_16_September_2021_-_effective_15_January_2022",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2021-2023/01_-_16_September_2021_-_effective_15_January_2022/07_Chapter_21_-_Para_Archery.pdf",
+  "status": "active",
+  "title": "07_Chapter 21 - Para Archery",
+  "uploaded_at": "2021-10-19 12:16",
+  "version_date": null
+}

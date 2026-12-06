@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-5817",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11, Articles 11.1.8 and 11.4.8,\nBook 4, Chapter 22, Articles 22.1.8, 22.3.8, 22.4.7, 22.57\nWorld Archery Judges Committee has asked whether the use of “thumb-rings” is allowed for any\nbow category covered under Book 3 or Book 4?\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the\nterms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules or\nCongress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that “thumb rings” are not legal in any\ndivision of World Archery except for the compound division. Thumb rings can easily be turned\ninto release aids which are only legal in the compound division. Additionally, we do not believe\nthat adding another division in World Archery is in the best interest of the sport as thumb rings\nshould not be allowed in any finger release divisions.\nWorld Archery Technical Committee, 7 July 2021\nApproved by the World Archery C&R Committee 30 July 2021\nPublished and effective: 15 November 2021\n15 November 2021\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-5817",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.8",
+        "11.4.8",
+        "22.1.8",
+        "22.3.8",
+        "22.4.7",
+        "22.57"
+      ],
+      "section_id": "extranet-5817#0000",
+      "status": "active",
+      "title": "2021 - 15 Nov - Thumb ring.pdf"
+    }
+  ],
+  "sha256": "3de41a28111a658562d6d7f4a344c23f34bb4318d29561099818c171e42b0096",
+  "source_dir_id": "846",
+  "source_path": "Interpretations/English/2021-2023",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2021-2023/2021_-_15_Nov_-_Thumb_ring.pdf.pdf",
+  "status": "active",
+  "title": "2021 - 15 Nov - Thumb ring.pdf",
+  "uploaded_at": "2021-12-01 08:43",
+  "version_date": "2021-11-15"
+}

@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1572",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 8 October 2005\nEffective as of 1 April 2006\nBook 1, Appendix 5, Article 7.3\n7.3\nResults Management for Tests initiated by Member Associations\nResults management conducted by Member Associations shall be consistent with\nthe general principles for effective and fair results management which underlie the\ndetailed provisions set forth in Article 7.1. Results of all Adverse Analytical\nFindings including information on the athlete concerned as per Art. 14.3 of these\nrules shall be reported to FITA within 14 days of the reception of the laboratory\nreport by the Member Association. Member Associations shall keep FITA fully\napprised as to the status of the results management process and its conclusions\n(including a planned date of the hearing) in all pending cases. Any apparent anti-\ndoping rule violation by an Athlete who is a member of that Member Association\nshall be promptly referred to an appropriate hearing panel established pursuant to\nthe rules of the Member Association or national law. Apparent anti-doping rule\nviolations by Athletes who are members of another Member Association shall be\nreferred to the Athlete's Member Association for hearing.\nADDENDUM\nApril 1st, 2006\n6",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1572",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3",
+        "7.1",
+        "14.3"
+      ],
+      "section_id": "extranet-1572#0000",
+      "status": "active",
+      "title": "Anti-Doping - Results management"
+    }
+  ],
+  "sha256": "c081d391ded31274537e6cd3f08d5e807cc274cba313abe96127de2f2920ca7e",
+  "source_dir_id": "171",
+  "source_path": "Bylaws/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2005-2007/Bk1_App5_Art7.3_Anti-Doping_-_Results_management.pdf",
+  "status": "active",
+  "title": "Anti-Doping - Results management",
+  "uploaded_at": "2016-01-25 15:29",
+  "version_date": null
+}

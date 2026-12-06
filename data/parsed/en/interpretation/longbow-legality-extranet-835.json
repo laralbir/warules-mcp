@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-835",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 4, Chapter 9, Section 9.3.1.4\nBook 5, Chapter 11, Section 11.10.3.4.1\nA question was raised by a Member Association on the legality of the bow shown below:\nThe Constitution and Rules Committee finds the question presented to be within terms of\nreference of the Technical Committee. The Constitution and Rules Committee has\ndetermined that the following Interpretation of the Technical Committee is not contrary\nto the existing rules or Congress decisions.\nResponse from the Technical Committee:\nThe bows shown above are legal as a longbow under Book 5, Chapter 11, Section\n11.10.3.4.1 and under Book 4, Chapter 9, Section 9.3.1.4.\nFITA Technical Committee, 11 June 2009\nApproved by the FITA C&R Committee, 11 June 2009\nJune 11, 2009\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-835",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.3.1.4",
+        "11.10.3.4.1"
+      ],
+      "section_id": "extranet-835#0000",
+      "status": "active",
+      "title": "Longbow Legality"
+    }
+  ],
+  "sha256": "990e2e24857fe14e3aaf2ef2f9ea9ff68fa1c008b41d84cce56bdc123c580bb0",
+  "source_dir_id": "98",
+  "source_path": "Interpretations/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2009-2011/Bk4_Art9.3.1.4_Bk5_Art11.10.3.4.1_Longbow_Legality.pdf",
+  "status": "active",
+  "title": "Longbow Legality",
+  "uploaded_at": "2015-08-20 13:32",
+  "version_date": null
+}

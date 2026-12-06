@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1330",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 31 January 2012\nEffective as of 1 April 2012\nBook 5, Article 11.10.3.4.1\n11.10.3.4.1\nThe bow shall correspond to the traditional form of a\nlongbow which means that when strung the string may\nnot touch any other part of the bow but the string\nnocks. The bow may be made from any material or\ncombination of material. The shape of the grip is not\nrestricted. Centre shot is allowed.\nFor women the bow will not be less than 150cm in\nlength, for men the bow will be not less than 160cm in\nlength – this length being measured on strung bow\nbetween the string nocks all along the outside (back) of\nthe limbs.\n31 January 2012\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1330",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 11.10.3.4.1",
+        "11.10.3.4.1"
+      ],
+      "section_id": "extranet-1330#0000",
+      "status": "active",
+      "title": "Longbow Length Measurement"
+    }
+  ],
+  "sha256": "14c8f25ce451f949787ff9c623395531f1eab9cb772f7baca9e8a8224a2190f6",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk5_Art11.10.3.4.1_Longbow_Length_Measurement.pdf",
+  "status": "active",
+  "title": "Longbow Length Measurement",
+  "uploaded_at": "2016-01-05 09:14",
+  "version_date": null
+}

@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-3746",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 8 August\n2016\nEffective as of 1 October 2016\nBook 2, Chapter 4, Art. 4.5.2.3\n4.5.2.3. The Combined Round consists of the above two rounds shot in succession over\none or two days with either round shot first.\n15 September 2016\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-3746",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "4.5.2.3"
+      ],
+      "section_id": "extranet-3746#0000",
+      "status": "active",
+      "title": "Combined Indoor Round"
+    }
+  ],
+  "sha256": "8aba6ab430460cfec766131572d1f3014ca1577fef47815baf33d57ed4361641",
+  "source_dir_id": "151",
+  "source_path": "Bylaws/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2015-2017/Bk2_Art4.5.2.3_Combined_Indoor_Round.pdf",
+  "status": "active",
+  "title": "Combined Indoor Round",
+  "uploaded_at": "2016-09-20 08:44",
+  "version_date": null
+}

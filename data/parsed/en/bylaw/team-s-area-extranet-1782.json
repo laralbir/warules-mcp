@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1782",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 3, Article 8.1.1.12\n8.1.1.12\nFor the Indoor Match Round team event there will be marked an athletes’\narea behind the one meter line, giving reasonable space for three athletes\nand their equipment and a coach’s area behind the athletes’ area. If space\nallows, there will also be marked a small area for the judge between the two\ncompeting teams.\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1782",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 8.1.1.12",
+        "8.1.1.12"
+      ],
+      "section_id": "extranet-1782#0000",
+      "status": "active",
+      "title": "Team's Area"
+    }
+  ],
+  "sha256": "ff5d45fc744d21e7c461c52dbb74fec02c8035c33dcbfa0e369c2252054aa4d2",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk3_Art8.1.1.12_Teams_Area.pdf",
+  "status": "active",
+  "title": "Team's Area",
+  "uploaded_at": "2016-01-25 15:40",
+  "version_date": null
+}

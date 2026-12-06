@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-4443",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2017-2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 17 July\n2018\nEffective as of 18 July 2018\nBook 4, Chapter 22, Art. 22.6.3\nAny type of range finders or any other means of estimating distances or angles not covered\nby the current rules regarding athletes equipment, or any written memoranda or electronic\nstorage device for storing memoranda apart from notes of the athlete’s normal sight marks\n(for those divisions which allow sight). An athlete may carry with him a copy of the World\nArchery Rules or any part thereof.\n04 September 2018\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-4443",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.6.3"
+      ],
+      "section_id": "extranet-4443#0000",
+      "status": "active",
+      "title": "Written Memoranda Field"
+    }
+  ],
+  "sha256": "a732858b5e06458b0101f69f27d7eed45b37e55d708e975c8a3228ae8ce9bbd6",
+  "source_dir_id": "566",
+  "source_path": "Bylaws/English/2017-2019",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2017-2019/Bylaw_Bk4_22.6.3_Written_Memoranda_Field.pdf",
+  "status": "active",
+  "title": "Written Memoranda Field",
+  "uploaded_at": "2018-09-06 06:50",
+  "version_date": null
+}

@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1335",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 31 January 2012\nEffective as of 1 April 2012\nBook 5, Article 11.10.4.4\n11.10.4.4 Allotted shooting time\n11.10.4.4.1\nIndividual competition:\n11.10.4.4.1.1\n1 minute is the time limit for an athlete to shoot 1\narrow.\nAs soon as the group in front has cleared the shooting\npeg the next group moves from the waiting area to the\narea with the picture of the animal target to be shot.\nWhen the group in front has cleared the target and is\nassumed to be at a safe distance, the group may go\nforward from the picture-area to the shooting peg\n(11.10.4.2) and the first athlete in the group starts\nshooting. Due to safety reasons and the time-limit, the\narrow can only be nocked at the shooting peg.\n11.10.4.4.1.2\nThe time limit of one minute for each athlete in the\ngroup begins when he arrives at the peg.\n11.10.4.4.2\nTeam competition:\n11.10.4.4.2.1\n2 minutes is the time allotted for the team to shoot 3\narrows, each team member 1 arrow.\n11.10.4.4.2.2\nThe time limit of 2 minutes in the Team Elimination\nRound begins for the 1st team at the shooting peg.\nBefore that the judge has checked the readiness of the\nteam and has told the team to go to the shooting peg.\nWhen the 1st team clears the shooting peg and has\nreturned to the waiting area (at the post with the\ntarget-picture) the same procedure applies to the other\nteam. Due to safety reasons and the time-limit, the\narrow can only be nocked at the shooting peg.\n31 January 2012\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1335",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 11.10.4.4",
+        "11.10.4.4",
+        "11.10.4.4.1",
+        "11.10.4.2",
+        "11.10.4.4.2"
+      ],
+      "section_id": "extranet-1335#0000",
+      "status": "active",
+      "title": "Safety Reasons for Arrow Nocking"
+    }
+  ],
+  "sha256": "235d9018d1a971f383966cc2a3e070465fee0eb2b04a3022c87dd37db26cb1a2",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk5_Art11.10.4.4_Safety_Reasons_for_Arrow_Nocking.pdf",
+  "status": "active",
+  "title": "Safety Reasons for Arrow Nocking",
+  "uploaded_at": "2016-01-05 09:14",
+  "version_date": null
+}

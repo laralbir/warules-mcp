@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-4839",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Please send to World Archery Office, attention Thomas AUBERT,\ntaubert@archery.org\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**) Editorial Change |\n| --- | --- |\n| 2. Submitted by: | Constitution and Rules Committee |\n| 3. Capacity: | World Archery President Executive Board Member Member Association Continental Association Permanent Committee X |\n| 4. Date Submitted to WA Office: | November 25, 2019 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 3, Chapter 14, Article 14.4.1 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) 14.4.1. Each target will have two scorecards one of which may be electronic. If there is a discrepancy in the arrow values between an electronic and a paper score card, the paper card will take precedence. The organisers are not required to accept or record scorecards that have not been signed, do not contain the sum total, and/or the number of 10's and/or the number of X's (or 9s for indoor) and/or which contain mathematical errors. The organisers or officials are not required to verify the accuracy of any submitted scorecard, however if the organisers or the officials note an error or a missing signature at the time of submission, they will ask the athletes concerned to correct such error and the result as corrected will stand. Organizers may, but are not required to, have a process when the scorecards are submitted by the athletes to attempt to note an error or a missing signature. However, athletes are ultimately responsible for their portion of the scorecards and, if a paper scorecard is not submitted or is submitted without the athlete signature and not corrected at the time of submission, the athlete shall be disqualified (individual/team and mixed team where applicable) by the chair of the tournament judge commission. Any such corrections shall occur before the next stage of competition. Should a discrepancy be found in the sum total where: • two paper scorecards are used, the sum total of the lower |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\n** According to World Archery Constitution and Rules, Book 1 Chapter 1 Articles 1.16.7 to 1.16.10  – A 100.00 USD (one hundrerd US dollars) fee will be\nPlease send to World Archery Office, attention Thomas AUBERT,\ntaubert@archery.org\nAcknowledgement with date of receipt will be sent in return.\narrow scores will be used for the final result; if the score on\na single scorecard (and in the case of double scoring, the\nscore is the same on each scorecard), is lower than the\nactual score, the lower score on the scorecard will be used,\n•\none paper scorecard and one electronic scorecard are used,\nthe total of the electronic scorecard will be used for total\nscore, 10s and Xs on the following conditions:\no\na total score has been entered on the manual\nscorecard so verification is possible;\no\nin case no 10s and Xs (9s for indoor) are entered on\nthe manual scorecard, no 10s and Xs (9s for indoor)\nare registered;\no\nin case no total score is entered on the manual\nscorecard when it is submitted to the results team,\nthen the athlete shall be disqualified (individual/team\nand mixed team where applicable).\n7. Reason(s):\nTo make the scoring procedure uniform with chapter 25.4.1 on Book\n4 (Field).\nTo add the consequence adopted if a paper scorecard is not\nsubmitted or is submitted without the archer signature.\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\n** According to World Archery Constitution and Rules, Book 1 Chapter 1 Articles 1.16.7 to 1.16.10  – A 100.00 USD (one hundrerd US dollars) fee will be",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-4839",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "14.4.1",
+        "2.1",
+        "6.6",
+        "1.16.7",
+        "1.16.10",
+        "25.4.1"
+      ],
+      "section_id": "extranet-4839#0000",
+      "status": "active",
+      "title": "8.12.2019 EB 08 - Scoring - Art 14.4.1 - Effective 15 Jan 2020"
+    }
+  ],
+  "sha256": "289cf65c777dde66a057c3675592e97cc6a4c5c78e42931b2ea82d6fb3a0a0b1",
+  "source_dir_id": "643",
+  "source_path": "Bylaws/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2019-2021/8.12.2019_EB_08_-_Scoring_-_Art_14.4.1_-_Effective_15_Jan_2020.pdf",
+  "status": "active",
+  "title": "8.12.2019 EB 08 - Scoring - Art 14.4.1 - Effective 15 Jan 2020",
+  "uploaded_at": "2020-01-06 08:30",
+  "version_date": "2020-01-15"
+}

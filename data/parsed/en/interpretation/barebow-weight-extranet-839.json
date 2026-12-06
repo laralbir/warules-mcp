@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-839",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 4, Chapter 9, Article 9.3.6.2.2\nArchery Australia Inc. has requested an interpretation of whether or not the added\nweight, as shown on the picture below is legal.\nThe Constitution and Rules Committee finds the question presented to be within terms of\nreference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation\nof the Technical Committee is not contrary to the existing rules or Congress decisions.\nResponse from the Technical Committee:\nThe Technical Committee is unanimous in concluding that the system of weight\nattachment shown in the attached photo is considered legal. However, due to the nature of\nhow weights are attached to bows in the Bare Bow Division, each newly developed\nsystem should be reviewed on a case by case basis.\nReason: The system shown borders on legal vs. illegal due to the attachment system. The\nweight is not attached directly to the riser as required in article 9.3.6.2.2, but rather\nthrough two “Eyebolts” attached to the bows existing stabilizer inserts. However, due to\nthe method of attachment and short length of the connecting bolts, the design is\nconsidered a weight rather than a stabilizer and does not violate the intent of the rule.\nFITA Technical Committee, 6 October 2009\nApproved by the FITA C&R Committee, 12 October 2009\n12 October 2009\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-839",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.3.6.2.2"
+      ],
+      "section_id": "extranet-839#0000",
+      "status": "active",
+      "title": "Barebow Weight"
+    }
+  ],
+  "sha256": "36071c0e48aa8a0e5780a5d8eaf52b9e8863808ce0c304d7e95248aa22a8e0c0",
+  "source_dir_id": "98",
+  "source_path": "Interpretations/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2009-2011/Bk4_Art9.3.6.2.2_Barebow_Weight.pdf",
+  "status": "active",
+  "title": "Barebow Weight",
+  "uploaded_at": "2015-08-20 13:32",
+  "version_date": null
+}

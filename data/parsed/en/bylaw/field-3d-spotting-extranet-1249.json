@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1249",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 14\nDecember 2014\nEffective as of 1 April 2015\nBook 4, Chapter 23, Article 23.2.1\nAthletes shall wait well behind the athletes in the shooting position unless\nthey are assisting the athletes at the shooting peg spotting the fall of\narrows or shading for their target companions. Shading is not allowed,\nhowever, in the finals unless determined necessary by the judge.\n14 December 2014\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1249",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "23.2.1"
+      ],
+      "section_id": "extranet-1249#0000",
+      "status": "active",
+      "title": "Field 3D Spotting"
+    }
+  ],
+  "sha256": "9160e61a06930fb4720c5f8f9016a6e4802bf4cf8442b93a44a7ef0cdd9c3648",
+  "source_dir_id": "67",
+  "source_path": "Bylaws/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2013-2015/Bk4_Art23.2.1_Field_3D_Spotting.pdf",
+  "status": "active",
+  "title": "Field 3D Spotting",
+  "uploaded_at": "2016-01-05 08:24",
+  "version_date": null
+}

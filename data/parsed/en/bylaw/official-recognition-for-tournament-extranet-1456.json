@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1456",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 14 November 2010\nEffective as of 1 April 2011\nBook 1, Article 4.8.2.2\n4.8.2.2\nMember Associations, wishing to obtain official recognition for\na tournament must announce it to other than those referred to in\nClause 4.8.1 dot points 1–4, shall inform the Secretary General\n7 days before the start of the competition  including:\n• The name and place of the tournament;\n• The events it includes;\n• Whether or not the tournament is open to teams or individual\nmembers of other Member Associations.\nSee also Appendix 11, art. 2.2.\n14 November 2010\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1456",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 4.8.2.2",
+        "4.8.2.2",
+        "4.8.1",
+        "2.2"
+      ],
+      "section_id": "extranet-1456#0000",
+      "status": "active",
+      "title": "Official Recognition for Tournament"
+    }
+  ],
+  "sha256": "641c5e4ac396cb5ddc169432bb91b460323440b2c60986af097fd396da90d523",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk1_Art4.8.2.2_Official_Recognition_for_Tournament.pdf",
+  "status": "active",
+  "title": "Official Recognition for Tournament",
+  "uploaded_at": "2016-01-19 10:02",
+  "version_date": null
+}

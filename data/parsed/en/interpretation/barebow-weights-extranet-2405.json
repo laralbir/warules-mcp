@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-2405",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 4, Article 22.3.6.2\nWorld Archery Argentina has requested an interpretation as to whether the weight shown below\nis allowed in the Barebow Division.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the\nterms of reference of the Technical Committee after consultation with the Field and 3D Archery\nCommittee.\nC&R has determined that the following interpretation is not contrary to the existing rules or\nCongress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the weight connection device\nshown in the photo below is not legal in the Barebow Division under Rule 22.3.6.2,\nwhich states, “Weight(s) may be added to the lower part of the riser. All weights,\nregardless of shape, shall mount directly to the riser without rods, extensions, angular\nmounting connections or shock-absorbing devices”. The Technical Committee has\ndetermined that the weights are attachment to an extension and angular mounting\nconnection and are not attached directly to the riser as is required under the rule.\nTechnical  Committee, 24 February 2016\nApproved by C&R Committee, 25 February 2016\n25 February 2016\n25 February 2016",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-2405",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 22.3.6.2",
+        "22.3.6.2"
+      ],
+      "section_id": "extranet-2405#0000",
+      "status": "active",
+      "title": "Barebow weights"
+    }
+  ],
+  "sha256": "1595cb1676ecbcc3d932db496466fe071cdb95f9b2732de95497888b3c3f7900",
+  "source_dir_id": "63",
+  "source_path": "Interpretations/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2015-2017/Bk4_Art22.3.6.2_Barebow_weights.pdf",
+  "status": "active",
+  "title": "Barebow weights",
+  "uploaded_at": "2016-04-11 08:18",
+  "version_date": null
+}

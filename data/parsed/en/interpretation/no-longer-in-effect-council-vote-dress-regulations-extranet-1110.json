@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1110",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2003-2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "IMPORTANT COUNCIL VOTE – CV 04MAR01\nAs a consequence of the C&R Interpretation concerning Book 1, Appendix 1, Art. 6.6.2.2\n(see above), the intention of the Dress Regulations bylaws (Book 1, Art. 3.22.1.1 to\n3.22.1.5) was reviewed and Council Members have been requested to vote on the\nfollowing:\nThe bylaws Book 1, 3.22.1.1 to 3.22.1.5 inclusive, passed in December 2003 Council\nmeeting, will be effective for the Athens Olympic Games only and will be subject to\nfurther discussion and voting by Council for other events.\nThis proposal has obtained a majority of the votes requested on 29th March 2004, and is\ntherefore adopted. For other events than Olympic Games the rules in force prior to the\nDecember 2003 bylaws shall be applied.\nVOTE IMPORTANT DU CONSEIL – CV 04MAR01\nSuite à l’interprétation rendue par le Comité C&R au sujet du Livre 1, Appendice 1,\nArt.6.6.2.2 (voir plus haut) l’intention concernant les règles d’habillement a été\nreconsidérée, et il a été demandé aux Membres du Conseil de voter sur le texte suivant:\nLes textes d’application du Livre 1, 3.22.1.1 à 3.22.1.5 inclus, adoptés lors de la réunion\ndu Conseil en décembre 2003, sont applicables pour les Jeux Olympiques d’Athènes\nseulement, et feront l’objet de futurs discussions et votes par le Conseil pour les autres\ncompétitions..\nCette proposition a obtenu la majorité requise des votes le 29 mars 2004, et se trouve\ndonc adoptée. Pour les compétitions autres que les Jeux Olympiques, les règles en\nvigueur avant les texts d’application de décembre 2003 doivent s’appliquer.",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1110",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "6.6.2.2",
+        "Book 1, 3.22.1.1",
+        "3.22.1.5",
+        "3.22.1.1"
+      ],
+      "section_id": "extranet-1110#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Council Vote - Dress Regulations"
+    }
+  ],
+  "sha256": "76235d3f844df199b6406e9a7119090a3fe7f6a104918fb02cc7d74e216b1ea9",
+  "source_dir_id": "143",
+  "source_path": "Interpretations/English/2003-2005",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2003-2005/Bk1_App1_Art6.6.2.2_Council_Vote_-_Dress_Regulations.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Council Vote - Dress Regulations",
+  "uploaded_at": "2022-08-23 07:50",
+  "version_date": null
+}

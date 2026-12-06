@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-177",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 13, Article 13.4\nThe Barbados Archery Association has requested an interpretation as to the timing of\nshooting when an athlete has fewer arrows than are required for an end of either three or\nsix arrows.\nThe interpretation is requested with regards to the following facts:\nTwo athletes at a tournament had a problem with fletchings and, consequently, only had\nfour and five arrows, respectively, by the end of the first round of qualifying.\nAt mid-point of the qualifying rounds the Judges and DoS decided that these two athletes\nshould only be allowed forty seconds per arrow for the number of arrows they had\navailable and that they must then vacate the line, i.e. they were not allowed to stay on the\nline for the full four minutes of an end. Both archers were allowed to make up arrows\nafter the end of regular shooting.\nBoth athletes were leaving the line well within the four minutes, even when they had a\nfull complement of six arrows at the start of competition.\nWas this decision proper, what should be the procedure in such a situation?\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Judges Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Judges Committee:\nHere we find that a procedure was invented that is not foreseen in the rules.  If athletes\nhave  equipment failure during an end (like with fletches) the athlete will stop shooting\nand call for a judge.  In that end, the full time will be given.   The Judge will\nacknowledge the problem and tell the athlete to fix the problem.  The athlete will be able\nto make up the arrows not shot during that end (as soon as practically possible) – and if it\ntakes some time – also number of unshot ends, though maximum equivalent to 15\nminutes (normal shooting procedure).  An athlete which has fewer than the required\nnumber of arrows then being shot (and where there is not equipment failure) will\nnevertheless be given the full time allowed to shoot the number of arrows he has as if he\nhad a sufficient number of arrows.\nWorld Archery Judges Committee, 24 February 2014\nApproved by the World Archery C&R Committee, 16 March 2014\n16 March 2014\nINTERPRETATIONS OF RULES\n11546281.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-177",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "13.4"
+      ],
+      "section_id": "extranet-177#0000",
+      "status": "active",
+      "title": "Timing of shooting (too few arrows)"
+    }
+  ],
+  "sha256": "47fc58c89277a1b957dc3adc499cb3c4a7ca6b350d4d483c16a95f0f1556a4bc",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk3_Art13.4_Timing_of_shooting_too_few_arrows.pdf",
+  "status": "active",
+  "title": "Timing of shooting (too few arrows)",
+  "uploaded_at": "2015-07-22 08:32",
+  "version_date": null
+}

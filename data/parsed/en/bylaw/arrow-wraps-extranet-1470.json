@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1470",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 6 March 2010\nEffective as of 6 March 2010\nBook 3, Article 8.3.2.7.1\n8.3.2.7.1 An arrow consists of a shaft with head (point) nock, fletching\nand, if desired, cresting. The maximum diameter of arrow shafts\nwill not exceed 9.3mm (arrow wraps will not be considered as\npart of this limitation as long they do not extend further than\n22cm toward the point of the arrow when measured from the\nthroat -nock hole where the string sits- of the nock to the end of\nthe wrap); the points (heads) for these arrows may have a\nmaximum diameter of 9.4mm. All arrows of every athlete must\nbe marked with the athlete's name or initials on the shaft. All\narrows used at any end will carry the same pattern and colour(s)\nof fletching, nocks and cresting, if any.\n6 March 2010\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1470",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 8.3.2.7.1",
+        "8.3.2.7.1"
+      ],
+      "section_id": "extranet-1470#0000",
+      "status": "active",
+      "title": "Arrow Wraps"
+    }
+  ],
+  "sha256": "d1c311c20378dd13776b5d8728ff61b80b09e4e113b7393a8c025fd5379a83f4",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk3_Art8.3.2.7.1_Arrow_Wraps.pdf",
+  "status": "active",
+  "title": "Arrow Wraps",
+  "uploaded_at": "2016-01-19 10:02",
+  "version_date": null
+}

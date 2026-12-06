@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1338",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 31 January 2012\nEffective as of 1 April 2012\nBook 5, Article 11.10.6.3.1\n11.10.6.3.1\nFor ties occurring in all Rounds, except for those ties as set out below in\narticle 11.10.6.3.2:\nIndividuals and Teams:\n- Greatest number of 10’s and 11's;\n- Greatest number of 10's 11’s;\n- After this, athletes still tying will be declared equal; but for ranking\npurposes, i.e. for a position in the match play charts of the Finals Rounds,\na disk toss will declare the position of those declared equal.\n31 January 2012\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1338",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 11.10.6.3.1",
+        "11.10.6.3.1",
+        "11.10.6.3.2"
+      ],
+      "section_id": "extranet-1338#0000",
+      "status": "active",
+      "title": "Solving Ties in 3D"
+    }
+  ],
+  "sha256": "ec4bc819bd2b8307139d1449e1b9fecb6de12c8b2085dbfe085d73d683686bdf",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk5_Art11.10.6.3.1_Solving_Ties_in_3D.pdf",
+  "status": "active",
+  "title": "Solving Ties in 3D",
+  "uploaded_at": "2016-01-05 09:14",
+  "version_date": null
+}

@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-178",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Article 15.2.8\nWorld Archery Americas (“WAA”) has requested an interpretation as whether a procedure is\npermitted if a team member shoots more arrows than permitted during the first half of an end in\nalternate shooting.\nBook 3, Article 15.2.8 states: “If a member of the team shoots more than the required number of\narrows in alternating shooting before returning behind the 1m line, the team shall lose the\nhighest scoring arrow of that end.”\nWAA cites the following situation published in the Judges Guidebook (Nov. 2012): If the situation\noccurs that during alternate shooting an archer of the team shoots more than one arrow in the\nfirst end, the team will be given a red card and lose the highest score of that end. Furthermore\nthe match will be stopped after the first end of this end and the situation dealt with before the\nshooting resumes.. If one archer shoots more than one arrow in the second end, the situation will\nbe taken care of by scoring. Still a red card will be given and the team will lose the highest score\nof the end. In this situation you will in addition have to deal with a “seven arrows issue”.\nWAA states that the rule does not require that the team shoot three arrows in the second end.\nWAA believes that a more equitable resolution is for the team to shoot only two arrows in the\nsecond half (the archer who shot two in the first half will not shoot in the second half). According\nto WAA, the team will have 6 arrows shot with one shot out of sequence, and will lose the highest\nscore.  WAA notes that the if the procedure set forward in the Judges Guidebook is followed, the\nteam will have two mistakes: 7 arrows and one of the out of sequence.\nWAA requests an interpretation as to whether its suggested approach is appropriate.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the\nterms of reference of the Target Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules or\nCongress decisions.\nResponse from the Target Archery Committee:\nIt is the opinion of the Target Archery Committee that the proposed solution of WAA is\npermitted.  In this case, the athlete who shot two arrows in the first round may elect not to shoot\nan arrow in the second half of the end.  In this case, the team will lose the highest scoring arrow\nof the end due to a shot being out of sequence (i.e., highest scoring arrow of the six shot arrows\nwill be deducted).  If the athlete who shot an extra arrow in the first half of the end does not shoot\nin the second half of the end, only six arrows will have been shot and there will not be a\ndeduction for shooting seven arrows.\nWorld Archery Target Archery Committee, 9 March 2015\nApproved by the World Archery C&R Committee,  26 March 2015\n26 March 2015\nINTERPRETATIONS OF RULES\n112341137.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-178",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 15.2.8"
+      ],
+      "section_id": "extranet-178#0000",
+      "status": "active",
+      "title": "Excess arrows shot during a team round"
+    }
+  ],
+  "sha256": "96d174ccb1cbd117fa1d0d3e68fd1d91fa805b79c040dff53c1caf133d999981",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk3_Art15.2.8_Excess_arrows_shot_during_a_team_round.pdf",
+  "status": "active",
+  "title": "Excess arrows shot during a team round",
+  "uploaded_at": "2015-07-22 08:32",
+  "version_date": null
+}

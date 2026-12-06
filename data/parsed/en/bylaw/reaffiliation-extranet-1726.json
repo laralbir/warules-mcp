@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1726",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 1 Article 1.4.3.2 (new)\n1.4.3.2\nThe Executive Committee satisfied that a request by an expelled Member\nAssociation for re-affiliation, following an expulsion for the nonpayment of\nthe membership fees or a period of inactivity, is in order, will submit the\nrequest to Council for decision. Approval of the re-affiliation may be subject\nto certain conditions by the Executive Committee. The decision by Council\nwill need a confirmation by the next Congress. The Council decision will be\ncommunicated to all Member Associations. This procedure does not apply to\nexpulsions following a decision under Article 1.15 of these rules.\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1726",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.4.3.2",
+        "1.4.3.2",
+        "1.15"
+      ],
+      "section_id": "extranet-1726#0000",
+      "status": "active",
+      "title": "Reaffiliation"
+    }
+  ],
+  "sha256": "3facfe92785293826d22d7c445a11d02436b8506cf6073c27b430752b7f321f6",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk1_Art1.4.3.2_Reaffiliation.pdf",
+  "status": "active",
+  "title": "Reaffiliation",
+  "uploaded_at": "2016-01-25 15:38",
+  "version_date": null
+}

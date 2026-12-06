@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1825",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 4 July 2007\nEffective as of 1 January 2008\nBook 2, Article 7.8.2.4 :\n7.8.2.4\nAn arrow shot on the competition field after the DOS has\nofficially closed the practice session on the competition field\n(which is after the pulling of the practice arrows), or during\nthe breaks between distances or rounds, will be considered\npart of the next scoring end. It will cause the athlete to lose\nthe highest scoring arrow of the next scoring end, which will\nbe scored as a miss. This violation will be notified by the\njudge raising a red card.\nJanuary 1st, 2008\nADDENDUM",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1825",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.8.2.4",
+        "7.8.2.4"
+      ],
+      "section_id": "extranet-1825#0000",
+      "status": "active",
+      "title": "Losing Score of Arrows (July 2007)"
+    }
+  ],
+  "sha256": "9708662a5c3deab9b6cb6055914f66268d6263afc7ad2f8bd8f4071f5c6f2119",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk2_Art7.8.2.4_Losing_Score_of_Arrows_July_2007.pdf",
+  "status": "active",
+  "title": "Losing Score of Arrows (July 2007)",
+  "uploaded_at": "2016-01-25 15:49",
+  "version_date": null
+}

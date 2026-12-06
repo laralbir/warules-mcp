@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1745",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 1, Article 4.8.2.3\n4.8.2.3\nChanges in the information requested under article 4.8.2.2 can\nonly be accepted by the Secretary General if announced at least\nseven (7) days before the first day of shooting.\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1745",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 4.8.2.3",
+        "4.8.2.3",
+        "4.8.2.2"
+      ],
+      "section_id": "extranet-1745#0000",
+      "status": "active",
+      "title": "Recognition of Tournaments"
+    }
+  ],
+  "sha256": "60fe2bf76ada2626478bed1a1b8f6e7225986f3217b5a8c1a108286e1d457271",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk1_Art4.8.2.3_Recognition_of_Tournaments.pdf",
+  "status": "active",
+  "title": "Recognition of Tournaments",
+  "uploaded_at": "2016-01-25 15:39",
+  "version_date": null
+}

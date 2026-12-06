@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-7417",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 2, Article 6.1\nThe Archery Association of India has requested an interpretation regarding article 6.1 “An athlete\nwho is unable to hold a bow may use an artificial aid or prosthesis to do so.  This aid may be\nattached to the bow, if it is not totally rigid or permanently fixed while still allowing for bow\nmovement upon arrow release”.  The question from the Archery Association of India is whether\nthe permission described in the rule above also applies to archers with quadruple amputations\nwho will need to have a leg prosthesis to hold the bow.\nThe Constitution and Rules Committee finds the question presented to be within the terms of\nreference of the Para Archery Committee.\nThe Constitution and Rules Committee has determined that the following interpretation of the Para\nArchery Committee is not contrary to the existing rules or Congress decisions.\nThe following is the unanimous decision of the Para Archery Committee:\nAt no point does this rule state that a bow arm aid must be attached to an upper limb and as such\nit can be interpreted that a leg could be used as well.  Article 6.1 should be interpreted as follows:\nAn athlete who is unable to hold a bow in their hand may use any limb or an artificial aid or\nprosthesis to do so. This aid may be attached to the bow, if it is not totally rigid or permanently\nfixed and must allow for bow movement upon arrow release.  Any leg prosthesis must meet the\nsame criteria as an arm prosthesis and must therefore allow for a full range of movement.\nIt should be noted that the prosthesis still needs to be confirmed by a classifier.\n10 November 2025\nApproved by the Constitution and Rules Committee: 10 November 2025\nPublished and effective: 10 November 2025\n10 November 2025\nINTERPRETATIONS OF RULES\n-2-\n40340185.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-7417",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "6.1"
+      ],
+      "section_id": "extranet-7417#0000",
+      "status": "active",
+      "title": "2025 - 1 December - Prosthesis (para archery)"
+    }
+  ],
+  "sha256": "bcd65d7cf342786da95d85ef942a7e92f3b1cf7cc79b6b808fe1facc6ad865b4",
+  "source_dir_id": "1073",
+  "source_path": "Interpretations/English/2023-2025",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2023-2025/2025_Dec_4_Leg_Prothesis.pdf",
+  "status": "active",
+  "title": "2025 - 1 December - Prosthesis (para archery)",
+  "uploaded_at": "2025-12-08 06:56",
+  "version_date": "2025-12-01"
+}

@@ -1,0 +1,46 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-4812",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "CONSTITUTION AND RULES FORM\nRequest for Bylaw, Interpretation or Editorial Change.\nPlease send to World Archery Office, attention Siret LUIK,\nsluik@archery.org\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**) Editorial Change |\n| --- | --- |\n| 2. Submitted by: | Target Archery Committee |\n| 3. Capacity: | World Archery President Executive Board Member Member Association Continental Association Permanent Committee X |\n| 4. Date Submitted to WA Office: | 18 November 2019 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 2, Chapter 7. Articles 7.1.1.7 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) 7.1.1.7. There shall be a mark on the shooting line directly opposite each target butt. There shall also be a number corresponding to that target butt 4 metres in front of the shooting line. If two or more athletes are shooting at the same target butt at the same time, the shooting position or shooting space for each one of them shall be marked on the shooting line. A minimum space of 80cm per athlete for indoor rounds, and a minimum space of 90cm per athlete for outdoor rounds shall be guaranteed. Where athletes in wheelchairs are competing, additional space shall be necessary. ( Article 21.11.4. in Book 3 ) |\n| 7. Reason(s): | We have been asking for a long time to our organisers to provide a spacing of 100 cm as a minimum for World Cups and World Championships. Which made our rules inconsistent with the reality of the events. We propose to keep the minimum spacing of 80cm for indoors, where no spotting scopes are needed on the shooting line, and where the infrastructures may impact the maximum number of targets. And 90cm for outdoor as a compromise to fit a scope on the shooting line, but also not to increase too much the size of the field required to host a 500+ athlete event, which happens more and more, and reduces the chances of finding an organiser. Athlete Committee comment: Athlete Committee is happy with 90cm per athlete at outdoor competitions, we have wanted this for some time. But the line \"Where athletes in wheelchairs are competing, additional space shall be necessary. ( Article 21.11.4. in Book 3 )\" is too vague and not practical, especially when there is head to head. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\n** According to World Archery Constitution and Rules, Book 1 Chapter 1 Articles 1.16.7 to 1.16.10  – A 100.00 USD (one hundrerd US dollars) fee will be\ninvoiced according to World Archery Constitution and Rules, Book 1, Article 1.16.8. Fee will be added to yearly Member Association Fee invoice.",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-4812",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.1.1.7",
+        "2.1",
+        "21.11.4",
+        "6.6",
+        "1.16.7",
+        "1.16.10",
+        "Book 1, 1.16.8"
+      ],
+      "section_id": "extranet-4812#0000",
+      "status": "active",
+      "title": "8.12.2019 EB 10 - Space on shooting line - Art 7.1.1.7 - Effective 15 Jan 2020"
+    }
+  ],
+  "sha256": "c6152b6ca1721069af4828a34307344b754dd0860a01aa859e5b25e9074c6d1a",
+  "source_dir_id": "643",
+  "source_path": "Bylaws/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2019-2021/8.12.2019_EB_10_-_Space_on_shooting_line_-_Art_7.1.1.7_-_Effective_15_Jan_2020.pdf",
+  "status": "active",
+  "title": "8.12.2019 EB 10 - Space on shooting line - Art 7.1.1.7 - Effective 15 Jan 2020",
+  "uploaded_at": "2019-12-09 11:59",
+  "version_date": "2020-01-15"
+}

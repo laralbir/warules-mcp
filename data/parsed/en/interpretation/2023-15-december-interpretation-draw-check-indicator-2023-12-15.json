@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-6471",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11 Art. 11.1.4 and Book 4 Chapter 22 Art.22.1.4\nThe Member Association of Brazil has requested an interpretation with respect to the following\nwording: “One draw check indicator, audible, tactile and/or visual may be used\nprovided it is not electric or electronic.  In particular if the visual one draw check indicator\n(clicker) as shown in the photos below is authorized in recurve division? to help deaf archers and\nhearing impaired archers who don ́t ear audible one. It ́s not electric or electronic.\nThe Constitution and Rules Committee finds the question presented to be within the terms of\nreference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation is not\ncontrary to the existing rules or Congress decisions.\nThe following is the majority decision of the Technical Committee:\nThe visual draw check indicator as presented is legal in the recurve division.\nThe presented videos of the draw check indicator in use show a visual flag that appears in the\nathlete’s line of sight simultaneously as the ‘clicker blade’ is released by drawing the arrow\nthrough the blade. The primary signal is a visual flag and it is likely that there will also be some\naudible sound emitted by the draw check indicator. This is allowed under articles 11.1.4 and\n22.1.4 – ‘audible and visual may be used’ since the signals occur simultaneously and are\nconsidered to be one draw check.\nFor the avoidance of doubt, more than one draw check indicator would be if there were multiple\nsignals, either audible, tactile and/or visual, that are not received simultaneously.\nAttached photos of the visual draw check indicator below.\n15 December 2023\nINTERPRETATIONS OF RULES\nTechnical Committee: 30 November 2023\nApproved by the Constitution and Rules Committee: 6 December 2023\nPublished and effective: 15 December 2023\n-2-",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-6471",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.4",
+        "22.1.4"
+      ],
+      "section_id": "extranet-6471#0000",
+      "status": "active",
+      "title": "2023 - 15 December - Interpretation Draw Check Indicator"
+    }
+  ],
+  "sha256": "0dd2fe0350b51027ebcdf158c00b26e551896481b96cfcd100e6eaa82f5c9f13",
+  "source_dir_id": "1073",
+  "source_path": "Interpretations/English/2023-2025",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2023-2025/2023_Dec_15_Interpretation_Draw_Check_Indicator.pdf",
+  "status": "active",
+  "title": "2023 - 15 December - Interpretation Draw Check Indicator",
+  "uploaded_at": "2023-12-12 15:29",
+  "version_date": "2023-12-15"
+}

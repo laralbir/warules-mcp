@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1475",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 14 November 2010\nEffective as of 1 January 2011\nBook 3, Article 8.6.5.2.2\n8.6.5.2.2 Team (match play):\n• A 3-arrow shoot-off for score, a single arrow by each team\nmember (maximum of 3 shoot-offs);\n• If the score is still tied in the third shoot-off, the team with\nthe arrow closest-to-the-centre will win;\n• If still tied the arrow second (or third) closest-to-the-centre\narrow will determine the winner;\n• If necessary there will be successive shoot-offs for score, if\nnecessary followed by 3closest-to-the-centre evaluation\nuntil the tie is resolved; In alternate shooting, the team that\nshot first in the match will start shooting the shoot-off;\n• In alternate shooting, the alternation between the teams will\ntake place after every shot arrow each of the team members\nhas shot 1 arrow.\n14 November 2010\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1475",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 8.6.5.2.2",
+        "8.6.5.2.2"
+      ],
+      "section_id": "extranet-1475#0000",
+      "status": "active",
+      "title": "Scoring"
+    }
+  ],
+  "sha256": "debcd21ce9defc550d30c8180b4a8b43cf7eeb78b591c185a03e5c651791bd9d",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk3_Art8.6.5.2.2_Scoring.pdf",
+  "status": "active",
+  "title": "Scoring",
+  "uploaded_at": "2016-01-19 10:04",
+  "version_date": null
+}

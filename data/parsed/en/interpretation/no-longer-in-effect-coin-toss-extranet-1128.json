@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1128",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2003-2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATION OF RULES – IR 04MAR02\n(refers to C&R Book 1, 1.16.7 to 1.16.10)\nBook 3, Art. 8.5.2.2, 4th bullet:\nThe question was raised whether the bylaw change adopted by Council on December 8th\n2003 concerning the coin toss, article 7.5.2.2 also applied to indoor tournaments.\nThe C&R Committee after consulting the submitter of the motion is unanimous that the\nbylaw change applies to indoor tournaments, too, as appropriate.\nTherefore Book 3, Art. 8.5.2.2, 4th bullet, should be read as:\n•\nIn single match play alternating shooting, the highest placed athlete in the\nranking round will decide the order of shooting of the first end. The athlete\nwith the lowest cumulative score will shoot first the next end. If the athletes\nare tied, the athlete that shot first in the first end, shoots first in the next end.\nEffective start date: 1rst April 2004\nC&R Committee, 19 March 2004\nINTERPRETATION DES REGLEMENTS – IR 04MAR02\n(se réfère au Livre 1 des C&R, 1.16.7 à 1.16.10)\nLivre 3, Art. 8.5.2.2, 4ème alinéa:\nLa question a été posée de savoir si le changement de texte d’application adopté par le\nConseil le 8 décembre 2003 concernant le tirage au sort (article 7.5.2.2), s’applique\naussi aux tournois en salle.\nLe Comité C&R, après consultation du requérant de la motion, confirme à l’unanimité\nque le changement de texte d’application s’applique aussi aux tournois en salle, le cas\néchéant.\nEn conséquence, l’Article 8.5.2.2, 4ème alinéa, du Livre 3, doit être lu ainsi :\n•\nLors d’un seul match en tir alterné, l’athlète le mieux placé après l’épreuve\nde classement décidera l’ordre de tir de la première série. L’athlète avec le\nscore cumulatif le moins bon tirera en premier la volée suivante. Si les\nathlètes sont à égalité, l’athlète qui a tiré en premier la première volée tirera\nen premier la volée suivante.\nDate effective de mise en application: 1er avril 2004\nLe Comité C&R, 19 mars 2004",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1128",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.16.7",
+        "1.16.10",
+        "Book 3, 8.5.2.2",
+        "7.5.2.2",
+        "1.16.7",
+        "8.5.2.2"
+      ],
+      "section_id": "extranet-1128#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Coin toss"
+    }
+  ],
+  "sha256": "da328c00673f7ff600735bfd3900dd6d5e8200d0df7df460bf9e95e70ebaa20a",
+  "source_dir_id": "143",
+  "source_path": "Interpretations/English/2003-2005",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2003-2005/Bk3_Art8.5.2.2_Coin_toss.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Coin toss",
+  "uploaded_at": "2022-08-25 09:36",
+  "version_date": null
+}

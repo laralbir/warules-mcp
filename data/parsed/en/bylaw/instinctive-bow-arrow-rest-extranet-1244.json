@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1244",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 14\nDecember 2014\nEffective as of 1 April 2015\nBook 4, Chapter 22, Article 22.4.3.1\nThe arrow rest can be a simple plastic industry standard glued rest, a\nfeather rest as supplied by the manufacturer or the athlete can use the\nbow shelf, in which case it may be covered with any type of material (on\nshelf only). The vertical part of the sight window may be protected by\nmaterial which shall not raise more than 1 cm above the resting arrow or\nbe thicker than 3 mm, measured from the riser directly adjacent to the\nmaterial. No other types or arrow rests shall be allowed.\n14 December 2014\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1244",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.4.3.1"
+      ],
+      "section_id": "extranet-1244#0000",
+      "status": "active",
+      "title": "Instinctive Bow Arrow Rest"
+    }
+  ],
+  "sha256": "def70bc06c5c267fca5cb5887b608a7d883f9d38f7cc342d50f9285f7104422c",
+  "source_dir_id": "67",
+  "source_path": "Bylaws/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2013-2015/Bk4_Art22.4.3.1_Instinctive_Bow_Arrow_Rest.pdf",
+  "status": "active",
+  "title": "Instinctive Bow Arrow Rest",
+  "uploaded_at": "2016-01-05 08:24",
+  "version_date": null
+}

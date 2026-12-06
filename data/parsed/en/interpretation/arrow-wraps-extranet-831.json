@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-831",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 2 (3 and 4), article 7.3.1.7.1\nThe Norwegian Archery Federation has requested an interpretation on the maximum\ndiameter allowed of an arrow shaft that is dressed completely with “wraps”.\nThe Constitution and Rules Committee finds the question presented to be within terms of\nreference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation\nof the Technical Committee is not contrary to the existing rules or Congress decisions.\nResponse from the Technical Committee:\nIt is the majority opinion of the Technical Committee that an arrow shafts maximum\nallowable diameter is 9.3 mm as noted in Book 2, article 7.3.1.7.1 and subsequent\nreferences in Book 3, Book 4, etc. If arrow wraps are used for the purpose of\nidentification, visibility in targets, better fletch adhesion or for other reasons, the diameter\nof the shaft including the wrap must be 9.3 mm or less.\nAdditional Information: Further to our investigation of the issue, single layer,\ncommercially available arrow wraps would preclude the use of only two arrow\nsizes/diameters (in the maximum allowable range of a 23 size shaft) that would otherwise\nbe legal if no arrow wrap was applied. Those two arrow sizes are 2315 and 2312.\nFITA Technical Committee, 5 January 2010\nApproved by the FITA C&R Committee, 14 January 2010\n19 January 2010\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-831",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3.1.7.1",
+        "Book 2, 7.3.1.7.1"
+      ],
+      "section_id": "extranet-831#0000",
+      "status": "active",
+      "title": "Arrow Wraps"
+    }
+  ],
+  "sha256": "76a3c669e4ada70fc7563ae65dd85e381483bbea3b2befd863810251a723ba2b",
+  "source_dir_id": "98",
+  "source_path": "Interpretations/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2009-2011/Bk2_Art7.3.1.7.1_Arrow_Wraps.pdf",
+  "status": "active",
+  "title": "Arrow Wraps",
+  "uploaded_at": "2015-08-20 13:32",
+  "version_date": null
+}

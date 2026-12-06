@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-2353",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Article 11.3.3\nArchery Canada has requested an interpretation listing the events where equipment with\ncamouflage is not allowed.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the C&R after consultation with the Target Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from C&R:\nIt is the decision of C&R that the prohibition against equipment having “camouflage\ncolours” as provided in Book 3, Article 11.3.3 applies at the following events:\n\nCompetition for World and Continental titles;\n\nCompetition for Olympic and Paralympic titles;\n\nCompetition for World Ranking;\n\nOlympic and Paralympic Qualification Events (Continental Qualifying\nTournaments);\n\nArchery events of Major Event Organisations; “Major Event Organisation\" means\nany international multi-sport organisation that acts as the ruling body for any\ncontinental, regional or other International Event;\n\nIndoor and Outdoor World Cups; and\n\nAnd any other Event for which World Archery is the ruling body or appoints\ntechnical officials.\nWorld Archery Constitution and Rules Committee, 13 February 2016\n13 February 2016\nINTERPRETATIONS OF RULES\n112989011.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-2353",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 11.3.3"
+      ],
+      "section_id": "extranet-2353#0000",
+      "status": "active",
+      "title": "Camo"
+    }
+  ],
+  "sha256": "32126e096f971f8552ffc1cf8c61212d99e363f2523fc450b565b59b40d5cfe8",
+  "source_dir_id": "63",
+  "source_path": "Interpretations/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2015-2017/Bk3_Art11.3.3_Camo.pdf",
+  "status": "active",
+  "title": "Camo",
+  "uploaded_at": "2016-03-03 10:30",
+  "version_date": null
+}

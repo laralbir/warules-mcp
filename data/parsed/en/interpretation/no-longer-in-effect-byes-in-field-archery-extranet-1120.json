@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1120",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2003-2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATION OF RULES – IR 04JUN01\n(refers to C&R Book 1, 1.16.7 to 1.16.10)\nB1, Art. 4.5.3.6 2nd bullet\nThe question was raised by a Council member regarding the issue of byes in Field Archery.\nResponse from the C&R Committee\nAlthough no matchplay round is held as an elimination round, the elimination should respect\nthe same principle as matchplay and if there are less than 17 or 9 archers all of them should\nbe admitted to the 1st or 2nd elimination round.\nC&R Committee\n25th June 2004\nINTERPRETATION DES REGLEMENTS – IR 04JUN01\n(se réfère au Livre 1 C&R , 1.16.7 to 1.16.10)\nLivre 1, Art. 4.5.3.6 2nème  alinéa\nUne question a été posée par un Membre du Conseil concernant la question des exemptions\ndans le Tir à l’Arc en campagne.\nRéponse du Comité C&R\nBien qu’il n’y ait pas de match en duel en tant qu’épreuve éliminatoire, l’épreuve éliminatoire\ndoit respecter le même principe des matchs en duel, et si il y a moins que 17 ou 9 archers,\ntous doivent être admis à la 1ère ou la 2ème épreuve éliminatoire.\nLe Comité C&R\n25 juin 2004",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1120",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.16.7",
+        "1.16.10",
+        "4.5.3.6",
+        "1.16.7"
+      ],
+      "section_id": "extranet-1120#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Byes in Field Archery"
+    }
+  ],
+  "sha256": "03092a8b5b9d42d8d138080a9ad3e705e8b36477be46836bd584a54c0a9b5ead",
+  "source_dir_id": "143",
+  "source_path": "Interpretations/English/2003-2005",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2003-2005/Bk1_Art4.5.3.6_Byes_in_Field_Archery.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Byes in Field Archery",
+  "uploaded_at": "2022-08-25 09:44",
+  "version_date": null
+}

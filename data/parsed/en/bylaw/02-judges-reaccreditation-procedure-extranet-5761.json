@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-5761",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "To: World Archery Executive Board\nFrom: World Archery Judge Committee\nPurpose:\nTo request temporary relaxation of Appendix 4, Article 10 – “World Archery Judge\nReaccreditation”\nBackground:\nThe articles as aforementioned deal with the requirements of the Reaccreditation of International\nJudges, International Judge Candidates and Youth Judges (“IJ/IJc/YJ”).\nThe current reaccreditation process runs from 2019 to 2022. The Judges need to attend one\nconference during this period, with three conferences due to have been held across the Continents in\n2020, 2021, and 2022. With the global Covid 19 Pandemic in 2020 and continuing into 2021, no\nconferences have been held in these years. It may be yet that a conference will not be possible to\narrange for 2022 that could meet the demands of all IJ/IJc/YJ worldwide attending a conference in the\ncurrent cycle.\nThe WA Judge Committee have reviewed the Reaccreditation Process and request World Archery\nExecutive Board approval to the following process for this reaccreditation period, noting that this is a\ntemporary departure from Article 10 only.\nRevised Accreditation Process for 2019-2022\n1. Conference attendance will not be required (Article 10.1.5).\n2. The timed test normally undertaken at Conference (Article 10.1.4 4th Bullet point) will be an\non-line timed test.\n3. All other requirements of reaccreditation within Article 10 will remain.\n4. In addition to the above, an additional open book test will be issued principally covering case\nstudies.\nConclusion\nThe WA Judge Committee believe the revised process for this reaccreditation period to be fair,\nreasonable, and acceptable given the pandemic situation that has meant conferences cannot be\nscheduled and attended.\nThere is a commitment to also hold IJ/IJc/YJ webinars during 2022 to supplement the continuing\nproduction of regular newsletters, and ensure the Judges remain up to date with rules and procedural\nchanges.",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-5761",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "10.1.5",
+        "10.1.4"
+      ],
+      "section_id": "extranet-5761#0000",
+      "status": "active",
+      "title": "02_Judges reaccreditation procedure"
+    }
+  ],
+  "sha256": "a8008ecb3e38abaf7371c1599e56f506edd42f6d7cd5bb1547d5f7420cc4db7d",
+  "source_dir_id": "840",
+  "source_path": "Bylaws/English/2021-2023/01_-_16_September_2021_-_effective_15_January_2022",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2021-2023/01_-_16_September_2021_-_effective_15_January_2022/02_Judges_reaccreditation_procedure.pdf",
+  "status": "active",
+  "title": "02_Judges reaccreditation procedure",
+  "uploaded_at": "2021-10-19 12:16",
+  "version_date": null
+}

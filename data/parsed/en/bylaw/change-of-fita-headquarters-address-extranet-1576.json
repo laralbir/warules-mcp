@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1576",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 20 August 2006\nEffective as of 30 September 2006\nBook 1, Article 1.27.1.1\n1.27.1.1 The official address of FITA is Maison du Sport International,\nAvenue de Rhodanie 54, 1007 Lausanne, Switzerland.\nSeptember 30, 2006\nADDENDUM\n23",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1576",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.27.1.1",
+        "1.27.1.1"
+      ],
+      "section_id": "extranet-1576#0000",
+      "status": "active",
+      "title": "Change of FITA headquarters address"
+    }
+  ],
+  "sha256": "121d8367cc0253ccae51ec6548348a16de8c917250e59fc0364dc6a667381a39",
+  "source_dir_id": "171",
+  "source_path": "Bylaws/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2005-2007/Bk1_Art1.27.1.1_Change_of_FITA_headquarters_address.pdf",
+  "status": "active",
+  "title": "Change of FITA headquarters address",
+  "uploaded_at": "2016-01-25 15:29",
+  "version_date": null
+}

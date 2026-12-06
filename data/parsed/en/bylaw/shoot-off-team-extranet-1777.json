@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1777",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 2, Article 7.6.5.2.3, bullets 5 & 6 (new)\n7.6.5.2.3\n\u0001\nIn alternate shooting, the team that shot first in the match will start\nshooting the shoot-off;\n\u0001\nIn alternate shooting, the alternation between the teams will take\nplace after each of the team members has shot one arrow.\n\u0001\nThe time limit for a Team shoot-off will be one (1) minute.\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1777",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.6.5.2.3",
+        "7.6.5.2.3"
+      ],
+      "section_id": "extranet-1777#0000",
+      "status": "active",
+      "title": "Shoot-off Team"
+    }
+  ],
+  "sha256": "fb5921a962775a8468ba3b0d6d0f63a837006e99daa0e8252fb7d6fbc9931390",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk2_Art7.6.5.2.3_Shoot-off_Team.pdf",
+  "status": "active",
+  "title": "Shoot-off Team",
+  "uploaded_at": "2016-01-25 15:40",
+  "version_date": null
+}

@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1767",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 29 November 2008 (*)\nEffective as of 1 April 2009\nBook 2, Article 7.5.1.4\n7.5.1.4\nWhen shooting on 80cm-center multiple set-ups each athlete will\nshoot his or her arrows at his or her own center.\n• With three (3) athletes per target when using a triangular\nthree-center set-up at 30m, the athlete positioned on the left\nwill shoot at the center bottom left, the athlete positioned in\nthe middle at the top center and the athlete positioned on the\nright at the bottom right center.\n• With three (3) athletes per target when using a  three-center\nhorizontal set-up at 30m, the athlete positioned on the left\nwill shoot at the left, the athlete positioned in the middle at\nthe middle and the athlete positioned on the right at the right\ncenter.\n• With four (4) athletes per target butt, athlete A will shoot at\nthe top left center, B at the top right center, athlete C will\nshoot at the bottom left center and D at the bottom right\ncenter.\n(*) Change made as a corresponding addition to change approved the same day on\nBook 2, Article 7.2.2.3\nApril 1st, 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1767",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.5.1.4",
+        "7.5.1.4",
+        "Book 2, 7.2.2.3"
+      ],
+      "section_id": "extranet-1767#0000",
+      "status": "active",
+      "title": "Target Faces"
+    }
+  ],
+  "sha256": "550d24370382ff6954872956da9f11d2b410243af081b6e4b1bd4df50bd1d97d",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk2_Art7.5.1.4_Target_Faces.pdf",
+  "status": "active",
+  "title": "Target Faces",
+  "uploaded_at": "2016-01-25 15:39",
+  "version_date": null
+}

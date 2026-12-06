@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1118",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2003-2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATION OF RULES – IR 04JUN03\n(refers to C&R Book 1, 1.16.7 to 1.16.10)\nB1, Art. 4.5.3.6.2, teams for Field Archery\nThe question was raised by a Council member on whether it is possible that a Junior\nhaving participated in the Junior category can also be a member of the Team in the\nTeam competition?\nResponse from the C&R Committee\nThis is contrary to age classes in FITA competition.  Therefore at World Championships\nthat combine junior and senior classes teams can only be composed of archers of the\nsame age class. It is not possible under FITA rules that a junior competes in the senior\nclass at a World Championships unless he was registered for that class in the\ncompetition. This has already been the case for World Indoor Championships and\ntherefore Field should follow the same procedure.\nC&R Committee, 25 June 2004\nINTERPRETATION DES REGLEMENTS – IR 04JUN03\n(se réfère au Livre 1 C&R, 1.16.7 to 1.16.10)\nLivre 1, Art. 4.5.3.6.2, Equipes dans le Tir en Campagne\nLa question a été posée par un Membre du Conseil de savoir si il est possible qu’un\nJunior ayant participé dans la catégorie Junior puisse aussi être membre de l’équipe\ndans la compétition par équipe.\nRéponse du Comité C&R\nCeci est contraire aux classes d’age des compétitions de la FITA. Ainsi lors des\nchampionnats du monde qui combinent les classes junior et senior, les équipes peuvent\nêtre seulement composées d’archers de la même classe d’âge. Il n’est pas possible,\ndans le cadre des règles de la FITA, qu’un junior concourt dans la classe des seniors\nlors d’un Championnat du Monde, à moins qu’il n’ait été inscrit dans cette classe dans la\ncompétition. Cela a déjà été le cas lors des Championnats du Monde en salle, et donce\nle Tir en campagne doit suivre la même procédure.\nLe Comité C&R, 25 juin 2004",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1118",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.16.7",
+        "1.16.10",
+        "4.5.3.6.2",
+        "1.16.7"
+      ],
+      "section_id": "extranet-1118#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Teams for Field Archery - Junior"
+    }
+  ],
+  "sha256": "4f71cf027f2f54720ab55cc8e374f5abb88bd9d78dec0952a11f917fb7efb5ab",
+  "source_dir_id": "143",
+  "source_path": "Interpretations/English/2003-2005",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2003-2005/Bk1_Art4.5.3.6.2_Teams_for_Field_Archery_-_Junior.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Teams for Field Archery - Junior",
+  "uploaded_at": "2022-08-25 09:41",
+  "version_date": null
+}

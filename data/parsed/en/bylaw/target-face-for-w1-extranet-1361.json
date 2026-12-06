@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1361",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 12\nDecember 2015\nEffective as of 1 April 2016\nBook 3, Chapter 21, Art. 21.4\n21.4.4 Equipment rules are the same as World Archery Rules, with the following\nexceptions for the W1 Class:\nThe peak draw weight of the bow is 45lbs;\nNo peep sights or scope sights are allowed;\nLevel device is not allowed;\nRelease aids are permitted;\nAdd the following:\nFor the 50m compound round and 50 compound match play, the full 80cm\ntarget face will be used.\n12 December 2015\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1361",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "21.4",
+        "21.4.4"
+      ],
+      "section_id": "extranet-1361#0000",
+      "status": "active",
+      "title": "Target face for W1"
+    }
+  ],
+  "sha256": "b6d54321a61fac5d7f6c3da0b2d9738fa7b44bf2cc31dcb9737ef53f8c20cac9",
+  "source_dir_id": "151",
+  "source_path": "Bylaws/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2015-2017/Bk3_Art21.4_Target_face_for_W1.pdf",
+  "status": "active",
+  "title": "Target face for W1",
+  "uploaded_at": "2016-01-11 09:52",
+  "version_date": null
+}

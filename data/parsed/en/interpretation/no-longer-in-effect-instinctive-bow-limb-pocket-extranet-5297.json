@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-5297",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Chapter 22, Article 22.4.1\nWorld Archery Norway indicated that a bow is being produced with two adjustable tiller bolts.\nAround both bolts there is a rubber-piece that seem to function as a dampener for limb-vibrations.\nThis can be replaced by a brass bolt and nylon-washer to avoid the dampening-function. If one of\nthe two rubber-spacers is replaced with a brass-bolt as described, can the other tiller bolt be left\nwith the rubber-spacer under the Instinctive Bow Division? Or do you have to change both rubber-\nspacers with fixed material to avoid any dampening on the limbs?\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the\nterms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules or\nCongress decisions.\nResponse from the Technical Committee:\nIt is the unanimous decision of the Technical Committee that the riser as shown in the photo below\nmay not incorporate a rubber dampener in the limb pocket that must be locked down. The intent\nof the Instinctive Bow division was to have a simple bow, where one limb could be adjusted to set\nbow tiller, but without the ability to adjust limb poundage during a competition. Limb dampeners\nare allowed, but not in the location of the limb pocket that must be immoveable for each\ncompetition the athlete participates in. The Technical Committee does not consider the rubber\ncomponents to be simply “spacers” as they would provide some dampening capabilities for the\nlimb that requires non-adjustment. To be legal, the rubber spacer/dampener will require\nreplacement with a solid component on the limb that must be locked down. The other limb pocket\ndoes not require modification and may incorporate a rubber dampener in that limb pocket.\nWorld Archery Technical Committee, 8 August 2020\nApproved by the World Archery C&R Committee, 15 August 2020\nPublished and effective: 11 November 2020\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-5297",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.4.1"
+      ],
+      "section_id": "extranet-5297#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Instinctive bow limb pocket"
+    }
+  ],
+  "sha256": "3e7ee872125234eec94043680cd294d48637f2a94adbf406d57108fbdae4b397",
+  "source_dir_id": "613",
+  "source_path": "Interpretations/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2019-2021/Bk4_Art22.4.1_Instinctive_Bow_Limb_Pocket.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Instinctive bow limb pocket",
+  "uploaded_at": "2022-08-23 08:01",
+  "version_date": null
+}

@@ -1,0 +1,46 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-832",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 2, Chapter 7, Articles 7.3.1.10, 7.3.3.10\nBook 3, Chapter 8, Articles 8.3.1.10, 8.3.2.10\nBook 4, Chapter 9, Articles 9.3.10.1\nArchery Australia Inc. has requested an interpretation on whether the pictured wrist support is\npermitted.  The support is being used as the result of an injury to the wrist.  The support is a\ntemporary measure whilst the injury persists.  The supports are made from thermoplastic and\nVelcro (no metal is used) and that the consistency of the thermoplastic is fairly stiff about same as\nan armguard.\nThe Constitution and Rules Committee finds the question presented to be within terms of\nreference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation of the\nTechnical Committee is not contrary to the existing rules or Congress decisions.\nResponse from the Technical Committee:\nIt is the majority opinion of the Technical Committee that the wrist support as shown in\nthe photos is of a rigid nature and is therefore not legal in any division of FITA regarding\nofficial competition.\nAn earlier interpretation dated 28 August 2005 on\nBook 2, art. 7.3.1, concerning the taping of\nhuman joints, i.e. fingers, elbows, wrists, etc.\nclearly stipulates that a firm, “stiff” brace that\nwould in any way aid in supporting the bow arm\nis not legal.\nWe fully uphold the above-mentioned original\ninterpretation between the C&R Committee,\nMSSC and Technical Committee.\nClarification on the interpretation on wrist supports:\nThis interpretation is only valid for archers that are not classified for Para-\nArchery. Para-archers that are classified are allowed under Book1,\nAppendix8, art. 6.9 to have a wrist support.\nFITA Technical Committee, 7 January 2011\nApproved by the FITA C&R Committee, 10 January 2011\n13 January 2011\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-832",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3.1.10",
+        "7.3.3.10",
+        "8.3.1.10",
+        "8.3.2.10",
+        "9.3.10.1",
+        "Book 2, 7.3.1",
+        "6.9"
+      ],
+      "section_id": "extranet-832#0000",
+      "status": "active",
+      "title": "Wrist Support"
+    }
+  ],
+  "sha256": "79b00f36f8568f7aaddab5ceed99328461795bc79bb51ad079657722a27f16e9",
+  "source_dir_id": "98",
+  "source_path": "Interpretations/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2009-2011/Bk2_Art7.3.1.10_7.3.3.10_Bk3_Art8.3.1.10_8.3.2.10_Bk4_Art9.3.10.1_Wrist_Support.pdf",
+  "status": "active",
+  "title": "Wrist Support",
+  "uploaded_at": "2015-08-20 13:32",
+  "version_date": null
+}

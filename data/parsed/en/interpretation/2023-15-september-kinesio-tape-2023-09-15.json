@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-6440",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11, Article 11.1.10\nThe Judges Committee has requested an interpretation as to whether the use of kinesiology  tapes\nand compression t-shirts is allowed?\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the\nterms of reference of the Technical Committee after consultation with the Athletes Committee and\nthe Medical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules or\nCongress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that kinesiology tape and compression type\nclothing is legal in all divisions of World Archery. However, these types of elastic support and\ncompression clothing may not contain “stiff” parts or rigid bracing that would support any joints\nof the shoulders, elbows, wrists, or any body joint. Kinesiology tape has already been allowed for\nuse in all divisions of World Archery, subject to the 2005 interpretation (which is set forth below).\n2005 interpretation on taping:\nBook 2, Art. 7.3.3 A question has been raised concerning supports and taping of various joints,\nespecially referring to wrist, elbow and shoulder areas. Response from the C&R Committee, after\nconsultation with the Medical Committee and the Technical Committee: The taping of human\njoints, i.e. fingers, wrists, elbows, shoulders, knees etc. is legal within the rules of FITA. Although\nno rule supports this question, in the same regard no rule disallows it. Furthermore, the taping of\njoints has been a long time practice for many decades and therefore falls under a widely accepted\nand allowable framework of acceptable equipment. Within the last 50 plus years, no judge to our\nknowledge has proposed that taping is not legal. Therefore, we have to assume that under these\ncircumstances, it is legal. However, it is to be stipulated that no such taping may contain a firm,\n\"stiff\" brace that would in any way help support the bow arm or drawing fingers in regard to any\nassistance in drawing and releasing the bowstring. C&R Committee, 28 August 2005.\nWorld Archery Technical Committee: 21 June 2023\nApproved by the World Archery C&R Committee: 29 June 2023\nPublished and effective: 15 September 2023\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-6440",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.10",
+        "Book 2, 7.3.3"
+      ],
+      "section_id": "extranet-6440#0000",
+      "status": "active",
+      "title": "2023 - 15 September - kinesio tape.pdf"
+    }
+  ],
+  "sha256": "0ca6f8460866a4b1810ff14a05c1a2489856285577718cb83401ca9b3c5032ff",
+  "source_dir_id": "1073",
+  "source_path": "Interpretations/English/2023-2025",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2023-2025/Kinesio_tape.pdf.pdf",
+  "status": "active",
+  "title": "2023 - 15 September - kinesio tape.pdf",
+  "uploaded_at": "2023-11-06 18:54",
+  "version_date": "2023-09-15"
+}

@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-195",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Article  11.1.7.1,  Book  4, Articles 22.1.7.1,  22.3.7.1,\n22.4.6.1,  22.5.6.1\nAustria Archery  has requested an interpretation as to whether the requirement that all\narrow be identical requires that arrows have the same weight.  Austria Archery notes\nthat when using arrows with break-off points, it is possible that the points have different\nweights although appearing to be identical.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee after consultation with the\nJudges Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nWhere the rules require that all arrows be identical, this means in all respects visually,\nincluding length, but does not include weight.\nWorld Archery Technical Committee, 30 June  2015\nApproved by the World Archery C&R Committee, 30 June 2015\n30 June 2015\nINTERPRETATIONS OF RULES\n112502169.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-195",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 11.1.7.1",
+        "22.1.7.1",
+        "22.3.7.1",
+        "22.4.6.1",
+        "22.5.6.1"
+      ],
+      "section_id": "extranet-195#0000",
+      "status": "active",
+      "title": "Arrow point weight"
+    }
+  ],
+  "sha256": "b99bbc313eb120d1bced806b14891d331fd09edcc82462b234e2ab501d8c3424",
+  "source_dir_id": "63",
+  "source_path": "Interpretations/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2015-2017/Bk3_Art11.1.7.1_Bk4_Art22.1.7.1_22.3.7.1_22.4.6.1_22.5.6.1_Arrow_point_weight.pdf",
+  "status": "active",
+  "title": "Arrow point weight",
+  "uploaded_at": "2015-07-22 08:35",
+  "version_date": null
+}

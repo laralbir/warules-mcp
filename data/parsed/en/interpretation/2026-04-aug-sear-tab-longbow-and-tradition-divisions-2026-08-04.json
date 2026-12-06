@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-7763",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2025-2027",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\n13 March 2026 Rulebook\nBook 4, Chapter 18, Articles 19.4.7 and 19.5.7\nArchery GB requests to know if the 2021 - 15 Nov - Sear tab interpretation that applies to the\nBarebow Division would also apply to the WA Traditional and Longbow Divisions with\nrespect to 3D events.\nThe Constitution and Rules Committee (“C&R”) finds that the question presented falls within\nthe Field & 3D Committee’s terms of reference.\nC&R has determined that the following interpretation is consistent with the existing rules and\nwith Congress's decisions.\nResponse from the Field & 3D Committee’s:\nThe Committee finds that the 2021 - 15 Nov - Sear tab interpretation applies equally to both\nTraditional and Longbow as to Barebow.\nWorld Archery Field & 3D Committee, 23 June 2026\nApproved by the World Archery C&R Committee: 03 August 2026\nPublished and effective: 04 August 2026\n04 AUGUST 2026\nINTERPRETATION OF RULES\nPage 1 of 1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-7763",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "19.4.7",
+        "19.5.7"
+      ],
+      "section_id": "extranet-7763#0000",
+      "status": "active",
+      "title": "2026 - 04 Aug - Sear Tab - Longbow and Tradition Divisions"
+    }
+  ],
+  "sha256": "4ed635a7186512cd1f45b3710decb7beb72981ba7c3452e9799107259a8dbf69",
+  "source_dir_id": "1325",
+  "source_path": "Interpretations/English/2025-2027",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2025-2027/2026_-_04_Aug_-_Sear_Tab_-_Longbow_and_Tradition_Divisions.pdf",
+  "status": "active",
+  "title": "2026 - 04 Aug - Sear Tab - Longbow and Tradition Divisions",
+  "uploaded_at": "2026-08-05 18:32",
+  "version_date": "2026-08-04"
+}

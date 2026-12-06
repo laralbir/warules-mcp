@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-5816",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 5,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11, Articles 11.4.4, 11.4.8, and 11.4.8.1,\nBook 4, Chapter 22, Articles 22.3.4, 22.3.8 and 22.3.8.1\nUSA Archery has requested an interpretation regarding modifications to tab plates, allowing the\ntab plate to be used as a draw check device or a subconscious triggering device. USA Archery has\nindicated that Barebow athletes are modifying the plate of the tabs. They place their drawing hand\nthumb nail on the modified part of the tab and slowly decrease the pressure on their middle and\nring finger which allows the tab to rotate slightly allowing the thumb nail to move up and off the\ntab, triggering the release of the string. They are using the modified plate of the tab as a\nsubconscious triggering device and as a draw check device. It has been referred to as a sear tab\nor a break away tab.\nSee pictures below.\nTab 1 looks as if the thumb nail, on the athlete’s drawing hand, could be placed in the notch.\nTab 2 has a button, at full draw the thumb is placed on the button and when draw pressure is\nincreased, the button is depressed and the tab has an audible click.\nTab 3 is the tab that has a ledge that was machined on the outside edge so the thumbnail could\nride up till it clicks off the ledge.\nTab 4 is an unmodified tab.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the\nterms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules or\nCongress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the array of tabs shown in the following\nphotos demonstrate the types of tabs that are legal and illegal in the Barebow Division of World\nArchery.\n#1 tab is legal as long as it does not have moveable parts that create a tactile or audible response.\nThis one appears to have a notch at the back of the plate that is possibly used as a “sear”.\n#2 tab is likely not legal. There is a button at the back of the tab. If that button is moveable in any\nway and creates a tactile or audible response, it is not legal.\n#3 tab is legal. The ground ridge/notch is not moveable and is possibly just a thumb rest and is\ntherefore legal.\n#4 tab is a stock tab without modification and is legal.\n15 November 2021\nINTERPRETATIONS OF RULES\nFor ease of interpretation, if a part of the tab is modified to create a springy or flexible piece that\nproduces an audible or tactile response, or something moves on the tab in order to produce a tactile\nor audible response, it is not legal. If the tab sear is ridged, regardless if it is the tab plate or a solid\npiece screwed or bolted on to the tab and does not move, it is legal. Having a solid tab plate that\nhas a notch, scratch, lip, screwed on ridged piece such as a thumb rest, should be allowed, as long\nas it is not moveable. Any device made for the specific purpose of creating an audible or tactile\nresponse that is produced by that mechanism is not legal in the Barebow division or any division\nother than the Recurve or Compound divisions.\nWorld Archery Technical Committee, 8 July 2021\nApproved by the World Archery C&R Committee 30 July 2021\nPublished and effective: 15 November 2021\n#1\n-2-\n#2\n-3-\n#3\n-4-\n#4\n-5-",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-5816",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 5,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.4.4",
+        "11.4.8",
+        "11.4.8.1",
+        "22.3.4",
+        "22.3.8",
+        "22.3.8.1"
+      ],
+      "section_id": "extranet-5816#0000",
+      "status": "active",
+      "title": "2021 - 15 Nov - Sear tab.pdf"
+    }
+  ],
+  "sha256": "8fb5e41661ecd4506a8761094de6ec1780a8b10a54190c1cc56eee30caf12103",
+  "source_dir_id": "846",
+  "source_path": "Interpretations/English/2021-2023",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2021-2023/2021_-_15_Nov_-_Sear_tab.pdf.pdf",
+  "status": "active",
+  "title": "2021 - 15 Nov - Sear tab.pdf",
+  "uploaded_at": "2021-12-01 08:43",
+  "version_date": "2021-11-15"
+}

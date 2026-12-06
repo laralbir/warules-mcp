@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-6001",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Please send to World Archery Office, attention Siret LUIK,\nsluik@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) x Interpretation (**) Editorial Change |\n| --- | --- |\n| 2. Submitted by: | Sweden |\n| 3. Capacity: | World Archery President Executive Board Member Member Association x Continental Association Permanent Committee |\n| 4. Date Submitted to WA Office: | 2022-03-21 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES 12.2.3. No extra time shall be allowed for equipment failure or the treatment of medical problems, but the athlete concerned may leave the shooting line to resolve the issue and return to shoot any remaining arrow(s) if the time limit permits. (IE: Book 1, Chapter 2, Article 2.1) |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE The rule 12.2.3 should onlyNEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) The rule 12.2.3 should only be used on major events such as, world ranking event, continental and world championships and world cups |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\nPlease send to World Archery Office, attention Siret LUIK,\nsluik@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n| 7. Reason(s): | In Sweden, and we guess many european associations, all attending archer pay everything them self, for travel, hotel, and fees. We mix all ages and classes on a event, all level, elite and beginners. Then its a bad idea to have a rule that spoil the full day/weekend for broken string or arrow rest. We can not have it like this. If the rule stand as today Sweden will take out all our events from the calendar for rounds who could give records, such as in and outdoor. |\n| --- | --- |\n| EDIT BY WORLD ARCHERY OFFICE AFTER EXECUTIVE BOARD MEETING | Text of approved bylaw change: 12.2.3 In the event (during the qualification round) of an equipment failure, verified by a Judge, or a medical issue, verified by medical personnel, extra time may be given to make the necessary repairs, change the damaged equipment or for medical personnel to determine the problem and decide whether or not the athlete is fit to continue competing unassisted. However the maximum time or number of ends for make-up arrows to be shot is 15 minutes (following regular order of shooting and timing), or two ends of six arrows outdoors and three ends of three arrows indoors, whichever happens first. The athlete shall make up the appropriate number of arrows at the earliest opportunity under the supervision of a Judge. No extra time shall be allowed for equipment failure or the treatment of medical problems, but the athlete concerned may leave the shooting line to resolve the issue and return to shoot any remaining arrow(s) if the time limit permits. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-6001",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "12.2.3",
+        "2.1",
+        "6.6"
+      ],
+      "section_id": "extranet-6001#0000",
+      "status": "active",
+      "title": "01_12.2.3_equipment failure"
+    }
+  ],
+  "sha256": "d57ff69e1997d8adbb38d206039dac824f93561c73052fafb9a1688e8490b98e",
+  "source_dir_id": "959",
+  "source_path": "Bylaws/English/2021-2023/06_-_July_postal_vote_-_effective_18_July_2022",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2021-2023/06_-_July_postal_vote_-_effective_18_July_2022/01_12.2.3_equipment_failure.pdf",
+  "status": "active",
+  "title": "01_12.2.3_equipment failure",
+  "uploaded_at": "2022-07-18 18:05",
+  "version_date": null
+}

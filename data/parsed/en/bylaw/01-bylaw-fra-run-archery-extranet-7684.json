@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-7684",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "CONSTITUTION AND RULES FORM\nRequest for Bylaw, Interpretation or Editorial Change.\nPlease send to World Archery Office, attention Constance TERRIER,\ncterrier@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**)  Editorial Change  |\n| --- | --- |\n| 2. Submitted by: | FRENCH ARCHERY FEDERATION |\n| 3. Capacity: | World Archery President  Executive Board Member  Member Association X Continental Association  Permanent Committee  |\n| 4. Date Submitted to WA Office: |  |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) BOOK 5 – CHAPTER 34 4.2.1.5 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) 4.2.1.5.Penalty loop For all competitions, a penalty loop shall be set up directly after the shooting range (no further than between 10m and 20 m of running distance from the exit of the shooting range and the entrance of the penalty loop). [ …] |\n| 7. Reason(s): | Since we have introduced the zone for wearing the harness with the 10m limit, that is better to draw the line just before the entry of the penalty loop. Moreover, maintaining a minimum distance between the shooting range and the penalty loop enhances safety. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\n** According to World Archery Constitution and Rules, Book 1 Chapter 1 Articles 1.16.7 to 1.16.10  – A 100.00 USD (one hundrerd US dollars) fee will be\ninvoiced according to World Archery Constitution and Rules, Book 1, Article 1.16.8. Fee will be added to yearly Member Association Fee invoice.",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-7684",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "2.1",
+        "4.2.1.5",
+        "6.6",
+        "1.16.7",
+        "1.16.10",
+        "Book 1, 1.16.8"
+      ],
+      "section_id": "extranet-7684#0000",
+      "status": "active",
+      "title": "01-Bylaw_FRA_Run_archery"
+    }
+  ],
+  "sha256": "e96192a7999c99c822302edc5b4c9f3d0747740271f5aeb5eb7f7743c2d01147",
+  "source_dir_id": "1385",
+  "source_path": "Bylaws/English/2023-2025/03_EB_Istanbul_15_December_2024",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2023-2025/03_EB_Istanbul_15_December_2024/01-Bylaw_FRA_Run_archery.pdf",
+  "status": "active",
+  "title": "01-Bylaw_FRA_Run_archery",
+  "uploaded_at": "2026-04-23 14:06",
+  "version_date": null
+}

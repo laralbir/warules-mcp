@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1796",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 3, Article 8.4.2.3\n8.4.2.3\nAn arrow shot after the DOS has officially closed the practice session on the\ncompetition field, (which is after the pulling of the practice arrows), or\nduring the breaks between distances or rounds, will cause the athlete to lose\nthe highest scoring arrow of the next scoring end. (see also article 8.6.2.2).\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1796",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 8.4.2.3",
+        "8.4.2.3",
+        "8.6.2.2"
+      ],
+      "section_id": "extranet-1796#0000",
+      "status": "active",
+      "title": "Shooting (November 2007)"
+    }
+  ],
+  "sha256": "334b83b743536e7fe9709da4c93adacc0311a9480f5fc2d53a803987302189a7",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk3_Art8.4.2.3_Shooting_November_2007.pdf",
+  "status": "active",
+  "title": "Shooting (November 2007)",
+  "uploaded_at": "2016-01-25 15:40",
+  "version_date": null
+}

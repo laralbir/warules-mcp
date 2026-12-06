@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-6015",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Chapter 22, Article 22.1.9, 22.3.9, 22.4.8 and 22.5.8\nThe Constitution and Rules Committee (“C&R”) has requested an interpretation with respect to\nthe following wording: “Binoculars, scopes and other visual aids may be used for spotting\narrows.” Specifically, does this language prevent an athlete from viewing the target before\nshooting an arrow?\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the\nterms of reference of the Field and 3D Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules or\nCongress decisions.\nThe following is the decision of the Field and 3D Archery Committee:\nThe Field and 3D Committee has concluded that the language “Binoculars, scopes and other\nvisual aids may be used for spotting arrows” is not intended to prevent an athlete from viewing\nthe target before he or she shoots an arrow.  Spotting arrows is a permissible use of binoculars,\nscopes and other visual aids but not necessarily the exclusive use of such items.  Accordingly, an\nathlete may use binoculars, scopes and other visual aids to view his or her target before he or she\nshoots any arrows and after his or her final arrow if he or she so desires.\nWorld Archery Field and 3D Archery Committee, 2 August 2022\nApproved by the World Archery C&R Committee, 9 August 2022\nPublished and effective: 15 August 2022\n15 August 2022\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-6015",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.1.9",
+        "22.3.9",
+        "22.4.8",
+        "22.5.8"
+      ],
+      "section_id": "extranet-6015#0000",
+      "status": "active",
+      "title": "2022 - 15 Aug - Use of binoculars"
+    }
+  ],
+  "sha256": "1973b789fac6737c926e59bab003ab3f80befaf917a5658a56790f9a6204069c",
+  "source_dir_id": "846",
+  "source_path": "Interpretations/English/2021-2023",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2021-2023/2022_-_15_Aug_-_Use_of_binoculars.pdf",
+  "status": "active",
+  "title": "2022 - 15 Aug - Use of binoculars",
+  "uploaded_at": "2022-08-11 16:08",
+  "version_date": "2022-08-15"
+}

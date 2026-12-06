@@ -1,0 +1,40 @@
+{
+  "book": "7",
+  "category": "rulebook_diff",
+  "doc_id": "extranet-7789",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 3,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": null,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Anti-Doping Rules\nDifferences\nDifferences between Book 7, Version 2026-03-13 and Version 2026-08-15\nVersion 2026-08-15\nGeneral Changes\nChanges made throughout Book 7.\n1. General basic edits\n1.1. Corrected spelling, typographical errors, grammar, punctuation, consistent\nformatting, missing words, etc.\nSpecific Changes\nThe original article is in grey Calibri font, and the revised article is in black Calibri font.\nDeleted text is denoted by the strike-through font. New text is highlighted in green. Editorial\nchanges and changes to Article numbers are not highlighted.\nArticles that were not changed, only had the article number changed or only had basic\neditorial edits are not included in the document.\nDisclaimer\nAny difference between the articles in the new Book 7 and those in this document, the\narticles in the new Book 7 take precedence.\nNO DIFFERENCE",
+      "book": "7",
+      "category": "rulebook_diff",
+      "chapter": null,
+      "doc_id": "extranet-7789",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 3,
+      "page_start": 1,
+      "referenced_articles": [
+        "1.1"
+      ],
+      "section_id": "extranet-7789#0000",
+      "status": "reference",
+      "title": "EN-Book_7_-_Differences_-_2026-08-15_Version"
+    }
+  ],
+  "sha256": "5aa8b6ba16a233d21f4b8f079fd105c5cc9e579d05fc2029d101d890e6166aa2",
+  "source_dir_id": "1419",
+  "source_path": "Rule_Book_versions/2026-08-15/EN",
+  "source_url": "https://documents.worldarchery.sport/Rules/Rule_Book_versions/2026-08-15/EN/EN-Book_7_-_Differences_-_2026-08-15_Version.pdf",
+  "status": "reference",
+  "title": "EN-Book_7_-_Differences_-_2026-08-15_Version",
+  "uploaded_at": null,
+  "version_date": "2026-08-15"
+}

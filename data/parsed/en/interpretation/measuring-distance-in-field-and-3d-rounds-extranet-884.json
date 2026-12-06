@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-884",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Article 9.3.11 and Book 5, Article 11.10.3.6\nThe Swedish Archery Association has requested an interpretation on whether it is legal to\nuse your finger for estimating distances during unmarked distance rounds in Field and\n3D rounds.  See picture.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Field Committee after consultation with the Judges\nand Athletes Committees.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Field Committee:\nThe Field Committee unanimously finds that to allow the use of part of the hand (finger,\nthumb, etc.) does not contravene Book 4, Articles 9.3.11 or 11.10.3.6.2 and Book 5,\n11.10.3.6.2 or 11.10.3.6.3 as they refer to the use of equipment.\nIf the use of fingers, thumbs or other parts of the hand for distance estimation was\nprohibited, the athletes would have to police this rule themselves as it would be\nimpossible for the judges to deal with it.  Rules should not be interpreted in a manner\nwhich is not enforceable by judges.\nWorld Archery Field Committee, 13 October 2011\nApproved by the World Archery C&R Committee, 13 October 2011\n13 October 2011\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-884",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 9.3.11",
+        "Book 5, 11.10.3.6",
+        "9.3.11",
+        "11.10.3.6.2",
+        "Book 5, 11.10.3.6.2",
+        "11.10.3.6.3"
+      ],
+      "section_id": "extranet-884#0000",
+      "status": "active",
+      "title": "Measuring distance in Field and 3D rounds"
+    }
+  ],
+  "sha256": "c10c5863f2fb758b2236fa09ad1a254cad9e22f727a61b967e85cf2764831ea5",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk4_Art9.3.11_Bk5_Art11.10.3.6_Measuring_distance_in_Field_and_3D_rounds.pdf",
+  "status": "active",
+  "title": "Measuring distance in Field and 3D rounds",
+  "uploaded_at": "2015-08-24 13:59",
+  "version_date": null
+}

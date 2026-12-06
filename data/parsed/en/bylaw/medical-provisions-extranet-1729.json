@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1729",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 1 Article 2.3.1.1 (replace) and 2.3.1.2 (removed)\n2.3.1.1\nIn the exceptional event that the gender of a competing athlete is\nquestioned, the FITA Medical & Sports Science Committee or\nthe IOC shall have the authority to take all appropriate\nmeasures for the determination of the gender of a competitor.\nResults of such inquiry are to be kept confidential.\n2.3.1.2\nFITA may require an athlete to produce a medical certificate to\nconfirm her eligibility in a women’s competition.\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1729",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 2.3.1.1",
+        "2.3.1.2",
+        "2.3.1.1"
+      ],
+      "section_id": "extranet-1729#0000",
+      "status": "active",
+      "title": "Medical Provisions"
+    }
+  ],
+  "sha256": "f6f02106dba596125984fa27b59e25ecb92c0c362f9d126663ecf74ed8ed182b",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk1_Art2.3.1.1_2.3.1.2_Medical_Provisions.pdf",
+  "status": "active",
+  "title": "Medical Provisions",
+  "uploaded_at": "2016-01-25 15:38",
+  "version_date": null
+}

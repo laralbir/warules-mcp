@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-6122",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 12, Article 12.1 and Chapter 15, Articles 15.1.7 and\n15.1.7.1\nThe Serbian Archery Federation has requested an interpretation whether it is a violation of the\nrules if during match play two athletes agree to shoot only one arrow in each round of their\nelimination match. The athletes’ stated that one athlete felt tired and that the other understood\nand so they agreed to only shoot with one arrow.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the\nterms of reference of C&R.\nC&R has determined that the following interpretation is not contrary to the existing rules or\nCongress decisions.\nRelevant Rules:\nArticle 12.1 provides that “Each athlete shall shoot his arrows in ends of three or six arrows\nunless specified differently.”\nArticle 15.1.7 provides “An athlete proved to have knowingly broken any rules and regulations\nmay be declared to be ineligible to participate in the competition. The athlete shall be\ndisqualified and shall lose any position he may have gained.”\nArticle 15.1.7.1 provides “Un-sportsmanlike conduct shall not be tolerated. Such conduct by an\nathlete or anyone deemed to be assisting an athlete shall result in disqualification of the athlete in\nquestion and may further result in suspension from future events.”\nAnalysis:\nIn C&R’s opinion, the rules do not require one or more athletes to shoot the full number of\narrows permitted in an end or during a match. Athletes may choose not shoot all of their arrows\nfor many different reasons such as illness, injury, equipment failure, exhaustion, expiration of\ntime, or a decision to simply not shoot all of the arrows. The failure to shoot all permitted arrows\npenalizes the athlete and there is no advantage in not shooting all arrows.\nA more complex issue is whether an agreement between athletes that each will not shoot all of\nhis or arrows is a violation of the rules. In the facts presented, each athlete agreed to shoot only\none arrow and the given reason is that one of the athletes was tired. There is no suggestion that\nthe athletes agreed as to who will win the match or that there are other circumstances or\nconsequences of such agreement which could justify the athletes’ agreement being a violation of\nArticle 15.1.7.1.  In C&R’s opinion, the rules do not specifically prohibit an agreement to shoot\nless than all of the permitted arrows under the limited facts presented.\n15 January 2023\nINTERPRETATIONS OF RULES\nAthletes who agree to each shoot less than all permitted arrows do so at their peril. Each athlete\nrisks the other athlete not following their agreement and shooting more than the agreed number\nof arrows. If one athlete in fact shoots more than the agreed number of arrows, C&R is of the\nopinion that the other athlete has no recourse under the rules.\nC&R does not condone athletes agreeing to shoot less than the full number of permitted arrows.\nWhile C&R has concluded that such agreement is not a violation of Article 15.1.7.1 under the\nlimited facts presented, C&R believes that there could be facts and circumstances where athletes\nagreeing not to shoot arrows could be determined by a judge, a jury of appeals or other reviewing\nbody to be un-sportsmanlike conduct. For example, C&R believes that any agreement not to\nshoot all permitted arrows could be a violation of Article 15.1.7.1 if doing so is an attempt to fix\nwho is the winner of the match. Athletes should be aware that any such conduct is likely to result\nin an investigation to determine if match fixing is involved. Also, C&R could imagine that such\naction could be determined to be unsportsmanlike conduct if it adversely affects the quality of\npresentation of the event. For example, certain events are broadcast and an agreement to shorten\nthe competition could affect the anticipated scheduling of the event. There may be other\nsituations where the facts and circumstances are such that a judge, jury of appeals or other\nreviewing body could determine that such an agreement is an flagrant decision of the athletes to\ndisregard the rules without any apparent reasonable justification. In the case presented, the\nathletes’ said that their agreement was based on one of the athlete’s being tired. Whether or not\nsuch reason in justifiable is subject to review of the facts and circumstances by the judge, jury of\nappeals or other reviewing body.\nAny such agreement breaks the equality of athletes in the course of the competition. If everyone\ndoes what they want, it is no longer an organised and fair competition but a practice.\nAccordingly, while the facts presented do not, in C&R’s opinion, provide a sufficient basis to\nconclude that the athletes are in violation of Article 15.1.7.1, athletes who agree not to shoot all\npermitted arrows should keep in mind that a judge, jury of appeals or other reviewing body could\ndetermine that the facts and circumstances are sufficient to conclude that the athletes acted in an\nun-sportsmanlike conduct in violation of Article 15.1.7.1.\nApproved by the World Archery C&R Committee: 11 January 2023\nPublished and effective: 15 January 2023\n-2-",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-6122",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "12.1",
+        "15.1.7",
+        "15.1.7.1"
+      ],
+      "section_id": "extranet-6122#0000",
+      "status": "active",
+      "title": "2023 - 15 Jan - Failure to Shoot Arrows"
+    }
+  ],
+  "sha256": "11a2598f8563ea3df52da5c54cafcfc474172404908252afda56973480fab949",
+  "source_dir_id": "846",
+  "source_path": "Interpretations/English/2021-2023",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2021-2023/2023_-_15_Jan_-_Failure_to_Shoot_Arrows.pdf",
+  "status": "active",
+  "title": "2023 - 15 Jan - Failure to Shoot Arrows",
+  "uploaded_at": "2023-01-13 16:55",
+  "version_date": "2023-01-15"
+}

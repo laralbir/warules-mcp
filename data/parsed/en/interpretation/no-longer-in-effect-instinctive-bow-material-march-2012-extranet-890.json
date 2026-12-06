@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-890",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 5, Article 11.10.3.2\n(New Rule Book, Book 4, Article 22.4)\nAustrian Archery Association has requested an interpretation on instinctive bow riser\nwhether it is legal to work another material into the riser than wood, horn, bamboo etc.\nwhat is not a natural material.\nThe Constitution and Rules Committee finds the question presented to be within the\nterms of reference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation is\nnot contrary to the existing rules or Congress decisions.\nFollowing a further request of interpretation and after further consultation the final\nanswer from the Technical Committee on the use of other materials in the riser of the\ninstinctive bow is the following:\nA bow of any type, provided it complies with the common meaning of the word bow as\nused in target archery, that is, an instrument consisting of a handle (grip), riser (no shoot-\nthrough type) and two flexible limbs each ending in a tip with a string nock of which the\nriser is of a natural material (e.g. wood, bamboo, horn). The bow may be of a take-down\ntype and may incorporate metal fittings in the riser for the limb attachment system. The\nbow may include a single adjustable limb for tiller adjustment only, but may not have\nadjustable limb pockets for bow weight adjustment. The riser may include thin\nsynthetic laminates up to 6 mm in width to use for limb/pocket protection or for\nstructural use within the riser, but no more than one quarter of the risers\nconstruction may be produced of metal or synthetic materials.\nThis is a final interpretation on the matter and any further change can only be done\nthrough a bylaw change.\nWorld Archery Technical Committee, 1 March 2012\nApproved by the World Archery C&R Committee, 1 March 2012\n1 March 2012\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-890",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 11.10.3.2",
+        "Book 4, 22.4"
+      ],
+      "section_id": "extranet-890#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Instinctive bow material (March 2012)"
+    }
+  ],
+  "sha256": "085185efbd232541e46259c7da35fce2b2d17e7fa296d5376bdb2a1fa80c9cd0",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk5_Art11.10.3.2_Instinctive_bow_material_Mar12.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Instinctive bow material (March 2012)",
+  "uploaded_at": "2022-08-23 12:07",
+  "version_date": null
+}

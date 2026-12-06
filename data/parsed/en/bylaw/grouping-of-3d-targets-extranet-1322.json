@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1322",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 31 January 2012\nEffective as of 1 April 2012\nBook 5, Article 11.10.1.1.7.3\n11.10.1.1.7.3\nThe 3D targets are divided into groups based on the\nsize of the X/10/8-ring also in view of possible course\n“restraints”.\n|  | Group 1 | Group 2 | Group 3 | Group 4 |\n| --- | --- | --- | --- | --- |\n| X/10/8-size | >250mm | 201-250mm | 150-200mm | <150mm |\n| Red | 30-45m | 20-36m | 10-27m | 5-18m |\n| Blue | 20-30m | 15-25m | 10-20m | 3-10m |\n4-8 targets from each of the above mentioned sized\nX/10/8 3D targets to be used in each course.\n31 January 2012\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1322",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 11.10.1.1.7"
+      ],
+      "section_id": "extranet-1322#0000",
+      "status": "active",
+      "title": "Grouping of 3D Targets"
+    }
+  ],
+  "sha256": "fd25a370598182861e52f498d3432b32fc95efcb48b9bd8385623f418ca2210f",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk5_Art11.10.1.1.7.3_Grouping_of_3D_Targets.pdf",
+  "status": "active",
+  "title": "Grouping of 3D Targets",
+  "uploaded_at": "2016-01-05 09:14",
+  "version_date": null
+}

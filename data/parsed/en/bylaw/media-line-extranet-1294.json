@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1294",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 30 June 2011\nEffective as of 1 April 2012\nBook 2, Article 7.1.1.2\n7.1.1.2\nA waiting line will be marked at least 5m behind the shooting\nline. A media line will be marked one meter in front of the\nwaiting line.\n30 June 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1294",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.1.1.2",
+        "7.1.1.2"
+      ],
+      "section_id": "extranet-1294#0000",
+      "status": "active",
+      "title": "Media Line"
+    }
+  ],
+  "sha256": "35dc88e315f4bc43ed9984005547835ab53d02046fc1577e6239de76f293691d",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk2_Art7.1.1.2_Media_Line.pdf",
+  "status": "active",
+  "title": "Media Line",
+  "uploaded_at": "2016-01-05 09:12",
+  "version_date": null
+}

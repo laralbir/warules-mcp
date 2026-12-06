@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1589",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 8 October 2005\nEffective as of 1 April 2006\nBook 2, Article 7.10.1.2\n7.10.1.2\nA mistake on the scorecard before the arrows are drawn,\nprovided that all the athletes on the target agree on the\ncorrection. The correction must be witnessed and initialled by all\nthe athletes on the target. Any other disputes concerning entries\non a scorecard must be referred to a Judge.\nApril 1st, 2006\nADDENDUM\n15",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1589",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.10.1.2",
+        "7.10.1.2"
+      ],
+      "section_id": "extranet-1589#0000",
+      "status": "active",
+      "title": "Questions and disputes - Outdoor Target"
+    }
+  ],
+  "sha256": "664b67bce081b148b13d390ad37a0c8727fe730db50f22f2eed0357ced0f96b4",
+  "source_dir_id": "171",
+  "source_path": "Bylaws/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2005-2007/Bk2_Art7.10.1.2_Questions_and_disputes_-_Outdoor_Target.pdf",
+  "status": "active",
+  "title": "Questions and disputes - Outdoor Target",
+  "uploaded_at": "2016-01-25 15:29",
+  "version_date": null
+}

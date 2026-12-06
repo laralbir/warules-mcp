@@ -1,0 +1,47 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-5767",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Please send to World Archery Office, attention Siret LUIK,\nsluik@archery.org\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**) Editorial Change |\n| --- | --- |\n| 2. Submitted by: | Technical Committee and Field and 3D Committee |\n| 3. Capacity: | World Archery President Executive Board Member Member Association Continental Association Permanent Committee X |\n| 4. Date Submitted to WA Office: |  |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 3, Chapter 11, Articles 11.4.6.1, 11.4.6.2 and 11.4.10.1 Book 4, Chapter 22, Articles 22.3.6.1, 22.3.6.2 and 22.3.10.1 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) 22.3.6.1. and 11.4.6.1. Vibration dampeners fitted as part of the bow are permitted provided that they do not have stabilisers. Vibration dampeners are permitted. They may be installed in the riser by the manufacturer, or by attaching aftermarket dampeners directly to the riser or to weight(s). Any combination of weight(s) and vibration dampener(s) must pass through a ring with an inside diameter of 12.2 cm (+/- 0.5mm) without having to flex vibration dampeners to fit through the 12.2 cm ring. A riser manufacturers´angled stabilizer insert(s) are allowed, but angular brackets or connectors are not permitted. Weight(s) and dampener(s) may be added below and above the riser’s grip, but must not aid the athlete in aiming or ranging in any way. 22.3.6.2. and 11.4.6.2. Weight(s) may be added to the lower part of the riser. All weights, regardless of shape, shall mount directly to the riser without rods, extensions, angular mounting connections or shock-absorbing devices. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\nPlease send to World Archery Office, attention Siret LUIK,\nsluik@archery.org\nAcknowledgement with date of receipt will be sent in return.\n|  | 22.3.10.1. and 11.4.10.1. Including arm guard, chest protector, bow sling, finger sling, belt, back, hip or ground-quiver. Devices to raise a foot or part thereof, attached or independent of the shoe, are permitted provided that the devices do not present an obstruction to other athletes at the shooting line/peg or protrude more than 2cm past the footprint of the shoe. Also permitted are limb dampeners |\n| --- | --- |\n| 7. Reason(s): | The reasoning behind the rule change is the unnecessary restrictions posed by current rules that disallow weights to be connected to vibration dampeners. Due to the continuous improvements in equipment available on today’s market and the amount of energy new equipment models generate, the vibration created by these bows and the extremely light weight arrows shot from them generate a substantial amount of vibration. This vibration, without the aid of vibration dampeners is mainly absorbed by the archers’ shoulder, elbow and wrist joints. In an effort to reduce repetitive motion injuries, our committees feel that it is important to protect the archers’ and prolong their archery careers. In the past, our committees changed the rule regarding string silencers in the Instinctive and Long Bow divisions for the same reason, to allow for vibration reduction. We feel that if the bow used in the barebow division can fit through a 12.2 cm ring, weights, regardless of being attached to vibration dampeners or not, should be legal in the attempt to reduce these common repetitive motion injuries. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-5767",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "2.1",
+        "11.4.6.1",
+        "11.4.6.2",
+        "11.4.10.1",
+        "22.3.6.1",
+        "22.3.6.2",
+        "22.3.10.1",
+        "6.6"
+      ],
+      "section_id": "extranet-5767#0000",
+      "status": "active",
+      "title": "08 Vibration dampeners use in the barebow division"
+    }
+  ],
+  "sha256": "819b3151e5b62c2243b3ebe6f74bd0d4d5fcd7f3a3e4b9c8ceb78fe1984d5ad0",
+  "source_dir_id": "840",
+  "source_path": "Bylaws/English/2021-2023/01_-_16_September_2021_-_effective_15_January_2022",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2021-2023/01_-_16_September_2021_-_effective_15_January_2022/08_Vibration_dampeners_use_in_the_barebow_division.pdf",
+  "status": "active",
+  "title": "08 Vibration dampeners use in the barebow division",
+  "uploaded_at": "2021-10-19 12:16",
+  "version_date": null
+}

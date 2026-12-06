@@ -1,0 +1,38 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-2419",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 3, Chapter 11 and Book 4, Chapter 22\nThe French Archery Federation has requested an interpretation as to whether the point\nshown below on the right of each picture (referred to herein as the “Point”) is permitted\nin target, field and 3D completions.  The maximum diameter of this tip is less than 9.4\nmm.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the Point does not contravene\nany current equipment rules and is legal in all World Archery divisions.  As stated in the\nrules, the point may not measure more than 9.4 mm in diameter at the widest width\n(measured at the tops of two opposing ball bearings).  In the Recurve division, there is the\npossibility of a tactile response as the arrow point is drawn past the clicker and the clicker\ncontacts the ball bearings providing a preliminary draw check indicator. However,\nbecause the distance from the ball bearings to the tip of the point is a substantial distance,\nit is considered too far away from the arrow tip to be practical. Additionally, a similar\nsituation exists when arrow points are slightly larger in diameter than the shaft, providing\na ridge at the back of the point. As the arrow is drawn and the clicker comes in contact\nwith the back of the point, a small tactile “bump” may be felt. Again, the distance from\nthe back of the point to the tip is considered too far away to be practical as a double draw\ncheck indicator.\nWorld Archery Technical Committee, 4 April 2016\nApproved by the World Archery C&R Committee, 16 April 2016\n16 April 2016\n16 April 2016",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-2419",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [],
+      "section_id": "extranet-2419#0000",
+      "status": "active",
+      "title": "Points with Ball Bearings"
+    }
+  ],
+  "sha256": "9a56fc62adabb23b945d267c83ac8eaf65d29be51ea92af2248b610dd7c29031",
+  "source_dir_id": "63",
+  "source_path": "Interpretations/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2015-2017/Bk3_Ch11_Bk4_Ch22_Points_with_Ball_Bearings.pdf",
+  "status": "active",
+  "title": "Points with Ball Bearings",
+  "uploaded_at": "2016-04-26 07:57",
+  "version_date": null
+}

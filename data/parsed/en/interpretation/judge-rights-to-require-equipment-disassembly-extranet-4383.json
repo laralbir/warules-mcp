@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-4383",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 4,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2017-2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 2, Chapter 3, Article 3.12.1.3\nFITARCO (Italian Archery Federation) has requested an interpretation as to whether a\nJudge can require the athlete to disassemble a piece of equipment  to verify whether there\nare any items being used which are prohibited under the Rules. As an example, may a\nJudge require the athlete to disassemble weight system shown below in order to verify\nwhether there are any items being used which would be prohibited under Book 4,\nChapter 22, Article 22.3.6.2?\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Judges Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Judges Committee:\nA Judge has the right to ask an athlete  to disassemble a part of his or her equipment in\norder to check the legality of anything that might be hidden.  The Judge needs to be\nconvinced that no eqipment may be used that is contrary to the Rules and thus might give\nan unfair advantage to some athletes over the others.\nIf an athlete refuses to act according to the requirement of the Judge, his or her device\nwill be considered not legal.\nWorld Archery Judges Committee, May 10, 2018\nApproved by the World Archery C&R Committee, May 20, 2018\n20 May 2018\n20 May 2018\n20 May 2018\n20 May 2018",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-4383",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 4,
+      "page_start": 1,
+      "referenced_articles": [
+        "3.12.1.3",
+        "22.3.6.2"
+      ],
+      "section_id": "extranet-4383#0000",
+      "status": "active",
+      "title": "Judge rights to require equipment disassembly"
+    }
+  ],
+  "sha256": "7301396f39e03cb898ac174f91e173331ca9be194eff01fd0bbfbac1b9ff9be1",
+  "source_dir_id": "546",
+  "source_path": "Interpretations/English/2017-2019",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2017-2019/Bk2_Art3.12.1.3_Judge_rights_to_require_equipment_disassembly.pdf",
+  "status": "active",
+  "title": "Judge rights to require equipment disassembly",
+  "uploaded_at": "2018-06-07 07:46",
+  "version_date": null
+}

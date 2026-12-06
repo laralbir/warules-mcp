@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-668",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 5, Article 11.10.3.4.8.1\nThe Field Archery Committee has requested an interpretation on whether a finger\nseparator is allowed for the Longbow Division in 3D.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee after consultation with the\nField Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the unanimous opinion of the Technical Committee that the use of a finger separator\nin the 3D Longbow division is legal. The use of a finger separator for field archery is\nspecifically permitted in Book 4, Article 9.3.81.1, which states that for all divisions a\nfinger separator is legal. The Technical Committee believes that the finger separator was\naccidentally left out of Book 5, Article 11.10.3.4.8.1 which is the corresponding section\nfor 3D archery.\nIt would be inconsistent to allow a finger separator in the Longbow division in Field\narchery, but disallow it in the Longbow division in 3D archery. Additionally, our\nCommittee feels that it would be a disservice to the athletes not to allow a finger\nseparator to help to reduce finger pinch, especially in a division that requires one finger\nabove the arrow nock and two fingers below the nock.\nWorld Archery Technical Committee, 10 August 2011\nApproved by the World Archery C&R Committee, 16 August 2011\n16 August 2011\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-668",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 11.10.3.4.8",
+        "Book 4, 9.3.81.1"
+      ],
+      "section_id": "extranet-668#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - 3D finger separator"
+    }
+  ],
+  "sha256": "d7e4f70f849ec7d3abb0ab7e664e824fa35cc4c4e308b670fcb308132df61051",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk5_Art11.10.3.4.8.1_3D_finger_separator.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - 3D finger separator",
+  "uploaded_at": "2022-08-23 12:22",
+  "version_date": null
+}

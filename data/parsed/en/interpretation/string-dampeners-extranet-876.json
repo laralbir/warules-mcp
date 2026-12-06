@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-876",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 4, Article 9.3.2.3\nA question was raised by a FITA Council Member as to whether or not string dampeners\nare permitted to be used on longbows.\nThe Constitution & Rules Committee finds the question presented to be within terms of\nreference of the Technical Committee, and has determined that the following\nInterpretation of the Technical Committee is not contrary to the existing rules or\nCongress decisions.\nResponse from the Technical Committee:\nUse of String Dampeners in the Long Bow Division:\nIt is the majority opinion of the Technical Committee that string dampeners are not legal\nin the Longbow Division. In one aspect or another, string dampeners contravene rules,\nBook 4, 9.3.2.3 and Book 5, 11.10.3.4.2 and 11.10.3.4.2.1 within the various disciplines\nwhere the Longbow division is allowed. It is clear that no attachments are allow on the\nbowstring in the Longbow Division other than two nocking points and string serving that\nmay not end within the athletes vision.\nFITA Technical Committee, 2 June 2008\nApproved by the FITA C&R Committee, 12 June 2008\nJanuary 13, 2008\nBook 5, Article 11.10.3.4.2 & 11.10.2.4.2.1\nA question was raised by a FITA Council Member as to whether or not string dampeners\nare permitted to be used on longbows.\nThe Constitution & Rules Committee finds the question presented to be within terms of\nreference of the Technical Committee, and has determined that the following\nInterpretation of the Technical Committee is not contrary to the existing rules or\nCongress decisions.\nResponse from the Technical Committee:\nUse of String Dampeners in the Long Bow Division:\nIt is the majority opinion of the Technical Committee that string dampeners are not legal\nin the Longbow Division. In one aspect or another, string dampeners contravene rules,\nBook 4, 9.3.2.3 and Book 5, 11.10.3.4.2 and 11.10.3.4.2.1 within the various disciplines\nwhere the Longbow division is allowed. It is clear that no attachments are allow on the\nbowstring in the Longbow Division other than two nocking points and string serving that\nmay not end within the athletes vision.\nFITA Technical Committee, 2 June 2008\nApproved by the FITA C&R Committee, 12 June 2008\nJune 12, 2008",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-876",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 9.3.2.3",
+        "Book 5, 11.10.3.4.2"
+      ],
+      "section_id": "extranet-876#0000",
+      "status": "active",
+      "title": "String Dampeners"
+    }
+  ],
+  "sha256": "f3f024ab9311f5a29b4b1264f6e4eaeea63e5d74423223155e87cde5e8c68266",
+  "source_dir_id": "100",
+  "source_path": "Interpretations/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2007-2009/Bk4_Art9.3.2.3_Bk5_Art11.10.3.4.2_11.10.3.4.2.1_String_Dampeners.pdf",
+  "status": "active",
+  "title": "String Dampeners",
+  "uploaded_at": "2015-08-20 14:44",
+  "version_date": null
+}

@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-6543",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Please send to World Archery Office, attention Siret LUIK,\nsluik@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*)  Interpretation (**)  Editorial Change x |\n| --- | --- |\n| 2. Submitted by: |  |\n| 3. Capacity: | World Archery President  Executive Board Member  Member Association  Continental Association  Permanent Committee x |\n| 4. Date Submitted to WA Office: | PARA-ARCHERY COMMITTEE |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) BOOK 3 – Chapter 21 BOOK 3 – Appendix 2 |\n| 6. Change Requested or Question: | 21.11.4. For all Para-Archery Events the ground shall be marked as set out in the World Archery Rules except: • Each athlete shall be allocated a minimum of 1.25m; • Lanes for individual events shall be a minimum of 2.50m (or 3.75m); • Lanes for doubles or mixed teams’ events shall be a minimum of 2.50m 3.75m. APPENDIX 2 - 10.1 : With classification panel approval, W1 or ST athletes with severe upper limb disability who are unable to nock their arrows safely or efficiently or adjust their sight may be allowed an assistant for this purpose. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\nPlease send to World Archery Office, attention Siret LUIK,\nsluik@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n7. Reason(s):\n21.11.4: to comply with the new composition of teams (doubles\ninstead of 3 men teams)\nAPPENDIX 2: some W2 with heavy disability in upper limbs and who\ndoesn’t reach the criteria to be W1 can also be allowed to get an\nassistant. That is already applied and specified on the classification\ncard. Better it to be not restrictive in the classification classes.\nComments:\n(Support) The TAC view the changes as practical.  We offer a general\nreminder to keep rules simple and avoid duplicating items.\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-6543",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "2.1",
+        "21.11.4",
+        "10.1",
+        "6.6"
+      ],
+      "section_id": "extranet-6543#0000",
+      "status": "active",
+      "title": "10-PARA - EDIT CHANGE SHOOTING LINE AND CLASSIF - NOV 2023"
+    }
+  ],
+  "sha256": "69f1eadd33bea40592eb978d10fe3662e6986d73e52014c4046fa5474bd14019",
+  "source_dir_id": "1107",
+  "source_path": "Bylaws/English/2023-2025/02_EB_Antalya_16_December_2023",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2023-2025/02_EB_Antalya_16_December_2023/10-PARA_-_EDIT_CHANGE_SHOOTING_LINE_AND_CLASSIF_-_NOV_2023.pdf",
+  "status": "active",
+  "title": "10-PARA - EDIT CHANGE SHOOTING LINE AND CLASSIF - NOV 2023",
+  "uploaded_at": "2024-01-31 21:31",
+  "version_date": null
+}

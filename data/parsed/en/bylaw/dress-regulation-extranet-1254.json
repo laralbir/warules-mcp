@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1254",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 26 September\n2013\nEffective as of 1 April 2014\nBook 4, Chapter 33\n33.1\nAthletes:\nShall wear shirts with name and country at all times.\nSport shoes or walking boots shall be worn by all athletes and\nofficials, these may be different styles but shall cover the entire\nfoot.\nTrousers of their choice, including denim, for the Qualification,\nElimination and Semi-finals rounds.\nFull Team uniform, which shall not include denim, for Team\nRounds and Medal Matches.\nClothing shall not be camouflage. No oversize or baggy type\ntrousers are allowed.\n33.2\nCoaches:\nShall have their country on their shirt or jacket, and shall be the\nsame colour so that they are easily recognisable as part of the\nteam.\n26 September 2013\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1254",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "33.1",
+        "33.2"
+      ],
+      "section_id": "extranet-1254#0000",
+      "status": "active",
+      "title": "Dress Regulation"
+    }
+  ],
+  "sha256": "a533a98ac6c2257eae594d7f8f945c5750250677956c3ce5095f5b7dc4a9a492",
+  "source_dir_id": "67",
+  "source_path": "Bylaws/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2013-2015/Bk4_Art33.1_Dress_Regulation.pdf",
+  "status": "active",
+  "title": "Dress Regulation",
+  "uploaded_at": "2016-01-05 08:28",
+  "version_date": null
+}

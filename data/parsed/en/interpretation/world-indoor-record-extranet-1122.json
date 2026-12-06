@@ -1,0 +1,46 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1122",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2003-2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATION OF RULES – IR 04NOV01\n(refers to C&R Book 1, 1.16.7 to 1.16.10)\nBook 1, Art. 5.3.1.2, Indoor World Records\nThe question was raised by a Member Association on setting a world indoor record. Can\nworld records be shot on 40cm single spot or triangular three spot faces or must they be\nshot on the vertical three spot ?\nResponse from the Constitution and Rules Committee\nFor the Indoor Match Round the 40cm triple face will be used. Vertical triple faces are\nmandatory for the Indoor World Championships (see Book 3, Art. 8.2.1.1).\nFor any other round, including the 25m or 18m Round, any face can be used for World\nrecords.\nConstitution and Rules Committee, 7 November 2004\nINTERPRETATION DES REGLEMENTS – IR 04NOV01\n(se réfère au Livre 1 des C&R, 1.16.7 to 1.16.10)\nLivre 1, Art. 5.3.1.2, Records mondiaux en salle\nUne question a été posée par une Association membre sur l’établissement d’un record\ndu monde en salle. Est-ce que les records du monde peuvent être tirés sur des cibles à\nune face de 40 cm, sur les cibles à trois faces triangulaires, ou sur les trois faces\nverticales ?\nRéponse du Comité Constitution et Règlements\nPour l’Epreuve de Matches en salle, la cible triple sera utilisée. Les cibles triples\nverticales sont obligatoires pour les Championnats du Monde en Salle (voir Livre 3,\nArticle 8.2.1.1).\nPour toutes les autres épreuves, y compris l’épreuve de 25 m et de 18 m, tous les types\nde cible peuvent être utilisés pour les records du monde.\nLe Comité Constitution et Règlements, 7 novembre 2004",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1122",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.16.7",
+        "1.16.10",
+        "Book 1, 5.3.1.2",
+        "Book 3, 8.2.1.1",
+        "1.16.7",
+        "5.3.1.2",
+        "8.2.1.1"
+      ],
+      "section_id": "extranet-1122#0000",
+      "status": "active",
+      "title": "World Indoor Record"
+    }
+  ],
+  "sha256": "b4d6d3a690759bc4d190c6511b30bfb789ee1db0c299a22076b6a585006beebd",
+  "source_dir_id": "143",
+  "source_path": "Interpretations/English/2003-2005",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2003-2005/Bk1_Art5.3.1.2_World_Indoor_Record.pdf",
+  "status": "active",
+  "title": "World Indoor Record",
+  "uploaded_at": "2015-12-14 15:59",
+  "version_date": null
+}

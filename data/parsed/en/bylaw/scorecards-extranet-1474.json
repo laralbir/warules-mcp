@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1474",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 29 August 2009\nEffective as of 1 April 2010\nBook 3, Articles 8.6.4.1 and 8.6.4.2\n8.6.4.1\nIn tournaments where there are no official scorers and the\nathletes score themselves, the signing of the score card also\ndenotes that the athlete agrees with the sum total (identical on\nboth scorecards), the number of 10’s and the number of 9’s.\nShould a discrepancy be found in the sum total, the sum total of\nthe lowest arrow scores will become final.\nThe organisers are not obligated to accept or record scorecards\nthat are submitted without signatures, the total sum, the number\nof 10’s and the number of 9’s.\n8.6.4.2\nFor all Elimination and Finals Rounds scorecards shall be\nsigned by the two athletes in the match, denoting that both\nathletes or archers’ agents agree with the value of each arrow,\nthe total sum, the number of 10s, 9s and the result of the match.\nThe scorer and the archers are responsible for completely filled\nin scorecards (9s; 10s; totals, signatures). Any information\nmissing on the scorecard will be considered as non-existing (0)\nfor rankings.\n26 November 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1474",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "8.6.4.1",
+        "8.6.4.2"
+      ],
+      "section_id": "extranet-1474#0000",
+      "status": "active",
+      "title": "Scorecards"
+    }
+  ],
+  "sha256": "ad20d912f32f08cea6ba9ff40cf74694094010e6eb21924cb8597037ac6d1fcd",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk3_Art8.6.4.1_8.6.4.2_Scorecards.pdf",
+  "status": "active",
+  "title": "Scorecards",
+  "uploaded_at": "2016-01-19 10:04",
+  "version_date": null
+}

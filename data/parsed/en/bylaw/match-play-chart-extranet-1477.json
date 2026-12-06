@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1477",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 29 August 2009\nEffective as of 1 April 2010\nBook 4, Appendix 1 (chart update)\n1. COMPETITION – Match Play Chart\nMATCH PLAY CHART TEAMS (Quarterfinals) (Article 4.5.3.6)\nMATCH PLAY CHART TEAMS AND INDIVIDUALS (Semifinals and Finals)\n(1)\n(1)\n(8)\n(1)\n(5)\n(4)\n(4)\n(3)\n(1)\n(3)\n(3)\n(6)\n(2)\n(7)\n(2)\nQuarter-\nSemi-\nFinals\nFinals\nfinals\n(2)\n26 November 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1477",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "4.5.3.6"
+      ],
+      "section_id": "extranet-1477#0000",
+      "status": "active",
+      "title": "Match Play Chart"
+    }
+  ],
+  "sha256": "27c99c990b4ad1b77ca7142d03bbb67fab6256a17f2d5d0fe9ef41bf6573ea04",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk4_App1_Match_Play_Chart.pdf",
+  "status": "active",
+  "title": "Match Play Chart",
+  "uploaded_at": "2016-01-19 10:04",
+  "version_date": null
+}

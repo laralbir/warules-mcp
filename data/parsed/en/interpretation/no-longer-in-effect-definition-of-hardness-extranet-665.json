@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-665",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Article 22.5.3 (effective April 1, 2013)\nThe Austrian Archery Federation has requested an interpretation with respect to the\nfollowing sentence:  “The vertical part of the shelf may be protected by a hard material”.\nSpecifically, what constitutes a “hard material” for this purpose.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the opinion of the Technical Committee that, for purposes of Article 22.5.3, a “hard\nmaterial” is one which will not deform or compress under the light pressure exerted from\nthe edge of a coin.\nWorld Archery Technical Committee, 20 March 2013\nApproved by the World Archery C&R Committee, 21 March 2013\n21 March 2013\nINTERPRETATIONS OF RULES\n9751172.1\n10837180.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-665",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 22.5.3",
+        "22.5.3"
+      ],
+      "section_id": "extranet-665#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Definition of hardness"
+    }
+  ],
+  "sha256": "e514e9493d1dfa6d01d053fdbbcbd3d0196b626da43e9712a84cc81356798cbd",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk4_Art22.5.3_Definition_of_hardness.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Definition of hardness",
+  "uploaded_at": "2022-08-23 12:01",
+  "version_date": null
+}

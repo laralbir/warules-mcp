@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1821",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 4 July 2007\nEffective as of 1 January 2008\nBook 5, Article 11.6.7.4:\n11.6.7.4\nEnglish Longbow Division\n• 1. The bow shall be the traditional longbow made from\nwood, either “self”, “backed” or “laminated” with\nstacked belly, and nocks. It shall be not less than five feet\nin length for an arrow of less than 27 inches and not less\nthan five feet six inches in length for a 27’’ or longer\narrow, this being measured along the back between the\nstring nocks.\n• 2. At no point shall the depth of the bow, measured from\nback to belly, be less than 5/8 (five eighths) of the width of\nthe bow at the same cambered D shaped cross section.\nBows of bamboo, constructed in conformity with the\nabove, shall be permitted.\n• 3. Strings may be of either natural or man-made\nsubstance, and may, if desired, embody a \"kisser\" at any\npoint as required, to facilitate a consistent draw position.\nThe use of extended 'platform' tabs for this purpose is not\nallowed.\n• 4. Marks on the bow limb, or rubber bands are permitted,\nbut sights are not allowed.\n• 5. The bow shall carry no support for the arrow.\n• 6. Wooden shafts only are allowed.\n• 7. Fletching shall consist of feathers only.\n• 8. Bow weights for Women, Men and Juniors shall be:\n15.9 kg (35lbs); 22.7kg (50lbs); Unlimited.\nJanuary 1st, 2008\nADDENDUM",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1821",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 11.6.7.4",
+        "11.6.7.4"
+      ],
+      "section_id": "extranet-1821#0000",
+      "status": "active",
+      "title": "Flight Shooting - Athlete Equipment"
+    }
+  ],
+  "sha256": "7b32084357854df07e56d3f663e5c51f10ae93474191840783f8ebe276cf3bd7",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk5_Art11.6.7.4_Flight_Shooting_-_Athlete_Equipment.pdf",
+  "status": "active",
+  "title": "Flight Shooting - Athlete Equipment",
+  "uploaded_at": "2016-01-25 15:41",
+  "version_date": null
+}

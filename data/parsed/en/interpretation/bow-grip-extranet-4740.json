@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-4740",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11, Article 11.1.1\nThe German Shooting Sport and Archery Federation (DSB) has requested an\ninterpretation as to whether the bow grip shown below is permitted in the Compound,\nRecurve and Barebow divisions of World Archery.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nThe bow grip shown in the photos below is legal in the Compound, Recurve and\nBarebow divisions of World Archery. The Technical Committee can see no advantage in\nusing a grip of this particular design. Additionally, grips of this type are not new to the\nworld of archery. Several bow manufacturers offered thumb-hole grips back in the late\n1950’s and 1960’s.\nWorld Archery Technical Committee, 8 August 2019\nApproved by the World Archery C&R Committee, 15 August 2019\n15 August  2019\nINTERPRETATIONS OF RULES\n35767900.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-4740",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.1"
+      ],
+      "section_id": "extranet-4740#0000",
+      "status": "active",
+      "title": "Bow Grip"
+    }
+  ],
+  "sha256": "aad7b149f636899389b181aa68e9b9c8dec9bee9570e671821d384f99ecbbd83",
+  "source_dir_id": "613",
+  "source_path": "Interpretations/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2019-2021/Bk3_Art11.1.1_Bow_Grip.pdf",
+  "status": "active",
+  "title": "Bow Grip",
+  "uploaded_at": "2019-09-09 13:23",
+  "version_date": null
+}

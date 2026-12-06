@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1784",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BYLAW\nApproved by FITA Council on 29 November 2008\nEffective as of 1 April 2009\nBook 3, Article 8.2.2.1.2\n8.2.2.1.2\nSet-up for four (4) 40 cm single or triple triangular faces:\nIn case of four (4) 40 cm faces, the maximum height of the\ncentres of the upper faces will be 162 cm above the floor. The\ncentres of the lower faces will be a minimum of 100 cm above\nthe floor. The tolerance measurement must not exceed +/- 2 cm.\nIn the case of triple triangular 40 cm faces, the maximum height\nrefers to the highest centres of the triple faces and the minimum\nheight refers to the lowest centres of the triple faces.\nThe minimum distance between the scoring zones of 2 faces at\nthe same height will be 10 cm. Each face will be placed in its\nquarter of the target butt (see Appendix1, book 3, drawing).\nBook 3, Appendix 1\n6.\nINDOOR – 4 x 40cm SINGLE AND TRIANGULAR TRIPLE FACES\nArticle 8. 8.2.2.1.2\nmax. 162cm\nabove ground\n+/-2cm\n130cm\nabove ground\n+/-2cm\nmin. 100cm\nabove ground\n+/-2cm\nmin. 10cm\nmax. 162cm\nabove ground\n+/-2cm\n130cm\nabove ground\n+/-2cm\nmin. 100cm\nabove ground\n+/-2cm\nmin. 10cm",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1784",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 8.2.2.1.2",
+        "8.2.2.1.2"
+      ],
+      "section_id": "extranet-1784#0000",
+      "status": "active",
+      "title": "Tolerance Measurements"
+    }
+  ],
+  "sha256": "ed1cceb83b6d16057135bada780ece0b207919a545e67294575417a0008d1413",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk3_Art8.2.2.1.2_Tolerance_Measurements.pdf",
+  "status": "active",
+  "title": "Tolerance Measurements",
+  "uploaded_at": "2016-01-25 15:40",
+  "version_date": null
+}

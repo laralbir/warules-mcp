@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1115",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2003-2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 1, Article 2.4 and related items, National Teams (FITA Info October 2003)\n1. The only teams defined in FITA Rules are National Teams.\n2. All team members have to be affiliated with and represent the same Member\nAssociation (not necessarily nationality).\n3. For Outdoor target archery a team is composed of a minimum of 3 and a maximum of\n4 archers of the same category. All members of the team have to compete in the\nqualification round to be eligible to compete in the team elimination and team finals\nrounds. In the Team Elimination and Team Finals Rounds, three archers of the team\nwill shoot in each end.\n4. For Indoor target archery a team is composed of 3 archers from the same category.\n5. For Field Archery a team is composed of the top ranked archer from each division\nfrom the same gender.\n6. For other competitions such Ski/Archery or 3D, see the rules for the definition of the\nteam.\n7. For purposes of awarding medals and titles, recognising world records and selecting\nathletes for doping control, all team members as provided above form part of the\nteam.\nLivre 1, Article 2.4 et points s’y référant, Equipes nationales  (FITA Info Octobre\n2003)\n1. Seules les équipes comme décrites dans les Règlements de la FITA sont des équipes\nnationales.\n2. Tous les membres d’une équipe doivent être affiliés et représenter la même\nAssociation Membre (pas nécessairement la nationalité).\n3. Pour le tir à l’arc sur cible en plein air, une équipe est composée d’un minimum de 3\net d’un maximum de 4 archers de la même catégorie. Tous les membres de l’équipe\ndoivent prendre part à l’épreuve de qualification pour pouvoir concourir dans les\népreuves éliminatoires et finales par équipe. Dans les épreuves éliminatoires et finales\npar équipe, trois archers de l’équipe tireront dans chaque séquence.\n4. Pour le tir à l’arc sur cible en salle, une équipe est composée de 3 archers de la\nmême catégorie.\n5. Pour le tir à l’arc en campagne, une équipe est composée de l’archer le mieux classé\nde chaque division du même sexe.\n6. Pour les autres compétitions, tels le Ski Arc ou le 3D, voir les règlements pour la\ndéfinition d’une équipe.\n7. Pour l’attribution de médailles et de titres, la reconnaissance de records mondiaux et\nla sélection d’athlètes pour le contrôle anti-dopage, chaque membre d’une équipe\ncomme stipulé ci-dessus fait partie intégrante de l’équipe.",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1115",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 2.4",
+        "2.4"
+      ],
+      "section_id": "extranet-1115#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - National Teams"
+    }
+  ],
+  "sha256": "84af6696cd88f6f550fdf95ffdfcabc31e2fb3f4ff475e176dec0b4ff0787289",
+  "source_dir_id": "143",
+  "source_path": "Interpretations/English/2003-2005",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2003-2005/Bk1_Art2.4_National_Teams.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - National Teams",
+  "uploaded_at": "2022-08-25 09:45",
+  "version_date": null
+}

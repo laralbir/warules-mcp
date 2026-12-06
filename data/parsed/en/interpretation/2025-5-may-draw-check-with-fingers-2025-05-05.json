@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-7416",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11, Article 11.4.4, and Chapter 22, Articles 22.3.4 &\n22.4.4\nThe Spanish Archery Federation has requested an interpretation with respect to the following\nquestion: Can an archer use his fingers or part of his hand as a draw check? Can it be considered\na draw check device?\nThe Constitution and Rules Committee finds the question presented to be within the terms of\nreference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation is not\ncontrary to the existing rules or Congress decisions.\nThe following is the decision of the Technical Committee:\nDecision – The unanimous decision of the Technical Committee is that it is not legal to use fingers\nor part of the hand as a draw check indicator.\nBook 3, Chapter 11, Article 11.4.4, Book 4, Chapter 22, Articles 22.3.4 & 22.4.4 - No draw check\ndevice may be used.\nThe rule states that no device may be used as a draw length check. The fingers or hand may not be\nconsidered as devices under normal consideration; however, the intention of the rule is clear in\nthat no method of draw length check is allowed other than what the athlete can see visually by\nlooking at the arrow at full draw. Furthermore, intentionally trying to touch the arrow with a finger\nat full draw is a safety concern and could result in injury to the athlete.\n4 May 2025\nApproved by the Constitution and Rules Committee: 5 May 2025\nPublished and effective: 5 May 2025\n5 May 2025\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-7416",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.4.4",
+        "22.3.4",
+        "22.4.4"
+      ],
+      "section_id": "extranet-7416#0000",
+      "status": "active",
+      "title": "2025 - 5 May - Draw check with fingers"
+    }
+  ],
+  "sha256": "e11357f55a07bc15b5b7bb15e1a5f2646a4f6baeb37f7df1b34cdfff5038beed",
+  "source_dir_id": "1073",
+  "source_path": "Interpretations/English/2023-2025",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2023-2025/2025_May_05_Draw_check_with_fingers.pdf",
+  "status": "active",
+  "title": "2025 - 5 May - Draw check with fingers",
+  "uploaded_at": "2025-12-08 06:56",
+  "version_date": "2025-05-05"
+}

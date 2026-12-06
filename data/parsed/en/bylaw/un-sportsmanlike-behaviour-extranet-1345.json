@@ -1,0 +1,51 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1345",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 3,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 2, Article 7.8.1.8.1, 7.8.1.8.2 and 7.8.1.8.3\n7.8.1.8.1\nUn-sportsmanlike conduct shall not be tolerated. Such\nconduct by an athlete or anyone deemed to be assisting an\nathlete shall result in disqualification of the athlete or the\nperson in question and may further result in suspension from\nfuture events.\n7.8.1.8.2\nAnyone who alters without authorization, or falsifies, a score,\nor knowingly has a score altered or falsified, shall be\ndisqualified.\n7.8.1.8.3\nArrows withdrawn from the target prior to the scores being\nconfirmed by the scorers shall score a miss (M) and a\nrepeated offence shall result in the athlete being disqualified.\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 3, Article 8.8.1.8.1, 8.8.1.8.2 and 8.8.1.8.3\n8.8.1.8.1\nUn-sportsmanlike conduct shall not be tolerated. Such\nconduct by an athlete or anyone deemed to be assisting an\nathlete shall result in disqualification of the athlete or the\nperson in question and may further result in suspension from\nfuture events.\n8.8.1.8.2\nAnyone who alters without authorization, or falsifies, a score,\nor knowingly has a score altered or falsified, shall be\ndisqualified.\n8.8.1.8.3\nArrows withdrawn from the target prior to the scores being\nconfirmed by the scorers shall score a miss (M) and a\nrepeated offence shall result in the athlete being disqualified.\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 4, Article 9.8.1.8.1, 9.8.1.8.2 and 9.8.1.8.3\n9.8.1.8.1\nUn-sportsmanlike conduct shall not be tolerated. Such\nconduct by an athlete or anyone deemed to be assisting an\nathlete shall result in disqualification of the athlete or the\nperson in question and may further result in suspension from\nfuture events.\n9.8.1.8.2\nAnyone who alters without authorization, or falsifies, a score,\nor knowingly has a score altered or falsified, shall be\ndisqualified.\n9.8.1.8.3\nArrows withdrawn from the target prior to the scores being\nconfirmed by the scorers shall score a miss (M) and a\nrepeated offence shall result in the athlete being disqualified.",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1345",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 3,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.8.1.8.1",
+        "7.8.1.8.2",
+        "7.8.1.8.3",
+        "7.8.1.8.1",
+        "Book 3, 8.8.1.8.1",
+        "8.8.1.8.2",
+        "8.8.1.8.3",
+        "8.8.1.8.1",
+        "Book 4, 9.8.1.8.1",
+        "9.8.1.8.2",
+        "9.8.1.8.3",
+        "9.8.1.8.1"
+      ],
+      "section_id": "extranet-1345#0000",
+      "status": "active",
+      "title": "Un-sportsmanlike Behaviour"
+    }
+  ],
+  "sha256": "7d397ce7d6a70af83cde32a154549b29e7540b46b22093132be6c461800b7d21",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk2_Art7.8.1.8.1_2_3_Bk3_Art8.8.1.8.1_2_3_Bk4_Art9.8.1.8.1_2_3_Un-sportsmanlike_Behaviour.pdf",
+  "status": "active",
+  "title": "Un-sportsmanlike Behaviour",
+  "uploaded_at": "2016-01-05 10:32",
+  "version_date": null
+}

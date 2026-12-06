@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1129",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2003-2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATION OF RULES – IR 04MAR01\n(refers to C&R Book 1, 1.16.7 to 1.16.10)\nBook 4, Art. 9.3.2.3\nA technical question was raised referring to Book 4, Art.9.3.2.3, regarding the serving on\nthe string of a barebow, which says in this article \".... must not in any way assist aiming\nthrough the use of  a peephole, marking or any other means.\"\nThere is, however, serving material on the market with white spots, which by twisting it\nwhen putting it on the string, might give a relative symetrical pattern. Such material was\nmentioned e.g. as BCY #62\nTechnical Committee response:\n(checked by the C&R Committee as being not contrary to existing rules or Congress\ndecisions)\nIt is the majority opinion of the FITA Technical Committee that the serving in question is\nlegal for the Bare Bow division of FITA. We cannot see where this type of serving\npresents any advantage to archers in this division in the ability to determine distance\nmarks or provide any aid in aiming.\nTechnical Committee, 1 March 2004\nINTERPRETATION DES REGLEMENTS – IR 04MAR01\n(se réfère au Livre 1 des C&R, 1.16.7 à 1.16.10)\nLivre 4, Art. 9.3.2.3\nUne question technique a été posée, se référant au Livre 4, Art. 9.3.2.3, concernant la\nfin du tranchefil d’un arc nu, cet article mentionnant qu’il ….. “ne peut en aucune\nmanière porter de repères, (par exemple un oeilleton) quels qu’ils soient pour servir\nd’aide à la visée”.\nIl existe cependant sur le marché des tranchefils avec des points blancs, qui, étant\nenroulés autour de la corde, pourraient donner un modèle relativement symétrique. Un\ntel matériel a été déjà mentionné, par exemple BCY n°62.\nRéponse du Comité Technique:\n(vérifiée par le Comité C&R comme n’étant pas contraire aux règlements existants ou\naux décisions du Congrès)\nL’opinion majoritaire du Comité Technique de la FITA est que le tranchefil en question\nest légal pour la division arc nu de la FITA. Nous voyons pas en quoi ce type de\ntranchefil présenterait un quelconque avantage pour les archers de cette division à\névaluer les distances, ou servirait à viser.\nLe Comité Technique, 1er mars 2004",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1129",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.16.7",
+        "1.16.10",
+        "Book 4, 9.3.2.3",
+        "1.16.7",
+        "9.3.2.3"
+      ],
+      "section_id": "extranet-1129#0000",
+      "status": "active",
+      "title": "Marking on the string of a barebow"
+    }
+  ],
+  "sha256": "75e218e0e248dc65054b2d652fa056aa672dce232aeed1107b3d99f844617750",
+  "source_dir_id": "143",
+  "source_path": "Interpretations/English/2003-2005",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2003-2005/Bk4_Art9.3.2.3_Marking_on_the_string_of_a_barebow.pdf",
+  "status": "active",
+  "title": "Marking on the string of a barebow",
+  "uploaded_at": "2015-12-14 15:59",
+  "version_date": null
+}

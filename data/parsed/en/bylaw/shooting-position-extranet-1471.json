@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1471",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 14 November 2010\nEffective as of 1 April 2011\nBook 3, Article 8.5.1.8 - new\n8.5.1.8\nNotwithstanding anything to the contrary above in Section 8.5.1,\nathletes may change shooting position by agreement of all\nathletes on the target butt, provided that all athletes on that\ntarget butt inform a judge prior to the beginning of a distance.\n14 November 2010\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1471",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 8.5.1.8",
+        "8.5.1.8",
+        "8.5.1"
+      ],
+      "section_id": "extranet-1471#0000",
+      "status": "active",
+      "title": "Shooting Position"
+    }
+  ],
+  "sha256": "39e1ea29b25c0531a62c010c085efcccb5f33901188c8d3c61ec06d4e025217b",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk3_Art8.5.1.8_Shooting_Position.pdf",
+  "status": "active",
+  "title": "Shooting Position",
+  "uploaded_at": "2016-01-19 10:02",
+  "version_date": null
+}

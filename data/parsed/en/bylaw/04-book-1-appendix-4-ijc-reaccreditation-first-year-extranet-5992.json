@@ -1,0 +1,50 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-5992",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "CONSTITUTION AND RULES FORM\nRequest for Bylaw, Interpretation or Editorial Change.\nPlease send to World Archery Office, attention Thomas AUBERT,\ntaubert@archery.org\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**) Editorial Change |\n| --- | --- |\n| 2. Submitted by: | Judges’ Committee |\n| 3. Capacity: | World Archery President Executive Board Member Member Association Continental Association Permanent Committee X |\n| 4. Date Submitted to WA Office: | April 28, 2022 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 1, Appendix 4, article 8.5.1 |\n| 6. Change Requested or Question: | Modify article 8.5.1 8.5.1 The candidates are subject to the World Archery Reaccreditation procedure, except for IJC who are first accredited in the year in which a reaccreditation process is conducted. |\n| 7. Reason(s): | The Judges’ Committee feels that IJC who are first accredited in the year in which the accreditation process is being conducted should not be subject to this process because, for obvious reasons, they cannot be expected to comply with the requisites laid out in articles 10.1.1; 10.1.2; and 10.1.5. When they apply to attend the IJC seminar they are complying with article 10.1.3. Article 10.1.4 is complied with when they pass a closed-book exam in the same year in which the judges going through the reaccreditation process take an open-book test. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\n** According to World Archery Constitution and Rules, Book 1 Chapter 1 Articles 1.16.7 to 1.16.10  – A 100.00 USD (one hundrerd US dollars) fee will be\ninvoiced according to World Archery Constitution and Rules, Book 1, Article 1.16.8. Fee will be added to yearly Member Association Fee invoice.",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-5992",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "2.1",
+        "8.5.1",
+        "10.1.1",
+        "10.1.2",
+        "10.1.5",
+        "10.1.3",
+        "10.1.4",
+        "6.6",
+        "1.16.7",
+        "1.16.10",
+        "Book 1, 1.16.8"
+      ],
+      "section_id": "extranet-5992#0000",
+      "status": "active",
+      "title": "04_Book 1__Appendix 4_IJC reaccreditation first year"
+    }
+  ],
+  "sha256": "fbc040234ca1c6c1bdc7182d415ad055a0fc0915e9b26bf5372d52a0393203bb",
+  "source_dir_id": "959",
+  "source_path": "Bylaws/English/2021-2023/06_-_July_postal_vote_-_effective_18_July_2022",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2021-2023/06_-_July_postal_vote_-_effective_18_July_2022/04_Book_1__Appendix_4_IJC_reaccreditation_first_year.pdf",
+  "status": "active",
+  "title": "04_Book 1__Appendix 4_IJC reaccreditation first year",
+  "uploaded_at": "2022-07-18 17:43",
+  "version_date": null
+}

@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1759",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 2, Article 7.2.5.13 (replace)\n7.2.5.13\nAn audio system and wireless radio\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1759",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.2.5.13",
+        "7.2.5.13"
+      ],
+      "section_id": "extranet-1759#0000",
+      "status": "active",
+      "title": "Audio Equipment"
+    }
+  ],
+  "sha256": "5ea0b1dc105905b37fc6384430fdc9e6ee94ad71fd4ca5ddcaad058b61abee65",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk2_Art7.2.5.13_Audio_Equipment.pdf",
+  "status": "active",
+  "title": "Audio Equipment",
+  "uploaded_at": "2016-01-25 15:39",
+  "version_date": null
+}

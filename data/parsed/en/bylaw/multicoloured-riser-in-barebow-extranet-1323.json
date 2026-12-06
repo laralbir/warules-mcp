@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1323",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 5, Article 11.10.3.1.1.1\n11.10.3.1.1.1 Multi-coloured bow risers, and trademarks located on\nthe inside of the upper and lower limb are permitted.\nHowever if the area within the sight window is\ncoloured in such a way that it could be used for\naiming, then it must be taped over.\n17 December 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1323",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 11.10.3.1.1"
+      ],
+      "section_id": "extranet-1323#0000",
+      "status": "active",
+      "title": "Multicoloured Riser in Barebow"
+    }
+  ],
+  "sha256": "f974551fb623e5117d8a64c10822a1bb9744269370269d9cbe0fa6c54551e222",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk5_Art11.10.3.1.1.1_Multicoloured_Riser_in_Barebow.pdf",
+  "status": "active",
+  "title": "Multicoloured Riser in Barebow",
+  "uploaded_at": "2016-01-05 09:14",
+  "version_date": null
+}

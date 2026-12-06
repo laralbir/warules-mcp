@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1314",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 4, Article 9.3.8.5\n9.3.8.5\nLongbow.\nIn addition to what is allowed for all divisions, thumb rings are allowed –\nprovided they do not incorporate any device to hold, draw and release the string.\nWhen shooting 1 finger must touch the nock of the arrow.\n17 December 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1314",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 9.3.8.5",
+        "9.3.8.5"
+      ],
+      "section_id": "extranet-1314#0000",
+      "status": "active",
+      "title": "Thumb Ring in Longbow"
+    }
+  ],
+  "sha256": "fae04d5473bf3e35a00ddb1c6461a1ea7470dc1c476eaab309886de3bec614e2",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk4_Art9.3.8.5_Thumb_Ring_in_Longbow.pdf",
+  "status": "active",
+  "title": "Thumb Ring in Longbow",
+  "uploaded_at": "2016-01-05 09:13",
+  "version_date": null
+}

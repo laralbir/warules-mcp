@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-3393",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11, Article 11.2.4\nClarification to Interpretation dated 13 February 2016\nOn February 13, 2016, the interpretation set forth below was approved by the\nConstitution and Rules Committee (“C&R”).  Subsequent to issuing this interpretation, a\nquestion arose as to whether or not the interpretation prohibits the release to be attached\nto the string before that arrow is placed on the string when the athlete is on the shooting\nline and the signal for shooting has been given. The Target Archery Committee has\nissued the clarification below.\nC&R has determined that the following clarification is not contrary to the existing rules\nor Congress decisions.\n13 February 2016 Response from the Target Archery Committee:\nIt is the decision of the Target Archery Committee that a release may not be left attached\nto the string before loading the arrow.  The Target Archery Committee does not believe\nthat there is a need for releases to be attached to the string of the bow until the arrow is\nready to be shot. Athletes are not allowed to nock their arrows, so they do not need to\n‘nock’ the release.  Additionally, since only certain releases can be attached to the string\nin the manner described above, allowing this activity would provide an unnecessary\nadvantage to those athletes using releases which can be attached.\nThe foregoing does not apply to Para-Archery where there is an existing interpretation to\npermit the use of a mouth release for athletes who have a classification which permits a\nmouth release. This requires the release aid to be permanently attached to the string.\nClarification:\nAfter the athlete is on the shooting line and the signal for shooting has been given, the\nrelease may be attached before the arrow is attached to the string.  The 13 February 2016\ninterpretation was in response to the situation where athletes were attaching the release\nduring the team rounds and alternating final matches before being on the shooting line or\nbefore the signal to shoot has been given.  For the avoidance of doubt, this interpretation\nfocuses only on when a release may be attached to the string and not when an arrow can\nbe attached to the string.  To the extent that the 13 February 2016 interpretation is in\nconflict with this clarification, this clarification controls.\nWorld Archery Constitution and Rules Committee, 13 August 2016\n13 August 2016\nINTERPRETATIONS OF RULES\n113419904.3",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-3393",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.2.4"
+      ],
+      "section_id": "extranet-3393#0000",
+      "status": "active",
+      "title": "Release on string clarification"
+    }
+  ],
+  "sha256": "6844067912b8aa29e6374594163fce09e46749e3de146e50fad76eb8a96e2ce7",
+  "source_dir_id": "63",
+  "source_path": "Interpretations/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2015-2017/Bk3_Art11.2.4_Release_on_string_clarification.pdf",
+  "status": "active",
+  "title": "Release on string clarification",
+  "uploaded_at": "2016-08-29 07:53",
+  "version_date": null
+}

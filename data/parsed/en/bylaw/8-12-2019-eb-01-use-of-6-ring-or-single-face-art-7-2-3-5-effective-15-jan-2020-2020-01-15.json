@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-4805",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "CONSTITUTION AND RULES FORM\nRequest for Bylaw, Interpretation or Editorial Change.\nPlease send to World Archery Office, attention Thomas AUBERT,\ntaubert@archery.org\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**) Editorial Change |\n| --- | --- |\n| 2. Submitted by: | C&R Committee |\n| 3. Capacity: | World Archery President Executive Board Member Member Association Continental Association Permanent Committee X |\n| 4. Date Submitted to WA Office: | 6/19/19 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 2, add New Article 7.2.3.5 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) 7.2.3.5 (to not renumber the other ones) The use of single or 6-ring faces in all other competitions is the choice of the organisers, who can allow the athletes in the same class and division to shoot on a different type of face. For World Championships and Other International Events the 6-ring face is mandatory except for W1. |\n| 7. Reason(s): | To permit the organizers to allow the use of a single or a 6-ring face where a specific face is not required. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\n** According to World Archery Constitution and Rules, Book 1 Chapter 1 Articles 1.16.7 to 1.16.10  – A 100.00 USD (one hundrerd US dollars) fee will be\ninvoiced according to World Archery Constitution and Rules, Book 1, Article 1.16.8. Fee will be added to yearly Member Association Fee invoice.\n35509634.1",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-4805",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.2.3.5",
+        "2.1",
+        "6.6",
+        "1.16.7",
+        "1.16.10",
+        "Book 1, 1.16.8"
+      ],
+      "section_id": "extranet-4805#0000",
+      "status": "active",
+      "title": "8.12.2019 EB 01 - Use of 6 ring or Single Face - Art 7.2.3.5 - Effective 15 Jan 2020"
+    }
+  ],
+  "sha256": "f63d4f50ffb7d06c88713d932c57753e3feb83b960b62d48db90d5858c19213d",
+  "source_dir_id": "643",
+  "source_path": "Bylaws/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2019-2021/8.12.2019_EB_01_-_Use_of_6_ring_or_Single_Face_-_Art_7.2.3.5_-_Effective_15_Jan_2020.pdf",
+  "status": "active",
+  "title": "8.12.2019 EB 01 - Use of 6 ring or Single Face - Art 7.2.3.5 - Effective 15 Jan 2020",
+  "uploaded_at": "2019-12-09 11:59",
+  "version_date": "2020-01-15"
+}

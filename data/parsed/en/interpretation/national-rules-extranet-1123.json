@@ -1,0 +1,47 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1123",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2003-2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATION OF RULES – IR 04APR01\n(refers to C&R Book 1, 1.16.7 to 1.16.10)\nBook 1, Art. 5.5 and national rules\nThe question has been raised by a Member Association to what degree the rules of the national\nfederations may differ from FITA rules, in particular how far to go in order to fulfill Book 1, Art. 5.5\nC&R Committee response:\nFITA as a rule does not interfere with the internal rules of a national federation taking for granted\nthat Article 1.4.1 of the FITA Constitution is respected.\nFor national purposes a country may define its own rules, disciplines, classes, divisions, national\nrecords, national awards, national championships etc. The FITA rules may serve as guidelines\nbut are not obligatory. It is advisable to follow them, however, to avoid difficulties for competitors\nwhen they are shooting abroad or for FITA purposes.\nThe matter is different when you shoot for FITA purposes, FITA records, FITA awards, when you\nparticipate in FITA Championships. In those cases you will have to follow the FITA rules.\nIn the case of FITA Championships the FITA Rules will have to be followed to the letter.\nIn the case of records and awards FITA Rules must be respected (see articles 4.8, 5.5, 6.4.6). It\nis essential to follow to the letter those FITA rules that guarantee that athletes at different places,\nin different countries follow the same shooting rules to avoid any advantages or disadvantages.\nC&R Committee, 6 April 2004\nINTERPRETATION DES REGLEMENTS – IR 04APR01\n(se réfère au Livre 1 des C&R, 1.16.7 à 1.16.10)\nLivre 1, Art. 5.5 et règlements nationaux\nUne question a été posée par une Association Membre concernant jusqu’à quel point les\nrèglements des fédérations nationales peuvent différer des règlements de la FITA, en particulier\njusqu’où aller pour être en conformité avec le Livre 1, Art. 5.5.\nRéponse du Comité C&R:\nEn règle générale, la FITA n’intervient pas dans les règlements internes d’une fédération\nnationale, sous réserve que l’Article 1.4.1 de la Constitution de la FITA soit respecté.\nAu plan national, un pays peut définir ses propres règlements, disciplines, classes, divisions,\nrecords nationaux, distinctions nationales, championnats nationaux, etc. Les règles de la FITA\npeuvent être indicatives, mais ne sont pas obligatoires. Cependant il est recommandé de les\nsuivre, afin d’éviter des difficultés aux compétiteurs lorsqu’ils concourent à l’étranger dans le\ncadre de la FITA.\nLa situation est différente pour les tirs dans le cadre de la FITA, les records FITA, les distinctions\nFITA, les championnats FITA. Dans ces cas, les règles de la FITA doivent être appliquées.\nDans le cas des Championnats de la FITA les règles de la FITA doivent être suivies à la lettre.\nDans le cas des records et des distinctions, les règles de la FITA doivent être respectées (voir\narticles 4.8, 5.5, 6.4.6). Il est essentiel de suivre à la lettre les règles de la FITA qui garantissent\nque les athlètes en différents endroits, en différents pays, suivent les mêmes règles de tir afin\nd’éviter quelconque avantage ou désavantage.\nLe Comité C&R, 6 avril 2004",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1123",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.16.7",
+        "1.16.10",
+        "Book 1, 5.5",
+        "1.4.1",
+        "4.8",
+        "5.5",
+        "6.4.6",
+        "1.16.7"
+      ],
+      "section_id": "extranet-1123#0000",
+      "status": "active",
+      "title": "National rules"
+    }
+  ],
+  "sha256": "e7d0abc267e06bdb553202494d17b118acac2a52313c0d26795de0e3f9232c83",
+  "source_dir_id": "143",
+  "source_path": "Interpretations/English/2003-2005",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2003-2005/Bk1_Art5.5_National_rules.pdf",
+  "status": "active",
+  "title": "National rules",
+  "uploaded_at": "2015-12-14 15:59",
+  "version_date": null
+}

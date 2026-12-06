@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-192",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Chapter 22, Article 22.7.5\nThe Italian Archery Federation has requested an interpretation as\nto whether, during 3D competition, an athlete may take with him (while\ncompeting) animal pictures/photos specifying in which 3D target Group\nthe animals are included (1, 2, 3 or 4)?\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the\nterms of reference of the Field Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules or\nCongress decisions.\nResponse from the Field Committee:\nIn the opinion of the Field Committee, an athlete who carries with him, while competing,\npictures/photos which specify the 3D target group in which the animals are included would assist\nthe athlete in determining the distance of the target.  This would violate Book 4, Article 22.7 and\n22.7.5 which provide as follows:\n22.7. For athletes of all divisions the following equipment is not permitted:\n***\n22.7.5. Any written memoranda or electronic storage device that may be used for calculating\nangles, and distances apart from notes of the athlete’s normal sight marks, the recording of the\npresent personal scores or any part of the World Archery Rules.\nAccordingly, such pictures/photos are not permitted.\nThis interpretation is limited to the specific question of whether or not an athlete can have in his\npossession pictures of 3D targets which specify the applicable 3D target Group of the target.\nWorld Archery Field Committee, 25 February 2014\nApproved by the World Archery C&R Committee, 25 February 2014\n2\\\\u8 February  2014\nINTERPRETATIONS OF RULES\n11513838.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-192",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.7.5",
+        "Book 4, 22.7",
+        "22.7"
+      ],
+      "section_id": "extranet-192#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - 3D pictures of animals groupings"
+    }
+  ],
+  "sha256": "b3f566e2baf511cfedf9d8fb8ea58c8e262edcc45b7719c396d4500f25a49dad",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk4_Art22.7.5_3D_pictures_of_animals_groupings.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - 3D pictures of animals groupings",
+  "uploaded_at": "2022-08-23 11:46",
+  "version_date": null
+}

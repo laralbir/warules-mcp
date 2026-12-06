@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1583",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 8 October 2005\nEffective as of 1 April 2006\nBook 2, Article 7.2.4.1\n7.2.4.1\nIn the event of a small discrepancy between the acoustic and the\nvisual time control equipment, the acoustic time control\nequipment will take precedence.\nApril 1st, 2006\nADDENDUM\n11",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1583",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.2.4.1",
+        "7.2.4.1"
+      ],
+      "section_id": "extranet-1583#0000",
+      "status": "active",
+      "title": "Time control equipment - Outdoor Target"
+    }
+  ],
+  "sha256": "9ebc5a1e08a4f40547ee07a198ce880119f10fe2fd2266622cf1cd6d3c32abb9",
+  "source_dir_id": "171",
+  "source_path": "Bylaws/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2005-2007/Bk2_Art7.2.4.1_Time_control_equipment_-_Outdoor_Target.pdf",
+  "status": "active",
+  "title": "Time control equipment - Outdoor Target",
+  "uploaded_at": "2016-01-25 15:29",
+  "version_date": null
+}

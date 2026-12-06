@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-2406",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11, Article 11.2.4\nThe South African Archery Association has requested an interpretation as to whether a\nrelease aid may be attached to a string before the athlete is to shoot his/her arrow and\nleft hanging there so that when it is that athlete’s turn to shoot he/she can load the arrow\nand simply take hold of the release aid and draw the box.  This question becomes\nrelevant in Final Matches with alternate shooting or Team Events.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Target Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Target Committee:\nIt is the decision of the Target Committee that a release may not be left attached to the\nstring before loading the arrow.  The Target Committee does not believe that there is a\nneed for releases to be attached to the string of the bow until the arrow is ready to be shot.\nAthletes are not allowed to nock their arrows, so they do not need to ‘nock’ the release.\nAdditionally, since only certain releases can be attached to the string in the manner\ndescribed above, allowing this activity would provide an unnecessary advantage to those\nathletes using releases which can be attached.\nThe foregoing does not apply to Para-Archery where there is an existing interpretation to\npermit the use of a mouth release for athletes who have a classification which permits a\nmouth release. This requires the release aid to be permanently attached to the string.\nWorld Archery Constitution and Rules Committee, 13 February 2016\n13 February 2016\nINTERPRETATIONS OF RULES\n113009027.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-2406",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.2.4"
+      ],
+      "section_id": "extranet-2406#0000",
+      "status": "active",
+      "title": "Release on string"
+    }
+  ],
+  "sha256": "6d0e94847c702db761d7bd2ddfbab52a726f1722f6b7b9fa299123e4f11eea62",
+  "source_dir_id": "63",
+  "source_path": "Interpretations/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2015-2017/Bk3_Art11.2.4_Release_on_string.pdf",
+  "status": "active",
+  "title": "Release on string",
+  "uploaded_at": "2016-04-11 08:18",
+  "version_date": null
+}

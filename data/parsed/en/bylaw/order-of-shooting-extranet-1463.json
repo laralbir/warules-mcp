@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1463",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 29 August 2009\nEffective as of 1 April 2010\nBook 2, Article 7.5.2.1\n7.5.2.1\nIn the Qualification Round the two or three athletes will shoot\nsimultaneously on the same target butt. At the 2 longer distances\nThey will shoot ends of six arrows and at the 2 shorter distances\nthey will shoot ends of three.\n26 November 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1463",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.5.2.1",
+        "7.5.2.1"
+      ],
+      "section_id": "extranet-1463#0000",
+      "status": "active",
+      "title": "Order of Shooting"
+    }
+  ],
+  "sha256": "8a0be644904e3fe5b38de1645f700f02171f864d632ffbc3372dfa383aa1d489",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk2_Art7.5.2.1_Order_of_Shooting.pdf",
+  "status": "active",
+  "title": "Order of Shooting",
+  "uploaded_at": "2016-01-19 10:02",
+  "version_date": null
+}

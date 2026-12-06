@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-4806",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "CONSTITUTION AND RULES FORM\nRequest for Bylaw, Interpretation or Editorial Change.\nPlease send to World Archery Office, attention Thomas AUBERT,\ntaubert@archery.org\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**) Editorial Change |\n| --- | --- |\n| 2. Submitted by: | Judges’ Committee |\n| 3. Capacity: | World Archery President Executive Board Member Member Association Continental Association Permanent Committee X |\n| 4. Date Submitted to WA Office: | July 17, 2019 |\n| 5. Book, Chapter, Article: | • Book 3 Article 14.5.2.2., Bullet 2 |\n| 6. Change Requested or Question: | 14.5.2.2. Individuals: • A single arrow shoot-off for score in Indoor and Outdoor; • For Outdoor, if both archers score a 10 (recurve, barebow and W1) or X (compound) on their first shoot-off arrow, then the match would be considered a tie and a second shoot-off arrow will be needed to resolve the match; |\n| 7. Reason(s): | Under the current rules, for W1 Category, there is no mention of what should be considered as a tied score in a 1st shoot-off. W1 is a category where the archers can use both recurve and compound and hence this clarification is needed. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\n** According to World Archery Constitution and Rules, Book 1 Chapter 1 Articles 1.16.7 to 1.16.10  – A 100.00 USD (one hundrerd US dollars) fee will be\ninvoiced according to World Archery Constitution and Rules, Book 1, Article 1.16.8. Fee will be added to yearly Member Association Fee invoice.",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-4806",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "14.5.2.2",
+        "Book 3, 14.5.2.2",
+        "6.6",
+        "1.16.7",
+        "1.16.10",
+        "Book 1, 1.16.8"
+      ],
+      "section_id": "extranet-4806#0000",
+      "status": "active",
+      "title": "8.12.2019 EB 02 - Shoot-off for W1 - Art 14.5.2.2. - Effective 15 Jan 2020"
+    }
+  ],
+  "sha256": "ff442e8a7cf20115146c506d3a8be5b7c11b75cf81ac7bc05a06940e3804846d",
+  "source_dir_id": "643",
+  "source_path": "Bylaws/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2019-2021/8.12.2019_EB_02_-_Shoot-off_for_W1_-_Art_14.5.2.2._-_Effective_15_Jan_2020.pdf",
+  "status": "active",
+  "title": "8.12.2019 EB 02 - Shoot-off for W1 - Art 14.5.2.2. - Effective 15 Jan 2020",
+  "uploaded_at": "2019-12-09 11:59",
+  "version_date": "2020-01-15"
+}

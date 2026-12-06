@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-6542",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Please send to World Archery Office, attention Siret LUIK,\nsluik@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) x Interpretation (**)  Editorial Change  |\n| --- | --- |\n| 2. Submitted by: | PARA-ARCHERY COMMITTEE |\n| 3. Capacity: | World Archery President  Executive Board Member  Member Association  Continental Association  Permanent Committee x |\n| 4. Date Submitted to WA Office: | 10 NOV 2023 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) BOOK 3 – CHAPTER 21 |\n| 6. Change Requested or Question: | 21.12.4 There shall be a space of not less than 90 cms (35.5 inches) between each tactile stand (measured from the nearest point of each stand). The size of the tactile sight may not exceed 2 cms in any direction and shall only be in contact with the back of the athlete's hand, between the wrist and the base of the fingers. It can sit between the knuckles but not between the fingers. |\n| 7. Reason(s): | Following the last championships and the growing number of VI archers on the shooting line, the judging of some points has been raised as being too complicated. The specific issue is around the position of the tactile sight on the “back of the hand”. The committee agreed that allowing archers to use the area between the knuckles may help to improve more accuracy in shooting and does not impact fairness as all VI archers will have the same advantage. It is proposed to change the definition by a zone, to be “on the back of the hand, between the wrist and the base of the fingers” (not between the fingers). |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\nPlease send to World Archery Office, attention Siret LUIK,\nsluik@archery.sport\nAcknowledgement with date of receipt will be sent in return.\nComments\n(Support) The TAC yields to those that are familiar with the details of\ntactile sights and hand positions.  (In general, as target archery\ngeneralists, we wonder why there are tactile sight hand contact area\nlimits and wonder if archery aiming “anywhere” on the hand is\nconsistent with target archery.)\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-6542",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "2.1",
+        "21.12.4",
+        "6.6"
+      ],
+      "section_id": "extranet-6542#0000",
+      "status": "active",
+      "title": "09-P0ARA - BYLAW VI ARCHERS - NOV 2023"
+    }
+  ],
+  "sha256": "b87ff15a321e48c8ebd3e1f146b269d2e701340b69939d72cf4d9c4a4fc70bf5",
+  "source_dir_id": "1107",
+  "source_path": "Bylaws/English/2023-2025/02_EB_Antalya_16_December_2023",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2023-2025/02_EB_Antalya_16_December_2023/09-P0ARA_-_BYLAW_VI_ARCHERS_-_NOV_2023.pdf",
+  "status": "active",
+  "title": "09-P0ARA - BYLAW VI ARCHERS - NOV 2023",
+  "uploaded_at": "2024-01-31 21:31",
+  "version_date": null
+}

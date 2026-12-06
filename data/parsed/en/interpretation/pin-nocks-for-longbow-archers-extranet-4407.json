@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-4407",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2017-2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 4, Chapter 22, Article 22.5.6\nARCHERY GB has requested an interpretation as to whether the outsert pin nock system,\nas shown in the photographs are allowed in the Longbow Discipline for 3D Archery?\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee after consultation with the\nField and 3D Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the outsert pin nock system\nfor wood arrows is legal for use in the Longbow division of World Archery.   As\nclarification for use, the outsert nock system must attach directly to the wood shaft and\nmay not in any way contact the fletching of the shaft.\nWorld Archery Technical Committee, June 2, 2018\nApproved by the World Archery C&R Committee, July 4, 2018\n4 July 2018\n4 July 2018",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-4407",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.5.6"
+      ],
+      "section_id": "extranet-4407#0000",
+      "status": "active",
+      "title": "Pin nocks for longbow archers"
+    }
+  ],
+  "sha256": "435393fcfcb313c84a1cb9e7a98df15c0a83ff3f47e2ab5bb53807c8a451a294",
+  "source_dir_id": "546",
+  "source_path": "Interpretations/English/2017-2019",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2017-2019/Bk4_Art22.5.6_Pin_nocks.pdf",
+  "status": "active",
+  "title": "Pin nocks for longbow archers",
+  "uploaded_at": "2018-07-12 06:55",
+  "version_date": null
+}

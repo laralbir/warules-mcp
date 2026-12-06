@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-885",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Article 22\nThe Spanish Judge Committee has requested an interpretation as to whether (i) a\nlongbow may be used in the Instinctive or Barebow divisions, (ii) an instinctive bow may\nbe used in the Barebow division, (iii) a barebow may be used in the Rrecurve division\nand (iv) bows permitted in the Longbow division, Instinctive Bow division, Barebow\ndivision, or Recurve division may compete in the Compound division?\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee after consultation with the\nField Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\n1) A longbow may be used in the Instinctive Bow division as well as in the Barebow\nDivision. There are no restrictions in these classes that would disallow such\nequipment.\n2) An instinctive bow may be used in the Barebow division.\n3) A longbow or instinctive bow or barebow may be used in the Recurve division.\n4) None of the bows permitted in the Longbow division, Instinctive Bow division, Barebow\ndivision, or Recurve division may be used in the Compound division. Within all of these\ndivisions, there is a consistency of how each bow is used and shot other than with respect\nto compound bows. None of these bows are mechanically aided and all are released with\nfingers other than compound bows. The compound bow, as described in Book 4, Article\n22.2.1, is a completely different type of bow than the other bows listed and is not used in\na consistent way to the non-mechanical bows noted here.\nWorld Archery Technical Committee, 22 January 2013\nApproved by the World Archery C&R Committee, 22 January 2013\n22 January 2013\nINTERPRETATIONS OF RULES\n10699268.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-885",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 22.2.1"
+      ],
+      "section_id": "extranet-885#0000",
+      "status": "active",
+      "title": "Longbow (January 2013)"
+    }
+  ],
+  "sha256": "88ca1226bd6893ae1a2df97b84ae23901bc4b0f151888eb0abcef4ae4b76cbd7",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk4_Art22.5.1_22.5.1.1_Longbow_Jan13.pdf",
+  "status": "active",
+  "title": "Longbow (January 2013)",
+  "uploaded_at": "2015-08-24 14:00",
+  "version_date": null
+}

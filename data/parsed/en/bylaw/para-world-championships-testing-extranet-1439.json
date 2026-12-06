@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1439",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 14 November 2010\nEffective as of 1 April 2011\nBook 1, Appendix 5, Article 5.7.1.2\n5.7.1.2\nAt World Archery Youth, Para-Archery and Field Championships there shall be a\nminimum of 15 tests of which the following are mandatory:\n14 November 2010\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1439",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "5.7.1.2"
+      ],
+      "section_id": "extranet-1439#0000",
+      "status": "active",
+      "title": "Para World Championships Testing"
+    }
+  ],
+  "sha256": "a60324a1ec81e92c9ca626953198759d721aac8c5253ed5928b212105795ddda",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk1_App5_Art5.7.1.2_Para_World_Championships_Testing.pdf",
+  "status": "active",
+  "title": "Para World Championships Testing",
+  "uploaded_at": "2016-01-19 10:01",
+  "version_date": null
+}

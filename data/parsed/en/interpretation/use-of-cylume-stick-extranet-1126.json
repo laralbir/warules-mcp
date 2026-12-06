@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1126",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2003-2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATION OF RULES – IR 04SEP02\n(refers to C&R Book 1, 1.16.7 to 1.16.10)\nBook 2, Art. 7.3.1.5.3, use of cylume stick\nThe question was raised by a Member Association on the ruling on use of a chemical\nilluminating substance on a sight.\nResponse from the Technical Committee\nIt is the majority opinion of the Technical Committee that the\nCylume stick used for illuminating a fiber optic pin for indoor\nshooting is legal for use in the Compound division under rule 8.3.2,\nbut not legal for the recurve division.\nIn addition, it is the opinion of the Chairman of this committee\nthat the Cylume stick should be encased in a housing that covers the\nlight but offers a small hole through which the fiber optic rod can be\nplaced to provide illumination. The reason for encasing the Cylume\nstick is that it may very well be a hindrance to other archers on the shooting line.\nTechnical Committee, 24 September 2004\nApproved by Constitution and Rules Committee, 7 November 2004\nINTERPRETATION DES REGLEMENTS – IR 04SEP02\n(se réfère au Livre 1 des C&R, 1.16.7 to 1.16.10)\nLivre 2, Art. 7.3.1.5.3, utilisation de source lumineuse chimique\nUne question a été posée par une Association membre sur le règlement concernant\nl’utilisation d’une substance lumineuse chimique sur un viseur.\nRéponse du Comité technique\nL’opinion majoritaire du Comité Technique est que, lors des tirs en salle, les substances\nchimiques lumineuses  utilisées pour illuminer une fibre optique sont légales dans la\ndivision arc à poulies, selon l’article 8.3.2, mais ne sont pas légales dans la division\nclassique.\nDe plus, l’opinion du Président du Comité est que la source lumineuse doit être\nenfermée, de façon a être masquée, avec juste un petit trou à travers lequel le rayon de\nfibre optique puisse fournir la lumière. La raison pour laquelle la source lumineuse doit\nêtre enfermée est qu’elle pourrait être une gêne pour les autres archers sur la ligne de\ntir.\nLe Comité Technique, 24 septembre 2004\nApprouvé par le Comité Constitution et Règlements, 7 novembre 2004",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1126",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.16.7",
+        "1.16.10",
+        "Book 2, 7.3.1.5.3",
+        "8.3.2",
+        "1.16.7",
+        "7.3.1.5.3"
+      ],
+      "section_id": "extranet-1126#0000",
+      "status": "active",
+      "title": "Use of cylume stick"
+    }
+  ],
+  "sha256": "63e66c1cb0c59f7b5c420d0f15a3bfcd9409190eaf73be7cf05cb8834a4ea46d",
+  "source_dir_id": "143",
+  "source_path": "Interpretations/English/2003-2005",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2003-2005/Bk2_Art7.3.1.5.3_Use_of_cylume_stick.pdf",
+  "status": "active",
+  "title": "Use of cylume stick",
+  "uploaded_at": "2015-12-14 15:59",
+  "version_date": null
+}

@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1200",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 1, Chapter 3, Article 3.11.1,1\nA question was been raised by a Council Member on how many Judges are required for\nArrowhead Field Tournaments.\nResponse from the Judges Committee and the Field Archery Committee, in\ncoordination with the C&R Committee:\nThe Field Committee, the Judge Committee and the C&R Committee are unanimous that\nthe World Championship rules 3.11.1.1 and the rules of 9.9.1.1 apply to major\ninternational events only. Since many decisions are made by the archers themselves now\nfor normal FITA Arrowhead Tournaments (FITA Award tournament) the required\nnumber of judges can be reduced.\nTo allow proper tournament control and give flexibility to the organizers a minimum of 3\njudges per course of 24 targets, or 1 judge per 8 targets is sufficient.\nFor local tournaments the rules of the Member Association apply.\nJudge Committee, 14 May 2006\nField Archery Committee, 16 May 2006\nCoordinated and approved by C&R Committee, 22 May 2006\nBook 4, Chapter 9, Article 9.9.1.1\nA question was been raised by a Council Member on how many Judges are required for\nArrowhead Field Tournaments.\nResponse from the Judges Committee and the Field Archery Committee, in\ncoordination with the C&R Committee:\nThe Field Committee, the Judge Committee and the C&R Committee are unanimous that\nthe World Championship rules 3.11.1.1 and the rules of 9.9.1.1 apply to major\ninternational events only. Since many decisions are made by the archers themselves now\nfor normal FITA Arrowhead Tournaments (FITA Award tournament) the required\nnumber of judges can be reduced.\nTo allow proper tournament control and give flexibility to the organizers a minimum of 3\njudges per course of 24 targets, or 1 judge per 8 targets is sufficient.\nFor local tournaments the rules of the Member Association apply.\nJudge Committee, 14 May 2006\nField Archery Committee, 16 May 2006\nCoordinated and approved by C&R Committee, 22 May 2006",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1200",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "3.11.1",
+        "3.11.1.1",
+        "9.9.1.1"
+      ],
+      "section_id": "extranet-1200#0000",
+      "status": "active",
+      "title": "Number of Judges at Arrowhead Field Tournament"
+    }
+  ],
+  "sha256": "57f22e83879e1d5b74eb20fa871617807583ee38d7582dc3cc5d591f8e7e62d6",
+  "source_dir_id": "142",
+  "source_path": "Interpretations/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2005-2007/Bk1_Art3.11.1.1_Bk4_Art9.9.1.1_Number_of_Judges_at_Arrowhead_Field_Tournament.pdf",
+  "status": "active",
+  "title": "Number of Judges at Arrowhead Field Tournament",
+  "uploaded_at": "2015-12-17 12:50",
+  "version_date": null
+}

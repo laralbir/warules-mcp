@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1803",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 4 July 2007\nEffective as of 1 January 2008\nBook 2, Article 8.6.4.2 :\n8.6.4.2\nFor Elimination Rounds, scorecards shall be signed by the two\nathletes in the match, denoting that both athletes agree with the\nvalue of each arrow, the total sum, the number of 9s and the\nresult of the match. The scorer and the archers are responsible\nfor completely filled in scorecards (9s; 10s; totals, signatures).\nAny information missing on the scorecard will be considered as\nnon-existing (0) for rankings.\nJanuary 1st, 2008\nADDENDUM",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1803",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 8.6.4.2",
+        "8.6.4.2"
+      ],
+      "section_id": "extranet-1803#0000",
+      "status": "active",
+      "title": "Scoring"
+    }
+  ],
+  "sha256": "bec67957da49368acdc16a2569df6d0e2f9517de98aff971173368319031cf1b",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk3_Art8.6.4.2_Scoring.pdf",
+  "status": "active",
+  "title": "Scoring",
+  "uploaded_at": "2016-01-25 15:40",
+  "version_date": null
+}

@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-6537",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Please send to World Archery Office, attention Siret LUIK,\nsluik@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**)  Editorial Change  |\n| --- | --- |\n| 2. Submitted by: |  |\n| 3. Capacity: | World Archery President  Executive Board Member  Member Association  Continental Association  Permanent Committee X |\n| 4. Date Submitted to WA Office: | 18/10/2023 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) 21.12.8.3 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) 21.12.8.3. The VI Olympic Round is shot at 30m on the 80cm target face. The Elimination and Final Rounds consist of: • The Elimination Round, in which the top 104 athletes (mandatory for World Archery Championships) are seeded according to their positions in the Qualifying Round (see Appendix 3, Book 2 - Match Play Charts). They shoot a series of matches in groups, each match consisting of the best of five sets of three arrows. • The Finals Round, in which the eight athletes remaining from the Elimination round shoot individual matches, each match consisting of the best of five sets of three arrows, culminating in the gold Medal match. At World Archery Championships the matches shall be shot one after the other. The athletes shall shoot alternately one arrow at a time. • The format may be amended to fit special stadiums and locations that are very attractive for archery. It is necessary to notify Member Associations at least one year in advance of the event; |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\nPlease send to World Archery Office, attention Siret LUIK,\nsluik@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n| 7. Reason(s): | The Judge Committee have indentified that the rules for the VI Olympic Round omitted the system used – i.e. Set system with 5 sets of three arrows. In order to keep consistency with VI Rules, the request is to add the text in red to the current rule 21.12.8.3 so that it is clear how the VI Olympic Round should be shot. The Judge Committee see this as an editorial change only, as it is effectively adding missing information. The wording in Rule 4.5.1.2 has been used to draft the above change. The Judge Committee have discussed this proposal already with C&R and Para Committee. TAC: (Support) The TAC understands that the bylaw change helps to provide consistency in formats between Para and Non Para events. We support promoting consistency. Athletes committee. No comment Medical committee; no comment |\n| --- | --- |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-6537",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "21.12.8.3",
+        "2.1",
+        "6.6",
+        "4.5.1.2"
+      ],
+      "section_id": "extranet-6537#0000",
+      "status": "active",
+      "title": "02-ByLaw - Bk3 Art 21.12.8.3 VI Olympic Round"
+    }
+  ],
+  "sha256": "bc461d53b114a1da5535b27410c10035e5c49f3ce3163588bc13619ad15607f1",
+  "source_dir_id": "1107",
+  "source_path": "Bylaws/English/2023-2025/02_EB_Antalya_16_December_2023",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2023-2025/02_EB_Antalya_16_December_2023/02-ByLaw_-_Bk3_Art_21.12.8.3_VI_Olympic_Round.pdf",
+  "status": "active",
+  "title": "02-ByLaw - Bk3 Art 21.12.8.3 VI Olympic Round",
+  "uploaded_at": "2024-01-31 21:31",
+  "version_date": null
+}

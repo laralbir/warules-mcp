@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-829",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 2, article 7.3.1.1.1 (and Book 3, article 8.3.1.1.1)\nThe Norwegian Archery Federation has requested an interpretation on whether it would\nbe permissible to have advertisement on the risers.\nThe Constitution and Rules Committee finds the question presented to be within terms of\nreference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation\nof the Technical Committee is not contrary to the existing rules or Congress decisions.\nResponse from the Technical Committee:\nThe Technical Committee sees no advantage for the Recurve Division by having writing\non the riser and do not feel that it would constitute an additional aid in aiming.\nThe Technical Committee\nconsiders advertising on the\nriser to be legal in the\nCompound and the Recurve\nDivision, but not legal in the\nBare Bow, Long Bow or\nInstinctive Bow Division\nwithout the face side of the\nriser (side facing the archer)\nbeing taped over as is\ncurrently\npracticed\nfor\nmarks,\nblemishes,\nlaminations,\netc.,\nwhich\ncould be used as sighting\nreferences.\nFITA Technical Committee, 2 April 2010\nApproved by the FITA C&R Committee, 12 April 2010\n12 April 2010\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-829",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.3.1.1.1",
+        "Book 3, 8.3.1.1.1"
+      ],
+      "section_id": "extranet-829#0000",
+      "status": "active",
+      "title": "Advertisement on Risers"
+    }
+  ],
+  "sha256": "3e465ba35733a6979dae8b6d707b06404a084c9bd148b8027a02f2faf8bb0a5f",
+  "source_dir_id": "98",
+  "source_path": "Interpretations/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2009-2011/Bk2_Art7.3.1.1.1_Bk3_Art8.3.1.1.1_Advertisement_on_Risers.pdf",
+  "status": "active",
+  "title": "Advertisement on Risers",
+  "uploaded_at": "2015-08-20 13:32",
+  "version_date": null
+}

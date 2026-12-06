@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1203",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 3,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 2, Article 7.3.1.9.3\nA question was raised by a Member Association on the use of iris lense:\n“May an archer use an adjustable iris lense system (like the adjustable opening of a\ncamera) on his shooting glass for his aiming eye?\nResponse from the Technical Committee:\nThe FITA Technical Committee agrees unanimously that the use of an adjustable iris\nlense on the shooting glass is not legal.\nTechnical Committee, 24 February 2006\nApproved by C&R Committee, 27 April 2006\nBook 3, Article 8.3.2.9.3\nA question was raised by a Member Association on the use of iris lense:\n“May an archer use an adjustable iris lense system (like the adjustable opening of a\ncamera) on his shooting glass for his aiming eye?\nResponse from the Technical Committee:\nThe FITA Technical Committee agrees unanimously that the use of an adjustable iris\nlense on the shooting glass is not legal.\nTechnical Committee, 24 February 2006\nApproved by C&R Committee, 27 April 2006\nBook 4, Article 9.3.9.1.2\nA question was raised by a Member Association on the use of iris lense:\n“May an archer use an adjustable iris lense system (like the adjustable opening of a\ncamera) on his shooting glass for his aiming eye?\nResponse from the Technical Committee:\nThe FITA Technical Committee agrees unanimously that the use of an adjustable iris\nlense on the shooting glass is not legal.\nTechnical Committee, 24 February 2006\nApproved by C&R Committee, 27 April 2006",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1203",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 3,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.3.1.9.3",
+        "Book 3, 8.3.2.9.3",
+        "Book 4, 9.3.9.1.2"
+      ],
+      "section_id": "extranet-1203#0000",
+      "status": "active",
+      "title": "Use of iris lens system"
+    }
+  ],
+  "sha256": "b507ef75bba759acc5cfbc71336db435c220dc5eccb60061904e0b9a4051ae3f",
+  "source_dir_id": "142",
+  "source_path": "Interpretations/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2005-2007/Bk2_Art7.3.1.9.3_Bk3_Art8.3.2.9.3_Bk4_Art9.3.9.1.2_Use_of_iris_lens_system.pdf",
+  "status": "active",
+  "title": "Use of iris lens system",
+  "uploaded_at": "2015-12-17 12:50",
+  "version_date": null
+}

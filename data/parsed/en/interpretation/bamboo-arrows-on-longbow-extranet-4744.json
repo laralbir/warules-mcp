@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-4744",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Chapter 22, Article 22.5.6.1\nThe Swedish Archery Federation has requested an interpretation as to whether arrows\nconstructed of bamboo are permitted in the Longbow division of World Archery.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nBamboo may be considered the same as wood in the Longbow division of World\nArchery. The Technical Committee sees no advantage in using bamboo arrows over\nwooden arrows and are therefore allowed to be used in the Longbow Division. Both are\nnatural materials that grow in nature and have been traditionally used in the practice of\narchery for hundreds of years.\nWorld Archery Technical Committee, 12 August 2019\nApproved by the World Archery C&R Committee, 14 August 2019\n14 August  2019\nINTERPRETATIONS OF RULES\n35768000.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-4744",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.5.6.1"
+      ],
+      "section_id": "extranet-4744#0000",
+      "status": "active",
+      "title": "Bamboo Arrows On Longbow"
+    }
+  ],
+  "sha256": "fe54104e46d4a32b4344e3f443f07b994d559465a272c721b65e0d860c5f2d16",
+  "source_dir_id": "613",
+  "source_path": "Interpretations/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2019-2021/Bk4_Art22.5.6.1_Bamboo_Arrows_On_Longbow.pdf",
+  "status": "active",
+  "title": "Bamboo Arrows On Longbow",
+  "uploaded_at": "2019-09-09 13:23",
+  "version_date": null
+}

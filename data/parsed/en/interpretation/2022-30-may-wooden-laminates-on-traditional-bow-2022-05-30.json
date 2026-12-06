@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-5959",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 3,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Chapter 22, Article 22.4.1 as supplemented by Interpretation\ndated January 21, 2022\nWorld Archery Norway has requested an interpretation as to what is required if a riser in the\nTraditional Division has wood laminates and how do the rules apply to certain risers.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the\nterms of reference of the Technical Committee with consultation with the Field and 3D Archery\nCommittee.\nC&R has determined that the following interpretation is not contrary to the existing rules or\nCongress decisions.\nThe following is the majority decision of the Technical Committee:\nIf the riser is not made entirely from wood, then it must contain wood laminates that run the entire\nlength of the riser. For the wood laminates to be considered as running through the entire length\nof the riser, the wood laminates must begin and end where the limbs are mounted. The wood\nlaminates may be broken by the shaping and cutting out of the grip. The wood laminates must be\nan integral part of the original construction of the riser and cannot be a cosmetic addition.\nAs a visual guideline for judging risers for the Traditional Division, the photographs below provide\na review of the types of risers that should be allowed or disallowed.\nPhotograph\n#1\nshows\nfour\ndifferent risers. All of the risers\nshown have full length vertically\nlaminated\nwood\nwithin\nthe\nstructure. All of these risers\nconform to the rules and are legal\nas far as the wood laminate is\nconcerned.\n15 May 2022\nINTERPRETATIONS OF RULES\nPhotograph #2 shows a traditional\nriser with wood laminates, however\nthe laminates do not run through the\nentire length of the riser with the\nexception of the grip. It is not\npossible to tell from the photograph\nwhat the black material is. If the\nblack material is not wood then this\nriser does not conform to the rules\nand is not legal. If the black\nmaterial is wood then this riser\nwould be legal as far as the wood\nlaminate is concerned.\nPhotograph #3 shows three risers\nwith wood laminates, however the\nlaminates do not run through the\nentire length of the riser with the\nexception of the grip. It is not\npossible to tell from the photograph\nwhat the black material is. If the\nblack material is not wood then\nthese risers do not conform to the\nrules and are not legal. If the black\nmaterial is wood then these risers\nwould be legal as far as the wood laminate is concerned.\nPhotograph #4 shows a single riser\nthat has multiple vertical laminates\nthat run through the entire length of\nthe riser. This riser conforms to the\nrules and is legal as far as the wood\nlaminate is concerned.\n-2-\nPhotograph #5 shows a single riser where the\ncore of the riser is likely phenolic and laminated\nwith wood the full length of the riser with the\nexception of the grip. This riser conforms to the\nrules and is legal as far as the wood laminate is\nconcerned.\nThe above interpretation only addresses wood laminates in the riser and does not address whether\nor not the riser complies with other requirements such as that contained in Article 22.4.1. and\nArticle 22.4.1.1.\nWorld Archery Technical Committee, 22 April 2022\nApproved by the World Archery C&R Committee, 5 May 2022\nPublished and effective: 30 May 2022\n-3-",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-5959",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 3,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.4.1",
+        "22.4.1.1"
+      ],
+      "section_id": "extranet-5959#0000",
+      "status": "active",
+      "title": "2022 - 30 May - Wooden laminates on Traditional Bow"
+    }
+  ],
+  "sha256": "019c568774606e07060eb3d2ae5ae3073c6f636f0987129e042cf7400903e82d",
+  "source_dir_id": "846",
+  "source_path": "Interpretations/English/2021-2023",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2021-2023/2022_-_30_May_-_Wooden_laminates_on_Traditional_Bow.pdf",
+  "status": "active",
+  "title": "2022 - 30 May - Wooden laminates on Traditional Bow",
+  "uploaded_at": "2022-05-31 10:09",
+  "version_date": "2022-05-30"
+}

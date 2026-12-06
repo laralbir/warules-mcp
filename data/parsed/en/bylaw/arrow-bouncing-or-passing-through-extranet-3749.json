@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-3749",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 8 August\n2016\nEffective as of 1 October 2016\nBook 3, Chapter 14, Art. 14.2.7\nAdd the following sentence:\n14.2.7. “...., unless physical evidence may give the correct score of the arrow.”\n15 September 2016\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-3749",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "14.2.7"
+      ],
+      "section_id": "extranet-3749#0000",
+      "status": "active",
+      "title": "Arrow bouncing or passing through"
+    }
+  ],
+  "sha256": "1d07eaf8a2b9e2bdbb058d9f4e7f0f8512db90418d45455cc808878e354903d3",
+  "source_dir_id": "151",
+  "source_path": "Bylaws/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2015-2017/Bk3_Art14.2.7_Arrow_bouncing_or_passing_through.pdf",
+  "status": "active",
+  "title": "Arrow bouncing or passing through",
+  "uploaded_at": "2016-09-20 08:44",
+  "version_date": null
+}

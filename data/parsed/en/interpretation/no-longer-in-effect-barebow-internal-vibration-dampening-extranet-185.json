@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-185",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Chapter 22, Article 22.3.6\nThe Italian Archery Federation has requested an interpretation on whether the riser\nshown below is allowed in the Barebow Division in Field and 3D archery.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee after consultation with the\nField and 3D Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the bow riser illustrated below\nis not legal under current rules for the Barebow Division. This system allows for shock\nabsorption/weight to be installed above the grip contravening Article 22.3.6.2. By\ndefinition, the insert is weight. Weight can be either solid or liquid and this system\nprovides accessibility to that material. The riser design also contravenes Article 22.3.1\n(“free from protrusions, sights or sight marks, marks or blemishes or laminated pieces\n(within the bow window area) which could be of use in aiming”). Please note the\nlaminated carbon insert and screw attachment system within the sight window.\nAdditionally, under Article 22.3.6.1, this system is not a “torque flight compensator”.  A\ntorque flight compensator is a specifically designed mechanism to be used in conjunction\nwith a stabilizer, not a purposely or solely designed shock absorption system for that\npurpose alone.\nWorld Archery Technical Committee, 9 January 2015\nApproved by the World Archery C&R Committee, 10 January 2015\n10 January 2015\nINTERPRETATIONS OF RULES\n112188350.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-185",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.3.6",
+        "22.3.6.2",
+        "22.3.1",
+        "22.3.6.1"
+      ],
+      "section_id": "extranet-185#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Barebow internal vibration dampening"
+    }
+  ],
+  "sha256": "44e8497b99584fb1b983fdfda738698942ecd582684592c8b8fbf03d16f9b626",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk4_Art22.3.6_Barebow_internal_vibration_dampening.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Barebow internal vibration dampening",
+  "uploaded_at": "2022-08-23 11:39",
+  "version_date": null
+}

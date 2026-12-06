@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1358",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 12\nDecember 2015\nEffective as of 1 April 2016\nBook 1, Chapter 1, Article 1.16.8\n1.16.8\nMember Associations shall submit a fee of 100.00 US Dollars when submitting a request\nfor an interpretation.\n12 December 2015\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1358",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "1.16.8"
+      ],
+      "section_id": "extranet-1358#0000",
+      "status": "active",
+      "title": "Fee for Interpretation"
+    }
+  ],
+  "sha256": "7f1587508d8842cbe35033560f0521870f91978f25cbccf8f046d8ac0723e2e3",
+  "source_dir_id": "151",
+  "source_path": "Bylaws/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2015-2017/Bk1_Art1.16.8_Fee_for_Interpretation.pdf",
+  "status": "active",
+  "title": "Fee for Interpretation",
+  "uploaded_at": "2016-01-11 09:52",
+  "version_date": null
+}

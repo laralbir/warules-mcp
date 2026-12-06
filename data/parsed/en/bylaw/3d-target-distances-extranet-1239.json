@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1239",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 14\nDecember 2014\nEffective as of 1 April 2015\nBook 2, Chapter 9, Article 9.1.1.7.3\nThe 3D targets can be divided into 4 groups based on the size of the\n11/10/8-ring.\n|  | Group 1 | Group 2 | Group 3 | Group 4 |\n| --- | --- | --- | --- | --- |\n| 11/10/8-size | >250mm | 201-250mm | 150-200mm | <150mm |\n| Red | Targets from all Groups to be placed between 10-45 meters. |  |  |  |\n| Blue | Targets from all Groups to be placed between 5-30 meters. |  |  |  |\nBlue\nTargets from all Groups to be placed between 5-30 meters.\n4-8 targets from each of the above mentioned sized 11/10/8 3D targets\nare to be used in each course.\n14 December 2014\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1239",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.1.1.7.3"
+      ],
+      "section_id": "extranet-1239#0000",
+      "status": "active",
+      "title": "3D Target Distances"
+    }
+  ],
+  "sha256": "4ff11fe5458309e9d1c2a77545e3ce2f9cbcb78c8fa618710b3a2fab6d4a582f",
+  "source_dir_id": "67",
+  "source_path": "Bylaws/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2013-2015/Bk2_Art9.1.1.7.3_3D_Target_Distances.pdf",
+  "status": "active",
+  "title": "3D Target Distances",
+  "uploaded_at": "2016-01-05 08:24",
+  "version_date": null
+}

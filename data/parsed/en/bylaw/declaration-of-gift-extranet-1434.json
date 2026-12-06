@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1434",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 8 November 2009\nEffective as of 1 April 2010\nBook 1, Appendix 2,  Articles 2.2.1 (new) and 2.2.2\n2.2.1\nAny gifts of a higher value than 150 USD must be declared\nin writing to the FITA Office within 30 days of receipt.\n2.2.2\nWithin 30 days of the receipt of a declaration of a gift at\nthe FITA Office, The Board of Justice and Ethics will\ndecide on the final destination for the gift, or that the gift\n(or the value thereof) must be returned to its origin.\n26 November 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1434",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "2.2.1",
+        "2.2.2"
+      ],
+      "section_id": "extranet-1434#0000",
+      "status": "active",
+      "title": "Declaration of Gift"
+    }
+  ],
+  "sha256": "505f2084432b0476e58ac12949e361531f1a676d88e8cd65929e2c8630020dd2",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk1_App2_Art2.1_2.2_Declaration_of_Gift.pdf",
+  "status": "active",
+  "title": "Declaration of Gift",
+  "uploaded_at": "2016-01-19 10:01",
+  "version_date": null
+}

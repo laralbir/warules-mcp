@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1740",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 1, Article 3.22.1.5 (replace)\n3.22.1.5\nAthletes and team officials must conform to the dress regulations during the\nOfficial Practice.\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1740",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 3.22.1.5",
+        "3.22.1.5"
+      ],
+      "section_id": "extranet-1740#0000",
+      "status": "active",
+      "title": "Dress at Official Practice"
+    }
+  ],
+  "sha256": "ae28d90cb63c14886a31709c53e190c514d0310b118917c34a8676f7825a90ac",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk1_Art3.22.1.5_Dress_at_Official_Practice.pdf",
+  "status": "active",
+  "title": "Dress at Official Practice",
+  "uploaded_at": "2016-01-25 15:39",
+  "version_date": null
+}

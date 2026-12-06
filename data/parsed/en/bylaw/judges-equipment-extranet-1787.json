@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1787",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 3, Article 8.2.5.2\n8.2.5.2\nA device to indicate the order of shooting; AB/CD; CD/AB etc.\nThe letters will be large enough to be read by all athletes from\ntheir respective shooting positions. Two or more these devices\nmay be needed.\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1787",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 8.2.5.2",
+        "8.2.5.2"
+      ],
+      "section_id": "extranet-1787#0000",
+      "status": "active",
+      "title": "Judges Equipment"
+    }
+  ],
+  "sha256": "b62f17628ccccc9e65949012f17a3f22775b2e1c5b4a6a68c538307d2108ae36",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk3_Art8.2.5.2_Judges_Equipment.pdf",
+  "status": "active",
+  "title": "Judges Equipment",
+  "uploaded_at": "2016-01-25 15:40",
+  "version_date": null
+}

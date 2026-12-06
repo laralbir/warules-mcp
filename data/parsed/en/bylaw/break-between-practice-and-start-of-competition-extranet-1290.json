@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1290",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 1, Article 3.19.1.1\n3.19.1.1\nFor World Archery Championships, this practice will be for a\nminimum of 20 minutes and a maximum of 45 minutes on all\ndays of the Qualification Round. However, all practice must\ncease at least 15 minutes before the competition starts. Practice\nends with the pulling of the practice arrows. The practice targets\nwill be set up at the first distance to be shot by each class.\nWhen shooting the Elimination Round and Finals Round, the\norganisers may decide on the length of the practice period\ntaking into account the schedule for each day.\nAt other FITA events practice will be for a maximum of 45\nminutes but may be less, and the competition will start as soon\nas possible.\n17 December 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1290",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 3.19.1.1",
+        "3.19.1.1"
+      ],
+      "section_id": "extranet-1290#0000",
+      "status": "active",
+      "title": "Break between Practice and Start of Competition"
+    }
+  ],
+  "sha256": "20375d6fd7de101a9bef01364885edd9eb50bedff62135efa7d47d31b84a236e",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk1_Art3.19.1.1_Break_between_Practice_and_Start_of_Competition.pdf",
+  "status": "active",
+  "title": "Break between Practice and Start of Competition",
+  "uploaded_at": "2016-01-05 09:12",
+  "version_date": null
+}

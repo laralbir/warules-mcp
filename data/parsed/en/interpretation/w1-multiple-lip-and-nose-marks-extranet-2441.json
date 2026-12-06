@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-2441",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11, Article 11.2.1.4 and Book 3, Chapter 21,\nArticle 21.4.4\nArchery GB has requested an interpretation as to whether an athlete competing in the W1\nOpen Division shooting a Compound Bow can have a nose and a lip mark (see the\nphotographs below showing the use of the nose and lip mark together).\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Para-Archery Committee after consultation with the\nTechnical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Para-Archery Committee:\nIt is the unanimous opinion of the Para-Archery Committee that Article 11.2.1.4 allows\neither a nose or lip mark but not both a lip and nose mark.  Article 11.2.1.4 provides: “A\nbowstring of any type which may include multiple serving/s to accommodate nocking\npoints and include other attachments such as a lip or nose mark, a peep-hole, a peep-hole\n‘hold-in-line’ device, loop bowstring, etc.”  (Emphasis added).\nWorld Archery Para-Archery Committee, 2 April 2016\nApproved by the World Archery C&R Committee, 2 April 2016\n2 April 2016\nINTERPRETATIONS OF RULES\n113124358.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-2441",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.2.1.4",
+        "21.4.4"
+      ],
+      "section_id": "extranet-2441#0000",
+      "status": "active",
+      "title": "W1 Multiple lip and nose marks"
+    }
+  ],
+  "sha256": "3b119279e04f074e6d2fb29cff08461feb0f9881e3a3589675655b090d6f9f73",
+  "source_dir_id": "63",
+  "source_path": "Interpretations/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2015-2017/Bk3_Art11.2.1.4_Art21.4.4_W1_Multiple_lip_and_nose_marks.pdf",
+  "status": "active",
+  "title": "W1 Multiple lip and nose marks",
+  "uploaded_at": "2016-06-02 07:54",
+  "version_date": null
+}

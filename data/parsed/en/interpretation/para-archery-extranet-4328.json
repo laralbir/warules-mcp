@@ -1,0 +1,48 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-4328",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2017-2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 13, Article 13.9, Chapter 15, Article 15.4.3, Chapter 21,\nArticles 21.5.3, 21.11.3, 21.11.4.\nThree questions were raised by the Dutch Archery Association:\n1. Given Article 21.5.3, is it acceptable to deny entrance to a para-athlete without valid\nclassification if the organizer (e.g., of a national championship) can fill all seats available\nwith able-bodies athletes and para-athletes with valid classifications?\n2. Given Article 21.11.3, can para-athletes claim a minimum space of 1.25m on the shooting line\nat non Para-Archery event?\n3. Articles 13.9 and 15.4.3 state that athletes with a classified disability may be on the shooting\nline. Should this be interpreted as a favour, or as something they are entitled to (all the time)?\nThe Constitution and Rules Committee finds the question presented to be within terms of reference of the\nPara-Archery Committee. The Constitution and Rules Committee has determined that the following\nInterpretation of the Para-Archery Committee is not contrary to the existing rules or Congress decisions.\nResponse from the Para-Archery Committee:\nResponse 1 - The event appears to be one in which there are opportunities to compete for Para and non-\nPara athletes. The issue is not one about “denying” entrance, but rather in which division the athlete may\ncompete. Indeed, if an athlete has a valid classification card (either international or domestic depending on\nthe level of tournament) then the person has the right to compete in the Para-Archery section of the event.\nIf there is no valid classification card, then the athlete is entitled to take part in the able bodied divisions.\nAdditionally, under Article 1.4.2.3, the organizers may not discriminate against any athlete or class of\nathletes in determining who may participate, whether able bodied or otherwise.  The determination of who\nis entitled to participate must apply to all athletes in a non-discriminatory manner such as based on time of\napplication, rankings, score level or otherwise.\nResponse 2 – Article 21.11 refers to Para-Archery events only, otherwise the standard amount of space is\nthe rule which applies.  However, most local organizing committees, when having wheelchair athletes, are\nprepared (but this remains discretionary) to have only two athletes, one wheelchair and one other athlete on\na target.\nResponse 3 - This is not a “favour” and the term “may” is to be interpreted as an entitlement for the athlete\ni.e., it gives the athlete the option of staying on the line or not, according to their personal preference.\nSome Para-Archery athletes do leave the line, especially if the weather is particularly hot or cold/wet.\nHowever, most elect to remain on the line for the entire shoot/round, as is their right.  Please note that Book\n3, Article 13.2.2, states that wheelchair athletes can stay on the line for the entire match and Book 3, Article\n21.11.3, provides that wheelchair or other seated athletes may stay on the shooting line at all times.\nWorld Archery Para-Archery Committee, January 15, 2018\nApproved by the World Archery C&R Committee, January 15, 2018\nJanuary 15, 2018\nINTERPRETATIONS OF RULES\n114654181.4",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-4328",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "13.9",
+        "15.4.3",
+        "21.5.3",
+        "21.11.3",
+        "21.11.4",
+        "1.4.2.3",
+        "21.11",
+        "Book 3, 13.2.2",
+        "Book 3, 21.11.3"
+      ],
+      "section_id": "extranet-4328#0000",
+      "status": "active",
+      "title": "Para Archery"
+    }
+  ],
+  "sha256": "1e81206bbbff844f64a2a8243d21b1b5d74933236ec459d386ad066887826a94",
+  "source_dir_id": "546",
+  "source_path": "Interpretations/English/2017-2019",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2017-2019/Bk3_Art13.9_Art15.4.3_Art21.5.3_21.11.3_21.11.4_Para_Archery.pdf",
+  "status": "active",
+  "title": "Para Archery",
+  "uploaded_at": "2018-03-05 10:43",
+  "version_date": null
+}

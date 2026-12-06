@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1819",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 4, Article 9.8.2.2\n9.8.2.2\nA Judge, timing an athlete and observing him exceed the 3-minute time limit,\nwill caution him verbally and confirm this warning by a signed note on the\nscorecard, indicating the time of the warning. At the second and all\nsubsequent warnings during that stage of the competition, the athlete's\nhighest scoring arrow at the target will be forfeited (9.5.1.12).\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1819",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 9.8.2.2",
+        "9.8.2.2",
+        "9.5.1.12"
+      ],
+      "section_id": "extranet-1819#0000",
+      "status": "active",
+      "title": "Judging Verbal Warning"
+    }
+  ],
+  "sha256": "121e621231a050a13d230afb06a33035b5d393dfa302c9a0c0ca87e81d45cd39",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk4_Art9.8.2.2_Judging_Verbal_Warning.pdf",
+  "status": "active",
+  "title": "Judging Verbal Warning",
+  "uploaded_at": "2016-01-25 15:41",
+  "version_date": null
+}

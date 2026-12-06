@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-883",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Article 22.2.3\nThe French Archery Federation has requested an interpretation as to  whether the scope\nshown below is allowed in field and 3D archery competitions in the compound division.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee after consultation with the\nField Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the majority opinion of the Technical Committee that the compound scope shown\nbelow is legal in all compound division disciplines provided that this scope design may\nnot be used in the unmarked portion of Field Archery competitions due to the multiple\npossibilities of using various scope components for ranging. These components include\nthe adjustable sunshade knobs and the different hole sizes placed in the lower part of the\nscope.\nWorld Archery Technical Committee, 19 March 2013\nApproved by the World Archery C&R Committee, 20 March 2013\n20 March 2013\nINTERPRETATIONS OF RULES\n10830022.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-883",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 22.2.3"
+      ],
+      "section_id": "extranet-883#0000",
+      "status": "active",
+      "title": "Vision scope"
+    }
+  ],
+  "sha256": "d788e42396e15d53cf7a3072c590b808ff51a205515bdf05da28aafe7e333d22",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk4_Art22.2.3_Vision_scope.pdf",
+  "status": "active",
+  "title": "Vision scope",
+  "uploaded_at": "2015-08-24 13:58",
+  "version_date": null
+}

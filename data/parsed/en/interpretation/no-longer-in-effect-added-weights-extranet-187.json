@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-187",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Articles 22.4.1 and 22.5.5\nThe Austrian Archery Association has requested an interpretation whether weights\ninserted in the riser by the manufacturer which are not visible are legal in the Longbow\nand Instinctive Bow divisions.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee in consultation with the Field\nCommittee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nWith regard to adding weight with to bow risers in the Longbow and Instinctive Bow\ndivisions, it is the majority decision of the Technical Committee that adding weight\ninside the bow riser is legal within the following parameters:  internal weight may be\ninstalled within a Longbow and Instinctive Bow riser only during the manufacturing\nprocess of the bow and may not be added post construction. The decision not to allow\nweight to be added after construction is due to the possible compromise of the bow’s\nstructural integrity which could result in a safety issue.  In each such bow category, any\ninternal weight must be part of the construction process and completely invisible on the\nexterior of the riser. Any internal weight must be completely covered by laminates\napplied during construction with no visible holes, plugged holes, covers, caps, etc., with\nthe exception of the original manufacturer’s inlay or inset logo.\nWorld Archery Technical Committee, 1 October 2013\nApproved by the World Archery C&R Committee, 2 October 2013\n3 October 2013\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-187",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.4.1",
+        "22.5.5"
+      ],
+      "section_id": "extranet-187#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Added weights"
+    }
+  ],
+  "sha256": "6574c798379d3704875ca7b4751d9a958bcd064d364ca77c1630599621b33aca",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk4_Art22.4.1_22.5.5_Added_Weights.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Added weights",
+  "uploaded_at": "2022-08-23 11:40",
+  "version_date": null
+}

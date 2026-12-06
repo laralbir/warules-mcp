@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1769",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 2, Article 7.5.2.3, bullet 6\n7.5.2.3\n•\nWheelchair athletes may stay on the shooting line\nthroughout the match.  They indicate that they have finished\nshooting by raising a hand above the head. (See Appendix 8\nBook 1: Athletes with Disabilities)\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1769",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.5.2.3",
+        "7.5.2.3"
+      ],
+      "section_id": "extranet-1769#0000",
+      "status": "active",
+      "title": "Timing Control"
+    }
+  ],
+  "sha256": "068ca08d157a368e40794828e8abb3b70ecad8462667ead1462a8af741a72839",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk2_Art7.5.2.3_Timing_Control.pdf",
+  "status": "active",
+  "title": "Timing Control",
+  "uploaded_at": "2016-01-25 15:39",
+  "version_date": null
+}

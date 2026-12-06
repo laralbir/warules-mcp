@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-840",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 4, Chapter 9.3.7.1.1\nA question was raised by a Member Association if the rule on the maximum diameter also\napplies to the wooden arrows used for Longbows\nThe Constitution and Rules Committee finds the question presented to be within terms of\nreference of the Technical Committee. The Constitution and Rules Committee has\ndetermined that the following Interpretation of the Technical Committee is not contrary\nto the existing rules or Congress decisions.\nResponse from the Technical Committee:\nThe 9.3mm rule also applies to wooden longbow arrows. The Technical Committee notes\nthat the largest commercially available wooden arrows known to it are 23/64” diameter,\nwhich is 9.126 mm (0.3593”). Additionally, within the common wood arrow diameter\ncategories of 5/16”, 11/32” and the largest 23/64”, they are ranked by stiffness.\nTherefore, a 23/64” diameter arrow may be rated for 50#-55# or 90# +, depending on the\ncompaction of grain and the stiffness of the wood fibers within the shaft. It is not so much\na matter of arrow diameter but the type of wood used and characteristics within any\nspecific wood type. If longbow archers require arrows spined above the 90# spine range,\nand unable to find this spine within the 23/64” diameter category, the Technical\nCommittee will review requests for larger diameter wood arrows to meet that need on a\ncase by case basis.\nFITA Technical Committee, 11 June 2009\nApproved by the FITA C&R Committee, 11 June 2009\nJune 11, 2009\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-840",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.3.7.1.1"
+      ],
+      "section_id": "extranet-840#0000",
+      "status": "active",
+      "title": "Longbow Arrows Diameter"
+    }
+  ],
+  "sha256": "0475af5ddc233e2265d5e748979ffe2f29ff30e52d8d55fa243a4b55ad836574",
+  "source_dir_id": "98",
+  "source_path": "Interpretations/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2009-2011/Bk4_Art9.3.7.1.1_Longbow_Arrows_Diameter.pdf",
+  "status": "active",
+  "title": "Longbow Arrows Diameter",
+  "uploaded_at": "2015-08-20 13:32",
+  "version_date": null
+}

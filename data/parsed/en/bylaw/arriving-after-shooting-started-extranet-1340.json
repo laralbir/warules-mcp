@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1340",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 2, Article 7.7.2.5\n7.7.2.5\nAn athlete arriving after shooting has started will forfeit the\nnumber of arrows already shot, unless the Chair of Tournament\nJudges Commission, or his designee, Director of Shooting is\nsatisfied that the athlete was delayed by circumstances beyond\nhis control. In this case the athlete will be allowed to make up\nthe lost arrows after the distance then being shot is completed,\nbut in no circumstances may that be more than 12 arrows. It is\nnot possible for an athlete to make up arrows in the Olympic or\nCompound Match Round.\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 3, Article 8.7.2.5\n8.7.2.5\nAn athlete arriving after shooting has started will forfeit the\nnumber of arrows already shot, unless the Chair of Tournament\nJudges Commission, or his designee, Director of Shooting is\nsatisfied that the athlete was delayed by circumstances beyond\nhis control. In this case the athlete will be allowed to make up\nthe lost arrows after the distance then being shot is completed,\nbut in no circumstances may that be more than 12 arrows. It is\nnot possible for an athlete to make up arrows in the Olympic or\nCompound Match Round.",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1340",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.7.2.5",
+        "7.7.2.5",
+        "Book 3, 8.7.2.5",
+        "8.7.2.5"
+      ],
+      "section_id": "extranet-1340#0000",
+      "status": "active",
+      "title": "Arriving after shooting started"
+    }
+  ],
+  "sha256": "5c073b0fafac8e700062e7048dca36c5c7144225f31365e5ab0045258d2eb624",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk2_Art7.7.2.5_Bk3_Art8.7.2.5_Arriving_after_shooting_started.pdf",
+  "status": "active",
+  "title": "Arriving after shooting started",
+  "uploaded_at": "2016-01-05 09:33",
+  "version_date": null
+}

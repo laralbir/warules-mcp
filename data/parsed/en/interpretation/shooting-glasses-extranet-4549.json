@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-4549",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2017-2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 3, Chapter 11, Article 11.1.9.3\nGerman Shooting Sport and Archery Federation (DSB) has requested an interpretation\nas to whether the shooting spectacles shown on the two pictures are legal in the Recurve\nand Compound division (in each case: the right eye is the sighting eye).\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the shooting glasses/spectacles\nas shown in the photos below and submitted by the German Shooting Sport and Archery\nFederation (DSB), are not legal in any shooting division of World Archery except the\nCompound Division. The Compound division being virtually an unlimited division would\nhave little to no advantage by the use of such devices.\nHistorically, the Technical Committee has been presented nearly identical requests for\ninterpretation\nin\nthe\npast\nconcerning\nthese\ntypes\nof\nspecialized\nshooting\nglasses/spectacles.  In each of those cases, the spectacles have not been allowed, other\nthan a single lens on a custom frame where the lens can be adjusted right or left, titled\nand adjusted fore and aft.  The two examples provided in the photos below shows one set\nof spectacles that have two lenses for the same eye and the other spectacles with a frame\nwithin a lens, providing a clear reference line. The committee has not allowed this type of\nduel lens system, lens and frame within lens and frame or other possible bowstring\nalignment or head position reference points. By offering consistent head position and or\nbowstring alignment, these devices provide an advantage/aid in aiming.\nWorld Archery Technical Committee, December 19, 2018\nApproved by the World Archery C&R Committee, February 22, 2019\n22 December  2018\n22 December  2018",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-4549",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.9.3"
+      ],
+      "section_id": "extranet-4549#0000",
+      "status": "active",
+      "title": "Shooting glasses"
+    }
+  ],
+  "sha256": "b268c2469490918beed619f47678e6d88570b64d7af3eefb4d079f428b9d809a",
+  "source_dir_id": "546",
+  "source_path": "Interpretations/English/2017-2019",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2017-2019/Bk3_Art11.1.9.3_Shooting_glasses.pdf",
+  "status": "active",
+  "title": "Shooting glasses",
+  "uploaded_at": "2019-02-25 08:44",
+  "version_date": null
+}

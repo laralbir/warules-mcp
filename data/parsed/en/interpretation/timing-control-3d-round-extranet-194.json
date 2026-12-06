@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-194",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4,  Articles 26.3.2 and 29\nArchery Austria has requested an interpretation as to the consequences of an athlete during a 3D\nRound walking in the direction of the shooting peg and standing still at a short distance behind\nthe shooting peg estimating the distance before shooting, all in violation of Book 4, Article 26.3.2.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the\nterms of reference of the Field Archery Committee after consultation with the Judges Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules or\nCongress decisions.\nResponses from the Field Archery and the Judges Committees:\nThe Field Archery Committee and the Judges Committee are in agreement that Book 4, Article\n26.3.2 clearly requires that the athletes shall go to the shooting peg as soon as it is available.   A\njudge observing a breach of this rule will advise the athlete to do so.  If the athlete refuses to do\nso, the timing will start from the time that the Judge tells the athlete to proceed to the peg, even if\nthe athlete is not at the peg.  Practically speaking, the consequence will be that the athlete is\nlosing time.\nWorld Archery Field Archery Committee, 16 August 2013\nApproved by the World Archery C&R Committee, 28 August 2013\n28 August 2013\nINTERPRETATIONS OF RULES\n11176090.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-194",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "26.3.2",
+        "Book 4, 26.3.2"
+      ],
+      "section_id": "extranet-194#0000",
+      "status": "active",
+      "title": "Timing control 3D round"
+    }
+  ],
+  "sha256": "a262db2bdece26173bf5f93256c8ef3c5a6a0d101584bd4aa72ef715de997aaa",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk4_Art26.3.2_29_Timing_control_3D_round.pdf",
+  "status": "active",
+  "title": "Timing control 3D round",
+  "uploaded_at": "2015-07-22 08:33",
+  "version_date": null
+}

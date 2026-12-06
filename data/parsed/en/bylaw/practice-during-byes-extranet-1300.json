@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1300",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 31 January 2012\nEffective as of 1 April 2012\nBook 2, Article 7.4.2.9\n7.4.2.9\nPractice on the competition field during byes will be\nlimited to three arrows per end and maximum of three\nsets for recurve and five ends for compound. If more\nthan three arrows is shot by an athlete in an end after\nbeing warned by a judge, the athlete may be denied\nfurther practice on the competition field but any such\nviolation shall not affect the next match.\nNOTE: Re-number existing Clauses as appropriate, ie. 7.4.2.9 becomes 7.4.2.10.\n31 January 2012\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1300",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.4.2.9",
+        "7.4.2.9",
+        "7.4.2.10"
+      ],
+      "section_id": "extranet-1300#0000",
+      "status": "active",
+      "title": "Practice during Byes"
+    }
+  ],
+  "sha256": "bfcecb48399739e8a6743bb10b0060a0c90b3eb401a667bc4e3da498d3e08323",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk2_Art7.4.2.9_Practice_during_Byes.pdf",
+  "status": "active",
+  "title": "Practice during Byes",
+  "uploaded_at": "2016-01-05 09:13",
+  "version_date": null
+}

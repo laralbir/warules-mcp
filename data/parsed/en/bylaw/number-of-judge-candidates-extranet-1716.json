@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1716",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 29 November 2008\nEffective as of 1 April 2009\nBook 1, Appendix 4, Article 10.1.1\n10.1.1\nAll members must be FITA Judges (FITA-IJs or FITA-JCs), with no\nmore than five (5) Judge Candidates (JCs). The Chairperson must\nbe a FITA-IJ fulfilling the requirements of art. 9.3.\nApril 1st, 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1716",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "10.1.1",
+        "9.3"
+      ],
+      "section_id": "extranet-1716#0000",
+      "status": "active",
+      "title": "Number of Judge Candidates"
+    }
+  ],
+  "sha256": "e2907fbf01dd31d9b1d5917a9d153904df3d6b54949b655239bf07aef7b72668",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk1_App4_Art10.1.1_Number_of_Judge_Candidates.pdf",
+  "status": "active",
+  "title": "Number of Judge Candidates",
+  "uploaded_at": "2016-01-25 15:38",
+  "version_date": null
+}

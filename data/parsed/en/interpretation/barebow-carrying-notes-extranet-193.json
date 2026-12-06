@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-193",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Article 22.7.5\nWorld Archery Norway has requested an interpretation on whether athletes competing in\nthe barebow, instinctive and longbow divisions may use written memoranda containing\ninformation to assist in aiming such as grip position on the string for various distances or\naiming instructions according to distances to the targets, etc. Does the exception in Book\n4, Article 22.7.5 allowing “notes of the athlete’s normal sight marks” to be used by an\nathlete while competing apply to these types of written memorandum in these divisions?\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Field Archery and 3D Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Field and 3D Committee:\nIn the opinion of the Field and 3D Committee, the exception in Article 22.7.5 which\nallows athletes to carry written memorandum regarding sight marks only applies in\nthose divisions where sights are allowed (recurve and compound). Since no sights are\nallowed in the barebow, instinctive, and longbow divisions, athletes competing in these\ndivisions may not use written memoranda which contains information to assist in aiming\nsuch as grip position on the string for various distances or aiming instructions according\nto distances to the targets, etc.\nWorld Archery Field and 3D Committee, 16 July 2014\nApproved by the World Archery C&R Committee, 22 July 2014\n22 July 2014\nINTERPRETATIONS OF RULES\n11869539.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-193",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 22.7.5",
+        "22.7.5"
+      ],
+      "section_id": "extranet-193#0000",
+      "status": "active",
+      "title": "Barebow carrying notes"
+    }
+  ],
+  "sha256": "c8dad13f2d5e711d545615b94c29f2dbf3ad4523643b0ae8f7de974d2fe4c869",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk4_Art22.7.5_Barebow_carrying_notes.pdf",
+  "status": "active",
+  "title": "Barebow carrying notes",
+  "uploaded_at": "2015-07-22 08:33",
+  "version_date": null
+}

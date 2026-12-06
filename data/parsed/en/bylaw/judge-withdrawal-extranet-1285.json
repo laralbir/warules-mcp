@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1285",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 1, Appendix 4, Article 11\n11.1\nNoncompliance with competition rules and judging procedures.\n11.1.1\nThe WA Judge Committee may at any time withdraw or suspend\nfor a period a judge’s accreditation if in the opinion of the\ncommittee he is not handling judging issues to the required\nstandard. He will be notified of the reasons for his accreditation\nbeing withdrawn or suspended. Copies of this letter will be sent\nto his Member Association and Continental Association.\nNOTE: Re-number existing Clauses as appropriate, ie. 11.1 becomes 12.1.\n17 December 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1285",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1",
+        "11.1.1",
+        "12.1"
+      ],
+      "section_id": "extranet-1285#0000",
+      "status": "active",
+      "title": "Judge Withdrawal"
+    }
+  ],
+  "sha256": "f8184284ddc83f1b530a87e8a79f8936ff78b58aae5514216a80b23430ee6e7e",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk1_App4_Art11_Judge_Withdrawal.pdf",
+  "status": "active",
+  "title": "Judge Withdrawal",
+  "uploaded_at": "2016-01-05 09:12",
+  "version_date": null
+}

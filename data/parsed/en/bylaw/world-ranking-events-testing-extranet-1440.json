@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1440",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 14 November 2010\nEffective as of 1 January 2011\nBook 1, Appendix 5, Article 5.7.1.5\n5.7.1.5\nAt World Ranking Tournaments that have a minimum of 150 preliminary\nregistrations, there will be a minimum of 6 doping tests and at World Ranking\nTournaments that have less than 150 preliminary registrations there will be a\nminimum of 3 doping tests, however a minimum of 6 doping tests are\nrecommended. A minimum of 6 doping tests are recommended for all other World\nRanking Tournaments.\n14 November 2010\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1440",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "5.7.1.5"
+      ],
+      "section_id": "extranet-1440#0000",
+      "status": "active",
+      "title": "World Ranking Events Testing"
+    }
+  ],
+  "sha256": "4bf88e15349fabdae08ec51adb4b8fcebf4ed4ff718d2c38ad9a3340634a2d19",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk1_App5_Art5.7.1.5_World_Ranking_Events_Testing.pdf",
+  "status": "active",
+  "title": "World Ranking Events Testing",
+  "uploaded_at": "2016-01-19 10:01",
+  "version_date": null
+}

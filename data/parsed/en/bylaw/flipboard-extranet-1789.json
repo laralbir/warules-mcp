@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1789",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 3, Article 8.2.5.6\n8.2.5.6\nIn the Indoor Match Round for Individuals and Teams a flip-\nscore device to show three (3) digits will be displayed below\neach butt. The figures will be at least 25cm tall. The use of the\nflip-score device will make the updating of the scoreboard\noptional.\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1789",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 8.2.5.6",
+        "8.2.5.6"
+      ],
+      "section_id": "extranet-1789#0000",
+      "status": "active",
+      "title": "Flipboard"
+    }
+  ],
+  "sha256": "770347c42ff44879a06923f018261b530668a314a3e83f5b9fd4276f12884400",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk3_Art8.2.5.6_Flipboard.pdf",
+  "status": "active",
+  "title": "Flipboard",
+  "uploaded_at": "2016-01-25 15:40",
+  "version_date": null
+}

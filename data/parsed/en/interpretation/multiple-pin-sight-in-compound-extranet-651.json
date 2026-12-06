@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-651",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Article 11.2.5\nArchery Canada has requested an interpretation as to whether the multi-pin sight shown\nbelow  is allowed for the Compound  Division.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the majority opinion of the Technical Committee that the use of a sight shown below\nwith multiple sight pins is legal for use in Target Archery for World Archery\ncompetitions. It is our opinion that the sight is legal except on the unmarked courses in\nField Archery, where the multiple sight pins could be used as a means of estimating\ndistance.\nWorld Archery Technical Committee, 24 September 2012\nApproved by the World Archery C&R Committee, 25 September 2012\n25 September 2012\nINTERPRETATIONS OF RULES\n10379349.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-651",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 11.2.5"
+      ],
+      "section_id": "extranet-651#0000",
+      "status": "active",
+      "title": "Multiple-pin sight in compound"
+    }
+  ],
+  "sha256": "1d4a9e9423a7f21be3dff6e7f2041829d98ecfed0f7d65a9953998572313b86c",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk3_Art11.2.5_Multiple-pin_sight_in_compound.pdf",
+  "status": "active",
+  "title": "Multiple-pin sight in compound",
+  "uploaded_at": "2015-08-24 13:58",
+  "version_date": null
+}

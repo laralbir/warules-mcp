@@ -1,0 +1,38 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-167",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 2\nThe Norway Archery Association has requested an interpretation as to the following with\nrespect to venues and outdoor competitions:\na) Is it possible to stand indoor and shoot out of the windows?\nb) Is it possible to cover the shooting line with a roof (rain/sun protection).  If not – what\nkind of distance is required vis-à-vis the shooting line (horizontally speaking).\nc) Is it possible to protect the archers from wind (by sails, walls\nor other means).  If not – what kind of distance would constitute\na limit?\nd) If a stadium is used, may the roof be closed (possible at new\nconstructions)\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Target Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Target Archery Committee:\nIt is the opinion of the Target Archery Committee that in order to be considered\n“outdoor” competition, the athlete needs to be subject to any two of the following three\nfactors: (i) rain, (ii) wind and (iii) sun.\nThis allows for a definition of  “outdoor”, which could be used when analyzing a\nstadium or other structure for an outdoor event:\n- Shooting out of a window would not be an outdoor event since there\nwould be no rain, sun or wind (0 elements  present)\n- Shooting under a roof would not be an outdoor event as only wind applies\n(no rain or sun) (1 element present)\n- Shooting in a stadium with roof closed would not be an outdoor event\nsince no wind,  rain or sun (0 elements present)\n- Shooting in a walled stadium with roof open would be an outdoor event\n(no wind) rain and sun (2 elements present) unless the athletes are\nshooting under an overhang (0 elements present)\n- Shooting with athletes protected from wind (sails, walls) is an outdoor\nevent (no wind but rain, sun) (2 elements present)\n- Shooting in a stadium would be an outdoor event  if the athlete could be\nsubjected to both rain and sun (and possibly wind) (2 elements present)\n23 December, 2014\n- Shooting in an open stadium however the athletes (or some of them) are\nunder the ‘overhang’, then the event is not an outdoor event (no, rain, no\nwind, no sun).\nIn every case, the facts and circumstances will have to be considered to see if the athlete\nis subject to at least 2 of the 3 (as above).\nThe above is not to suggest that walls or sails to block winds are allowed on the field of\nplay.\nWorld Archery Target Archery Committee, November 29, 2014\nApproved by the World Archery C&R Committee, December 23,  2014\n23 December, 2014",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-167",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [],
+      "section_id": "extranet-167#0000",
+      "status": "active",
+      "title": "Outdoor versus Indoor"
+    }
+  ],
+  "sha256": "bebdb1d7aec117282b56fa44f3a37d8bd05921b509d0c600de171536d1fff907",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk2_Outdoor_versus_Indoor.pdf",
+  "status": "active",
+  "title": "Outdoor versus Indoor",
+  "uploaded_at": "2015-07-22 08:32",
+  "version_date": null
+}

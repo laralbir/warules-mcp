@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-844",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 5, article 11.10.3.2.8\nThe Austrian Archery Federation has requested an interpretation on whether it would be\npermissible to use string silencers in the Instinctive Bow Division under the 3D Rules.\nThe Constitution and Rules Committee finds the question presented to be within terms of\nreference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation\nof the Technical Committee is not contrary to the existing rules or Congress decisions.\nResponse from the Technical Committee:\nIt is the majority opinion of the Technical Committee that String Silencers (sound or\nvibration dampening devices that attach to the bowstring) are legal in the following\ndivisions and with the following restrictions.\nAny String Silencer attached to the bowstring  of the Long Bow and Instinctive Bow\ndivisions must be placed a minimum distance of 12 inches (30.5 cm) above or below the\nnocking point. For the Compound Bow there are no restrictions.\nString Silencers are legal in the following divisions:\n• Long Bow division;\n• Instinctive Bow division;\n• Compound Bow division.\nString Silencers are not legal in other divisions.\nComment: Due to the concern over archers physical well being when shooting a long\nbow, the Technical Committee felt the change was necessary to help prevent wrist, elbow\nand shoulder injuries. The Compound Division is basically an unlimited division\nallowing for the use of string silencers.\nFITA Technical Committee, 1 April 2010\nApproved by the FITA C&R Committee, 1 April 2010\n1 April 2010\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-844",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 11.10.3.2.8"
+      ],
+      "section_id": "extranet-844#0000",
+      "status": "active",
+      "title": "String Silencers"
+    }
+  ],
+  "sha256": "62decfc067c40c7f8138a7c5554c22ddb3e2b759d82b0065c06d07ac2ec583fd",
+  "source_dir_id": "98",
+  "source_path": "Interpretations/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2009-2011/Bk5_Art11.10.3.2.8_String_Silencers.pdf",
+  "status": "active",
+  "title": "String Silencers",
+  "uploaded_at": "2015-08-20 13:32",
+  "version_date": null
+}

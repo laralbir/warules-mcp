@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1577",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 20 August 2006\nEffective as of 1 January 2007\nBook 1, Article 2.3.2.1 new\n2.3.2.1\nFITA adopts the Olympic Movement Medical Code, as it may be\namended from time to time. The FITA Medical and Sport\nSciences Committee will follow and implement the principles\nlaid down in such Code as suitable to FITA purposes. Updated\nversion of the Olympic Movement Medical Code is available on\nwww.olympic.org/IOC Commissions/Medical.\nst, 2007\n24\nADDENDUM\nJanuary 1",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1577",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 2.3.2.1",
+        "2.3.2.1"
+      ],
+      "section_id": "extranet-1577#0000",
+      "status": "active",
+      "title": "Olympic Movement Medical Code"
+    }
+  ],
+  "sha256": "a716edd6664b87070fea17c97ba70954f65d3e4329e859d0b0b6ce16b5c970dd",
+  "source_dir_id": "171",
+  "source_path": "Bylaws/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2005-2007/Bk1_Art2.3.2_Olympic_Movement_Medical_Code.pdf",
+  "status": "active",
+  "title": "Olympic Movement Medical Code",
+  "uploaded_at": "2016-01-25 15:29",
+  "version_date": null
+}

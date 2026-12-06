@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1452",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 8 November 2009\nEffective as of 1 April 2010\nBook 1, Article 3.4.2.6\n3.4.2\nThe bid must be submitted in writing and must include:\n.........\n3.4.2.5\nA guarantee that they will provide all facilities and comply with\nall specifications of the respective organizing manual in effect at\nthe time of signing the bid contract.\n3.4.2.6\nA written statement accepting the FITA Constitution and Rules\nincluding the Code of Ethics and Conduct.\n3.4.2.7     Any other information required by FITA.\n26 November 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1452",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 3.4.2.6",
+        "3.4.2",
+        "3.4.2.5",
+        "3.4.2.6",
+        "3.4.2.7"
+      ],
+      "section_id": "extranet-1452#0000",
+      "status": "active",
+      "title": "OC Commitment to C"
+    }
+  ],
+  "sha256": "f9a2c4e34ac504228c2f6a9e9fe2ad59df9c57185acf0606b8e50df12cb3e169",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/BK1_Art3.4.2.6_OC_Commitment_to_CR.pdf",
+  "status": "active",
+  "title": "OC Commitment to C",
+  "uploaded_at": "2016-01-19 10:01",
+  "version_date": null
+}

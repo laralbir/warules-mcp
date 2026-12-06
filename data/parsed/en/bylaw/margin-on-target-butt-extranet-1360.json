@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1360",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 12\nDecember 2015\nEffective as of 1 April 2016\nBook 2, Chapter 8, Article 8.1.1.8\n8.1.1.8. The butts shall provide a margin to allow all scoring arrows to be in the butt. At no point may\nany target face be less than 15cm from the ground. In all instances, regardless of the terrain, the\nbuttress should be placed reasonably perpendicular to the athlete’s line of sight from the shooting peg\nin order to present the target face’s full picture (for example  (see image 9: 80 and 60cm Target Face\nfor Field)).\n12 December 2015\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1360",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "8.1.1.8"
+      ],
+      "section_id": "extranet-1360#0000",
+      "status": "active",
+      "title": "Margin on Target Butt"
+    }
+  ],
+  "sha256": "d5240a5d27f02f48896954105e5210f2ea10e4f9f3f072d567c8d1ed8b458891",
+  "source_dir_id": "151",
+  "source_path": "Bylaws/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2015-2017/Bk2_Art8.1.1.8_Margin_on_Target_Butt.pdf",
+  "status": "active",
+  "title": "Margin on Target Butt",
+  "uploaded_at": "2016-01-11 09:52",
+  "version_date": null
+}

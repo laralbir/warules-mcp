@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-6556",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBOOK 3 – Appendix 2, Article 3.3\nArchery Austria has requested an interpretation with respect to the following questions:\n1] Is the stool as shown in the pictures* allowed for an para-athlete (“stool” is noted on\nthe classification card)?\nMeasurements of the stool on the ground: back 47 cm, front 40 cm, width on the shooting\nline 55 cm\nHight of the front-plate: 0.5 cm\n2] Is the para-athlete allowed to put her/his feet or a part of her/his feet on the front-\nplate during shooting to prevent the stool from tipping over?\nThe Constitution and Rules Committee finds the question presented to be within the terms of\nreference of the Para-Archery Committee.\nThe Constitution and Rules Committee has determined that the following interpretation is not\ncontrary to the existing rules or Congress decisions.\nThe following is the decision of the Para-Archery Committee:\n1) This is a stool and fulfills the character of a stool\n2) the contact of the feet to the front plate appears to provide no advantage to the archer.\nTherefore, our interpretation is that this is a legal piece of equipment.\nPara Archery Committee 5 February 2024\nApproved by the Constitution and Rules Committee: 5 February 2024\nPublished and effective: 15 February 2024\n15 February 2024\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-6556",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "3.3"
+      ],
+      "section_id": "extranet-6556#0000",
+      "status": "active",
+      "title": "2024 - 15 February - stool"
+    }
+  ],
+  "sha256": "0e20a16541f61871a5776943d02b2153d883debd718d66adfa44e13676268f22",
+  "source_dir_id": "1073",
+  "source_path": "Interpretations/English/2023-2025",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2023-2025/2024_Feb_15_Interpretation_stool_MA_AUT.pdf",
+  "status": "active",
+  "title": "2024 - 15 February - stool",
+  "uploaded_at": "2024-02-14 17:13",
+  "version_date": "2024-02-15"
+}

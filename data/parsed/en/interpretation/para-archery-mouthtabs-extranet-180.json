@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-180",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 21, Article 21.6.7\nThe Para-Archery Committee has requested an interpretation on whether a mouthtab,\nwhich is permanently attached to the bowstring and made of any material or design as\nlong as neither electronic, electric or a mechanical release. Below is a diagram of one\ntype of mouthtab.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee after consultation with the\nPara-Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the decision of the Technical Committee that the use of a mouth tab, which is\ndescribed above and does not have any ridged mechanical parts, is similar to a finger tab\nfor an able-bodied athlete and, accordingly, is not a “release aid” when used by a Para-\narchery athlete.\nWorld Archery Technical Committee, 29 March 2014\nApproved by the World Archery C&R Committee, 29 March 2014\n29 March 2014\nINTERPRETATIONS OF RULES\n11606153.2",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-180",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "21.6.7"
+      ],
+      "section_id": "extranet-180#0000",
+      "status": "active",
+      "title": "Para archery mouthtabs"
+    }
+  ],
+  "sha256": "88dbfb83229e1eb1de5d0e55ec3f9252d3d73c82b2dfff11ad23851c3bba5160",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk3_Art21.6.7_Para_archery_mouthtabs.pdf",
+  "status": "active",
+  "title": "Para archery mouthtabs",
+  "uploaded_at": "2015-07-22 08:32",
+  "version_date": null
+}

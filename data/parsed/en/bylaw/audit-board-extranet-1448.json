@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1448",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BYLAW\nApproved by FITA Council on 8 November 2009\nEffective as of 1 April 2010\nBook 1, Articles 1.9.3.1, 1.10 (deletion), and 1.10.1.1 (former\n1.11.1.1)\n1.9.3.1\nThe role of the Secretary General is as follows:\n• To assist the President in representing FITA in the Olympic\nFamily, and other International Sports Organisations;\n• The supervision of the FITA Office;\n• The preparation of Congress, Council and Executive\nCommittee meetings (including the agenda and associated\ndocuments);\n• The preparation of the yearly budget and other financial\ninformation necessary for Congress, Council and Executive\nCommittee meetings;\n• The keeping and distribution of Congress, Council and\nExecutive Committee minutes;\n• The timely distribution of relevant information to Member\nAssociations and Council;\n• To edit and approve the official publications;\n• The processing of temporary affiliations;\n• The keeping of Records and results as specified in article\n1.2.1;\n• The distribution of Awards\n•\nThe Secretary General can appoint an ex officio member from the\nstaff to a Committee, with no voting rights.\n1.10\nTHE EXECUTIVE DIRECTOR – deleted\n1.10\nTHE FINANCE & AUDIT BOARD – renumbered (former 1.11)\n1.10.1.1\nThe primary tasks are:\n• The review of financial information necessary for Congress,\nCouncil and Executive Committee meetings;\n• The reviewing of income and expenditure accounts, and the\nquarterly Management Accounts;\n• The reviewing of the annual budget before it is presented to\nCouncil;\n• Considering matters which relate to finance as it deems\nappropriate;\n• Bringing to the attention of the Executive Committee and to\nCouncil matters relating to finance they consider requiring\nattention.",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1448",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "1.9.3.1",
+        "1.10",
+        "1.10.1.1",
+        "1.11.1.1",
+        "1.2.1",
+        "1.11"
+      ],
+      "section_id": "extranet-1448#0000",
+      "status": "active",
+      "title": "Audit Board"
+    }
+  ],
+  "sha256": "02f38f66552697086cc42c8843e7301bc499d3e48856d889955a69e02e7f1e67",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk1_Art1.9.2.1_1.10.3.1_1.11.1.1_Audit_Board_Secretary_Generals_Tasks.pdf",
+  "status": "active",
+  "title": "Audit Board",
+  "uploaded_at": "2016-01-19 10:01",
+  "version_date": null
+}

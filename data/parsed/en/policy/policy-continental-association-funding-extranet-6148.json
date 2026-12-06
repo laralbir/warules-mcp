@@ -1,0 +1,38 @@
+{
+  "book": null,
+  "category": "policy",
+  "doc_id": "extranet-6148",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": null,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "POLICY\nContinental Associations’ funding\nWorld Archery has five continental associations which main role is to organise continental events\nand develop archery in the region. These organisations are all non profit and non governmental\norganisations. Although other income streams are allowed, most continental associations currently\nrely on World Archery funding. This policy document describes the principles and procedure how\nWorld Archery allocates the funds to continental associations, based on the Executive Board\ndecision on 16 December 2022.\nFunds\nWorld Archery directs all the funds that are received as membership fees to continental\nassociations. However, membership fees are accumulated total. Each continental association can\nreceive base support or project-based support for events and development projects. For\nadministration support, certain limitations apply.\nWorld Archery Executive Board might, but is not obliged to, allocate additional funds (besides\nmembership fees) to continental associations. These funds will then be divided based on this policy.\nEligibility\nTo be eligible to receive support, continental association must:\n•\nBe registered as official organisation.\n•\nHave official bank account on the name of the organisation, details provided to World\nArchery.\n•\nHold general assemblies according to constitution and provide minutes.\n•\nHave a strategy or development plan.\n•\nProvide World Archery the previous year accounts with a balance sheet and a separate profit\nand loss account. In case this is not possible then previous year closing statement of all the\nbank accounts.\nBase support\nEach continental association can receive base support of 5,000 CHF + staging fee of continental\ngames (if any). The base support could be used either for administration or events and development\ncosts. It is allocated only if the association is eligible. There is no application necessary for base\nsupport.\nAdministration support\nIt is possible to apply for further administration costs in case the continental association has less\nthan 20,000 CHF on their bank account at the end of the past year. Otherwise, the administration\ncosts should be covered by the remaining balance and federation is not eligible to apply.\nIf continental association is eligible (less than 20,000 CHF on account at the end of the year), it will\nbe necessary to show the planned usage of the 5,000 CHF and also for the additional costs.\nExamples of eligible costs: office costs, staff salary or compensation, accounting and bank fee,\nreasonable costs for executive board meetings, telecommunication cost (internet, webhost etc).\nPOLICY – CONTINENTAL ASSOCIATIONS’ FUNDING / 27.01.2023 / VERSION 1.0 –  1\nEvents and development support\nAll continental associations are eligible to apply for events and development support.\nFor each competition, it must be explained why this event needs support and why the costs cannot\nbe covered by LOC. This could usually include the continental championships and costs related to\nmedals/awarding; congress or general assembly costs. However, in exceptional situations – other\nevents might receive support as well.\nFor each development project, the following must be provided:\n•\nDuration and dates (if confirmed)\n•\nThe goal of the project and link to continental associations’ strategic goal\n•\nList of planned activities\n•\nOverview of budget, indicating planned costs and cover\n•\nHow the success of the project delivery is going to be measured\nExamples of previously funded projects: judge seminar, youth development camp, technical\ndelegate training, run-archery video production, coaches education project.\nDevelopment project could also be application to World Archery knowledge sharing programme.\nDeciding criteria\nIn case the applications exceed the possible budget, the selection will be done based on:\n•\nAlignment with continental strategic goals and World Archery strategy.\n•\nEvaluation of delivery of past projects – capacity and ability to deliver.\n•\nGender balance and inclusion.\n•\nCo-funded projects have usually higher likelihood to get World Archery support.\n•\nFinancial standing of the continental association.\n•\nClarity of the application.\nProcess timeline\nOctober\nApplications by continental associations\nNovember\nAssessment by member services department and proposal to F&AB\nNovember\nF&A Board meeting to confirm budget proposal\nDecember\nEB approval of budget\nJanuary\nReports from continental associations about previous year\nFebruary\nI payment\nJuly\nII payment\nIf any changes in the planned timeline, it will be communicated by email to official contact of\ncontinental associations.\nFailure to deliver\nIn case of failing to deliver the project and use the funds within the year, two possible options\n•\nApply for extension – as part of the application for in October\n•\nApply for new projects and these funds could be re-allocated for new purpose\nIf neither of above options is used, the funds must be returned to World Archery who will re-allocate\nthose based on principles in this policy.\nContact\nSiret Luik, World Archery deputy secretary general / head of member services: sluik@archery.sport\nPOLICY – CONTINENTAL ASSOCIATIONS’ FUNDING / 27.01.2023 / VERSION 1.0 –  2",
+      "book": null,
+      "category": "policy",
+      "chapter": null,
+      "doc_id": "extranet-6148",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [],
+      "section_id": "extranet-6148#0000",
+      "status": "active",
+      "title": "Policy - Continental Association funding"
+    }
+  ],
+  "sha256": "7182c3722976fc9579cf7d69f9cd215daeae51bdbbf568e1e32e16d62fc909fc",
+  "source_dir_id": "1003",
+  "source_path": "Policies",
+  "source_url": "https://documents.worldarchery.sport/Rules/Policies/Policy_-_CA_funding_v1.0.pdf",
+  "status": "active",
+  "title": "Policy - Continental Association funding",
+  "uploaded_at": null,
+  "version_date": null
+}

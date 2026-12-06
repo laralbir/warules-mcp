@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1455",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 20 July 2010\nEffective as of 1 August 2010\nBook 1, Article 4.5.1.5 – bullet points 3 and 4\n4.5.1.5\nThe Compound Match Round (effective 1 April 2011) which consist of:\n•\n...\n•\n...\n•\nThe Team Elimination Round, in which the top 16 teams of 3 athletes seeded\naccording to their positions as determined by their total score in the\nQualification Round (see match play chart Appendix 10 and Book 2,\nAppendix 1 to 3), shoot simultaneously a series of matches, each match\nconsisting of 4 sets of 6 arrows (2 per athlete) 3 arrows (1 per athlete);\n•\nThe Team Finals Round, in which the top 4 teams remaining from the\nElimination Round shoot a series of individual matches, each match consisting\nof 4 sets of 6 arrows (2 per athlete) 3 arrows (1 per athlete) culminating in the\nMedal matches with 6 sets of 6 3 arrows. The teams shoot alternately in 3\narrow segments. The timing is started and stopped when the athlete crosses the\n1m line;\n21 July 2010\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1455",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 4.5.1.5",
+        "4.5.1.5"
+      ],
+      "section_id": "extranet-1455#0000",
+      "status": "active",
+      "title": "Compound Match Round Number of Arrows"
+    }
+  ],
+  "sha256": "8c5757dc4dfc1a5942882d7cc018f387ba2f43d096c122cb774e5d41fd59aadb",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk1_Art4.5.1.5_Compound_Match_Round_Number_of_Arrows.pdf",
+  "status": "active",
+  "title": "Compound Match Round Number of Arrows",
+  "uploaded_at": "2016-01-19 10:02",
+  "version_date": null
+}

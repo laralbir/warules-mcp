@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-4639",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2017-2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 1, Chapter 2, Article 2.3.4\nA question was raised by an Executive Board Member on a clarification of the alcohol\ntesting rule and procedure.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin its terms of reference. The following interpretation is not contrary to the existing\nrules or Congress decisions.\nResponse from the Constitution and Rules Committee:\nA clarification has been asked on the consumption of alcohol during competition and\nwhen athletes can or cannot consume alcohol and can be checked.\nAlcohol abuse is harmful to any athlete’s health. We refer to other organisations, like the\nWorld Health Organisation that are much better equipped to give a professional view\npoint on health-related matters.\nFurthermore, this clarification is only applicable to the periods of competitions. Also,\nthere are national legislations which regulate the consumption of alcohol that will always\nsupersede these matters.\nA distinction has to be made between the rule for competing athletes where the presence\nof alcohol is a violation of the rules and the abuse of alcohol which is applicable for all\naccredited persons (coaches, judges, staff, etc.) which is banned under the Code of Ethics\nand Conduct.\nThe ban on alcohol is based on the same principles as other banned substances under the\nWorld Anti-Doping Code and is based on the strict liability principle, which means that\nwhen an athlete is tested, and the presence of a banned substance is found, he has violated\nthe rules of World Archery and will be subject to penalties.  The burden of proof is on the\nathlete, not on World Archery or the organisation that has mandated the test.\nTherefore, the final decision to consume alcohol close to a competition (for instance the\nnight before) is the choice of the athlete and he takes the risk associated with this.\nAs for the timing and location of a test, the following principles apply:\n-\nTesting will only take place when the athletes are supposed to be present on the\nfield of play during competition.  Meaning testing can take place from the\nmoment the field of play is open (arrival of the first bus) till the field of play is\nclosed at days of competition.  Testing for presence will not take place at the\nofficial practice.\n-\nWhen an athlete has finished competing and is not competing at another session\nthat day, the time frame for being notified for testing ends with the end of that\nsession plus 30 minutes.\n-\nTesting will only take place with a notification on the field of play or the athletes’\nareas within the time frame mentioned above and the athlete has to report for\ntesting as soon as possible and within a 1h period following notification.  Any\nextension would be treated in a similar way as for doping control and the athlete\nwill be observed during this period.\n-\nOnly athletes competing in a session that day can be checked that day. If an\nathlete acts as coach, he is still bound by the Code of Ethics and Conduct that also\nprohibits abuse of alcohol for anyone accredited but there is not presence but\nabuse that is checked for.\nSome additional information:\n-\nTesting will not take place at hotels\n-\nThe fact that someone consumed alcohol only the day before is NOT a valid\nexcuse for presence the next day.\n-\nIt is good practice for all athletes to stop consuming alcohol latest upon arrival at\nthe city where the competition takes places until they have been eliminated and in\na spirit of fair play and team spirit to do this as long as any of their team mates is\ncompeting. The same applies for coaches and officials to lead by example.\nApproved by the World Archery C&R Committee, 1 May 2019",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-4639",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "2.3.4"
+      ],
+      "section_id": "extranet-4639#0000",
+      "status": "active",
+      "title": "Alcohol"
+    }
+  ],
+  "sha256": "48be534f170b841da1d1edbbe32a2dd020e4106cbaae211a36d8c7d0ee783e34",
+  "source_dir_id": "546",
+  "source_path": "Interpretations/English/2017-2019",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2017-2019/Bk1_Art2.3.4_Alcohol.pdf",
+  "status": "active",
+  "title": "Alcohol",
+  "uploaded_at": "2019-05-02 13:20",
+  "version_date": null
+}

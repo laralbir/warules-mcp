@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-878",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 4, Article 9.3.8.2.1\nA question was raised by the FITA Secretary General regarding the use of an anchor\nplate or similar device in the 3D Barebow Division.\nThe Constitution and Rules Committee finds that the question presented is within the\nterms of reference of the Technical Committee. The Field Archery Committee and the Ad\nHoc 3D Committee have been consulted regarding the question presented. C&R has\ndetermined that the following interpretation of the Technical Committee is not contrary to\nthe existing rules or Congress decisions and is consistent with the opinions of the Field\nArchery Committee and the Ad Hoc 3D Committee.\nIn light of the Technical Committee’s opinion below, the Ad Hoc 3D Committee’s\nconclusion that Article 11.10.3.8.1 contains an error as printed, and the concurrence of\nthe Field Committee, C&R, pursuant to Book 1, Article 1.17.1 (bullet 2), hereby agrees\nthat the correction to Article 11.10.3.8.1 below is appropriate and permitted by the\nConstitution and Rules.\n.\nResponse from the Technical Committee:\nAnchor Plate for Barebow and 3D Barebow Divisions\nIt is the majority decision of the FITA Technical Committee that the “Anchor Plate” as\nused in the FITA recurve division and also allowed in the FITA barebow division, is also\nlegal for use in the 3D barebow division. The Technical Committee feels that there was\nsimply an error in printing the rules as there should be no reason for the anchor plate to\nbe allowed in one division and not the other. The shooting disciplines in question are\nextremely similar in many aspects of the shooting style and should share the same rules\nconcerning finger protection.\nAdditionally, the Technical Committee can see no benefit whatsoever for use of an\nanchor plate in any barebow division as most of the anchor points used by those\ncompetitors is “corner of the mouth” rather than an under the chin anchor. The use of an\nanchor plate in this case would be more of a hindrance than an advantage for the\ncompetitor.\nTherefore, under article 11.10.3.1.8.1., the rule should state that “An anchor plate or\nsimilar device attached to the finger protection (tab) for the purpose of anchoring is not\npermitted”. Strike out the word “not” from the text.\nFITA Technical Committee, 9 January 2008\nApproved by the FITA C&R Committee, 13 January 2008\nBook 5, Article 11.10.3.8.1\nA question was raised by the FITA Secretary General regarding the use of an anchor\nplate or similar device in the 3D Barebow Division.\nThe Constitution and Rules Committee finds that the question presented is within the\nterms of reference of the Technical Committee. The Field Archery Committee and the Ad\nHoc 3D Committee have been consulted regarding the question presented. C&R has\ndetermined that the following interpretation of the Technical Committee is not contrary to\nthe existing rules or Congress decisions and is consistent with the opinions of the Field\nArchery Committee and the Ad Hoc 3D Committee.\nIn light of the Technical Committee’s opinion below, the Ad Hoc 3D Committee’s\nconclusion that Article 11.10.3.8.1 contains an error as printed, and the concurrence of\nthe Field Committee, C&R, pursuant to Book 1, Article 1.17.1 (bullet 2), hereby agrees\nthat the correction to Article 11.10.3.8.1 below is appropriate and permitted by the\nConstitution and Rules.\n.\nResponse from the Technical Committee:\nAnchor Plate for Barebow and 3D Barebow Divisions\nIt is the majority decision of the FITA Technical Committee that the “Anchor Plate” as\nused in the FITA recurve division and also allowed in the FITA barebow division, is also\nlegal for use in the 3D barebow division. The Technical Committee feels that there was\nsimply an error in printing the rules as there should be no reason for the anchor plate to\nbe allowed in one division and not the other. The shooting disciplines in question are\nextremely similar in many aspects of the shooting style and should share the same rules\nconcerning finger protection.\nAdditionally, the Technical Committee can see no benefit whatsoever for use of an\nanchor plate in any barebow division as most of the anchor points used by those\ncompetitors is “corner of the mouth” rather than an under the chin anchor. The use of an\nanchor plate in this case would be more of a hindrance than an advantage for the\ncompetitor.\nTherefore, under article 11.10.3.1.8.1., the rule should state that “An anchor plate or\nsimilar device attached to the finger protection (tab) for the purpose of anchoring is not\npermitted”. Strike out the word “not” from the text.\nFITA Technical Committee, 9 January 2008\nApproved by the FITA C&R Committee, 13 January 2008",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-878",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 9.3.8.2.1",
+        "11.10.3.8.1",
+        "Book 1, 1.17.1",
+        "Book 5, 11.10.3.8.1"
+      ],
+      "section_id": "extranet-878#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Barebow Equipment"
+    }
+  ],
+  "sha256": "ae35763c3455eba7b9b9f371c0838ea17424a331918237e3e70fe93004862117",
+  "source_dir_id": "100",
+  "source_path": "Interpretations/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2007-2009/Bk4_Art9.3.8.2.1_Bk4_Art11.10.3.8.1_Barebow_Equipment.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Barebow Equipment",
+  "uploaded_at": "2022-08-23 12:36",
+  "version_date": null
+}

@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1736",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 29 November 2008\nEffective as of 1 April 2009\nBook 1, Article 3.22.1.1, 7th bullet\n3.22.1.1\n•   Headwear is optional, but if worn they must have the same colour\npattern for the members of a team competing in the same category\nand this headwear may have different patches or names of one\nsponsor in compliance with the eligibility rules.\nApril 1st, 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1736",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 3.22.1.1",
+        "3.22.1.1"
+      ],
+      "section_id": "extranet-1736#0000",
+      "status": "active",
+      "title": "Hats"
+    }
+  ],
+  "sha256": "1b285c72547bf0c8a5354e8560e78c54ae5da0d08f97da15ff1a3c6441482c2e",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk1_Art3.22.1.1_Hats.pdf",
+  "status": "active",
+  "title": "Hats",
+  "uploaded_at": "2016-01-25 15:39",
+  "version_date": null
+}

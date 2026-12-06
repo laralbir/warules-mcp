@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-653",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Article 11.2\nBook 4, Article 22.2\nA question was raised by Archery Australia on whether the compound bow depicted\nbelow (see photos attached) is permitted in for Target, Field or 3D Archery competition.\nThe Constitution and Rules Committee finds the question presented to be within terms of\nreference of the Technical Committee. The Constitution and Rules Committee has\ndetermined that the following Interpretation of the Technical Committee is not contrary\nto the existing rules or Congress decisions.\nResponse from the Technical Committee:\nIt is the unanimous opinion of the Technical Committee that the “compound bow”\ndepicted in the YouTube video www.youtube.com/watch?v=rdtU9mflqxo is in actuality a\nvertical crossbow. Regardless of the unique design of this device, it is a crossbow and can\nbe completely operated with one hand by a statically held string and released with a\ntrigger device. Furthermore, the bow can remain loaded and ready to fire without being\nheld at all. The design and the fact that the bow can remain “charged” and ready for\nactivation without the need of a human to hold it at full draw, places this type of\nmechanism into the category of crossbow.\nThis device is not legal in any division of World Archery.\nWorld Archery Technical Committee, 8 May 2012\nApproved by World Archery C&R Committee, 9 May 2012\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-653",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 11.2",
+        "Book 4, 22.2"
+      ],
+      "section_id": "extranet-653#0000",
+      "status": "active",
+      "title": "Reverse energy bow"
+    }
+  ],
+  "sha256": "90a07b4a885696b3779a4f11a148313e343b140cd6598d1bd33d2d3e4d8ec370",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk3_Art11.2_Bk4_22.2_Reverse_energy_bow.pdf",
+  "status": "active",
+  "title": "Reverse energy bow",
+  "uploaded_at": "2015-08-24 13:58",
+  "version_date": null
+}

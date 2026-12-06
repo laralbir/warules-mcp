@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1595",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 8 October 2005\nEffective as of 1 April 2006\nBook 3, Article 8.6.2.10 new\n8.6.2.10\nA miss shall be recorded as “M” in the scorecard.\nApril 1st, 2006\nADDENDUM\n19",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1595",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 8.6.2.10",
+        "8.6.2.10"
+      ],
+      "section_id": "extranet-1595#0000",
+      "status": "active",
+      "title": "Scoring - Indoor Target"
+    }
+  ],
+  "sha256": "5587a3a85563978e05da61c493fb11f6ffa87fb750b607bd4cc8defcddcb88f0",
+  "source_dir_id": "171",
+  "source_path": "Bylaws/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2005-2007/Bk3_Art8.6.2.10_Scoring_-_Indoor_Target.pdf",
+  "status": "active",
+  "title": "Scoring - Indoor Target",
+  "uploaded_at": "2016-01-25 15:30",
+  "version_date": null
+}

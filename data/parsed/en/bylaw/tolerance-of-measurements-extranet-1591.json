@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1591",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 20 August 2006\nEffective as of 1 January 2007\nBook 3, Article 8.2.1.3\n8.2.1.3\nTolerance of Measurements\nThe target face will be measured using the diameter of each\nseparate circle enclosing each of the 10 scoring zones. The\ntolerance of each diameter will not exceed ±1mm for the scoring\nzones 10, 9 and 8 and ± 2mm for the other scoring zones when\nmeasured through the centre.\n| Zone | Diameters in cm |  | Tolerance |\n| --- | --- | --- | --- |\n|  | 60 | 40 | in mm ± |\n| Inner 10 | 3 | 2 | 1 |\n| 10 | 6 | 4 | 1 |\n| 9 | 12 | 8 | 1 |\n| 8 | 18 | 12 | 1 |\n| 7 | 24 | 16 | 2 |\n| 6 | 30 | 20 | 2 |\n| 5 | 36 | 24 | 2 |\n| 4 | 42 | 28 | 2 |\n| 3 | 48 | 32 | 2 |\n| 2 | 54 | 36 | 2 |\n| 1 | 60 | 40 | 2 |\nFor the Compound Division only the inner ten (10) ring will\nscore 10, the rest of the yellow scoring zone will score 9.\nNote: Target faces printed before 1 January 2007 will be\naccepted\nTarget face, see drawing Book3, Appendix 1\nst, 2007\nADDENDUM\nJanuary 1\n29",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1591",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 8.2.1.3",
+        "8.2.1.3"
+      ],
+      "section_id": "extranet-1591#0000",
+      "status": "active",
+      "title": "Tolerance of Measurements"
+    }
+  ],
+  "sha256": "3680cc1f60c3c20604c9eebdbddf75d5f0235c7b7cddd0d8cc5988f684469179",
+  "source_dir_id": "171",
+  "source_path": "Bylaws/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2005-2007/Bk3_Art8.2.1.3_Tolerance_of_Measurements.pdf",
+  "status": "active",
+  "title": "Tolerance of Measurements",
+  "uploaded_at": "2016-01-25 15:30",
+  "version_date": null
+}

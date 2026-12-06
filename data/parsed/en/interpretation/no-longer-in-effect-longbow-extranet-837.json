@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-837",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 4, Chapter 9, Article 9.3.1.4\nArchery Australia Inc. has requested an interpretation on:\n-\nthe use of International Limb fitting (ILF) take-down bow in Longbow division\n-\ndefinition of “centre shot”.\nThe Constitution and Rules Committee finds the question presented to be within terms of\nreference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation\nof the Technical Committee is not contrary to the existing rules or Congress decisions.\nResponse from the Technical Committee:\nRegarding the use of\nInternational Limb Fitting\n(ILF) type limbs in the\nLongbow division, the\nTechnical\nCommittee\nbelieves that the ILF type\nlimb is designed to be an\nadjustable limb, allowing\nfor manipulation of the\nbows draw weight, tiller\nand in some cases lateral\nalignment. No traditional\nLongbow\nhas\nan\nadjustable limb feature.\nAdditionally, this type of\ntake down design is not\ncompatible\nwith\nthe\ntraditional form of the\nlong bow. Bow risers\nusing ILF type limbs fall\noutside\nthe\ndesign\nparameters of traditionally designed Longbows and therefore are not legal in this\ndivision. Under Book 4, article 9.3.1.4. “The bow will correspond to the traditional form\nof a longbow….”  This point was noted in the Technical Committee reply to the\nNorwegian Archery Federation on whether a long bow could be of a take-down design.\nNote: The type of traditional takedown designs for Longbows have been to separate the\nbow at the grip, either by a bolt or tubular male/female fitting at the grip section,\ncomprising a two piece takedown. A bow design that utilises an ILF type limb would\nexpand a Longbow well outside its traditional form. Although currently written into the\nrules that take-down Longbows may be two or three piece, the intention of the Technical\nCommittee was for a two piece take down in order to retain the spirit of the traditional\ndesign and rigidly fixed limbs. The reason for allowing a take-down long bow was for\nconvenience of travel, but not to deviate from its traditional look. By design, a long bow\nlimb is fixed rigidly and not of an independent adjustable nature, where the limb is\nallowed to float until braced.\n- Regarding the “centre shot” definition, it is the elimination of material at the handle/riser\nsection of a bow where the arrow would be placed in a shooting position and creates an\n“arrow shelf”. True Center Shot allows the centre of the arrow to be launched through the\ncentreline of the bow. A bow may be centre shot only in the area where the arrow is\nplaced on the riser or extended vertically upward to create a “sight window”. Centre shot\nmeans that the material removed at the bows centre is cut deep enough into the riser to\nallow the arrow to be launched from the bows centre rather than being offset to the\nvertical line of the riser and limbs.  Centre shot of a bows riser is most often cut past the\nbows vertical centre in order for the arrows centre to be placed within the vertical centre\nor centreline of the bow.\nFITA Technical Committee, 19 November 2010\nApproved by the FITA C&R Committee, 19 November 2010",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-837",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.3.1.4",
+        "Book 4, 9.3.1.4"
+      ],
+      "section_id": "extranet-837#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Longbow"
+    }
+  ],
+  "sha256": "09ca7a5a4248819aa8c398a55e400d3dc1d3f4f0b744c6d9f7a25878bba5dad0",
+  "source_dir_id": "98",
+  "source_path": "Interpretations/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2009-2011/Bk4_Art9.3.1.4_Longbow.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Longbow",
+  "uploaded_at": "2022-08-23 12:33",
+  "version_date": null
+}

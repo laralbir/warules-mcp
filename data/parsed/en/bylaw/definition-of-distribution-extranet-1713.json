@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1713",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 29 November 2008\nEffective as of 1 April 2009\nADDENDUM\nThe Addendum includes:\n1.\nDefinitions and Rules of Construction;\n2.\nSummary of changes;\n1.\nDEFINITIONS AND RULES OF CONSTRUCTION\n1.1\nDefinitions\n“Distribution” is defined as a publication being:\n• sent by mail, or\n• sent by fax, or\n• notice sent by e-mail and publication placed on the FITA website, as\nrequested by the Member Association.\n• Sent by CD or other data storage method which is widely available.\n“Publication” is defined as printed matter or documents in electronic format to be\nable to be read through commonly available computer systems.\nJanuary 1st, 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1713",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "1.1"
+      ],
+      "section_id": "extranet-1713#0000",
+      "status": "active",
+      "title": "Definition of Distribution"
+    }
+  ],
+  "sha256": "ed3372dcea7cb4825ad32f6ab3818fe37695c56b917b0b8f2d06e51338a1215f",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk1_Addendum_Art1.1_Definition_of_Distribution.pdf",
+  "status": "active",
+  "title": "Definition of Distribution",
+  "uploaded_at": "2016-01-25 15:38",
+  "version_date": null
+}

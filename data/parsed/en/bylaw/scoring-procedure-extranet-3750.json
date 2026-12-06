@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-3750",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 12\nDecember 2015\nEffective as of 1 April 2016\nBook 3; Ch. 14; Art. 14.4, 14.4.1, 14.4.3\nBook 4; Ch. 27; Art. 27.4,, 27.4.1, 27.4.3\n-        No changes to the procedure for manual scorecards.\n-        When one electronic scorecard and one manual scorecard is used the following will\napply\no   In case of differences in arrow value(s), clearly the paper scorecard has the\nprecedence. In case no arrow value has been entered on paper then no points will be\ngiven.\no   For what concerns the total score and 10s and Xs, the electronic total score,10s and\nXs will be used based on the following conditions:\n A score has been entered on the manual scorecard so verification is\npossible\n The scorecard has been signed.\n In case no 10s and Xs are entered on the manual scorecard no 10s and\nX’s are registered for the athlete since no verification can be done.\n In case no total score is entered on the manual scorecard when it is\nsubmitted to the results team, then the athlete should be disqualified\n(individual/team and mixed team where applicable)\n12 December 2015\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-3750",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "14.4",
+        "14.4.1",
+        "14.4.3",
+        "27.4",
+        "27.4.1",
+        "27.4.3"
+      ],
+      "section_id": "extranet-3750#0000",
+      "status": "active",
+      "title": "Scoring procedure"
+    }
+  ],
+  "sha256": "2d9b720b6bbd1234bda5a05be0ddf3c1dffbb7756dd78dad08f9e79e29976785",
+  "source_dir_id": "151",
+  "source_path": "Bylaws/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2015-2017/Bk3_Art14.4_Scoring_procedure.pdf",
+  "status": "active",
+  "title": "Scoring procedure",
+  "uploaded_at": "2016-09-20 08:44",
+  "version_date": null
+}

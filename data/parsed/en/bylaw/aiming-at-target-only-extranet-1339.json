@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1339",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 31 January 2012\nEffective as of 1 April 2012\nBook 5, Article 11.10.7.6\n11.10.7.6 When drawing back the string of his bow an athlete shall not use any technique\nwhich, in the opinion of the Judges, could allow the arrow, if accidentally\nreleased, to fly beyond a safety zone or safety arrangements (overshoot area, net,\nwall, etc.). If an athlete persists in using such a technique, he will, in the interest\nof safety, be asked by the Chairperson of the Tournament Judges Commission to\nstop shooting immediately and to leave the course. The athlete must aim and\ndraw up at the target only.\n31 January 2012\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1339",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 11.10.7.6",
+        "11.10.7.6"
+      ],
+      "section_id": "extranet-1339#0000",
+      "status": "active",
+      "title": "Aiming at Target only"
+    }
+  ],
+  "sha256": "02627a643b6ea386b42b7ac04eb040dd9d3ecbed2ff535a9c515da0d14b223bf",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk5_Art11.10.7.6_Aiming_at_Target_only.pdf",
+  "status": "active",
+  "title": "Aiming at Target only",
+  "uploaded_at": "2016-01-05 09:14",
+  "version_date": null
+}

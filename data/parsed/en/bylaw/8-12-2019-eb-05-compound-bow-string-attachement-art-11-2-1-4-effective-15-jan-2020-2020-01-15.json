@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-4809",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Please send to World Archery Office, attention Thomas AUBERT,\ntaubert@archery.org\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**) Editorial Change |\n| --- | --- |\n| 2. Submitted by: | Judges’ Committee + Technical Committee |\n| 3. Capacity: | World Archery President Executive Board Member Member Association Continental Association Permanent Committee X |\n| 4. Date Submitted to WA Office: | November 4, 2019 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 3, Chapter 11, Article 11.2.1.4 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) A bowstring of any type which may include multiple serving/s to accommodate nocking points and include other attachments such as a lip mark (e.g. kisser button), a nose mark, a peep-hole, a peep-hole ‘hold-in-line’ device, D loop bowstring, string silencers, bowstring weights, and any other attachments is permitted, provided none of the attachments are electric or electronic. |\n| 7. Reason(s): | Currently there is a limitation on having either a lip or a nose marker on the string. For compound, there is no mention on how the serving of the peep sight can be placed on the string. This results in the serving acting as the nose mark, mostly unintentionally, as is depicted in the pictures below. Also, compound has been a nearly unrestricted division with the allowance of peep lens and providing multiple aiming points. Having both nose and lip marks technically does not add to the advantage of the archer. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\nPlease send to World Archery Office, attention Thomas AUBERT,\ntaubert@archery.org\nAcknowledgement with date of receipt will be sent in return.\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-4809",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.2.1.4",
+        "2.1",
+        "6.6"
+      ],
+      "section_id": "extranet-4809#0000",
+      "status": "active",
+      "title": "8.12.2019 EB 05 - Compound Bow String Attachement - Art 11.2.1.4 - Effective 15 Jan 2020"
+    }
+  ],
+  "sha256": "46d0cef4f91bdd2d4cc79f0788de6ff5df6b3591a117a4cd2700a57a26b46f27",
+  "source_dir_id": "643",
+  "source_path": "Bylaws/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2019-2021/8.12.2019_EB_05_-_Compound_Bow_String_Attachement_-_Art_11.2.1.4_-_Effective_15_Jan_2020.pdf",
+  "status": "active",
+  "title": "8.12.2019 EB 05 - Compound Bow String Attachement - Art 11.2.1.4 - Effective 15 Jan 2020",
+  "uploaded_at": "2019-12-09 11:59",
+  "version_date": "2020-01-15"
+}

@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1487",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 29 August 2009\nEffective as of 1 April 2010\nBook 4, Article 9.7.2.4\n9.7.2.4\nShould the competition have to be abandoned at a later stage,\nthe last full Round shot will determine the the tournament will be\nmodified to progress, according to the time remaining and\nconditions of the venues, to determine the winner(s).\n26 November 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1487",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 9.7.2.4",
+        "9.7.2.4"
+      ],
+      "section_id": "extranet-1487#0000",
+      "status": "active",
+      "title": "Competition Abandonment"
+    }
+  ],
+  "sha256": "99ad72fa734ab9726545f938df2914a610a05cc64f89e5f568682d4335bd6fbc",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk4_Art9.7.2.4_Competition_Abandonment.pdf",
+  "status": "active",
+  "title": "Competition Abandonment",
+  "uploaded_at": "2016-01-19 10:04",
+  "version_date": null
+}

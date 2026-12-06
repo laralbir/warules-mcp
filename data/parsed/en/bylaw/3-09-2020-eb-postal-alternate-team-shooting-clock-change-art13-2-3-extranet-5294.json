@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-5294",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "CONSTITUTION AND RULES FORM\nRequest for Bylaw, Interpretation or Editorial Change.\nPlease send to World Archery Office, attention Thomas AUBERT,\ntaubert@archery.org\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**) Editorial Change |\n| --- | --- |\n| 2. Submitted by: | Judges’ Committee |\n| 3. Capacity: | World Archery President Executive Board Member Member Association Continental Association Permanent Committee X |\n| 4. Date Submitted to WA Office: |  |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 3, Chapter 13, Article 13.2.3 bullet 5 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) 13.2.3 In the Team Event Finals Rounds (alternating shooting), bullet 5 is as follows: • When the score of the last arrow of the first team is displayed on the scoreboard, the clock of the second team is started and the first athlete of that team may cross the 1m line and start shooting. The request is to replace this bullet point with the following: • When the clock of the second team is started, the first athlete of that team may cross the 1m line and start shooting |\n| 7. Reason(s): | The current rule says that the score of the last arrow shot must be recorded on the scoreboard before the second team clock can be started. With the majority of timing systems in common use around the world, the second teams clock will start the moment the Director of Shooting stops the first team clock – the change is effectively automatic, and this is the process currently used in all events. To have to delay the start of the second team after stopping the first team may be more difficult, and also require that the Director of Shooting has clear sight of the scoreboards to enable them to take correct action on the timing – something that is not always possible on finals field of play. In view of current practice, and that not all events where alternate shooting team finals are conducted have electronic scoreboards in use, it is appropriate to remove the reference to the display of the score of the last arrow of the first team. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\n** According to World Archery Constitution and Rules, Book 1 Chapter 1 Articles 1.16.7 to 1.16.10  – A 100.00 USD (one hundrerd US dollars) fee will be\ninvoiced according to World Archery Constitution and Rules, Book 1, Article 1.16.8. Fee will be added to yearly Member Association Fee invoice.",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-5294",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "13.2.3",
+        "2.1",
+        "6.6",
+        "1.16.7",
+        "1.16.10",
+        "Book 1, 1.16.8"
+      ],
+      "section_id": "extranet-5294#0000",
+      "status": "active",
+      "title": "3.09.2020 EB postal - Alternate Team Shooting Clock Change - Art13.2.3"
+    }
+  ],
+  "sha256": "ef8d353fcdcdb7850b5c54bb5d9c5e74d3155f4ff846ce8d1bbd6b47397f4aa6",
+  "source_dir_id": "643",
+  "source_path": "Bylaws/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2019-2021/3.09.2020_EB_postal_-_Alternate_Team_Shooting_Clock_Change_-_Art13.2.3.pdf",
+  "status": "active",
+  "title": "3.09.2020 EB postal - Alternate Team Shooting Clock Change - Art13.2.3",
+  "uploaded_at": "2020-12-11 14:03",
+  "version_date": null
+}

@@ -1,0 +1,47 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1724",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 29 November 2008\nEffective as of 1 April 2009\nBook 1, Appendix 11, Articles 1.2 and  2.3\n1. Minimum Standard Criteria (MSC)\n1. Free access for all athletes and their sports equipment into the country\n2. FITA C&R Book 1; articles 3.4, 3.4.1-3.4.3, 3.4.5, Appendix 5, Articles 5.7.1.5, 7.1.1\n(anti-doping requirements).\n2. Submission of World Ranking Events for Sanction by FITA\n3. The FITA Office will forward all applications to the World Ranking Coordinator who\nwill consider all applications and submit his/her final suggestions for approval by\nFITA Executive Committee, no later than 30 November for all tournaments in the\nfollowing calendar year.\nApril 1st, 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1724",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "1.2",
+        "2.3",
+        "3.4",
+        "3.4.1",
+        "3.4.3",
+        "3.4.5",
+        "5.7.1.5",
+        "7.1.1"
+      ],
+      "section_id": "extranet-1724#0000",
+      "status": "active",
+      "title": "World Ranking Events"
+    }
+  ],
+  "sha256": "c90d86c808ee7b0117c474096479d156820b85814f0e6d31038d12b6aca8f82a",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk1_App11_Art1.2_2.3_World_Ranking_Events.pdf",
+  "status": "active",
+  "title": "World Ranking Events",
+  "uploaded_at": "2016-01-25 15:38",
+  "version_date": null
+}

@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1201",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 1, Article 6.3\nBelow is an official request for interpretation from the Secretary General, as ex officio\nmember of Council, concerning FITA Performance Awards:\n1. When an archer shoots the score of a performance award higher than the lowest\naward that would be available to him, is the Member Association under an obligation to\nalso give the lower awards? If the National Federation is obligated to do so, are they free\nto ask for a reimbursement of the costs? If yes, can this amount be higher than the cost\nprice of the awards (including any customs & postage costs)?\n2. Can a Member Association ask for a fee for performance awards obtained by an\narcher?\n3. Is for a two day arrowhead event the only determining factor whether the archer can\nobtain an arrowhead on one day, the fact that the member association registered the\nevent as a single or double arrowhead or are there any other restrictions?\nThe C&R Committee agrees unanimously on the following:\nQ 1: If the archer requests the lower award, too (which he has not yet got) the Member\nAssociation cannot refuse the request. The price the MA demands is an internal matter\n(see answer to question 2).\nQ 2: A Member Association can ask for fees for performance awards. Administrational\ncosts are an internal matter of a MA as long as the fees are reasonable and are not\ndestroying the idea of an award.\nQ 3: If the event consists of two separate arrowhead rounds, one award for each round is\npossible (see article 6.3.5.4). The event must be registered as a double arrowhead round\nand the scores must be kept separately for each arrowhead round.\nKlaus Schulz, Chairman of the C&R Committee\nC&R Committee, July 2005\nJuly, 2005\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1201",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 6.3",
+        "6.3.5.4"
+      ],
+      "section_id": "extranet-1201#0000",
+      "status": "active",
+      "title": "Performance awards"
+    }
+  ],
+  "sha256": "fbc0de18d90755e0a1a39a77f61459ce24634da733db18faf4031dc7f1e6b9e1",
+  "source_dir_id": "142",
+  "source_path": "Interpretations/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2005-2007/Bk1_Art6.3_Performance_awards.pdf",
+  "status": "active",
+  "title": "Performance awards",
+  "uploaded_at": "2015-12-17 12:50",
+  "version_date": null
+}

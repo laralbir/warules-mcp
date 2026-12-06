@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1584",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 8 October 2005\nEffective as of 1 April 2006\nBook 2, Article 7.2.5.14\n7.2.5.14\nOn shooting fields other than the Final Field or Finals area of\nthe main field, a sufficient numbers of chairs or benches placed\nbehind the waiting line for all athletes, Team Captains, coaches\nand other officials.\nThe chairs for Judges, with some shelter from the weather,\nshould be placed at appropriate places along the waiting line for\nthe qualification and elimination round fields.\nFor Olympic Games and World Championships finals field, see\nBook 1, Chapter 3, Art. 3.23)\nADDENDUM\nApril 1st, 2006\n12",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1584",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.2.5.14",
+        "7.2.5.14",
+        "3.23"
+      ],
+      "section_id": "extranet-1584#0000",
+      "status": "active",
+      "title": "Miscellaneous equipment - Outdoor Target"
+    }
+  ],
+  "sha256": "fcafbe6bbf0f55f4004417666c45a6ea9d2c0f6aae9a0e473ee80e4731127327",
+  "source_dir_id": "171",
+  "source_path": "Bylaws/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2005-2007/Bk2_Art7.2.5.14_Miscellaneous_equipment_-_Outdoor_Target.pdf",
+  "status": "active",
+  "title": "Miscellaneous equipment - Outdoor Target",
+  "uploaded_at": "2016-01-25 15:29",
+  "version_date": null
+}

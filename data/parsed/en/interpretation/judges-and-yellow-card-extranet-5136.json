@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-5136",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook  3, Chapter 15, Articles 15.2.3 and 15.3.2\nThe Judges Committee has asked the following question:  Assume that an athlete in the team\nround crosses the 1 meter line prematurely and the Judge then raises a yellow card, however,\nthe athlete does not return past the 1 meter.  The athlete then shoots his arrow after the\nexpiration of time.  Is a separate penalty charged for each violation?\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the\nterms of reference of the Target Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules or\nCongress decisions.\nResponse from the Target Committee:\nIt is the decision of the Target Committee that two penalties must be assessed because they are\ntwo very distinct violations.\nWorld Archery Target Committee, July  17, 2020\nApproved by the World Archery C&R Committee July 29, 2020\nJuly 30, 2020\nINTERPRETATIONS OF RULES\n37211680.1.docx",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-5136",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "15.2.3",
+        "15.3.2"
+      ],
+      "section_id": "extranet-5136#0000",
+      "status": "active",
+      "title": "Judges And Yellow Card"
+    }
+  ],
+  "sha256": "0093a41acd3f57d3274cf05f8bf9aad52cafda95342fcf7bd2e235f879c573d4",
+  "source_dir_id": "613",
+  "source_path": "Interpretations/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2019-2021/Bk3_Art15.2.3_Judges_and_Yellow_Card.pdf",
+  "status": "active",
+  "title": "Judges And Yellow Card",
+  "uploaded_at": "2020-07-30 06:51",
+  "version_date": null
+}

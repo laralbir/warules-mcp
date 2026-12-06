@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-168",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11, Article 3.1 and/or 3.2\nThe Archery Association of the Netherlands has requested an interpretation on whether a\nthe use of portable devices like smartphones and tablets with software to help identifying\narrow grouping trends and computation of sight setting changes is allowed during target\narchery competitions in the following scenarios:\nScenario 1:\nAthlete uses software running on a mobile device (smartphone or tablet), carried by the\nathlete to the target for arrow withdrawal. Upon withdrawing arrows from the target, the\narrow positions are plot in the device. The software is able to compute sight adjustments\nwhich the athlete  can apply when returning at the waiting line.\nScenario 2:\nAthlete uses software running on a mobile device (smartphone or tablet), that is attached\nto the spotting scope at the shooting line. During shooting, the athlete spots the position\nof the arrow in the target through the scope and enters it in the device. The software is\nable to compute sight adjustments which the athlete can apply at the shooting line.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the following restrictions shall\nbe placed on the use of archery specific software for arrow impact plotting and for\ncalculating bow sight adjustment based on arrow impact in the target.\nThe use of software that simply allows the athlete  to plot arrow impacts on the target as\none would on printed paper targets used for the same purpose is legal. However, no\nsoftware may be used that aids in bow sight adjustments anywhere on the archery field\n(which includes any space either in front of or behind the shooting line up to the spectator\narea). Such software is considered an extension of the equipment and represents the use\nelectric or electronic devices. Therefore, it is not allowed as is currently noted in the\nrules.\nWorld Archery Technical Committee, 21 October 2014\nApproved by the World Archery C&R Committee, 26 October 2014\n26 October 2014\nINTERPRETATIONS OF RULES\n112016338.2",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-168",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "3.1",
+        "3.2"
+      ],
+      "section_id": "extranet-168#0000",
+      "status": "active",
+      "title": "Scoring software"
+    }
+  ],
+  "sha256": "6ab58a5570b8526582a4de61db762149dae5904e476a8d1f449148e2ea31d520",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk3_Art3.1_3.2_Scoring_software.pdf",
+  "status": "active",
+  "title": "Scoring software",
+  "uploaded_at": "2015-07-22 08:32",
+  "version_date": null
+}

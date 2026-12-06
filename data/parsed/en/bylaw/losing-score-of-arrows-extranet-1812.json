@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1812",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 4 July 2007\nEffective as of 1 January 2008\nBook 3, Article 8.8.2.9 :\n8.8.2.9\nIf a member of the team shoots more than the required\nnumber of arrows in alternate shooting before returning\nbehind the 1-m line, the team will lose the highest scoring\narrow of that end. This violation is notified by a judge\nraising a red card.\nJanuary 1st, 2008\nADDENDUM",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1812",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 8.8.2.9",
+        "8.8.2.9"
+      ],
+      "section_id": "extranet-1812#0000",
+      "status": "active",
+      "title": "Losing Score of Arrows"
+    }
+  ],
+  "sha256": "c98d7979caf0b4ec517782b0423eb33232da45d143385cb9fce0796ac51d4cab",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk3_Art8.8.2.9_Losing_Score_of_Arrows.pdf",
+  "status": "active",
+  "title": "Losing Score of Arrows",
+  "uploaded_at": "2016-01-25 15:41",
+  "version_date": null
+}

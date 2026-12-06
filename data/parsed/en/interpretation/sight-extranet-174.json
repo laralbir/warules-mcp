@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-174",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 4,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 3, Chapter 11, Article 11.2.3.1\nRoyal Belgium Archery has requested an interpretation whether the sight scope\ncover/visor shown below is permitted.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the decision of the Technical Committee that the bow sight cover/visor device shown\nin the photo below, or any device like it, is not legal in any division of World Archery.\nThis decision is due to reasons of safety. Regardless if the device may come under\ncontroversy as a ranging device or other means of judging distance, the issue of safety\nsupersedes all other concerns. The device creates a substantial visual impairment of a\nlarge section of the archery field and greatly limits the archer’s ability to see people,\nanimals or other safety issues within the area blocked by the cover/visor. As such, the\ndevice is determined to be illegal in all divisions of World Archery due to safety\nconcerns.\nWorld Archery Technical Committee, 4 August 2014\nApproved by the World Archery C&R Committee, 9 August 2014\n9 August 2014\n9 August 2014\n9 August 2014\n9 August 2014",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-174",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 4,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.2.3.1"
+      ],
+      "section_id": "extranet-174#0000",
+      "status": "active",
+      "title": "Sight"
+    }
+  ],
+  "sha256": "90f624e4b0a71d09bf71d9cd99d87b17042dbfcf62e17e30e12796b951c6a869",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk3_Art11.2.3.1_Sight.pdf",
+  "status": "active",
+  "title": "Sight",
+  "uploaded_at": "2015-07-22 08:32",
+  "version_date": null
+}

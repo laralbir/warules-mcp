@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-163",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 1 Article 2.2.7\nThe Archery Association of the Netherlands has requested an interpretation regarding\nsize limitations on advertising on chest guards, caps, and items other than bows and\nclothing.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of C&R and that the following response is not contrary to\nthe existing rules or Congress decisions.\nResponse from the Constitution and Rules Committee:\nIt is the unanimous opinion of C&R that Book 1, Article 2.2.7.1 is clear that the size\nlimitations apply separately to each item of equipment. Article 2.2.7.1 provides that “All\nadvertising referred to 2.2.6 and 2.2.7 above shall not exceed 400cm2 per item.”\n(emphasis added).\nPlease be aware that this issue will be on the agenda on the December, 2014 Executive\nBoard meeting for further consideration.\nWorld Archery Constitution and Rules Committee, 24 March 2014\n24 March 2014\nINTERPRETATIONS OF RULES\n11509357.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-163",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 2.2.7",
+        "Book 1, 2.2.7.1",
+        "2.2.7.1",
+        "2.2.6",
+        "2.2.7"
+      ],
+      "section_id": "extranet-163#0000",
+      "status": "active",
+      "title": "Advertising on equipment"
+    }
+  ],
+  "sha256": "cf6fe3ae5bd608c0219561d11de714d824b4f516561718ec5bbd3f4eda3c8384",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk1_Art2.2.7_Advertising_on_equipment.pdf",
+  "status": "active",
+  "title": "Advertising on equipment",
+  "uploaded_at": "2015-07-22 08:32",
+  "version_date": null
+}

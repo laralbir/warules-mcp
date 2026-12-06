@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1341",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BYLAW\nApproved by FITA Council on 30 June 2011\nEffective as of 1 April 2012\nBook 1, Article 4.5.1.4\n4.5.1.4\n•\nA team shall consist of the highest ranked 3 (or 2 if a Mixed Team) athletes from the\nQualification Round unless the team captain notifies the Director of Shooting or the\nChairman of Judges in writing at least 1 hour before the start of that round of\ncompetition of a substitution of another athlete who competed in the Qualification\nRound. In case of substitution medals will only be awarded to the athletes that shot\nthe Team round, not the Qualification Round. A violation of the foregoing will result\nin disqualification of the team.\nBook 2, Article 7.5.3.3\n7.5.3.3\n•\nA team shall consist of the highest ranked 3 (or 2 if a Mixed Team) athletes from the\nQualification Round unless the team captain notifies the Director of Shooting or the\nChairman of Judges in writing at least 1 hour before the start of that round of\ncompetition of a substitution of another athlete who competed in the Qualification\nRound. In case of substitution medals will only be awarded to the athletes that shot\nthe Team round, not the Qualification Round. A violation of the foregoing will result\nin disqualification of the team.\nBYLAW\nApproved by FITA Council on 30 June 2011\nEffective as of 1 April 2012\nBook 1, Article 4.5.1.4\n4.5.1.4\n•\nA team shall consist of the highest ranked 3 (or 2 if a Mixed Team) athletes from the\nQualification Round unless the team captain notifies the Director of Shooting or the\nChairman of Judges in writing at least 1 hour before the start of that round of\ncompetition of a substitution of another athlete who competed in the Qualification\nRound. In case of substitution medals will only be awarded to the athletes that shot\nthe Team round, not the Qualification Round. A violation of the foregoing will result\nin disqualification of the team.\nBook 2, Article 7.5.3.3\n7.5.3.3\n•\nA team shall consist of the highest ranked 3 (or 2 if a Mixed Team) athletes from the\nQualification Round unless the team captain notifies the Director of Shooting or the\nChairman of Judges in writing at least 1 hour before the start of that round of\ncompetition of a substitution of another athlete who competed in the Qualification\nRound. In case of substitution medals will only be awarded to the athletes that shot\nthe Team round, not the Qualification Round. A violation of the foregoing will result\nin disqualification of the team.",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1341",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 4.5.1.4",
+        "4.5.1.4",
+        "Book 2, 7.5.3.3",
+        "7.5.3.3"
+      ],
+      "section_id": "extranet-1341#0000",
+      "status": "active",
+      "title": "Disqualification of Team"
+    }
+  ],
+  "sha256": "8b8b5a8e4465ceeb8379b39a14ef3a9deba970e9a41f2b6779cca6156d65e731",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk1_Art4.5.1.4_Bk2_Art7.5.3.3_Disqualification_of_Team.pdf",
+  "status": "active",
+  "title": "Disqualification of Team",
+  "uploaded_at": "2016-01-05 09:35",
+  "version_date": null
+}

@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1596",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 8 October 2005\nEffective as of 1 April 2006\nBook 3, Article 8.6.4.1 new\n8.6.4.1\nFor Elimination Rounds, scorecards shall be signed by the two\nathletes in the match, denoting that both athletes agree with the\nvalue of each arrow, the total sum, the number of X’s and the\nresult of the match.\nADDENDUM\nApril 1st, 2006\n20",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1596",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 8.6.4.1",
+        "8.6.4.1"
+      ],
+      "section_id": "extranet-1596#0000",
+      "status": "active",
+      "title": "Scoring - Indoor Target"
+    }
+  ],
+  "sha256": "d5098950f688a319c36fe52f80f0910c3f6e1095a97c848b39753d18babb9491",
+  "source_dir_id": "171",
+  "source_path": "Bylaws/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2005-2007/Bk3_Art8.6.4.1_Scoring_-_Indoor_Target.pdf",
+  "status": "active",
+  "title": "Scoring - Indoor Target",
+  "uploaded_at": "2016-01-25 15:30",
+  "version_date": null
+}

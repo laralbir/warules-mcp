@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1743",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 1, Article 4.5.3.6.1\n4.5.3.6.1 In the first match the number one (1) athlete shoots against the\nnumber four (4) athlete and the number two (2) athlete shoots\nagainst the number three (3) athlete.\nThe losers move to the Bronze Medal Match, and the winners\nmove to the Gold Medal Match.\nThe four athletes shooting the matches will go in one group\nthrough the course accompanied by a Judge.\nIn the semi finals, the pair consisting of athletes # 2 and # 3 will\nshoot first and, the pair consisting of athlete # 1 and # 4 will\nshoot as the second pair at all targets.\nIn the medal finals, the athletes shooting in the Bronze Medal\nMatch will shoot first at all targets, followed by the Gold Medal\nMatch.\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1743",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 4.5.3.6.1",
+        "4.5.3.6.1"
+      ],
+      "section_id": "extranet-1743#0000",
+      "status": "active",
+      "title": "Field for Finals"
+    }
+  ],
+  "sha256": "e9d77800eaa84dc9bdac589700aec6d75bb3137b40a81471c0e44c40dce81b03",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk1_Art4.5.3.6.1_Field_for_Finals.pdf",
+  "status": "active",
+  "title": "Field for Finals",
+  "uploaded_at": "2016-01-25 15:39",
+  "version_date": null
+}

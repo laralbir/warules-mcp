@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-645",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 2, 3 and 4, articles 7.3.1.7, 7.3.3.7, 8.3.1.7, 8.3.2.7, 9.3.7.1,\n9.3.11\nArchery Australia Inc. has requested an interpretation on whether the tracer nocks\n(electrically/electronically lighted arrow nocks) are allowed.\nThe Constitution and Rules Committee finds the question presented to be within terms of\nreference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation\nof the Technical Committee is not contrary to the existing rules or Congress decisions.\nResponse from the Technical Committee:\nIt is the judgment of the Technical Committee that the use of any device which is\nan integral part of the athlete’s equipment used in the process of shooting an\narrow, which is electric or electronic, is not legal in any division. The spirit of the\nrule concerning the athlete’s shooting equipment disallows the use of electric or\nelectronic devices. References can be found under such equipment items as\narrow rests, sights, draw check devices and release aids. Since the arrow\n(including any arrow component) is an integral part of the bow and arrow system\nas used in the physical shooting process, we believe it falls under this same\ncategory of illegal equipment.\nAdditionally, the distraction element of having an arrow nock brightly shinning in\nthe target and the likelihood of it being a major distraction to other athlete’s on\nthe line, also disallows it for competitive events.\nElectronic devices that are outside the physical process of shooting an arrow\nmay be exempt. For example, a stopwatch used for verification of shooting time,\nan electronic spotting scope, personal watch, etc., none of which are required for\nthe physical act of shooting arrows.\nFITA Technical Committee, 13 May 2011\nApproved by the FITA C&R Committee, 15 May 2011\n19 May 2011\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-645",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3.1.7",
+        "7.3.3.7",
+        "8.3.1.7",
+        "8.3.2.7",
+        "9.3.7.1",
+        "9.3.11"
+      ],
+      "section_id": "extranet-645#0000",
+      "status": "active",
+      "title": "Tracer nocks"
+    }
+  ],
+  "sha256": "0102ed8b30f52130e29ace40315db926e5ccc065ef8f415cd0a2dd108c5b2990",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk2_Art7.3.1.7_7.3.3.7_Bk3_Art8.3.1.7_8.3.3.7_Bk4_Art9.3.7.1_9.3.11_Tracer_nocks.pdf",
+  "status": "active",
+  "title": "Tracer nocks",
+  "uploaded_at": "2015-08-24 13:58",
+  "version_date": null
+}

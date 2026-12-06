@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-6546",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Please send to World Archery Office, attention Siret LUIK,\nsluik@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**)  Editorial Change  |\n| --- | --- |\n| 2. Submitted by: | Judges Committee |\n| 3. Capacity: | World Archery President  Executive Board Member  Member Association  Continental Association  Permanent Committee X |\n| 4. Date Submitted to WA Office: | 17 September, 2023 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 3, Article 14.5.2.1.2 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) 14.5.2.1.2. Indoors the target set-up for the shoot-off shall be as follows: • For individuals the shoot-off should take place on the same target face type (A, B, C or D) and type (40cm vertical triple face, 40cm triangular triple face, 60cm face) on which athletes involved have shot in the Qualification Round. If this is not possible, one or more butts shall be arranged, with a maximum of two faces each, for a maximum of two athletes per butt • For individuals there shall be one athlete per target butt on neutral target butts in the middle of the field with the target face in the middle of the butt. If space is limited, then there may be two athletes per butt, with one target face for each athlete, positioned left and right on the butt. • For individuals if triple faces are used the athlete shall shoot on the middle face; • For the teams’ shoot-off there shall be one butt per team. When using the triangular triple face the team shall have one face of which the lower centres shall be at 130cm above the floor. For vertical triple faces, it shall be turned horizontally. Each team member shall decide at which centre he shoots (one arrow per centre). |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\nPlease send to World Archery Office, attention Siret LUIK,\nsluik@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n7. Reason(s):\nWith the change to the compound set-up for Individual shoot-offs\noutdoors, it seems logical to follow the same approach for indoors\nwith one athlete per butt. As per the current rules, we have added\nthat if space is limited, then there may be two athletes per butt.\nWe have done this through adding an additional bullet point to\nensure it is clear.\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-6546",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "14.5.2.1.2",
+        "2.1",
+        "Book 3, 14.5.2.1.2",
+        "6.6"
+      ],
+      "section_id": "extranet-6546#0000",
+      "status": "active",
+      "title": "15 Bylaw - Bk3 Art 14.5.2.1.2 - Target Setup for Indoor Shoot off"
+    }
+  ],
+  "sha256": "bc76e18dd619bd2322c5066b06424127472b20e874b5a336f19e1afd45d6019a",
+  "source_dir_id": "1107",
+  "source_path": "Bylaws/English/2023-2025/02_EB_Antalya_16_December_2023",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2023-2025/02_EB_Antalya_16_December_2023/15_Bylaw_-_Bk3_Art_14.5.2.1.2_-_Target_Setup_for_Indoor_Shoot_off.pdf",
+  "status": "active",
+  "title": "15 Bylaw - Bk3 Art 14.5.2.1.2 - Target Setup for Indoor Shoot off",
+  "uploaded_at": "2024-01-31 21:31",
+  "version_date": null
+}

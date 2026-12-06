@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-3947",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 3\nDecember 2016\nEffective as of 1 April 2017\nBook 4, Chapter 24, Art. 24.9\nIn the Semi-Finals Round, whenever a Judge accompanies a group he shall start and\nstop the shooting verbally (\"go\" for the start and \"stop\" when the time has passed).\n• In Field and 3D rounds, the Judge shall show a yellow card as an indication when 30\nseconds of the appropriate time limit remain;\n• In Field the time limit for the Semi-Final is 2 minutes.\n• In 3D the time limit for the Semi-Final is 1 minute.\n• No shooting shall be allowed after the time limit has expired;\n• If an athlete shoots an arrow after the Judge has stopped the shooting, the athlete or\nteam shall lose the highest scoring arrow at the target;\n• In the Individual matches the two athletes will shoot simultaneously;\nIn the Team rounds the teams will shoot one at a time with the highest ranked team\nchoosing who shoots first, at the next and subsequent targets the team with the lowest\nscore will shoot first and when there is a tie in score the team who shot first at target 1\nwill shoot first.\n22 February 2017\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-3947",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "24.9"
+      ],
+      "section_id": "extranet-3947#0000",
+      "status": "active",
+      "title": "Time limit in semi-final"
+    }
+  ],
+  "sha256": "0c4af65baa9978f3499eb64f6cdc01316bfddd36d3f8df444ca04355be53c985",
+  "source_dir_id": "151",
+  "source_path": "Bylaws/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2015-2017/Bk4_Art24.9_Time_limit_in_semi-final.pdf",
+  "status": "active",
+  "title": "Time limit in semi-final",
+  "uploaded_at": "2017-02-23 08:05",
+  "version_date": null
+}

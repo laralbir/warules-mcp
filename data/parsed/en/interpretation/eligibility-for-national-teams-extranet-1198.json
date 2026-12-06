@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1198",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 1, Article 2.4\nA question has been raised concerning eligibility for National Teams.\nResponse from the C&R Committee:\nThe C&R Committee agrees that according to Book 1, Article 2.4.2, an athlete may join a\nNational Team without being a national of the National Team and without having a valid\npassport of the nation of the new National Team if the other conditions (residence for 1\nyear, being a member of the new Member Association, and not having shot for another\nMember Association for at least 1 year) are fulfilled.\nIn order to avoid complications and discussions on eligibility during a competition, and\nalso as a simple matter of courtesy, the written permission of the Member Association of\nwhich the athlete has a valid passport is necessary, even if the athlete has not shot for this\nNational Team before.\nThis position does not overrule a possibly different national ruling or the IOC Charter\nconcerning the participation at the Olympic Games. Currently an archer in the situation\nmentioned above can compete and even obtain a quota place at a FITA event for the\nOlympic Games. However in order to compete at the Olympic Games he/she would need\nto have a passport from the country of his/her new National Team.\nC&R Committee, 29 August 2005\n29 August, 2005\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1198",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 2.4",
+        "Book 1, 2.4.2"
+      ],
+      "section_id": "extranet-1198#0000",
+      "status": "active",
+      "title": "Eligibility for national teams"
+    }
+  ],
+  "sha256": "ef37a15c5f9fb3e59548c8d257db6b5d9c7b2fe99257ffb8aa2cba2e9efa654a",
+  "source_dir_id": "142",
+  "source_path": "Interpretations/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2005-2007/Bk1_Art2.4_Eligibility_for_national_teams.pdf",
+  "status": "active",
+  "title": "Eligibility for national teams",
+  "uploaded_at": "2015-12-17 12:50",
+  "version_date": null
+}

@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1284",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 1, Appendix 4, Article 9.1.5\n9.1.5\nJudges failing the written test but having a satisfactory\nperformance evaluation will be notified of the result by the\nJudges’ Committee; these judges may request (within the\ndeadline announced in the notification) to take a second written\nopen-book test. This possibility does not apply if the judge\nconcerned has already used the same possibility in the previous\nrenewal.\n17 December 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1284",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.1.5"
+      ],
+      "section_id": "extranet-1284#0000",
+      "status": "active",
+      "title": "Re-accreditation Test"
+    }
+  ],
+  "sha256": "aa18f638b006e12c8a12473437ace189707130f86635037b5a1b8308dba65bd2",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk1_App4_Art9.1.5_Re-accreditation_Test.pdf",
+  "status": "active",
+  "title": "Re-accreditation Test",
+  "uploaded_at": "2016-01-05 09:12",
+  "version_date": null
+}

@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1468",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 14 November 2010\nEffective as of 1 April 2011\nBook 2, Article 7.6.5.2.3\n7.6.5.2.3 Teams:\n• A 3-arrow (2-arrow for mixed team) shoot-off for score, a\nsingle arrow by each team member (maximum of 3 shoot-\noffs);\n• If the score is still tied in the third shoot-off, the team with the\narrow closest-to-the-centre will win;\n• If still tied the arrow second (or third) closest-to-the-centre\nwill determine the winner;\n• If still tied the arrow third closest-to-the-centre will\ndetermine the winner;\n• If necessary there will be successive shoot-offs for score, if\nnecessary followed by closest-to-the-centre evaluation until\nthe tie is resolved;\n• In alternate shooting, the team that shot first in the match\nwill start shooting the shoot-off;\n• In alternate shooting, the alternation between the teams will\ntake place after every shot arrow each of the team members\nhas shot 1 arrow;\n•  For the Team Compound Match Round the shoot-off will be\nshot on a single target face.\n14 November 2010\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1468",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.6.5.2.3",
+        "7.6.5.2.3"
+      ],
+      "section_id": "extranet-1468#0000",
+      "status": "active",
+      "title": "Scoring"
+    }
+  ],
+  "sha256": "45b52db4611de8a11a7be41f1904d51b2e0b0e0b70e2f82e865801092467003a",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk2_Art7.6.5.2.3_Scoring.pdf",
+  "status": "active",
+  "title": "Scoring",
+  "uploaded_at": "2016-01-19 10:02",
+  "version_date": null
+}

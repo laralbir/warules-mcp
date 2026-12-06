@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-6470",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11 Article 2.1.3 / Book 4, Chapter 22 Article 2.1.3\nThe Member Association of Israel has requested an interpretation with respect to the following\nwording: “A riser brace or split cables are permitted, provided they do not consistently touch the\nathlete’s hand, wrist or bow arm.”.\nThe Constitution and Rules Committee finds the question presented to be within the terms of\nreference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation is not\ncontrary to the existing rules or Congress decisions.\nThe following is the decision of the Technical Committee in consultation with the Judge\nCommittee:\nThe intent of the rule is that the athlete will not gain any advantage from steadying the bow by\nusing any part of the bow or attachment to the bow as a support against any part of the body\nduring holding, aiming and releasing the arrow.\nContact during holding, aiming and releasing the arrow will be considered a “consistent touch”.\nThe athlete is allowed to make contact with the grip, bow sling or finger sling, the string and\nstring attachments. Once the athlete has come to full draw, contact with a riser brace, cables,\ncable slider, string stopper, stabiliser or any other attachment to the bow is not allowed.\nIn case such an infringement is detected, book 3, 15.1.5. states - \"Any athlete found to be using\nequipment contravening World Archery Rules may have his scores partly or fully cancelled\", a\nJudge shall follow the procedure which has been outlined in the Judge's Guidebook and is also\nmentioned below:\n1. The Judge should observe and confirm that the said equipment or process is in\ncontradiction to the rules which also serves as the confirmation based on “evidence”\nand this will be discussed and confirmed with the Chair of Judges\n2. Approach the team manager (or the athlete in case there is no team manager) to issue a\nwarning, and direct the athlete to rectify the issue.\n3. Depending on the situation, the Chair will decide if or not the arrow values will be\nremoved partially or fully, which follows from Article 15.1.5 – which uses the word\n“may”, meaning it will be a subjective decision based on the situation as deemed fit by\nthe Chair of Judges\n15 December 2023\nINTERPRETATIONS OF RULES\n4. If the issue persists, even after the official warning, this will be considered a violation\nof 15.1.7 – where the athlete would have knowingly broken the rule – and hence will\nbe eligible for a disqualification, which will be carried out by the Chairman of Judges.\nTechnical Committee: 30 October 2023\nApproved by the Constitution and Rules Committee: 14 November 2023\nPublished and effective: 15 December 2023\n-2-",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-6470",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "2.1.3",
+        "Book 3, 15.1.5",
+        "15.1.5",
+        "15.1.7"
+      ],
+      "section_id": "extranet-6470#0000",
+      "status": "active",
+      "title": "2023 - 15 December - Touching Bow"
+    }
+  ],
+  "sha256": "567c19c787645cb814a0c1699c1196445a94d80a5aeead1005534f9ea0f8eb9b",
+  "source_dir_id": "1073",
+  "source_path": "Interpretations/English/2023-2025",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2023-2025/2023_Dec_15_Touching_Bow.pdf",
+  "status": "active",
+  "title": "2023 - 15 December - Touching Bow",
+  "uploaded_at": "2023-12-12 15:15",
+  "version_date": "2023-12-15"
+}

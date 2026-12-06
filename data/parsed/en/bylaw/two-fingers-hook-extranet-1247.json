@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1247",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 26 September\n2013\nEffective as of 1 April 2014\nBook 4, Article 22.5.7.1\n22.5.7.1\nAn anchor plate or similar device attached to the finger\nprotection (tab) for the purpose of anchoring is not permitted.\nThe bow must be shot using the \"Mediterranean\" loose (with one\nfinger above) or fingers directly below the arrow nock (index\nfinger no more than 2 mm below nock), with one fixed anchor\npoint. The Athlete must choose either Mediterranean or fingers\nunder nock, but may not use both. Finger protection when\nshooting with fingers under the nock must have a continuous\nsurface or connected finger stalls, with no ability to shoot split\nfinger. When using the Mediterranean loose a separator between\nthe fingers to prevent pinching the arrow may be used.\n26 September 2013\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1247",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 22.5.7.1",
+        "22.5.7.1"
+      ],
+      "section_id": "extranet-1247#0000",
+      "status": "active",
+      "title": "Two Fingers Hook"
+    }
+  ],
+  "sha256": "04171e081b7e01d9a9dffb1f2feb32782454fb3f034a3c7387c62a4740e4aac4",
+  "source_dir_id": "67",
+  "source_path": "Bylaws/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2013-2015/Bk4_Art22.5.7.1_Two_Fingers_Hook.pdf",
+  "status": "active",
+  "title": "Two Fingers Hook",
+  "uploaded_at": "2016-01-05 08:24",
+  "version_date": null
+}

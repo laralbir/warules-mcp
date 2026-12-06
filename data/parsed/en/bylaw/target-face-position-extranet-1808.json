@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1808",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 3, Article 8.6.5.3.2\n8.6.5.3.2\nFor the teams’ shoot-off there will be one target butt per team.\nWhen using the triangular triple face the team will have one face\nof which the lower centres will be at 130cm above the floor.\nEach team member will shoot on one centre.\nFor vertical triple faces, it will be set up horizontally and team\nmembers will decide at which center face they will shoot.\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1808",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 8.6.5.3.2",
+        "8.6.5.3.2"
+      ],
+      "section_id": "extranet-1808#0000",
+      "status": "active",
+      "title": "Target Face Position"
+    }
+  ],
+  "sha256": "e254033ae4168e15262ce43e1db4a343eec23bf4a68b066b2808ae3d0087a41f",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk3_Art8.6.5.3.2_Target_Face_Position.pdf",
+  "status": "active",
+  "title": "Target Face Position",
+  "uploaded_at": "2016-01-25 15:40",
+  "version_date": null
+}

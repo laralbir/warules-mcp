@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-6479",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBOOK 3 – Appendix 2, Article 1.1.3\nThe Judge Committee has requested an interpretation with respect to the following wording: “All\nparts of the chair back and lateral support shall be at least 110mm below the athlete's armpit while\nshooting at any distance” Specifically, what does this language intend to achieve in terms of\navoiding support and how can judges verify this during actual competition.\nThe Constitution and Rules Committee finds the question presented to be within the terms of\nreference of the Para-Archery Committee.\nThe Constitution and Rules Committee has determined that the following interpretation is not\ncontrary to the existing rules or Congress decisions.\nThe following is the decision of the Para-Archery Committee:\nThe intention of the rule is to have people not using not their scapula for additional support (to\nkind of slouch over the back or handle.. “hooking to the back”).\nThere should be no additional support for bow arm and shoulder blades would be considered part\nof it.\nPara Archery committee agree that it is good to understand the rule as follows:\nAll parts of the chair back and lateral support shall be at least 110mm below the athlete's armpit\nwhile shooting at any distance and therefore athletes are not allowed to use shoulder blades over\nany part of the chair to gain additional stability. In the case of uneven/rotated shoulder height (e.g.\nscoliosis), the distance is measured from the lower shoulder.\nPara Archery Committee 15 December 2023\nApproved by the Constitution and Rules Committee: 15 December 2023\nPublished and effective: 15 December 2023\n15 August 2022\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-6479",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "1.1.3"
+      ],
+      "section_id": "extranet-6479#0000",
+      "status": "active",
+      "title": "2023 - 15 December - Interpretation wheelchair shoulder blade"
+    }
+  ],
+  "sha256": "e321c651ad702b22f9159c75dba777ca8c2783a70e0ff9937321898e564015ec",
+  "source_dir_id": "1073",
+  "source_path": "Interpretations/English/2023-2025",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2023-2025/2023_Dec_15_Interpretation_wheelchair_shoulder_blade.pdf",
+  "status": "active",
+  "title": "2023 - 15 December - Interpretation wheelchair shoulder blade",
+  "uploaded_at": "2023-12-15 19:51",
+  "version_date": "2023-12-15"
+}

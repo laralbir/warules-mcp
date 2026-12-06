@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1797",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 3, Article 8.5.1.7\n8.5.1.7\nThe order of shooting may be changed temporarily for the purpose of\nchanging a string, making other essential adjustments to equipment\nor for minor medical treatment. If, however, such attention to\nequipment or medical matters should become essential while on the\nshooting line, the athlete may step back and at the same time call a\nJudge by using the flag or other device provided for the purpose. The\nJudges, having verified the athlete was justified in leaving the line,\nwill arrange with the Director of Shooting for this athlete to shoot\nthe arrows left of that end before the signal to move forward for\nscoring is given, An announcement to this effect will be made over\nthe loudspeaker equipment. The above provisions apply except for\nthe Indoor Match Round as specified in 8.4.2.7.\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1797",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 8.5.1.7",
+        "8.5.1.7",
+        "8.4.2.7"
+      ],
+      "section_id": "extranet-1797#0000",
+      "status": "active",
+      "title": "Flags Removal"
+    }
+  ],
+  "sha256": "443bf3315049ccd682191bda13499a72807a0a00a3e3091c724e1534fc4c4f6a",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk3_Art8.5.1.7_Flags_Removal.pdf",
+  "status": "active",
+  "title": "Flags Removal",
+  "uploaded_at": "2016-01-25 15:40",
+  "version_date": null
+}

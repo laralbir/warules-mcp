@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-5818",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11, 11.2.1.4 and Book 4, Chapter 22, Article 22.2.1.4\nGerman Shooting Sport and Archery Federation (DSB) has asked whether the following is legal\nin the Compound division for Field and 3D: a peep sight in the string which has an adjustable\npeephole, an iris diaphragm. The aperture is adjustable without exchanging any inserts. See photo\nbelow.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the\nterms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules or\nCongress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the adjustable aperture peep-sight\n(small iris diaphragm) submitted by the German Shooting Sport and Archery Federation is fully\nlegal in the Compound Division of World Archery.\nThere was some concern that the adjustable peep-sight aperture could possibly be used for ranging\non unmarked courses. However, after further research and discussions with experienced compound\narchers as well as our own empirical testing, it was concluded that the adjustable aperture is a poor\ntool for that purpose and should not be restricted for use on unmarked field courses.\n30 November 2021\nINTERPRETATIONS OF RULES\nBy following the guiding principle governing the Compound Division, Articles 11.2/ 22.2, along\nwith the original intent or spirit of the rule when written, it was clear that the Compound Division\nwas to be basically an unrestricted division with few exceptions. The decision of the Technical\nCommittee is further reinforced by Articles 11.2.1.4/22.2.1.4 specifically governing bowstring\nattachments. See both rules below:\nArticles 11.2. and 22.2 Compound Division\nFor the Compound Division, the following equipment is described. All types of additional devices\nare permitted, unless they are electric, electronic, compromise safety or create unfair disturbance\nto other athletes.\nArticles 11.2.1.4. and 22.2.1.4\nA bowstring of any type which may include multiple serving/s to accommodate nocking points\nand include other attachments such as a lip mark (e.g. kisser button), a nose mark, a peep-hole, a\npeep-hole ‘hold-in-line’ device, D loop bowstring, string silencers, bowstring weights, and any\nother attachments are permitted, provided none of the attachments are electric or electronic.\nWorld Archery Technical Committee, 7 October 2021\nApproved by the World Archery C&R Committee 22 November 2021\nPublished and effective: 30 November 2021\n-2-\n36862264.2\n38775764.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-5818",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.2.1.4",
+        "22.2.1.4",
+        "11.2",
+        "22.2"
+      ],
+      "section_id": "extranet-5818#0000",
+      "status": "active",
+      "title": "2021 - 30 Nov - Adjustable aperture peep sight"
+    }
+  ],
+  "sha256": "ef028ec0ad7fc364cf46a657d942110aac59dfe8d82114a1b0800ce8ec016e04",
+  "source_dir_id": "846",
+  "source_path": "Interpretations/English/2021-2023",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2021-2023/2021_-_30_Nov_-_Adjustable_aperture_peep_sight.pdf",
+  "status": "active",
+  "title": "2021 - 30 Nov - Adjustable aperture peep sight",
+  "uploaded_at": "2021-12-01 08:43",
+  "version_date": "2021-11-30"
+}

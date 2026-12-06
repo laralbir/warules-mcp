@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1446",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 29 August  2009\nEffective as of 1 April 2010\nBook 1, Article 1.5.7.2 – bullet 3\n• At the World Archery Championships prior to the Summer\nOlympics and at the World Archery Field Championships in\nthe Summer Olympics year, the Athletes’ Committee will be\nelected by the athletes among the nominations received from\nMember Associations (for the election procedure see\nAppendix 15).\n30 October 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1446",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.5.7.2"
+      ],
+      "section_id": "extranet-1446#0000",
+      "status": "active",
+      "title": "Athletes Committee Election"
+    }
+  ],
+  "sha256": "448eb3257b14c6209ba074c1c06991277680bc48a1a42c1ed4c3fe4f747ccb53",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk1_Art1.5.7.2_Athletes_Committee_Election.pdf",
+  "status": "active",
+  "title": "Athletes Committee Election",
+  "uploaded_at": "2016-01-19 10:01",
+  "version_date": null
+}

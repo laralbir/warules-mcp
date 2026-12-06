@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-6540",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Please send to World Archery Office, attention Siret LUIK,\nsluik@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) x Interpretation (**)  Editorial Change  |\n| --- | --- |\n| 2. Submitted by: | PARA-ARCHERY COMMITTEE |\n| 3. Capacity: | World Archery President  Executive Board Member  Member Association  Continental Association  Permanent Committee x |\n| 4. Date Submitted to WA Office: | 10 NOVEMBER 2023 |\n| 5. Book, Chapter, Article: | BOOK 3 – APPENDIX 2 |\n| 6. Change Requested or Question: | APPENDIX 2 10.3. The athlete can give directions to the assistant only for loading arrows or adjusting sight or other pieces of the athlete’s equipment. The assistant must remain silent during the end of shooting and not provide coaching to the athlete in any way. In particular, the assistant is forbidden to spot, or to use a scope or binoculars. The assistant will act as a coach and must do so in a way that doesn’t disturb the other athletes on the shooting line. There is no other coach allowed behind the shooting line. This applies throughout the event from the qualification round to the final round. |\n| 7. Reason(s): | The intention of the bylaw adopted at the end of 2022 was to avoid “double coaching” which gives an advantage to teams with a larger number of staff. The outcome of this agreement at the time was to have the assistant be silent. Taking the late publication of an interpretation (approved in 2019), in March 2023 a contradiction occurs as it allows for the assistant to spot. Additionally, it appears that depending on the position of the judges, this rule is not always possible to apply. The committee considered the following: |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\nPlease send to World Archery Office, attention Siret LUIK,\nsluik@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n1. If an athlete had 2 people (coach AND assistant) it could\npotentially give an unfair advantage to those countries who can\nafford to bring a greater number of staff.\n2. It was also felt this would be easier for judges as with the current\nsituation, it is impossible for them to determine what is being\ndiscussed between assistant and archer.\nThe Para Committee have fully discussed this and agreed:\nAssistants will be allowed to speak and to also give coaching\ninstructions, but it means that athletes will not be allowed to have\nan additional person as a coach, for example a coach in the box..\nTHIS BYLAW CAN BE IN APPLICATION AFTER THE PARIS\nGAMES ONLY, the 01st OCTOBER 2024\nTAC (Support) The TAC supports the Assistant as a Coach (only one\nofficial as combined assistant/coach) with the associated non\ndisturbance provision, which is consistent with Book 3, Article 12.6.\nATHLETES The athlete committee has no comments on the attached\nbylaws to be submitted\nNo other specific remarks\nAfter the comments were received and as you can see the\npostponed submission from USArchery was withdrawn\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-6540",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "10.3",
+        "6.6",
+        "Book 3, 12.6"
+      ],
+      "section_id": "extranet-6540#0000",
+      "status": "active",
+      "title": "07-PARA - BYLAW - ASSISTANT ROLE - NOV2023"
+    }
+  ],
+  "sha256": "9aee4478db5c2798a4d276c3b543f10df8a8d931aa25760309b14418010241fc",
+  "source_dir_id": "1107",
+  "source_path": "Bylaws/English/2023-2025/02_EB_Antalya_16_December_2023",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2023-2025/02_EB_Antalya_16_December_2023/07-PARA_-_BYLAW_-_ASSISTANT_ROLE_-_NOV2023.pdf",
+  "status": "active",
+  "title": "07-PARA - BYLAW - ASSISTANT ROLE - NOV2023",
+  "uploaded_at": "2024-01-31 21:31",
+  "version_date": null
+}

@@ -1,0 +1,46 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1212",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 4, Chapter 9, Articles 9.3.8 and 9.3.11.4\nTwo questions were raised by a FITA Member Association in relation to barebow tabs\nand notes.\n1) Can there be scales or other marks on a barebow tab ?\n2) Are barebow archers allowed to carry written notes on the field course\nconcerning the marks on their tabs?\nResponse from the C&R Committee:\n1)\nThe question refers to article 9.3.5.2; 9.3.8.1; 9.3.8.2 and the fact that article\n9.3.8.5 of the 2004 edition of the C&R Book was deleted (see Congress motion\n59). Hence:\n1. tabmarks are allowed,\n2. scales are allowed,\n3. numbers on the tab providing information about distances are not allowed.\n2)\nThe C&R committee is unanimous that such notes are not only against the spirit\nof barebow shooting but are breaking the rule 9.3.11.4.\nIn addition to the barebow equipment as described in article 9.3 a barebow\ncompetitor may only carry notes that are explicitly allowed in article 9.3.11.4.\nC&R Committee, February 2007\nAfter consultation with the Technical, Judges and Field Committees\nFebruary 2007\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1212",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.3.8",
+        "9.3.11.4",
+        "9.3.5.2",
+        "9.3.8.1",
+        "9.3.8.2",
+        "9.3.8.5",
+        "9.3"
+      ],
+      "section_id": "extranet-1212#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Barebow tabs and notes"
+    }
+  ],
+  "sha256": "847bb9370b9b21d9e700adae8944bee1db7540daadd03bffd42dc0e1209283f1",
+  "source_dir_id": "142",
+  "source_path": "Interpretations/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2005-2007/Bk4_Art9.3.8_9.3.11.4_Barebow_tabs_and_notes.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Barebow tabs and notes",
+  "uploaded_at": "2022-08-23 12:40",
+  "version_date": null
+}

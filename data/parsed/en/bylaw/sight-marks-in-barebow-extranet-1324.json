@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1324",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 5, Article 11.10.3.1.1\n11.10.3.1.1 A bow of any type provided it subscribes to the accepted principle and meaning\nof the bow used in target archery, e.g. an instrument consisting of a handle (grip),\nriser (no shoot-through styles are permitted), and two flexible limbs each ending\nin a tip with a string nock.\nThe bow is braced for use with a single string attached directly between the 2\nstring nocks, and in operation it is held in one hand by its handle (grip) and while\nthe fingers of the other hand, draw, hold back and release the string.\nThe bow as described above must be bare except for the arrow rest and free from\nprotrusions, sights or sight marks, marks or blemishes or laminated pieces (within\nthe bow window area) which could be of use in aiming. The unbraced bow\ncomplete with permitted accessories must be capable of passing through a hole or\nring with a 12.2 cm inside diameter +/- 0.5mm.\n17 December 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1324",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 11.10.3.1.1",
+        "11.10.3.1.1"
+      ],
+      "section_id": "extranet-1324#0000",
+      "status": "active",
+      "title": "Sight Marks in Barebow"
+    }
+  ],
+  "sha256": "b17acc8b9b89bae9a4110916b8ae61e999bc9de4acf01c592da4671b80b9143c",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk5_Art11.10.3.1.1_Sight_Marks_in_Barebow.pdf",
+  "status": "active",
+  "title": "Sight Marks in Barebow",
+  "uploaded_at": "2016-01-05 09:14",
+  "version_date": null
+}

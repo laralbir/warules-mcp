@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-836",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 4, article 9.3.1.4 and Book 5, article 11.10.3.4.1\nThe Norwegian Archery Federation has requested an interpretation on whether a\nlongbow can be a take down bow.\nThe Constitution and Rules Committee finds the question presented to be within terms of\nreference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation\nof the Technical Committee is not contrary to the existing rules or Congress decisions.\nResponse from the Technical Committee:\nA Longbow is described under athletes’ equipment in Book 4 , article 9.3.1.4 and Book 5,\narticle 11.10.3.4.1 as follows: “The bow will correspond to the traditional form of a long\nbow…”   A majority of the Technical Committee has concluded that a takedown bow\nwhich meets this requirement when assembled is a longbow for purposes of these articles.\nAs long as the bow has the traditional form of a longbow as is currently allowed in\nvarious FITA competitions, and does not deviate from this principle, the Technical\nCommittee believes that a takedown longbow is acceptable.\nFITA Technical Committee, 5 February 2010\nApproved by the FITA C&R Committee, 11 February 2010\n8 February 2010\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-836",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 9.3.1.4",
+        "Book 5, 11.10.3.4.1"
+      ],
+      "section_id": "extranet-836#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Taken Down Longbow"
+    }
+  ],
+  "sha256": "ada9802d3f3fdd1866c85037c38a6da3a89a831c362c5c7e36bad2926df0454e",
+  "source_dir_id": "98",
+  "source_path": "Interpretations/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2009-2011/Bk4_Art9.3.1.4_Bk5_Art11.10.3.4.1_Taken_Down_Longbow.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Taken Down Longbow",
+  "uploaded_at": "2022-08-23 12:31",
+  "version_date": null
+}

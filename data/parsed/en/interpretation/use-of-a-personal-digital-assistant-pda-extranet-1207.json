@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1207",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 2, Article 7.3.4.1\nA question was raised by a Member Association on the possibility of using Personal\nDigital Assistant (PDA), pocket PC or similar equipment.\nResponse from the Technical Committee:\nIt is the majority opinion of the FITA Technical Committee that the use of any personal\nhand held computer device is legal, (with the following stipulations below), for Indoor or\nOutdoor FITA Target competition, but not legal for FITA Field archery.\nThe following restrictions would apply:\nThe device may not be used for receiving \"real time\" communication information with or\nwithout headsets. Under article 7.3.4.1 any electronic communication device and headset\nin front of the waiting line is not legal. As long as the device is used for calculating\nscores, plotting arrow impacts, countdown timer and other such operations, it is legal. But\nit is not legal as a direct communication device.\nTechnical Committee, 28 October 2005\nApproved by C&R Committee, 2 November 2005\nBook 3, Article 8.3.3.1\nA question was raised by a Member Association on the possibility of using Personal\nDigital Assistant (PDA), pocket PC or similar equipment.\nResponse from the Technical Committee:\nIt is the majority opinion of the FITA Technical Committee that the use of any personal\nhand held computer device is legal, (with the following stipulations below), for Indoor or\nOutdoor FITA Target competition, but not legal for FITA Field archery.\nThe following restrictions would apply:\nThe device may not be used for receiving \"real time\" communication information with or\nwithout headsets. Under article 8.3.3.1 any electronic communication device and headset\nin front of the waiting line is not legal. As long as the device is used for calculating\nscores, plotting arrow impacts, countdown timer and other such operations, it is legal. But\nit is not legal as a direct communication device.\nTechnical Committee, 28 October 2005\nApproved by C&R Committee, 2 November 2005",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1207",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.3.4.1",
+        "7.3.4.1",
+        "Book 3, 8.3.3.1",
+        "8.3.3.1"
+      ],
+      "section_id": "extranet-1207#0000",
+      "status": "active",
+      "title": "Use of a personal digital assistant (PDA)"
+    }
+  ],
+  "sha256": "7fa8d7af8856ab3243e469e93ffff959e8f6a0c97732a574a0fc5bfd651de91a",
+  "source_dir_id": "142",
+  "source_path": "Interpretations/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2005-2007/Bk2_Art7.3.4.1_Use_of_a_personal_digital_assistant_PDA.pdf",
+  "status": "active",
+  "title": "Use of a personal digital assistant (PDA)",
+  "uploaded_at": "2015-12-17 12:50",
+  "version_date": null
+}

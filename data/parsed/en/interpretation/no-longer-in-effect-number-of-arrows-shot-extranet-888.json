@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-888",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Article 23.3.1\nThe Danish Archery Federation has requested an interpretation as to the number of\narrows to shoot and be scored under the following language (Book 4, Article 23.3.1,\nbullet one): “two arrows per animal-target are allowed in the qualification rounds”.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Field Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Field Archery Committee:\nIt is the decision of the Field Archery Committee that the language “two arrows per\nanimal-target are allowed in the qualification rounds” requires the athlete to shoot two\narrows and that both arrows are scored.\nAccordingly, Book 4, Article 23.3.1 (bullet one) should be interpreted to read as follows:\n•\ntwo arrows per animal-target are allowed in the qualification round, both scoring full value.\nWorld Archery Field Archery Committee, 22 May 2013\nApproved by the World Archery C&R Committee, 26 May 2013\n26 May 2013\nINTERPRETATIONS OF RULES\n10915506.1\n10982594.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-888",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 23.3.1"
+      ],
+      "section_id": "extranet-888#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Number of arrows shot"
+    }
+  ],
+  "sha256": "601ebda47bcdaa0096a2f1d55c62e571900052cf23034b7a7b91404503d5ef46",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk4_Art23.3.1_Number_of_arrows_shot.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Number of arrows shot",
+  "uploaded_at": "2022-08-23 12:05",
+  "version_date": null
+}

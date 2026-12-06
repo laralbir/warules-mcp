@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-4550",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2017-2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11, Article 11.1.2.1;  Book 4, Chapter 22, Article\n22.1.2.1\nARCHERY GB has requested an interpretation as to whether the nocking point and nock\nlocator as shown in the photograph below are permitted in the Recurve division?\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the disk-shaped nocking point\nshown below is legal for use in all divisions of World Archery.   There are no restrictions\nas to the diameter of a nocking point or that it can be made of multiple components or\nlayers.\nWorld Archery Technical Committee, November 11, 2018\nApproved by the World Archery C&R Committee, December 08, 2018\n08 December  2018\nINTERPRETATIONS OF RULES\n27140290.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-4550",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.2.1",
+        "22.1.2.1"
+      ],
+      "section_id": "extranet-4550#0000",
+      "status": "active",
+      "title": "Nocking point"
+    }
+  ],
+  "sha256": "c98cbb1cb0043af4a2e9dd939afea284989c43c36181ea5d88717f860afd930b",
+  "source_dir_id": "546",
+  "source_path": "Interpretations/English/2017-2019",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2017-2019/Bk3_Art11.1.2.1_BK4_Art22.1.2.1_Nocking_point.pdf",
+  "status": "active",
+  "title": "Nocking point",
+  "uploaded_at": "2019-02-25 15:08",
+  "version_date": null
+}

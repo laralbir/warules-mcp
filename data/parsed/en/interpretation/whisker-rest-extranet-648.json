@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-648",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Article 11.1.3\nBook 4, Article 22.1.3\nA question was raised by Archery Canada on whether the “Whisker Biscuit” arrow rest\nis permitted in the Recurve Division (see photo attached).\nThe Constitution and Rules Committee finds the question presented to be within terms of\nreference of the Technical Committee. The Constitution and Rules Committee has\ndetermined that the following Interpretation of the Technical Committee is not contrary\nto the existing rules or Congress decisions.\nResponse from the Technical Committee:\nIt is the majority opinion of the Technical Committee that the use of the “Whisker\nBiscuit” arrow rest is legal in the Recurve Division. The Committee sees no advantage to\nusing this type of arrow rest over conventional arrow rests or feel that it can be used as an\nadditional aiming device. The arrow rest must be placed within the standard arrow rest\nlocation, i.e. no further back than 4 cm from the pivot point of the bows riser.\nWorld Archery Technical Committee, 8 May 2012\nApproved by World Archery C&R Committee, 9 May 2012\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-648",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 11.1.3",
+        "Book 4, 22.1.3"
+      ],
+      "section_id": "extranet-648#0000",
+      "status": "active",
+      "title": "Whisker rest"
+    }
+  ],
+  "sha256": "00482524eae75b9447f2c44e63afc8facc64aadb19eeb40c0e4e7965acb9d51e",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk3_Art11.1.3_Bk4_Art22.1.3_Whisker_rest.pdf",
+  "status": "active",
+  "title": "Whisker rest",
+  "uploaded_at": "2015-08-24 13:58",
+  "version_date": null
+}

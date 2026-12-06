@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-6477",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 2, Article 3.20.1.2\nThe Judge Committee has requested an interpretation with respect to the following wording:\n“3.20.1.2 The following items for the team official shall be allowed:\n• one belt pack to carry archery accessories for the athlete or team;\n• one pair of binoculars or spotting scope with tripod..”\nSpecifically, In case if a team does not have a coach, will the tripod still be allowed to be\nplaced for the athletes to use the same? What happens for the finals, where there can be\nWorld Archery provided scopes which are kept in the boxes for all matches?\nThe Constitution and Rules Committee finds the question presented to be within the terms of\nreference of the Target Committee.\nThe Constitution and Rules Committee has determined that the following interpretation is not\ncontrary to the existing rules or Congress decisions.\nThe following is the decision of the Target Committee:\nAn athlete may always have and use binoculars to view arrows in the target face when athletes\nhave or do not have a coach at the alternate shooting, finals shooting area.\nShould an adequate athletes video view of their arrows in the target face not be available, the\nevent shall permit athletes and teams, without a coach during the match, to place and use a\nscope in the coaches area.  Providing properly accredited personnel to assist with placing and\nremoving a scope in the designated area is the responsibility of the athletes and teams.\nWhatever the circumstance, the application shall be universal for all competitors in a category.\nTarget Committee: 13 December 2023\nApproved by the Constitution and Rules Committee: 15 December 2023\nPublished and effective: 15 December 2023\n15 August 2022\nINTERPRETATIONS OF RULES\n-2-\n40340185.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-6477",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 3.20.1.2",
+        "3.20.1.2"
+      ],
+      "section_id": "extranet-6477#0000",
+      "status": "active",
+      "title": "2023 - 15 December - Spotting no coach"
+    }
+  ],
+  "sha256": "0523f2ee71eb3af620c5f2bae9bb96604b84cdcf8bb55277099b1af0b0241fbf",
+  "source_dir_id": "1073",
+  "source_path": "Interpretations/English/2023-2025",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2023-2025/2023_Dec_15_Spotting_no_coach.pdf",
+  "status": "active",
+  "title": "2023 - 15 December - Spotting no coach",
+  "uploaded_at": "2023-12-15 19:50",
+  "version_date": "2023-12-15"
+}

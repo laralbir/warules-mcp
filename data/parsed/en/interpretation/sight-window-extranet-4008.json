@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-4008",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 4, Chapter  22.4.1\nA question was raised by Swiss Archery Association whether the bow risers shown below\nare permitted in non-signed divisions.\nThe Constitution and Rules Committee finds the question presented to be within the\nterms of reference of the Technical Committee after consultation with The Field and 3D\nArchery Committee. The Constitution and Rules Committee has determined that the\nfollowing Interpretation of the Technical Committee is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the secondary sight window\nstyle cut out (as shown in the top 3 risers shown the photo examples) is not legal in any\nnon-sighted divisions. The top portion of the second cut out by definition creates a\nprotrusion, therefore contravening all rules associated with non-sighted bow divisions. In\na technical application, the corner of the protrusion is within the bows sighting range\nwhere it is close enough to the arrow to be useful for aiming as a sighting reference.\nThe bow would be allowed in non-sighted divisions if the archer’s view of the sight\nwindow is taped to eliminate the appearance of the \"corner\". A sturdy tape and if\nnecessary a thin strip of card under the tape, placed at an angle to create a natural straight\ntaper along the sight window would be allowable.  The taping must ensure the aiming\npoint remains invisible to the archer when shooting and the tape does not mold around\nthat point.\nExamples of acceptable taped riser are shown below.\nWorld Archery Technical Committee, March 17, 2017\nApproved by the World Archery C&R Committee, March 21, 2017\nMarch 21, 2017\nNot permitted:\nAcceptable taped risers:\nMarch 21, 2017",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-4008",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.4.1"
+      ],
+      "section_id": "extranet-4008#0000",
+      "status": "active",
+      "title": "Sight Window"
+    }
+  ],
+  "sha256": "1d059b5bc7bd095f50e6852038e9035474fb5f02294620a1d2efe05d5487d9e6",
+  "source_dir_id": "63",
+  "source_path": "Interpretations/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2015-2017/Bk4_Ch22.4.1_Sight_Window.pdf",
+  "status": "active",
+  "title": "Sight Window",
+  "uploaded_at": "2017-03-23 13:14",
+  "version_date": null
+}

@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1818",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 4, Article 9.7.2.6 (new)\n9.7.2.6\nAn accoustic sign to be heard throughout all the courses,\nwill be given at the start of each competition day and will\nalso be given when the competition has to be stopped.\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1818",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 9.7.2.6",
+        "9.7.2.6"
+      ],
+      "section_id": "extranet-1818#0000",
+      "status": "active",
+      "title": "Accoustic Sign"
+    }
+  ],
+  "sha256": "c12794fd468ab9c69c50bc1814b2b534ad567093e47401e9ec855e94d35ed4dc",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk4_Art9.7.2.6_Accoustic_Sign.pdf",
+  "status": "active",
+  "title": "Accoustic Sign",
+  "uploaded_at": "2016-01-25 15:41",
+  "version_date": null
+}

@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-834",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 4, Chapter 9, Article 9.3.1.2\nThe Austrian Archery Federation has requested an interpretation of whether or not the\nbow-windows, as shown on the pictures below, in the Barebow division are legal in Field\nArchery.\nThe Constitution and Rules Committee finds the question presented to be within terms of\nreference of the Technical Committee but that the input of the Judges Committee and the\nField Committee should be obtained..\nThe Constitution and Rules Committee has determined that the following interpretation\nof the Technical Committee is not contrary to the existing rules or Congress decisions\nand is supported by  the comments of the Field Committee and Judges Committee.\nResponse from the Technical Committee:\nIt is the majority opinion of the FITA Technical Committee that the questions posed by\nAustria regarding the various bows with snake skin or other interesting paint jobs, are\nlegal under the following guidelines.\nIn reviewing the rules that pertain to Multi-Colored risers we must first look at the subset\nrule 9.3.1.1.1 that Multi-Colored risers are legal. In our opinion, this simply means that\nthe bow is not required to be one solid color. We also feel that 9.3.1.1.1 is not actually\ncontradictory to the main rule in 9.3.1.2 as some have suggested. It is our interpretation\nthat 9.3.1.2 is a standalone rule concerning aids in aiming in the bare bow division and is\nvery clear in its intent. That is, there may be no marks, laminations or blemishes, etc. in\nthe sight window area. We understand the intent of the rule is to eliminate possible\nsighting marks within the archer’s vision.\nTo summarize: Having specially painted or anodized risers is legal but the archer may not\nhave marks of any type in the sight window area. If so, that area simply needs to be\ncovered over for competition purposes.\nTherefore, the bows we have reviewed are all legal, except that the sight window area\nmust be taped over in the bare bow division where the paint design, marks, screws, rivets,\nmarks, attachments, lines, or blemishes could offer any additional aid in aiming.\nFITA Technical Committee, 20 November  2009\nApproved by the FITA C&R Committee, 3 December 2009",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-834",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.3.1.2",
+        "9.3.1.1.1"
+      ],
+      "section_id": "extranet-834#0000",
+      "status": "active",
+      "title": "Barebow Painting"
+    }
+  ],
+  "sha256": "4b2b91c2e4c1712991f244c07fa26f899f031e5076f61c2066825b3128e8bbc4",
+  "source_dir_id": "98",
+  "source_path": "Interpretations/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2009-2011/Bk4_Art9.3.1.2_Barebow_Painting.pdf",
+  "status": "active",
+  "title": "Barebow Painting",
+  "uploaded_at": "2015-08-20 13:32",
+  "version_date": null
+}

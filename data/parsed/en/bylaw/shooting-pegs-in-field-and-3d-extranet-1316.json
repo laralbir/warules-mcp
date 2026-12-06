@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1316",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 4, Article 9.4.1.2\n9.4.1.2\nIn Field and 3D rounds every shooting position will have a\nshooting peg or mark to accommodate at least 2 athletes.\n17 December 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1316",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 9.4.1.2",
+        "9.4.1.2"
+      ],
+      "section_id": "extranet-1316#0000",
+      "status": "active",
+      "title": "Shooting Pegs in Field and 3D"
+    }
+  ],
+  "sha256": "4c4230ebf27e7cbf28ab6b8fa9dd3e0d39743999e57283817d87b23901384911",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk4_Art9.4.1.2_Shooting_Pegs_in_Field_and_3D.pdf",
+  "status": "active",
+  "title": "Shooting Pegs in Field and 3D",
+  "uploaded_at": "2016-01-05 09:13",
+  "version_date": null
+}

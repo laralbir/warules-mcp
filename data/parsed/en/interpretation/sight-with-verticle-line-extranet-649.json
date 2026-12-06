@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-649",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Article 11.1.5 and Book 4, Article 22.1.5.4\nArchery Australia Inc. has requested an interpretation on whether the sight aperature\nshown below  is allowed in the Recurve Division..\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee after consultation with the\nField Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the unanimous opinion of the Technical Committee that the sight aperture submitted\nby Archery Australia Inc. and shown in the photo below is not legal for competition in\nthe Recurve Division of World Archery.  It is our opinion that the vertical line in the\naperture could be used as a means of leveling and would contravene Book 3, Article\n11.1.5.1. In Field Archery, it is our opinion that the sight could also be used as a means\nfor estimating distance and therefore would be in violation of Book 4, Article 22.1.5.4.\nWorld Archery Technical Committee, 20 August 2012\nApproved by the World Archery C&R Committee, 22 August 2012\n21 September 2012\nINTERPRETATIONS OF RULES\n10376429.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-649",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 11.1.5",
+        "Book 4, 22.1.5.4",
+        "Book 3, 11.1.5.1"
+      ],
+      "section_id": "extranet-649#0000",
+      "status": "active",
+      "title": "Sight with verticle line"
+    }
+  ],
+  "sha256": "ee4b07486c948ebbe532a8639062bcc30f5f07ce9ed77d47fbc7872d1a3b285e",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk3_Art11.1.5_Bk4_22.1.5.4_Sight_with_verticle_line.pdf",
+  "status": "active",
+  "title": "Sight with verticle line",
+  "uploaded_at": "2015-08-24 13:58",
+  "version_date": null
+}

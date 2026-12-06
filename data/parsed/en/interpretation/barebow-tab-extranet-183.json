@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-183",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4,  Article 22.3.4 and 22.3.8\nItalian Archery Federation has requested an interpretation on whether the tab shown\nbelow is allowed in the Barebow Division.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee after consultation with the\nField Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nBy the information provided in the interpretation request from the Italian Archery\nFederation and from reviewing the photos below, the device attached to the tab appears to\nbe a type of draw check device. Considering that the attached lever has a hinge\nmechanism to allow the lever to move would indicate that it has no other purpose than to\naid the archer in holding and releasing the bowstring.\nIt is the majority decision of the Technical Committee that the tab for Barebow Division\nshown below is not legal for use in any World Archery competition where the use of a\ndraw check device is prohibited. In the case of the Barebow division, Article 22.3.4 states\n“No draw check device may be used.”  The finger tab also contravenes Article 22.3.8 by\nincorporating any device that shall assist the athlete to hold, draw and release the string.\nWorld Archery Technical Committee, 16 August 2013\nApproved by the World Archery C&R Committee, 18 August 2013\n18 August 2013\nINTERPRETATIONS OF RULES\n11154314.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-183",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 22.3.4",
+        "22.3.8",
+        "22.3.4"
+      ],
+      "section_id": "extranet-183#0000",
+      "status": "active",
+      "title": "Barebow tab"
+    }
+  ],
+  "sha256": "8df9a3d7b1873fb5ffc1c301ed49a9da80cdeb8138a206ec8e5e5d567f95fd26",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk4_Art22.3.4_22.3.8_Barebow_tab.pdf",
+  "status": "active",
+  "title": "Barebow tab",
+  "uploaded_at": "2015-07-22 08:33",
+  "version_date": null
+}

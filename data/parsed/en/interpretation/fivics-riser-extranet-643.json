@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-643",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 2, Article 7.3.1.1\nBook 3, Article 8.3.1.1\nBook 4, Article 9.3.1.1\nAn Executive Board member has requested an interpretation on whether the new Fivics\nriser, with the grip that moves with a spring is legal.\nThe Constitution and Rules Committee finds the question presented to be within the\nterms of reference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation is\nnot contrary to the existing rules or Congress decisions.\nResponse from the Technical Committee:\nThe Technical Committee unanimously agrees that to allow the use of a spring loaded\nbow grip as shown in the example from the FIVICS company. The grip mechanism does\nnot violate any World Archery equipment rules and should be allowed for use in\ncompetition where the recurve bow is allowed.\nWorld Archery Technical Committee, 17 January 2012\nApproved by the World Archery C&R Committee, 17 January 2012",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-643",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.3.1.1",
+        "Book 3, 8.3.1.1",
+        "Book 4, 9.3.1.1"
+      ],
+      "section_id": "extranet-643#0000",
+      "status": "active",
+      "title": "Fivics riser"
+    }
+  ],
+  "sha256": "4e83c25561d3844760dbe92608fadfa1e813814b79c804a9e74cf37e564b26b9",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk2_Art7.3.1.1_Bk3_Art8.3.1.1_Bk4_Art9.3.1.1_Fivics_riser.pdf",
+  "status": "active",
+  "title": "Fivics riser",
+  "uploaded_at": "2015-08-24 13:58",
+  "version_date": null
+}

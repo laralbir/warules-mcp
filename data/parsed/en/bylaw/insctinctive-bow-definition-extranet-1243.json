@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1243",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 14\nDecember 2014\nEffective as of 1 April 2015\nBook 4, Chapter 22, Article 22.4.1\nA bow of any type, which complies with the common meaning of the word\nbow as used in target archery, consisting of a handle (grip), riser (no\nshoot-through type) and two flexible limbs each ending in a tip with a\nstring nock. The riser is produced of a natural or resin based material\n(e.g.wood, bamboo, horn, cloth, fibreglass, and a portion of the riser may\ninclude carbon/graphite or metal). The riser must be of laminated\nconstruction or one piece of wood. The bow may be of a take-down type\nand may incorporate factory installed metal fittings in the riser for limb\nattachment, sight mount inserts, cushion plunger insert and stabilizer\nbushings only. The bow may include a single adjustable limb for tiller\nadjustment only, but may not have adjustable limb pockets for bow\nweight adjustment. The riser may include thin synthetic laminates up to 6\nmm in width to use for limb/pocket protection for structural use within\nthe riser, but no more than one quarter of the riser's construction may be\nproduced of metal or synthetic material. The riser must contain some\nwood or bamboo. For non-takedown bows, limb laminates of any material\nthat fade into the riser section are permitted. The bow is braced for use\nby a single string attached directly between the two stringnocks, and in\noperation is held in one hand by its handle (grip) while the fingers of the\nother hand draw and release the string.\nThe bow as described above shall be bare, except for an arrow rest as\ndescribed in (22.4.3) and free from protrusions, sights or sight marks,\nmarks or blemishes or laminated pieces (within the bow window area)\nwhich could be of use in aiming.\n14 December 2014\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1243",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.4.1",
+        "22.4.3"
+      ],
+      "section_id": "extranet-1243#0000",
+      "status": "active",
+      "title": "Insctinctive Bow Definition"
+    }
+  ],
+  "sha256": "61edb775fa81dd5fd727a6ca8a4f3feec213b6f6dca9bf873e8a6498243ba8c2",
+  "source_dir_id": "67",
+  "source_path": "Bylaws/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2013-2015/Bk4_Art22.4.1_Insctinctive_Bow_Definition.pdf",
+  "status": "active",
+  "title": "Insctinctive Bow Definition",
+  "uploaded_at": "2016-01-05 08:24",
+  "version_date": null
+}

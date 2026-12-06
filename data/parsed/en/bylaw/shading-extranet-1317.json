@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1317",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 4, Article 9.4.2\n9.4.2\nAthletes within a group waiting for their turn to shoot will wait well back behind\nthe athletes in the shooting position.\n9.4.2.1\nUnless they assist the athletes at the shooting peg with shading.\n17 December 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1317",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 9.4.2",
+        "9.4.2",
+        "9.4.2.1"
+      ],
+      "section_id": "extranet-1317#0000",
+      "status": "active",
+      "title": "Shading"
+    }
+  ],
+  "sha256": "300244818b7d6031960c523b1bfe93e4c2d70daae2ecda9edf53400d84523cdd",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk4_Art9.4.2_Shading.pdf",
+  "status": "active",
+  "title": "Shading",
+  "uploaded_at": "2016-01-05 09:13",
+  "version_date": null
+}

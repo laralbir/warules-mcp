@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-833",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 2, article 7.3.3.9\nThe Norwegian Archery Federation has requested an interpretation on whether the use of\na telescope would be legal at the shooting line.\nThe Constitution and Rules Committee finds the question presented to be within terms of\nreference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation\nof the Technical Committee is not contrary to the existing rules or Congress decisions.\nResponse from the Technical Committee:\nIt is the majority opinion of the Technical Committee that electronic spotting scopes are\nlegal in the same way typical optical only spotting scopes would be used in competition.\nThe electronics used in the spotting scope do not constitute a communication device with\nthe intention of communicating information to anyone other than the archer utilising the\ndevice. As long as there is no device within the spotting scopes electronics that is used\nfor communication beyond the waiting line while the archer is competing, we see no\nreason to determine the device unacceptable for competition.\nAdditionally, as long as the viewing screen is used strictly to allow the archer to\ndetermine arrow impact in the same manner as a common optical scope and used solely\nfor that purpose, the device is legal.\nThe following rules refer to communication beyond the waiting line and therefore do not\napply to this device. We view an electronic spotting scope in the same way an electronic\nstop watch would be exempt under these rules.\n7.3.4  For athletes of all divisions the following equipment is not permitted:\n7.3.4.1 Any electronic communication device and headsets in front of the waiting line.\n7.3.5  For Olympic Games no electronic communication device is allowed on the\ncompetition\nFITA Technical Committee, 8 February 2010\nApproved by the FITA C&R Committee, 2 March 2010\n5 March 2010\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-833",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.3.3.9",
+        "7.3.4",
+        "7.3.4.1",
+        "7.3.5"
+      ],
+      "section_id": "extranet-833#0000",
+      "status": "active",
+      "title": "Telescopes"
+    }
+  ],
+  "sha256": "2db14ed5ce102832131b57ac4a6b39f1992b11a4ecfc3008a4dc80fd191b4b5c",
+  "source_dir_id": "98",
+  "source_path": "Interpretations/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2009-2011/Bk2_Art7.3.3.9_Telescopes.pdf",
+  "status": "active",
+  "title": "Telescopes",
+  "uploaded_at": "2015-08-20 13:32",
+  "version_date": null
+}

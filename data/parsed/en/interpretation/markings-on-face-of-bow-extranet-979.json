@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-979",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Articles 22.1.1.1, 22.2.1, 22.3.1.1, 22.4.1.1, and 22.7.4\nArchery GB has requested an interpretation as to what markings are permitted on the\nback of the riser (side facing the athlete) in Field and 3D events.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Field and 3D Archery Committee after consultation\nwith the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Field and 3D Archery Committee:\nIn the opinion of the Field and 3D Archery Committee, the response depends upon the\ndivision being considered.  With respect to the Recurve and Compound Division,\nmarkings on the back of the riser are permitted if applied by the manufacturer during the\nmanufacturing process.   In all other Divisions, the back of the riser should be plain,\nwithout marks, blemishes or patterns, including arrow marks, scratches, logos, wording,\nor laminate patterns that could be used for the purpose of aiming.   If the back of the riser\ndisplays any marks within the sight window area as described above, the entire length of\nthe sight window shall be taped over.\nWorld Archery Field and 3D Archery Committee, 28 August 2015\nApproved by the World Archery C&R Committee, 29 August 2015\n29 August 2015\nINTERPRETATIONS OF RULES\n112622100.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-979",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.1.1.1",
+        "22.2.1",
+        "22.3.1.1",
+        "22.4.1.1",
+        "22.7.4"
+      ],
+      "section_id": "extranet-979#0000",
+      "status": "active",
+      "title": "Markings on face of bow"
+    }
+  ],
+  "sha256": "a7f604b8e5c44fb1a8ee4fb6bb30da22b01fdeee06a054e880c5ff1d89d9288b",
+  "source_dir_id": "63",
+  "source_path": "Interpretations/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2015-2017/Bk4_22.1.1.1_22.2.1_22.3.1.1_22.4.1.1_22.7.4_Markings_on_face_of_bow.pdf",
+  "status": "active",
+  "title": "Markings on face of bow",
+  "uploaded_at": "2015-09-17 14:47",
+  "version_date": null
+}

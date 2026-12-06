@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1732",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 1, Article 3.15.1.3 (replace)\n3.15.1.3\nFor Target Events the team official, unless competing, can only be in the\ndesignated areas of the field of play as follows:\n•\nIf an official’s area has been designated on the field of play: only\none team official per athlete/team can be on the field of play and\nduring shooting he or she can only be in  the official’s area\n•\nIn all other cases the team officials can only be behind the waiting\nline unless representing the athlete at the target\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1732",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 3.15.1.3",
+        "3.15.1.3"
+      ],
+      "section_id": "extranet-1732#0000",
+      "status": "active",
+      "title": "Position of Team Officials"
+    }
+  ],
+  "sha256": "8eb714305c0d7d09e82b673780de60f60d6f796a99827ad6489cb7a85735459a",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk1_Art3.15.1.3_Position_of_Team_Officials.pdf",
+  "status": "active",
+  "title": "Position of Team Officials",
+  "uploaded_at": "2016-01-25 15:38",
+  "version_date": null
+}

@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1252",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 30 June 2013\nEffective as of 1 July 2013\nBook 4, Article 27.3.2.1 (3rd bullet)\n27.3.2.1\nThe time limit for a shoot-off shall be 40 seconds\nBook 4, Article 27.3.2.2 (3rd bullet)\n27.3.2.2\nThe time limit for a Team shoot-off shall be two minutes\nfor Field rounds and 3D rounds\n1 July 2013\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1252",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 27.3.2.1",
+        "27.3.2.1",
+        "Book 4, 27.3.2.2",
+        "27.3.2.2"
+      ],
+      "section_id": "extranet-1252#0000",
+      "status": "active",
+      "title": "Field and 3D Shoot-off"
+    }
+  ],
+  "sha256": "ef6b571dc42b55b34aabb116df0c8e45ababfc0713e1654b6a9c3264feb69cef",
+  "source_dir_id": "67",
+  "source_path": "Bylaws/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2013-2015/Bk4_Art27.3.1_27.3.2_Field_and_3D_Shoot-off.pdf",
+  "status": "active",
+  "title": "Field and 3D Shoot-off",
+  "uploaded_at": "2016-01-05 08:24",
+  "version_date": null
+}

@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1362",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 12\nDecember 2015\nEffective as of 1 April 2016\nBook 3, Chapter 21, Art. 21.6.5, second bullet point.\nOther athletes, when their international classification card allows strapping, may have\nonly a single strap of not more than 2 inches (5cm) wide at any point and wound\nonly horizontally and only once around the torso.\n12 December 2015\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1362",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "21.6.5"
+      ],
+      "section_id": "extranet-1362#0000",
+      "status": "active",
+      "title": "Chest strapping"
+    }
+  ],
+  "sha256": "1cd699141cd4a609326d0a4a60156d487d30f9a03faa3ce29ed36dcc11383f4e",
+  "source_dir_id": "151",
+  "source_path": "Bylaws/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2015-2017/Bk3_Art21.6.5_Chest_strapping.pdf",
+  "status": "active",
+  "title": "Chest strapping",
+  "uploaded_at": "2016-01-11 09:52",
+  "version_date": null
+}

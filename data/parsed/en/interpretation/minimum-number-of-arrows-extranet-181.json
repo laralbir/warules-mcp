@@ -1,0 +1,38 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-181",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11\nThe Barbados Archery Association has requested an interpretation as to whether an\nathlete must have a minimum number of arrows in order to enter a tournament.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Judges Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Judges Committee:\nThere are no requirements in the rules with regard to the minimum number of arrows,\nexcept from the fact that ends are described as 3 or 6 arrows respectively.\nPractically, unshot arrows constitutes misses.\nAthletes who are competing in the finals where there are agents and arrows runners\nshould be aware that it is possible that their  arrows are not be returned before the next\ntime they shoot.  For example, in such a situation, an athlete may be required to shoot six\narrows before his arrows are returned.  This is to keep the event on schedule and is\ndetermined by the tournament organizer.  Accordingly, the athlete should have sufficient\narrows.  If he does not, the match will not be delayed while the arrows are returned, and\nthe athlete will be treated as shooting a miss for those arrows not shot.  For example,\nassume that the athlete only has 5 arrows,  after each athlete has shot three arrows, those\narrows will be scored and pulled by the athlete's agent.  The athlete will then be expected\nto shoot another 3 arrows before having his arrows returned.  If he only has 2 other\narrows, he will be treated as having a miss.\nWorld Archery Judges Committee, 24 February 2014\nApproved by the World Archery C&R Committee, 16 March 2014\n16 March 2014\nINTERPRETATIONS OF RULES\n11546277.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-181",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [],
+      "section_id": "extranet-181#0000",
+      "status": "active",
+      "title": "Minimum number of arrows"
+    }
+  ],
+  "sha256": "c9375ef353eca627c759197a4e0e324036b6429c282743331261712e068116aa",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk3_Ch11_Minimum_number_of_arrows.pdf",
+  "status": "active",
+  "title": "Minimum number of arrows",
+  "uploaded_at": "2015-07-22 08:32",
+  "version_date": null
+}

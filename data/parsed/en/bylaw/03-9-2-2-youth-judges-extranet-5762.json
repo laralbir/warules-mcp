@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-5762",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Please send to World Archery Office, attention Thomas AUBERT,\ntaubert@archery.org\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**) Editorial Change |\n| --- | --- |\n| 2. Submitted by: | World Archery Judge Committee |\n| 3. Capacity: | World Archery President Executive Board Member Member Association Continental Association Permanent Committee X |\n| 4. Date Submitted to WA Office: | 27th July 2021 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 1 – Appendix 4 Article 9.2.2 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) Replace existing wording with the following: Be an accredited National Judge and recommended by his or her Member Association and maintain good standing with their Member Association for the duration of their appointment. Consideration will also be given to Candidates who are not presently National Judges that are recommended and nominated by their Member Association; |\n| 7. Reason(s): | The wording removed is that related to having been an athlete on International level. It is felt that this criteria is not necessary to include, although it is recognised that there may be some cases where a Member Association may have good reason to put forward a candidate for Youth Judge who is not at present a National Judge. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\nPlease send to World Archery Office, attention Thomas AUBERT,\ntaubert@archery.org\nAcknowledgement with date of receipt will be sent in return.\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-5762",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "2.1",
+        "9.2.2",
+        "6.6"
+      ],
+      "section_id": "extranet-5762#0000",
+      "status": "active",
+      "title": "03_9.2.2 Youth judges"
+    }
+  ],
+  "sha256": "c9cebe8b5de84c37bc0193f1772250113935906cc01ed91b5d01d51ff932571f",
+  "source_dir_id": "840",
+  "source_path": "Bylaws/English/2021-2023/01_-_16_September_2021_-_effective_15_January_2022",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2021-2023/01_-_16_September_2021_-_effective_15_January_2022/03_9.2.2_Youth_judges.pdf",
+  "status": "active",
+  "title": "03_9.2.2 Youth judges",
+  "uploaded_at": "2021-10-19 12:16",
+  "version_date": null
+}

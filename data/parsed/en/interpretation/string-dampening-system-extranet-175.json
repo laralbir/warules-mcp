@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-175",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 3, Chapter  11, 11.3.10.1 and Book 4, Chapter 22, Articles\n22.3.10.1 and  22.4.9.1\nThe Swiss Archery Federation and the German Shooting Sport and Archery Federation\n(DSB) have requested an interpretation on whether the devices shown below are allowed\nin the recurve, instinctive, and barebow bow divisions.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the decision of the Technical Committee that the limb dampening, bowstring\ndampening and bowstring silencing devices attached to the bow limb devices shown in\nthe photos below are legal in the recurve, barebow and instinctive bow divisions.   Due to\nlong standing precedence set by athletes using similar devices in major competitions,\nthere is a long history of similar devices being legal. Bowstring silencers are allowed in\nthe instinctive bow division, while the rule does not indicate if the they need to be\nattached to the bowstring or not.\nWorld Archery Technical Committee, 9 April 2015\nApproved by the World Archery C&R Committee, 11 April 2015\n16 August 2011\n16 August 2011",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-175",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.3.10.1",
+        "22.3.10.1",
+        "22.4.9.1"
+      ],
+      "section_id": "extranet-175#0000",
+      "status": "active",
+      "title": "String dampening system"
+    }
+  ],
+  "sha256": "5612fd750e4c7047e27a7b0b97aaa3cec4fb44b5be590eca86d02890a882d324",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk3_Art11.3.10.1_Bk4_Art22.3.10.1_Art22.4.9.1_String_dampening_system.pdf",
+  "status": "active",
+  "title": "String dampening system",
+  "uploaded_at": "2015-07-22 08:32",
+  "version_date": null
+}

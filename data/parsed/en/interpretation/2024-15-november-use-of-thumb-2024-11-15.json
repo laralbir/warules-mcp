@@ -1,0 +1,47 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-6852",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11.1.1, 11.2.4 and 11.4.1\nBook 4, Chapter 22.1.1, 22.2.4 and 22.3.1\nA question was raised by Archery Australia for drawing and releasing the string using\nthumb vs fingers.\nThe Constitution and Rules Committee finds the question presented to be within the\nterms of reference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following Interpretation\nof the Technical Committee is not contrary to the existing rules or Congress decisions.\nResponse from the Technical Committee:\nIt is the majority opinion of the Technical Committee that the thumb is generally\nconsidered as one of the fingers of the hand.\nFor the Compound, Recurve and Barebow divisions it is legal to use the thumb and/or\nfinger(s) to draw and release the string.\nTape may be used on the thumb for protection providing it is soft and flexible, does not\ncause the thumb to become rigid or incorporate anything that would provide any\nassistance in holding, drawing or releasing the string.\nBook 3 articles 11.1.1, 11.2.4 and 11.4.1, Book 4 articles 22.1.1, 22.2.4 and 22.3.1 refer\nto drawing and releasing the string using fingers.\nFor the Traditional and Longbow division it is not legal to use the thumb to draw and\nrelease the string as this would not conform to the requirements specified in Book 4\narticles 22.4.7.1 and 22.5.7.1.\nThe current interpretation should be read in conjunction with\nhttps://extranet.worldarchery.sport/documents/index.php/Rules/Interpretations/English/20\n21-2023/2021_-_15_Nov_-_Thumb_ring.pdf.pdf\nWorld Archery Technical Committee, 23.09.2024\nApproved by the World Archery C&R Committee, dd.mm.2024\n[Date]\nINTERPRETATIONS OF RULES\n10076619.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-6852",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.1",
+        "11.2.4",
+        "11.4.1",
+        "22.1.1",
+        "22.2.4",
+        "22.3.1",
+        "22.4.7.1",
+        "22.5.7.1"
+      ],
+      "section_id": "extranet-6852#0000",
+      "status": "active",
+      "title": "2024 - 15 November - Use of thumb"
+    }
+  ],
+  "sha256": "dfdeb600f5bcdd788a5e00b421ac7fbe25f31f3457bb3c3fc6c988d3d41994f3",
+  "source_dir_id": "1073",
+  "source_path": "Interpretations/English/2023-2025",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2023-2025/2024_Nov_13_Use_of_thumb_MA_AUS.pdf",
+  "status": "active",
+  "title": "2024 - 15 November - Use of thumb",
+  "uploaded_at": "2025-02-13 10:08",
+  "version_date": "2024-11-15"
+}

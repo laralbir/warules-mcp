@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1485",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 29 August 2009\nEffective as of 1 April 2010\nBook 4, Article 9.6.1.1\n9.6.1.1\nUnless otherwise agreed in the group, the group member with\nthe lowest back athlete’s number will be the group leader and\nwill be responsible for the conduct of the group. The two athletes\nwith the second and third lowest back athlete’s numbers will be\nthe scorers and the fourth athlete will mark the arrow holes.\nIn a group of three the group leader will also mark the arrow\nholes.\nThe group of athletes will not leave the target before all holes in\nthe scoring zone are marked.\n30 October 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1485",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 9.6.1.1",
+        "9.6.1.1"
+      ],
+      "section_id": "extranet-1485#0000",
+      "status": "active",
+      "title": "Athlete Numbers"
+    }
+  ],
+  "sha256": "7574b23ef2b2887d19be08852485569f897a24edc7924a1882f2a9f415f638ea",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk4_Art9.6.1.1_Athlete_Numbers.pdf",
+  "status": "active",
+  "title": "Athlete Numbers",
+  "uploaded_at": "2016-01-19 10:04",
+  "version_date": null
+}

@@ -1,0 +1,47 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1114",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2003-2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATION OF RULES – IR 04APR02\n(refers to C&R Book 1, 1.16.7 to 1.16.10)\nBook 1, Art. 2.4, Book1, Art. 3.7.3, Book 2, Art. 7.5.2.3\nThe question was raised whether the composition of a team for Indoor or Outdoor archery as\ndefined in the “FITA Information” of October 2003 could be changed before the Elimination\nRound.\nC&R Committee response:\nThe C&R Committee is unanimous that the composition of a team that shot the Qualification\nRound can not be changed. he same shooting rules to avoid any advantages or disadvantages.\nC&R Committee, 13 April 2004\nINTERPRETATION DES REGLEMENTS – IR 04APR02\n(se réfère au Livre 1 des C&R, 1.16.7 à 1.16.10)\nLivre 1, Art. 2.4, Livre 1, Art. 3.7.3, Livre 2, Art. 7.5.2.3\nUne question a été soulevée pour savoir si la composition d’une équipe de tir à l’arc en plein air\nou en salle, telle que définie dans le « FITA Information » d’octobre 2003, pouvait être changée\navant l’épreuve éliminatoire.\nRéponse du Comité C&R:\nLe Comité C&R est d’avis unanime que la composition d’une équipe qui a tiré l’épreuve de\nqualification ne peut être changée.\nLe Comité C&R, 13 avril 2004",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1114",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.16.7",
+        "1.16.10",
+        "Book 1, 2.4",
+        "3.7.3",
+        "Book 2, 7.5.2.3",
+        "1.16.7",
+        "2.4",
+        "7.5.2.3"
+      ],
+      "section_id": "extranet-1114#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Composition of a team"
+    }
+  ],
+  "sha256": "0b25d27e2a498af0a63d35ac7da1b8f6d204b8aac590f7886c93274021f4981a",
+  "source_dir_id": "143",
+  "source_path": "Interpretations/English/2003-2005",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2003-2005/Bk1_Art2.4_Art3.7.3_Bk2_Art7.5.2.3_Composition_of_a_team.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Composition of a team",
+  "uploaded_at": "2022-08-25 09:46",
+  "version_date": null
+}

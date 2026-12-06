@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-5295",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "CONSTITUTION AND RULES FORM\nRequest for Bylaw, Interpretation or Editorial Change.\nPlease send to World Archery Office, attention Thomas AUBERT,\ntaubert@archery.org\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**) Editorial Change |\n| --- | --- |\n| 2. Submitted by: | Judges’ Committee + Technical Committee |\n| 3. Capacity: | World Archery President Executive Board Member Member Association Continental Association Permanent Committee X |\n| 4. Date Submitted to WA Office: | August 20, 2020 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 3, Chapter 11, Article 11.4.2.1 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) 11.4.2.1 - ... The bowstring shall not in any way assist aiming through the use of a peephole, marking, or any other means. The end of the center serving where it transitions to bowstring material shall not end within the athlete’s plane of vision at full draw. |\n| 7. Reason(s): | With the introduction of barebow in target archery, the Judges and Technical committees believe a restriction should be applied to the center serving position for a barebow athlete for Target Archery only, as omission of the above rule may aid in aiming. The same restriction has been applied for the recurve bow. This does not apply to Field / 3D Archery, where the string walking technique used by barebow athletes for different distances means that there is the possibility for the end of the center serving to be in the athletes’ vision at some distances. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\n** According to World Archery Constitution and Rules, Book 1 Chapter 1 Articles 1.16.7 to 1.16.10  – A 100.00 USD (one hundrerd US dollars) fee will be\ninvoiced according to World Archery Constitution and Rules, Book 1, Article 1.16.8. Fee will be added to yearly Member Association Fee invoice.",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-5295",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.4.2.1",
+        "2.1",
+        "6.6",
+        "1.16.7",
+        "1.16.10",
+        "Book 1, 1.16.8"
+      ],
+      "section_id": "extranet-5295#0000",
+      "status": "active",
+      "title": "3.09.2020 EB postal - Barebow String Serving - Art11.4.2.1."
+    }
+  ],
+  "sha256": "d225370d130df2210e33b84a7c0706295e1accaa4baa513e1ae1653d8ffe87c3",
+  "source_dir_id": "643",
+  "source_path": "Bylaws/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2019-2021/3.09.2020_EB_postal_-_Barebow_String_Serving_-_Art11.4.2.1..pdf",
+  "status": "active",
+  "title": "3.09.2020 EB postal - Barebow String Serving - Art11.4.2.1.",
+  "uploaded_at": "2020-12-11 14:03",
+  "version_date": null
+}

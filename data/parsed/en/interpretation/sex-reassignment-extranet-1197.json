@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1197",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 1 Article 2.3\nA question was raised by a Member Association on FITA position on transsexual athletes\nin archery.\nResponse from the Medical Committee:\nIt is the official opinion of the FITA Medical Committee that FITA policy regarding the\nparticipation in archery events of individuals who have undergone sex reassignment is to\ncomply with the “Stockholm consensus on sex reassignment in sports” approved by the\nIOC Executive Board on 17 May 2004 upon recommendation of the Ad-Hoc Committee\nconvened by the IOC Medical Commission in October 2003. This document, including\nexplanatory note, is available on the IOC website www.olympic.org in Organisation/IOC\nCommissions/Medical, Permanent files section.\nMedical Committee, 30 October 2005\nApproved by C&R Committee, 1 November 2005\nNovember 1, 2005\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1197",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 2.3"
+      ],
+      "section_id": "extranet-1197#0000",
+      "status": "active",
+      "title": "Sex reassignment"
+    }
+  ],
+  "sha256": "10bbde579e31771f666125297ea6fec9556d88db886ac21a338863fd0e68bce9",
+  "source_dir_id": "142",
+  "source_path": "Interpretations/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2005-2007/Bk1_Art2.3_Sex_reassignment.pdf",
+  "status": "active",
+  "title": "Sex reassignment",
+  "uploaded_at": "2015-12-17 12:50",
+  "version_date": null
+}

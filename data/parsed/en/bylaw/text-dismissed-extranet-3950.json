@@ -1,0 +1,38 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-3950",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 3\nDecember 2016\nEffective as of 1 April 2017\nBook 2, Appendix 3\nRemove the whole text.\n22 February 2017\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-3950",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [],
+      "section_id": "extranet-3950#0000",
+      "status": "active",
+      "title": "Text dismissed"
+    }
+  ],
+  "sha256": "b748b3244557d61185480216498c33583397b45f14545e2d838fba6d2b9e91d6",
+  "source_dir_id": "151",
+  "source_path": "Bylaws/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2015-2017/Bk2_App3_Text_dismissed.pdf",
+  "status": "active",
+  "title": "Text dismissed",
+  "uploaded_at": "2017-02-23 08:05",
+  "version_date": null
+}

@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-191",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 3,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 4, Article 22.5.1\nThe Norwegian Archery Association  (World Archery Norway) has requested an\ninterpretation describing the traditional form (shape) of a longbow and of  the “American\nFlat Bow”.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nPhotos provide the best description. The first photo is of a typical American Flat Bow or\nAmerican Longbow, having the form of a traditional longbow but getting it’s common\nname from the flat laminated limbs as opposed to the Traditional Long Bow using the\ntraditional “D” shaped limb section found in the following two photos.  The photos depict\nwhat the current rule refers to, the traditional form (shape) of a longbow. For further\nclarification, one can simply type the words American Long Bow, or Traditional Long\nBow in Google and pull up many photos of this type of bow and a good deal of\ninformation as well, including the following from Wikipedia.\nFollowing is basically the same information from Wikipedia that is provided above.\nA longbow is a type of bow that is tall—roughly equal to the height of the user; allowing\nthe archer a fairly long draw, at least to the jaw. A longbow is not significantly recurved.\nIts limbs are relatively narrow so that they are circular or D-shaped in cross section.\nFlatbows can be just as long; the difference is that, in cross-section, a flatbow has limbs\nthat are approximately rectangular.\nWhile the interpretation request was to describe the traditional form (shape) of a longbow\nand of  the “American Flat Bow”, to avoid confusion, please note that Book 4, Article\n22.5.1 provides in part that the bow may be a two piece take-down, having two sections\nof similar length (take-down within the grip/arrow rest area), and may be made from any\nmaterial or combination of materials. The shape of the grip (grip area only) is not\nrestricted and centershot is allowed.\nWorld Archery Technical Committee, 8 April 2015\nApproved by the World Archery C&R Committee,  9 April 2015",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-191",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 22.5.1"
+      ],
+      "section_id": "extranet-191#0000",
+      "status": "active",
+      "title": "Definition of a longbow"
+    }
+  ],
+  "sha256": "67b24e77eaa403a43f6a74e56c66d5deef0b1ce172d633ae3b4d25afb4817750",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk4_Art22.5.1_Definition_of_a_longbow.pdf",
+  "status": "active",
+  "title": "Definition of a longbow",
+  "uploaded_at": "2015-07-22 08:33",
+  "version_date": null
+}

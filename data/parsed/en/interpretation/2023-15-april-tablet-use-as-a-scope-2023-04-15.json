@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-6223",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11, Articles 11.3.1 and 11.3.2\nArchery GB  has requested an interpretation as to whether athletes, and para-archery\nathlete, in particular, may use a tablet or a smart phone mounted to the spotting scope to\nenable better viewing of arrows in the target face?\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee with consultation with the Para\nArchery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical and Para Archery Committee:\nIt is the majority decision of the Technical Committee that the use of Tablets, Smart\nphones or any other electronic media devices for the purpose of enhancing spotting scope\nimages are not legal. Such a device would directly contravene Article 11.3.1. Article\n11.3.2 has no provision for allowing such devices to enhance spotting scope images. Para\nrules have no provision in the rules to allow this type of assistive device. Therefore, such\ndevices are not allowed in any division of World Archery or Para Archery.\nThe Para Archery Committee takes note that that Article 11.3.1 prohibits any electronic\nor electrical device that are attached to the athlete's equipment and Article 11.3.2\nprovides, in part, that mobile devices such as mobile phones are permitted in front of the\nwaiting line for running software that simply allows the athlete to plot arrow impacts on\nthe target as one would on printed paper used for the same purpose is permitted. No\nsoftware that aids in bow sight adjustments may be used anywhere on the archery field\n(which includes any space either in front of or behind the shooting line up to the spectator\narea).  Chapter 21 for Para archery contains no exceptions to the above.  The Committee\nhas determined that while some para archers may prefer to use electronic equipment in\nconnection viewing their scopes, there are alternatives (binoculars, alternative scope\nmount, allowed assistant, etc.,).\nApproved by the World Archery C&R Committee, 18 November 2019\nPublished and effective: 15 April 2023\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-6223",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.3.1",
+        "11.3.2"
+      ],
+      "section_id": "extranet-6223#0000",
+      "status": "active",
+      "title": "2023 - 15 April - Tablet use as a scope"
+    }
+  ],
+  "sha256": "ec39f685f552cd8f61d9a980e1bce2c562bf682ea1c5377ff9c47b55125746fe",
+  "source_dir_id": "846",
+  "source_path": "Interpretations/English/2021-2023",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2021-2023/2023_-_15_April_-_Tablet_use_as_a_scope.pdf",
+  "status": "active",
+  "title": "2023 - 15 April - Tablet use as a scope",
+  "uploaded_at": "2023-04-18 08:11",
+  "version_date": "2023-04-15"
+}

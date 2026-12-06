@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1214",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 4, Article 9.3.11.1\nA question was raised by a Member Association on the possibility of using Personal\nDigital Assistant (PDA), pocket PC or similar equipment.\nResponse from the Technical Committee:\nIt is the majority opinion of the FITA Technical Committee that the use of any personal\nhand held computer device is legal, (with the following stipulations below), for Indoor or\nOutdoor FITA Target competition, but not legal for FITA Field archery.\nThe following restrictions would apply:\nThe device may not be used for receiving \"real time\" communication information with or\nwithout headsets. Under article 9.3.11.1 any electronic communication device and\nheadset in front of the waiting line is not legal. As long as the device is used for\ncalculating scores, plotting arrow impacts, countdown timer and other such operations, it\nis legal. But it is not legal as a direct communication device.\nTechnical Committee, 28 October 2005\nApproved by C&R Committee, 2 November 2005\nNovember 2, 2005\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1214",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 9.3.11.1",
+        "9.3.11.1"
+      ],
+      "section_id": "extranet-1214#0000",
+      "status": "active",
+      "title": "Use of a personal digital assistant (PDA)"
+    }
+  ],
+  "sha256": "44f4ca643f33754250074463e701c8685a4a3668be6bf7b4ce89446ae07e4de8",
+  "source_dir_id": "142",
+  "source_path": "Interpretations/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2005-2007/Bk4_Art9.3.11.1_Use_of_a_personal_digital_assistant_PDA.pdf",
+  "status": "active",
+  "title": "Use of a personal digital assistant (PDA)",
+  "uploaded_at": "2015-12-17 12:50",
+  "version_date": null
+}

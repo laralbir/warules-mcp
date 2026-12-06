@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1216",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 2, Article 7.4.1\nThe questions have been raised whether archers may shoot the FITA 70\nMeter Round with ends of 3 arrows and whether those results would be\nvalid for world records.\nResponse from the C&R Committee:\nThe C&R Committee is unanimous that according to C&R edition 2004, Book\n2; article 7.4.1 the answer to both questions is yes.\nC&R Committee, July 2005\nJuly, 2005\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1216",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.4.1"
+      ],
+      "section_id": "extranet-1216#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - FITA 70 metre Round"
+    }
+  ],
+  "sha256": "6fd4f773170cda6521d510a5111c18e481741f607a38fc7db2fc066f47064ec0",
+  "source_dir_id": "142",
+  "source_path": "Interpretations/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2005-2007/Bk2_Art7.4.1_FITA_70_metre_Round.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - FITA 70 metre Round",
+  "uploaded_at": "2022-08-23 12:38",
+  "version_date": null
+}

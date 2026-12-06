@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-7414",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Article 11.4.6.1 and Book 4, Article 22.3.6.1\nPioneer Archery Designs LLC (DBA RamRods Archery) has requested an interpretation with\nrespect to the following wording: “We request confirmation that this product is a powder vibration\ndampener, and as such can have weights attached to it and be legal to use with attached weights\nin the Barebow division of Target, Field and 3D Archery”.\n15 October 2024\nINTERPRETATIONS OF RULES\nThe Constitution and Rules Committee finds the question presented to be within the terms of\nreference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation is not\ncontrary to the existing rules or Congress decisions.\nThe following is the decision of the Technical Committee:\nDecision - The majority decision of the Technical Committee is that the accessory shown in\nPictures A & B is legal for use in the Barebow division.\nBook 3 article 11.4.6.1 and Book 4 article 22.3.6.1 state that dampeners may be attached directly\nto the riser. The method of dampening vibration is not specified or restricted. Typical methods for\ndampening vibration involve the use of rubber or synthetic rubber, however other materials such\nas plastics, fluids or powders may also be used.\nIt should be noted that, according to the articles listed above, the vibration dampener with any\nweights attached must pass through the 12.2 cm (+/- 0.5 mm) ring without moving, turning or\nflexing the vibration dampener, and must not aid the athlete in aiming or ranging in any way.\n15 October 2024\nApproved by the Constitution and Rules Committee:\nPublished and effective:\n-2-\n40340185.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-7414",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 11.4.6.1",
+        "Book 4, 22.3.6.1"
+      ],
+      "section_id": "extranet-7414#0000",
+      "status": "active",
+      "title": "2025 - 8 April - Powder vibration dampener"
+    }
+  ],
+  "sha256": "83ef25b27266fe9089130ccfcd0d6e69786802b7feeb28d0d4852f8af891e787",
+  "source_dir_id": "1073",
+  "source_path": "Interpretations/English/2023-2025",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2023-2025/2025_Apr_08_powder_vibration_dampener.pdf",
+  "status": "active",
+  "title": "2025 - 8 April - Powder vibration dampener",
+  "uploaded_at": "2025-12-08 06:56",
+  "version_date": "2025-04-08"
+}

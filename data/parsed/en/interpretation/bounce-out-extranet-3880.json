@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-3880",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook  4, Chapter  27,  Article  27.2.4\nA question was raised by the SwissArchery Association as to what is the meaning of a\n“rebound” when applying the scoring rules set forth in Book 4, Chapter 27, Article\n27.2.4.   Specifically, the question asked was in the case of a rebound, must the arrow be\nbetween the shooting peg and the target or can the arrow be behind the target?  How is\nan arrow scored if deflected?\nThe Constitution and Rules Committee finds the question presented to be within terms of\nreference of the Judges Committee after consultation with the Field and 3D Archery\nCommittee. The Constitution and Rules Committee has determined that the following\ninterpretation of the Judges Committee is not contrary to the existing rules or Congress\ndecisions.\nResponse from the Judges Committee:\nA rebound is where the arrow strikes the target and bounces back between the target and\nthe shooting peg (as opposed to glancing off the target).  If the arrow glances off the\ntarget (as opposed to rebounding off the target or pass-through), the arrow is scored as a\nmiss even if the arrow glancing off the target leaves a mark on the target.  If the condition\nof the 3D target causes a part of the 3D target to be shot off the figure causing the arrow\nnot to remain in the target, arrow may be scored as a pass-through under Article 27.2.4.\nWorld Archery Judge Committee, November 24, 2016\nApproved by the World Archery C&R Committee, November 22, 2106\nNovember 22, 2016 ]\nINTERPRETATIONS OF RULES\n113678884.2",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-3880",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "27.2.4"
+      ],
+      "section_id": "extranet-3880#0000",
+      "status": "active",
+      "title": "Bounce out"
+    }
+  ],
+  "sha256": "3921be1d3278ede17fdd62a030254c812e157cddba5ded531004415270033970",
+  "source_dir_id": "63",
+  "source_path": "Interpretations/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2015-2017/Bk4_Art27.2.4_Bounce_out.pdf",
+  "status": "active",
+  "title": "Bounce out",
+  "uploaded_at": "2016-12-06 09:45",
+  "version_date": null
+}

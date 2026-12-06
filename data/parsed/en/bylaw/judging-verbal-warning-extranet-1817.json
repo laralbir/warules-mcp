@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1817",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 4, Article 9.5.1.12, 2nd bullet\n9.5.1.12\n•\nA Judge, having observed an athlete exceed the time limit\ndespite the above procedure, will caution him or her\nverbally and confirm this warning by a signed note on the\nscorecard, indicating the time and date of the warning;\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1817",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 9.5.1.12",
+        "9.5.1.12"
+      ],
+      "section_id": "extranet-1817#0000",
+      "status": "active",
+      "title": "Judging Verbal Warning"
+    }
+  ],
+  "sha256": "4d41bccacea2c4916157965852ac64f95bc1375234aafd3d4c60aeff2ee9c3b7",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk4_Art9.5.1.12_Judging_Verbal_Warning.pdf",
+  "status": "active",
+  "title": "Judging Verbal Warning",
+  "uploaded_at": "2016-01-25 15:41",
+  "version_date": null
+}

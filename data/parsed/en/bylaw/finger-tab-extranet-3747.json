@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-3747",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 8 August\n2016\nEffective as of 1 October 2016\nBook 3, Chapter 11, Art. 11.1.8 and 11.1.8.1\nBook 4, Chapter 22, Art. 22.1.8 and 22.1.8.1\n11.1.8. Finger protection in the form of finger tape, shooting glove (wrist strap allowed),\nfinger tab or a combination of finger protection to draw and release the bowstring is\npermitted, provided they do not incorporate any device that assists the athlete to draw\nand release the bowstring.\n11.1.8.1. Finger protection may incorporate an anchor plate for anchoring, thumb or\nfinger rests for non-drawing fingers, finger straps around fingers to secure finger\nprotection to the hand, finger separator between fingers to prevent pinching the arrow,\ntab plate/s for securing tab materials/layers together and plate extensions for consistent\nhand placement may be used. Finger protection may be made of any number of layers\nand material.  No part of the finger protection may extend around the hand between\nthumb and fingers or beyond the wrist joint or restrict wrist movement. On the bow\nhand an ordinary glove, mitten or similar item may be worn but shall not be attached to\nthe grip of the bow.\n22.1.8. Finger protection in the form of finger tape, shooting glove (wrist strap allowed),\nfinger tab or a combination of finger protection to draw and release the bowstring is\npermitted, provided they do not incorporate any device that assists the athlete to draw\nand release the bowstring.\n22.1.8.1. Finger protection may incorporate an anchor plate for anchoring, thumb or\nfinger rests for non-drawing fingers, finger straps around fingers to secure finger\nprotection to the hand, finger separator between fingers to prevent pinching the arrow,\ntab plate/s for securing tab materials/layers together and plate extensions for consistent\nhand placement may be used. Finger protection may be made of any number of layers\nand material.  No part of the finger protection may extend around the hand between\nthumb and fingers or beyond the wrist joint or restrict wrist movement. On the bow\nhand an ordinary glove, mitten or similar item may be worn but shall not be attached to\nthe grip of the bow.\n15 September 2016\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-3747",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.8",
+        "11.1.8.1",
+        "22.1.8",
+        "22.1.8.1"
+      ],
+      "section_id": "extranet-3747#0000",
+      "status": "active",
+      "title": "Finger tab"
+    }
+  ],
+  "sha256": "32327ba2e702eed22cb737fff09f1712d58fe63bc0b1680fc545afe5a3c9df2f",
+  "source_dir_id": "151",
+  "source_path": "Bylaws/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2015-2017/Bk3_Art11.1.8_11.1.8.1_Finger_tab.pdf",
+  "status": "active",
+  "title": "Finger tab",
+  "uploaded_at": "2016-09-20 08:44",
+  "version_date": null
+}

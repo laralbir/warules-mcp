@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-4742",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Chapter  22, Article 22.4.1\nThe Swiss Archery Federation has requested an interpretation as to whether (i) the side\nof the bow window must be slanted over the full length of the window and rounded off at\nthe point where the window intersects with the top bow limb and (ii) the side of the bow\nwindow can be straight and end with a right angle and if the window can end in a right\nangle, does it have a minimum length?\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nThe bow window designs and shown in the diagrams below are legal except that the bow\nshown in the photo with the 90 degree angle at the top of the sight window and the\nsecond example in the diagram are not legal in any division where bow sights are not\npermitted.   The flat section at the top of the sight window is too easily used for aiming\nand ranging. For divisions which do not permit bow sights, the top of the sight window\nmust incorporate a radius so not to provide any “flat” horizontal section that could be an\nadvantage in aiming and or ranging.  The Technical Committee does not see any need at\nthis time to restrict the length of the sight window or the need to have only angled sight\nwindows. Straight sided sight windows are legal.\n.\nWorld Archery Technical Committee, 15 August 2019\nApproved by the World Archery C&R Committee, 15 August 2019\n15  August  2019\nINTERPRETATIONS OF RULES\n35788831.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-4742",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.4.1"
+      ],
+      "section_id": "extranet-4742#0000",
+      "status": "active",
+      "title": "Bow Window"
+    }
+  ],
+  "sha256": "854340e53f4fc1a7959af7d6303bb53238c1410957b43703bbe1275e4065ddbe",
+  "source_dir_id": "613",
+  "source_path": "Interpretations/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2019-2021/Bk4_Art22.4.1_Bow_Window.pdf",
+  "status": "active",
+  "title": "Bow Window",
+  "uploaded_at": "2019-09-09 13:23",
+  "version_date": null
+}

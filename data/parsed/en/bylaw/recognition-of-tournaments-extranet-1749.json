@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1749",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 1, Article 6.4.6.1\n6.4.6.1\nMail the announcement to the Secretary General at least seven\n(7) days before the first day of shooting (see article 4.8.2.2).\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1749",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 6.4.6.1",
+        "6.4.6.1",
+        "4.8.2.2"
+      ],
+      "section_id": "extranet-1749#0000",
+      "status": "active",
+      "title": "Recognition of Tournaments"
+    }
+  ],
+  "sha256": "e7bc2fd86c54546d702908561d3d4cd2ab8f5949cf6ad45466413fc0bb995b6b",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk1_Art6.4.6.1_Recognition_of_Tournaments.pdf",
+  "status": "active",
+  "title": "Recognition of Tournaments",
+  "uploaded_at": "2016-01-25 15:39",
+  "version_date": null
+}

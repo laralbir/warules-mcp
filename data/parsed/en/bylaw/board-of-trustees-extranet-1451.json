@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1451",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 8 November 2009\nEffective as of 1 April 2010\nBook 1, Article 1.22.3.2\n1.22.3.2\nAll proposals will be reviewed by the Board of Trustees\nformed by FITA's Honorary Officers, and the members of\nthe Constitution and Rules Committee. A Chairperson will\nbe appointed by the President, in accordance with the\nguidelines established by Council, who will submit its\nrecommendations will be submitted to Council or\nCongress, as appropriate, and must reach the Secretary\nGeneral at least within 30 days before the relevant\nmeeting.\n26 November 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1451",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.22.3.2",
+        "1.22.3.2"
+      ],
+      "section_id": "extranet-1451#0000",
+      "status": "active",
+      "title": "Board of Trustees"
+    }
+  ],
+  "sha256": "791590b7c8db3c8ea09ea6407876a8acfa1e58aefb47968cea2adeb4eeb2221b",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk1_Art1.22.3.2_Board_of_Trustees.pdf",
+  "status": "active",
+  "title": "Board of Trustees",
+  "uploaded_at": "2016-01-19 10:01",
+  "version_date": null
+}

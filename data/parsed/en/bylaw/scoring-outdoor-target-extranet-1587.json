@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1587",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 8 October 2005\nEffective as of 1 April 2006\nBook 2, Article 7.6.2.9 new\n7.6.2.9\nA miss shall be recorded as “M” in the scorecard.\nApril 1st, 2006\nADDENDUM\n13",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1587",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.6.2.9",
+        "7.6.2.9"
+      ],
+      "section_id": "extranet-1587#0000",
+      "status": "active",
+      "title": "Scoring - Outdoor Target"
+    }
+  ],
+  "sha256": "347bcd17ee4379ac3afa3b53876a3505aaacb0b299cb3144dcdc3f5987e63ea3",
+  "source_dir_id": "171",
+  "source_path": "Bylaws/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2005-2007/Bk2_Art7.6.2.9_Scoring_-_Outdoor_Target.pdf",
+  "status": "active",
+  "title": "Scoring - Outdoor Target",
+  "uploaded_at": "2016-01-25 15:29",
+  "version_date": null
+}

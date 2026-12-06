@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1561",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2003-2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BYLAW DECISION\nLausanne, March 24th, 2004\nMember Associations may need to refer to the published ByLaw Changes previously\nsubmitted and distributed and also to the FITA Constitution and Rule Book for a full\nunderstanding of the implications of these ByLaw change.\nThe FITA Secretary General, Giuseppe Cinnirella indicates that this bylaw has been passed\nthrough proper procedure, been revised by the relevant Committee, and finally revised by the\nConstitution and Rules Committee.\nBook 1, Chapter 3, Art. 3.9.1.1, 1rst bullet\nEffective start date: with immediate effect\n3.9.1.1\nThese documents will be distributed before and after the\ncompetition\n• A program for the Championship indicating dates, times\nand localities of all competitions, ceremonies, occasions\nand services of interest to athletes and officials: this\nprogram must have been approved by the Coordination\nCommittee (Article 3.5.1).\n* * * * * *\nDECISION DE TEXTE D’APPLICATION\nLausanne,  le 24 mars 2004\nLes Associations Membres pourront avoir besoin de se référer, pour une compréhension\ntotale des implications de ces changements des Textes d’application, aux changements sur les\nTextes d’application précédemment publiés, soumis et distribués, ainsi qu’au Livre\nConstitution & Règlements de la FITA.\nLe Secrétaire général de la FITA, Giuseppe Cinnirella, précise que ce texte d’application a\nété passé en revue selon la procédure correcte, a été relu par le Comité concerné et\nfinalement validé par le Comité Constitution & Règlements.\nLivre 1, Chapitre 3,  Art. 3.9.1.1, 1er alinéa\nDate effective de mise en application: avec effet immédiat\n3.9.1.1\n• Un programme du championnat mentionnant les dates, les\nheures et les lieux où se dérouleront les compétitions,\ncérémonies,\névènements\net\nservices\nsusceptibles\nd’intéresser les compétiteurs et les officiels. Ce programme\ndoit avoir été approuvé par le Comité de Coordination\n(Art. 3.5.1).\n* * * * * *\n1",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1561",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "3.9.1.1",
+        "3.5.1"
+      ],
+      "section_id": "extranet-1561#0000",
+      "status": "active",
+      "title": "Decisions 28 November 2004"
+    }
+  ],
+  "sha256": "925765f149d6875153a74fe0f615156b2688dea9ad1ff4eb45a285260c62ab6b",
+  "source_dir_id": "172",
+  "source_path": "Bylaws/English/2003-2005",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2003-2005/Bylaws_Decision_2004-03-24.pdf",
+  "status": "active",
+  "title": "Decisions 28 November 2004",
+  "uploaded_at": "2016-01-25 15:26",
+  "version_date": "2004-11-28"
+}

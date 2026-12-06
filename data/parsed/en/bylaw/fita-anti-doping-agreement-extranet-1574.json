@@ -1,0 +1,38 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1574",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 8 October 2005\nEffective as of 1 April 2006\nBook 1, Appendix 12\nFITA ANTI-DOPING AGREEMENT\nI, as a member of a Member Association of FITA or participating in a FITA authorized or\nrecognized event, hereby acknowledge and agree as follows:\n1.\nI have received information on the FITA Anti-Doping Rules and had an opportunity to\nreview them.\n2.\nI consent and agree to comply with and be bound by all of the provisions of the FITA\nAnti-Doping Rules, including but not limited to, all amendments to the Anti-Doping\nRules* and all International Standards* incorporated in the Anti-Doping Rules.\n3.\nI consent and agree to the creation of my profile in WADA Doping Control Clearing\nHouse (ADAMS) and/or any other authorized National Anti-Doping Organisations\n(NADOs) similar system under FITA’s agreement for the sharing of information, and\nto the entry on my doping control and Therapeutic Use Exemptions related data in\nsuch systems.\n4.\nI acknowledge and agree that FITA and its Member Associations have jurisdiction to\nimpose sanctions as provided in the FITA Anti-Doping Rules.\n5.\nI also acknowledge and agree that any dispute arising out of a decision made pursuant\nto the FITA Anti-Doping Rules, after exhaustion of the process expressly provided for\nin the FITA Anti-Doping Rules, may be appealed exclusively as provided in Article\n13 of the FITA Anti-Doping Rules to an appellate body for final and binding\narbitration, which in the case of International-Level Athletes is the Court of\nArbitration for Sport.\n6.\nI acknowledge and agree that the decisions of the arbitral appellate body referenced\nabove shall be final and enforceable, and that I will not bring any claim, arbitration,\nlawsuit or litigation in any other court or tribunal.\n7.\nI have read and understood this Acknowledgement and Agreement.\n______________\n_____________________________\nDate\nPrint Name (Last Name, First Name)\n______________\n_____________________________\nDate of Birth\nSignature (or, if a minor, signature of\n(Day/Month/Year)\nlegal guardian)\n*\nFor the FITA Anti-Doping Rules and the International Standards in effect see:\nwww.archery.org and/or www.wada-ama.org. A printed copy of the current\n‘prohibited list’ can be obtained from the FITA Office.\nADDENDUM\nApril 1st, 2006\n8",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1574",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [],
+      "section_id": "extranet-1574#0000",
+      "status": "active",
+      "title": "FITA Anti-Doping Agreement"
+    }
+  ],
+  "sha256": "b3fb98e0b0e4eccc0a9bb6d8494675797b09a8a58c0921d49747e727c024b1d1",
+  "source_dir_id": "171",
+  "source_path": "Bylaws/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2005-2007/Bk1_App12_FITA_Anti-Doping_Agreement.pdf",
+  "status": "active",
+  "title": "FITA Anti-Doping Agreement",
+  "uploaded_at": "2016-01-25 15:29",
+  "version_date": null
+}

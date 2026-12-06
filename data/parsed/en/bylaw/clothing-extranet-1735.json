@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1735",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 1, Article 3.22.1.1 (replace)\n3.22.1.1\nDuring the Olympic Games, Target World Championships (including Cadet and Junior\nChampionships) and World Cup Competitions, athletes and team officials must dress in\nprofessional looking sports clothing on the field of play.\n• All members of one team must be dressed in the same team uniform. The men’s and\nwomen’s teams of one country may wear different design and colour uniforms. Team\nofficials may wear a different style but should wear the same colours and should be easily\nidentified as the official of their team.\n• Women are required to wear dresses, skirts, divided skirts or shorts (these may not be\nshorter than the athlete’s fingertips when the arms and fingers are extended at the\nathlete’s side) or trousers (slacks), and blouses or tops (covering the front and back of the\nbody and be fixed over each shoulder and the midriff  when at full draw).\n• Men are required to wear trousers or shorts (these may not be shorter than the athlete’s\nfingertips when the arms and fingers are extended at the athlete’s side) and long or short\nsleeved shirts (covering the midriff when at full draw).\n• No denim or jeans may be worn nor any oversize or baggy type pants or shorts.\n• During the Team Match play competition the same colour and style shirt/blouse/top and\nthe same colour and style pants/shorts/skirts must be worn.\n• Due to weather conditions, protective clothing such as sweaters, track suits, lycra sport\nshirts, raingear, etc. may be worn following approval by the Technical Delegate of the\nevent or, in his or her absence, the chair of the tournament judge commission.\n• Hats are optional, but if worn, must be the same design and style for the entire team.\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1735",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 3.22.1.1",
+        "3.22.1.1"
+      ],
+      "section_id": "extranet-1735#0000",
+      "status": "active",
+      "title": "Clothing"
+    }
+  ],
+  "sha256": "5676951d7e26e0dd8703a57d30eb9bbcd80633c2ca76ae3151f86a6fc8263bf6",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk1_Art3.22.1.1_Clothing.pdf",
+  "status": "active",
+  "title": "Clothing",
+  "uploaded_at": "2016-01-25 15:39",
+  "version_date": null
+}

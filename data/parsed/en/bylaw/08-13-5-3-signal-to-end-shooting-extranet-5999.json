@@ -1,0 +1,47 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-5999",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "CONSTITUTION AND RULES FORM\nRequest for Bylaw, Interpretation or Editorial Change.\nPlease send to World Archery Office, attention Thomas AUBERT,\ntaubert@archery.org\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**) Editorial Change |\n| --- | --- |\n| 2. Submitted by: | Judges’ Committee |\n| 3. Capacity: | World Archery President Executive Board Member Member Association Continental Association Permanent Committee X |\n| 4. Date Submitted to WA Office: | April 28, 2022 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 3, Article 13.5.3 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) Modify article 12.2.3 13.5.3 (edit by C&R) as follows: “Whenever the shooting line is clear, with all archers having finished shooting their arrows, the appropriate signal for change or scoring shall be given, unless the judges have been informed that there are archers who have not shot all their arrows.” |\n| 7. Reason(s): | This change becomes necessary in the light of the new rule indicating that archers with equipment failures must fix their equipment before time elapses. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\n** According to World Archery Constitution and Rules, Book 1 Chapter 1 Articles 1.16.7 to 1.16.10  – A 100.00 USD (one hundrerd US dollars) fee will be\ninvoiced according to World Archery Constitution and Rules, Book 1, Article 1.16.8. Fee will be added to yearly Member Association Fee invoice.",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-5999",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "2.1",
+        "Book 3, 13.5.3",
+        "12.2.3",
+        "13.5.3",
+        "6.6",
+        "1.16.7",
+        "1.16.10",
+        "Book 1, 1.16.8"
+      ],
+      "section_id": "extranet-5999#0000",
+      "status": "active",
+      "title": "08_13.5.3_signal to end shooting"
+    }
+  ],
+  "sha256": "dbe6f26669336a50a137cdf394029dd07eec361b2f18d141d03ccdf5ae0eabf1",
+  "source_dir_id": "960",
+  "source_path": "Bylaws/English/2021-2023/07_-_July_postal_vote_-_effective_1_September_2022",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2021-2023/07_-_July_postal_vote_-_effective_1_September_2022/08_13.5.3_signal_to_end_shooting.pdf",
+  "status": "active",
+  "title": "08_13.5.3_signal to end shooting",
+  "uploaded_at": "2022-08-17 15:13",
+  "version_date": null
+}

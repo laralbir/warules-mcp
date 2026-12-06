@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-830",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book2, Chapter 7, Article 7.3.1.4\nArchery Australia Inc. has requested an interpretation of whether or not the visual\nclicker as shown on the pictures below is legal.\nSide view – before release\nEnd view – before release\nEnd view – during release\nSide view – after release\nThe Constitution and Rules Committee finds the\nquestion presented to be within terms of\nreference of the Technical Committee.\nThe Constitution and Rules Committee has\ndetermined that the following interpretation of\nthe Technical Committee is not contrary to the\nexisting rules or Congress decisions.\nResponse from the Technical Committee:\nIt is the majority opinion of the Technical\nCommittee that the visual clicker as viewed from\nthe photos provided by Archery Australia Inc. is\nlegal in all FITA shooting disciplines where draw\ncheck indicators are allowed.\nFITA Technical Committee, 23 October 2009\nApproved by the FITA C&R Committee, 30 October 2009\nEnd view – after release",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-830",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3.1.4"
+      ],
+      "section_id": "extranet-830#0000",
+      "status": "active",
+      "title": "Clicker"
+    }
+  ],
+  "sha256": "46bab0baadfd7cafceaee1d4cecbf4e9c68759e302a9109f307a24e6630e10e5",
+  "source_dir_id": "98",
+  "source_path": "Interpretations/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2009-2011/Bk2_Art7.3.1.4_Clicker.pdf",
+  "status": "active",
+  "title": "Clicker",
+  "uploaded_at": "2015-08-20 13:32",
+  "version_date": null
+}

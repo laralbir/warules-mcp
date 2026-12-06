@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-892",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Article 21.4.1\nBook 3, Article 21.4.2\nA question was raised by one of the World Archery Member Associations on whether the\nlevel referred as a bubble is legal to be used in the Recurve and W1 Compound divisions.\nThe Constitution and Rules Committee finds the question presented to be within the\nterms of reference of the Technical Committee. The Constitution and Rules Committee\nhas determined that the following Interpretation is not contrary to the existing rules or\nCongress decisions.\nResponse from the Technical Committee:\nIt is the anonymous opinion of the Technical Committee that that a level could be used in\nthe Compound divisions. However, the level is not allowed to be used in Recurve\ndivisions.\nWorld Archery Technical Committee, 27 July 2012\nApproved by the World Archery C&R Committee, 1 August 2012\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-892",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 21.4.1",
+        "Book 3, 21.4.2"
+      ],
+      "section_id": "extranet-892#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Para bubble in compound and recurve"
+    }
+  ],
+  "sha256": "b7b3c0ba0734da91177a13d79ab163180308cf314faff960a8e6d9fc2b9f030b",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk3_Art21.4.1_21.4.2_Para_bubble_in_compound_and_recurve.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Para bubble in compound and recurve",
+  "uploaded_at": "2022-08-23 11:50",
+  "version_date": null
+}

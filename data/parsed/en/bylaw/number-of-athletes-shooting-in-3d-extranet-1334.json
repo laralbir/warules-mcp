@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1334",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 5, Article 11.10.4.3.1\n11.10.4.3.1 Individual competition:\n1 arrow per animal-target is allowed in all rounds;\n   Each athlete in the group shoots separately.\n17 December 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1334",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 11.10.4.3.1",
+        "11.10.4.3.1"
+      ],
+      "section_id": "extranet-1334#0000",
+      "status": "active",
+      "title": "Number of Athletes Shooting in 3D"
+    }
+  ],
+  "sha256": "62ec8d42deecb7747d7fa4d87691da6280cd2b33eb0a80e5b57baa20cf2602ec",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk5_Art11.10.4.3.1_Number_of_Athletes_Shooting_in_3D.pdf",
+  "status": "active",
+  "title": "Number of Athletes Shooting in 3D",
+  "uploaded_at": "2016-01-05 09:14",
+  "version_date": null
+}

@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-166",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 2, Chapter 9, Article 9.2.2 (bullet five)\nThe Italian Archery Federation has requested an interpretation as to whether a line can\nbe drawn on a 3D target to separate the hoof (nonscoring) from the scoring area of the\ntarget since the body color zone and hoof of some animal targets are gradient and\nblended and not clearly defined.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Field Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Field Committee:\nThe Field Committee recognizes that separating the hoof from the scoring portion of the\nbody can be confusing.  The easiest way to resolve this issue is to for the manufacturers\nto create a definitive line when the targets are produced.  If such a line does not\nexist, a defining line could be added by members of the Organizing Committee or the\nTournament Judge Commission prior to the commencement of the tournament.\nWorld Archery Field Committee, 21 February 2014\nApproved by the World Archery C&R Committee, 23 February 2014\n23 February  2014\nINTERPRETATIONS OF RULES\n11509614.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-166",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.2.2"
+      ],
+      "section_id": "extranet-166#0000",
+      "status": "active",
+      "title": "Drawing in line to separate hoofs scoring"
+    }
+  ],
+  "sha256": "bd0fe51b169af49f1def103f21d3ce9410eb5aba091739cb50cf6b42f524417f",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk2_Art9.2.2_Drawing_in_line_to_separate_hoofs_scoring.pdf",
+  "status": "active",
+  "title": "Drawing in line to separate hoofs scoring",
+  "uploaded_at": "2015-07-22 08:32",
+  "version_date": null
+}

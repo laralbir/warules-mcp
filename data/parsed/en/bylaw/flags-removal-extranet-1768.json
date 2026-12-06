@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1768",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 2, Article 7.5.1.5\n7.5.1.5\nThe order of shooting may be changed temporarily for the purpose of\nchanging a string, making other essential adjustments to equipment\nor for minor medical treatment. If, however, such attention to\nequipment or medical matters should become essential while on the\nshooting line, the athlete may step back and at the same time call a\nJudge by using the flag or other device provided for the purpose. The\nJudge having verified the athlete was justified in leaving the line,\nwill arrange with the Director of Shooting for this athlete to shoot\nthe arrows left of that end before the signal to move forward for\nscoring is given, An announcement to this effect will be made over\nthe loudspeaker equipment (see articles 7.4.2.4 and 7.4.2.6). The\nabove provisions apply except for the Eliminations and Finals\nRounds of the Olympic Round as specified in 7.4.2.7.\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1768",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.5.1.5",
+        "7.5.1.5",
+        "7.4.2.4",
+        "7.4.2.6",
+        "7.4.2.7"
+      ],
+      "section_id": "extranet-1768#0000",
+      "status": "active",
+      "title": "Flags Removal"
+    }
+  ],
+  "sha256": "922d5e1bd0f5095df4ea4765192494d181b84329b4b296b3f7316a24f2e11f75",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk2_Art7.5.1.5_Flags_Removal.pdf",
+  "status": "active",
+  "title": "Flags Removal",
+  "uploaded_at": "2016-01-25 15:39",
+  "version_date": null
+}

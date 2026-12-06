@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1295",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 2, Article 7.2.1 and 7.2.1.1\n7.2.1 Target Faces.\nThere are 4 outdoor target faces:\n\nThe 122cm face, 122cm in diameter;\n\nThe 80cm face, 80cm in diameter;\n\nThe 80cm 6-ring face (for multiple set-up with score zones 5-10);\n\nThe 80cm 5-ring face (for multiple set-up with score zones 6-10) (This face will\nbe removed after 1 January 2015);\nOnly those faces produced by a manufacturer licensed by FITA will be used at FITA\ncompetitions.\n7.2.1.1\nDescription:\nThe 122cm and 80cm faces are divided into 5 concentric colour\nzones arranged from the centre outwards as follows: gold\n(yellow), red, light blue, black and white. (There are no dividing\nlines between light blue and black, nor between black and\nwhite). Each colour is divided by a thin line into 2 zones of equal\nwidth thus making 10 scoring zones of equal width when\nmeasured from the centre of the gold:\n6.lcm on the 122cm target face;\n4cm on the 80cm target face.\nThe dividing lines will be entirely within the higher scoring zone\nin each case. The line marking the outermost edge of the white\nwill be made entirely within the scoring zone. The width of the\nthin dividing line and the outermost line will not exceed 2mm on\nthe 122cm or the 80cm target faces. The centre of the target face\nis termed the “pinhole” and will be indicated by a small “x”\n(cross). The lines of the cross will not exceed 1mm in width or\n4mm in length. An inner 10 ring, (which is marked as an X on\nthe score cards) of 6.lcm in diameter for the 122cm target face\nand 4cm in diameter for the 80cm target face, is required to help\ndetermine ties in ranking.\n 80cm-6 ring face may be used at 50m, 40m and 30m. (The\ntriangular multiple set-up is mandatory for World Archery\nChampionships at 50m and 30m). The rings have the same\ndimensions as the 80cm faces, but with the 4 to 1 scoring\nzones removed. The lowest scoring zone is the light blue 5.\n 80cm-5 ring target faces may be used at the 30m distance.\n(The triangular multiple set up is mandatory for World\nArchery Championships). The rings have the same\ndimensions as the 80cm faces, but with the 5 to 1 scoring\nzones removed. The lowest scoring zone is the light blue 6.",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1295",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.2.1",
+        "7.2.1.1",
+        "7.2.1"
+      ],
+      "section_id": "extranet-1295#0000",
+      "status": "active",
+      "title": "Stop Using 5-ring Target Face"
+    }
+  ],
+  "sha256": "4084e89bb6d53770007d186074215ac179fa9de163c111334b4a92e8392d9816",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk2_Art7.2.1_Stop_Using_5-ring_Target_Face.pdf",
+  "status": "active",
+  "title": "Stop Using 5-ring Target Face",
+  "uploaded_at": "2016-01-05 09:12",
+  "version_date": null
+}

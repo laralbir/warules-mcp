@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-5814",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11, Article 11.1.10, 11.3 and 11.4.10\nThe World Archery Secretary General has requested an interpretation as to whether the device\nshown below may be worn in competition in recurve, compound or barebow divisions. The\ndevice is to be placed inside the drawing elbow, to focus on expansion during shooting.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the\nterms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules or\nCongress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the FIVICS “draw elbow joint\ndevice(s)”, and other companies’ similar products are not legal in any division of World Archery\ncompetition except for the Compound Division.\nWorld Archery Technical Committee, 18 August 2021\nApproved by the World Archery C&R Committee, 15 September 2021\nPublished and effective: 15 November 2021\n_____, 2021\nINTERPRETATIONS OF RULES\n38946124.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-5814",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.10",
+        "11.3",
+        "11.4.10"
+      ],
+      "section_id": "extranet-5814#0000",
+      "status": "active",
+      "title": "2021 - 15 Nov - Fivics elbow device"
+    }
+  ],
+  "sha256": "f47b22a8d5c0ac5030fa9f2d2c83ea376dac8a92c0c5f6deb701d7590785c33a",
+  "source_dir_id": "846",
+  "source_path": "Interpretations/English/2021-2023",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2021-2023/2021_-_15_Nov_-_Fivics_elbow_device.pdf",
+  "status": "active",
+  "title": "2021 - 15 Nov - Fivics elbow device",
+  "uploaded_at": "2021-12-01 08:43",
+  "version_date": "2021-11-15"
+}

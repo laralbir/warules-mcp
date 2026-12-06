@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1119",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2003-2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATION OF RULES – IR 04JUN02\n(refers to C&R Book 1, 1.16.7 to 1.16.10)\nB1, Art. 4.5.3.6.2, Teams for Field Archery\nThe question was raised by a Council member on whether the archers who shot the\nhighest score in each class and qualified their Nation for the Team competition, do not\nhave to be the same archers shooting in the real Team-event.\nResponse from the Field Archery Committee\nIt is the FITA Field Archery Committee’s opinion that provided the archer(s) has\ncompleted the qualification rounds – the team (manager) decides who will shoot in the\nteam competition.\nField Archery Committee, 22 June 2004\nApproved by C&R Committee, 25 June 2004\nINTERPRETATION DES REGLEMENTS – IR 04JUN02\n(se réfère au Livre des C&R, 1, 1.16.7 to 1.16.10)\nLivre 1, Art. 4.5.3.6.2, Equipes pour le Tir en campagne\nUne question a été posée par un Membre du Conseil pour savoir si les archers ayant tiré\nle plus score le plus élevé dans chaque classe, et qualifié leur pays pour la compétition\npar équipe, ne doivent pas forcément être les mêmes archers qui tirent effectivement\ndans la compétition par équipe.\nRéponse du Comité de Tir en campagne\nLe Comité de Tir en campagne de la FITA est d’avis que, sous réserve que l’(les)\narcher(s) ai(en)t concouru dans les épreuves de qualification, l’équipe (le manager)\ndécide qui va tirer dans la compétition par équipe.\nLe Comité de Tir en Campagne, 22 juin 2004\nApprouvé par le Comité C&R, 25 juin 2004",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1119",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.16.7",
+        "1.16.10",
+        "4.5.3.6.2",
+        "1.16.7"
+      ],
+      "section_id": "extranet-1119#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Teams for Field Archery"
+    }
+  ],
+  "sha256": "8a5559667513fa92e4a277beb41f6bdc9399d3da195152907b6d3bf76d1adad8",
+  "source_dir_id": "143",
+  "source_path": "Interpretations/English/2003-2005",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2003-2005/Bk1_Art4.5.3.6.2_Teams_for_Field_Archery.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Teams for Field Archery",
+  "uploaded_at": "2022-08-25 09:41",
+  "version_date": null
+}

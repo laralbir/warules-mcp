@@ -1,0 +1,48 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-6017",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Please send to World Archery Office, attention Siret LUIK,\nsluik@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) x Interpretation (**) Editorial Change |\n| --- | --- |\n| 2. Submitted by: | Field and 3D committee |\n| 3. Capacity: | World Archery President Executive Board Member Member Association Continental Association Permanent Committee x |\n| 4. Date Submitted to WA Office: |  |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 2 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) 8.1.1.8 The butts shall provide a margin to allow all scoring arrows to be in the butt. At no point may any target face be less than 15cm from the ground. In all instances, regardless of the terrain, the buttress should be placed perpendicular to the athlete’s line of sight from the shooting peg in order to present the target face’s full picture. To 8.1.1.8. 8.1.1.8.1 The butts shall provide a margin to allow all scoring arrows to be in the butt. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\n** According to World Archery Constitution and Rules, Book 1 Chapter 1 Articles 1.16.7 to 1.16.10  – A 100.00 USD (one hundrerd US dollars) fee will be\nPlease send to World Archery Office, attention Siret LUIK,\nsluik@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n|  | 8.1.1.8.2 At no point may any target face be less than 15cm from the ground. 8.1.1.8.3 In all instances, regardless of the terrain, the buttress should be placed perpendicular to the athlete’s line of sight from the shooting peg in order to present the target face’s full picture. 8.1.1.8.4 At all times the full scoring zone shall be visible from a height of 150cm. |\n| --- | --- |\n| 7. Reason(s): | Following an appeal at The World Games regarding the visibility of a target face from the shooting peg.When the rule was reviewed by the jury it became apparent that 8.1.1.8 referred to the perpendicular visibility of the face rather than the face in general. Therefore the rule has been reviewed to make it clearer and ensure that the spirit of the rule is not lost. |\n| C&R comment: | Article 8.1.1.8 must be added with text: With respect to target butts and target faces: |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\n** According to World Archery Constitution and Rules, Book 1 Chapter 1 Articles 1.16.7 to 1.16.10  – A 100.00 USD (one hundrerd US dollars) fee will be",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-6017",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "8.1.1.8",
+        "2.1",
+        "8.1.1.8.1",
+        "6.6",
+        "1.16.7",
+        "1.16.10",
+        "8.1.1.8.2",
+        "8.1.1.8.3",
+        "8.1.1.8.4"
+      ],
+      "section_id": "extranet-6017#0000",
+      "status": "active",
+      "title": "01 - 8.1.1.8 target face"
+    }
+  ],
+  "sha256": "21ad50d25af3941158f3d2105bcd427c64dd756b1a468216ab6f557cf8e5857a",
+  "source_dir_id": "965",
+  "source_path": "Bylaws/English/2021-2023/08_-_August_postal_vote_-_effective_1_September_22",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2021-2023/08_-_August_postal_vote_-_effective_1_September_22/01_-_8.1.1.8_target_face.pdf",
+  "status": "active",
+  "title": "01 - 8.1.1.8 target face",
+  "uploaded_at": "2022-08-17 14:32",
+  "version_date": null
+}

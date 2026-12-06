@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-882",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Article 11.2.5,  Book 4, Article 22.2.3\nArchery Great Britian has requested an interpretation as to whether the sight below is\npermitted in the Compound Bow divisions for all or any forms of World Archery\ncompound competitions?\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the “Peep Eliminator” sight is\nlegal for the Compound Division of World Archery except that, due to the possible\nranging aspects of this design, it is not legal for use on any unmarked course where\nunmarked distances are shot, including but not limited to, unmarked field and 3D. The\nsight must also not incorporate any electric or electronic device.\nWorld Archery Technical Committee, 24  April 2013\nApproved by the World Archery C&R Committee, 24 April 2013\n30 April  2013\nINTERPRETATIONS OF RULES\n10921920.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-882",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 11.2.5",
+        "Book 4, 22.2.3"
+      ],
+      "section_id": "extranet-882#0000",
+      "status": "active",
+      "title": "TC Peep Eliminator Sight"
+    }
+  ],
+  "sha256": "49e2112b8d8b035f1463376ba213d9fdecd9edb8831735d1975e0cb0c1bb0bf8",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk3_Art11.2.5_Bk4_Art.22.2.3_TC_Peep_Eliminator_Sight.pdf",
+  "status": "active",
+  "title": "TC Peep Eliminator Sight",
+  "uploaded_at": "2015-08-24 13:58",
+  "version_date": null
+}

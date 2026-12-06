@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-6444",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 20, Article 20.1.1 and Book 4, Chapter 31, Article 31.1\nArchery Guyana has requested an interpretation whether a garment commonly known as\n“leggings” are permitted to be worn under the dress regulations set forth in Constitution and\nRules.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the\nterms of reference of the Target Archery Committee and the Field and 3D Archery Committee\nafter consultation with the Athletes Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules or\nCongress decisions.\nRelevant Rules:\nBook 3, Chapter 20, Article 20.1.1 (2nd and 3rd bullets) provide:\n• Athletes shall wear trousers, shorts, dresses, skirts or divided skirts of their choice,\nhowever, this legwear may not be shorter than the athlete’s fingertips when the arms and\nfingers are extended at the athlete’s side. They shall wear long or short sleeved shirts,\nblouses or tops, however, the upper body clothing must be fixed over each shoulder\ncovering the front and back of the body while still covering the midriff when the athlete is\nat full draw;\n• No denim or jeans, regardless the colour, or camouflage clothes and equipment may be\nworn nor any oversize or baggy type pants or shorts;\nBook 4, Chapter 31, Article 31.1 provides:\nAthletes shall wear shirts with name and country at all times.\nSport shoes or walking boots shall be worn by all athletes and officials, these may be different\nstyles but shall cover the entire foot.\nAthletes may wear trousers of their choice for the Qualification round.\nAthletes shall wear full Team uniform, which shall not include denim, for Team Rounds and Medal\nMatches. Clothing and equipment shall not be camouflage. No oversize or baggy type trousers are\nallowed.\n15 November 2023\nINTERPRETATIONS OF RULES\nInterpretation:\nSport leggings (i.e., leggings commonly used in athletic activities) are allowed under Articles 20.1\nand 31.1 provided that they do not have openings or transparent panels above “finger-tip” height.\nSport leggings may be worn as an outer garment or may be worn under another garment.\nSport leggings are considered to be “trousers” under the Articles listed about since “trousers” are\ndefined in a dictionary as “a piece of clothing that cover the body from the waist downward, and\nthat cover each leg separately. Collins’ on-line dictionary accessed 19 June 2023.\nWorld Archery C&R Committee: 15 July 2023\nPublished and effective: 15 November 2023\n-2-",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-6444",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "20.1.1",
+        "31.1",
+        "20.1"
+      ],
+      "section_id": "extranet-6444#0000",
+      "status": "active",
+      "title": "2023 - 15 November - sport leggings"
+    }
+  ],
+  "sha256": "aaf3cb9ce9eec8105b30de0a3f3d576d0a168b24312da8a1ec19ba60c1ef03b8",
+  "source_dir_id": "1073",
+  "source_path": "Interpretations/English/2023-2025",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2023-2025/Sport_Leggings.pdf",
+  "status": "active",
+  "title": "2023 - 15 November - sport leggings",
+  "uploaded_at": "2023-11-15 19:58",
+  "version_date": "2023-11-15"
+}

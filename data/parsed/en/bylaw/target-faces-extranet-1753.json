@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1753",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 29 November 2008\nEffective as of 1 April 2009\nBook 2, Article 7.2.2.3 (new)\n7.2.2.3\nWhen using a three-center horizontal set-up at 30m, the centers of the faces\nwill be at 130cm (± 5cm) above the ground. The minimum distance between\nthe scoring zones will be 2cm.\n7.2.2.4\nMaterial of target faces\nTarget faces may be made of paper or any other suitable material. All\nfaces used for the same competition class will be uniform in colour\nand of the same material.\nBook 2, Appendix 1, Article 3 (new diagram)\n3.\nOUTDOOR - 80CM-CENTER MULTIPLE FACE SET-UP\narticles 7.2.2.2; 7.2.2.2.1, 7.2.2.2.2 and 7.2.2.3\n(page 42)\n130 +/- 5 cm above\nground\n40cm\n40cm\n40cm\nmin.\n2cm\nmin.\n2cm\n80 cm – center three center horizontal set-up\nApril 1st, 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1753",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.2.2.3",
+        "7.2.2.3",
+        "7.2.2.4",
+        "7.2.2.2",
+        "7.2.2.2.1",
+        "7.2.2.2.2"
+      ],
+      "section_id": "extranet-1753#0000",
+      "status": "active",
+      "title": "Target Faces"
+    }
+  ],
+  "sha256": "209f09fb0ba6a6c1d7df41544bceac5643e60a3e8eb62023befc667f65a3ad2a",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk2_Art7.2.2.3_Target_Faces.pdf",
+  "status": "active",
+  "title": "Target Faces",
+  "uploaded_at": "2016-01-25 15:39",
+  "version_date": null
+}

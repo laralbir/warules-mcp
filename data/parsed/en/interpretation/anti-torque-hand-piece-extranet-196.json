@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-196",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 3, Chapter 11, Article 11.2 and Book 4, Chapter 22, Article\n22.2\nThe French Archery Federation has requested an interpretation as to whether the anti-\ngrip device shown below is allowed in the compound division.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the device shown below is\nlegal in the Compound Division. Article 11.2 indicates the following equipment is\nallowed in the Compound Division:\nAll types of additional devices are permitted, unless they are electric, electronic,\ncompromise safety or create unfair disturbance to other athletes.\nIt is our decision that the anti-grip device does not contravene any existing rules for the\nCompound Division and is therefore legal for competition for able bodied athletes and\nthe Compound Open class for Para-Archery.  However, it will not be permitted for the\nPara-Archery W1 division.  Further, the anti-grip device will not be permitted in the\nRecurve Division.\n.\nWorld Archery Technical Committee, 25 June 2015\nApproved by the World Archery C&R Committee, 27 June 2015\n27 June 2015\n27 June 2015",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-196",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.2",
+        "22.2"
+      ],
+      "section_id": "extranet-196#0000",
+      "status": "active",
+      "title": "Anti-torque hand piece"
+    }
+  ],
+  "sha256": "3024123346e5f35bef17da23117c370ddcdb92577c4e009e2744110fcb42b7c5",
+  "source_dir_id": "63",
+  "source_path": "Interpretations/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2015-2017/Bk3_Art11.2_Bk4_Art22.2_Anti-torque_hand_piece.pdf",
+  "status": "active",
+  "title": "Anti-torque hand piece",
+  "uploaded_at": "2015-09-30 06:27",
+  "version_date": null
+}

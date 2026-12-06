@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1125",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2003-2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATION OF RULES – IR 04AUG01\n(refers to C&R Book 1, 1.16.7 to 1.16.10)\nB2, Art. 7.3.1.1.2, use of split cables\nThe question was raised by a Member Association on whether Article 7.3.1.1.2, Book 2\nis also valid for compound bows, and if so, if it would be allowed for compound archers\n(possible for split cables only), to support their technique by letting the cable touching\nthe bow arm.\nResponse from the Technical Committee\nIt is the majority opinion of the Technical Committee that the use of split cables on\ncompound bows is legal, but at no time may the string or cables touch any part of the\narchers hand, wrist or bow arm.\nUnder the spirit of the rules as they pertain to any FITA discipline, it is the intent of these\nlong standing rules to exclude from use any means to assistance in holding the bow\nsteady other than the physical strength of the archer. At draw, the bow should only be\nheld by the bowstring (with or without a release aid) and be supported by the bow hand\nat the grip only. It was never the intent of the rules to allow any type of brace.\nFurthermore, under the Compound division in the section pertaining to stabilizers, there\nis a specific note that excludes stabilizers from touching anything but the bow. That is\n7.3.1.6 second bullet point under 7.3.1.6.1, which states, \"touch anything but the bow\".\nThe basis of this ideal is that the bow or any part of the bow should not be utilized in a\nway that offers an advantage for holding or aiming the equipment.\nTechnical Committee, 11 October 2004\nApproved by Constitution and Rules Committee, 7 November 2004\nINTERPRETATION DES REGLEMENTS – IR 04AUG01\n(se réfère au Livre des C&R, 1.16.7 to 1.16.10)\nB2, Art. 7.3.1.1.2, utilisation des câbles dédoublés\nLa question a été posée par une Association membre de savoir si l’article 7.3.1.1.2, Livre\n2 est également valable pour les arcs à poulies, et si cela est le cas, si il permet aux\narchers en arcs à poulies (possibilité seulement pour des câbles dédoublés), de laisser\nles câbles dédoublés appuyés sur leur bras d’arc.\nRéponse du Comité Technique\nL’opinion majoritaire du Comité Technique est que l’utilisation des câbles dédoublés sur\nles arcs à poulies est légale, mais à aucun moment la corde ou les câbles ne doivent\ntoucher la main ou le poignet des archers, ni le bras d’arc.\nDans l’esprit des règlements s’appliquant à toutes les disciplines de la FITA, l’intention\nest depuis longtemps établie d’exclure l’utilisation de tout moyen aidant à tenir l’arc\nstable, autre que la force physique de l’archer. En allonge, celui-ci doit être seulement\ntenu par la corde (avec ou sans une aide à la libération), et doit être en appui sur la main\nd’arc, seulement au niveau de la poignée. Il n’a jamais été dans l’intention des\nrèglements d’autoriser un appui, quel qu’il soit. De plus, dans la division arc à poulies,\ndans la section relative aux stabilisateurs, il y a une mention spécifique excluant que les\nstabilisateurs puissent toucher quoique ce soit, excepté l’arc. Il s’agit de l’article 7.3.1.6,\n2ème alinéa, sous l’article 7.3.1.6.1, qui indique \"toucher n’importe quoi, excepté l’arc”.\nLa base de cet idéal est que l’arc, ou toute partie de l’arc, ne devrait pas être utilisée\nd’une façon qui procure un avantage pour tenir l’arc et viser.\nLe Comité Technique, 11 Octobre 2004\nApprouvé par le Comité Constitution et Règlements,  7 Novembre 2004",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1125",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.16.7",
+        "1.16.10",
+        "7.3.1.1.2",
+        "7.3.1.6",
+        "7.3.1.6.1",
+        "1.16.7"
+      ],
+      "section_id": "extranet-1125#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Use of split cables"
+    }
+  ],
+  "sha256": "de9083a86a335ba11d565c4148082c3bf9e69b8a6e6c86bcaf33071f0e60762d",
+  "source_dir_id": "143",
+  "source_path": "Interpretations/English/2003-2005",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2003-2005/Bk2_Art7.3.1.1.2_Use_of_split_cables.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Use of split cables",
+  "uploaded_at": "2022-08-25 09:39",
+  "version_date": null
+}

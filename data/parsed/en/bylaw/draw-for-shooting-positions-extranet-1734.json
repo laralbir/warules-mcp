@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1734",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 10 November 2007\nEffective as of 1 April 2008\nBook 1, Article 3.16.1.9\n3.16.1.9\nFor Olympic Games and Target Archery World Championships:\nAt the end of the Qualification or Ranking Round the athletes will be given\nback numbers depending on the position they have gained in the\nQualification/Ranking Round: 1 – 64 (32, 128) for Individuals; 1 - 16 for\nteams. These back numbers are to be worn up to the end of the competition.\nApril 1st, 2008\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1734",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 3.16.1.9",
+        "3.16.1.9"
+      ],
+      "section_id": "extranet-1734#0000",
+      "status": "active",
+      "title": "Draw for Shooting Positions"
+    }
+  ],
+  "sha256": "552a399a6a2c571fcbd28a04ae4fa4009b3aed60cfc642f66809d75deddefaf8",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk1_Art3.16.1.9__Draw_for_Shooting_Positions.pdf",
+  "status": "active",
+  "title": "Draw for Shooting Positions",
+  "uploaded_at": "2016-01-25 15:39",
+  "version_date": null
+}

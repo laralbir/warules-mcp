@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-4441",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2017-2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 17 July\n2018\nEffective as of 1 April 2019\nBook 3, Chapter 20, Art. 20.1.1\nAdd a bullet point at the end:\n•\nDuring Finals with TV coverage, Undershirts, compression shirts or sleeves may be used\non condition that they match the team uniform colours or are white (might include design,\nnames or markings but the predominant colour should be white)\n04 September 2018\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-4441",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "20.1.1"
+      ],
+      "section_id": "extranet-4441#0000",
+      "status": "active",
+      "title": "Dress Regulation Underlayer"
+    }
+  ],
+  "sha256": "47894a033657df287b3ba30acccea88d3130dd7f9a0560c8fc1081b499b68788",
+  "source_dir_id": "566",
+  "source_path": "Bylaws/English/2017-2019",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2017-2019/Bylaw_Bk3_20.1.1_Dress_Regulation_Underlayer.pdf",
+  "status": "active",
+  "title": "Dress Regulation Underlayer",
+  "uploaded_at": "2018-09-06 06:50",
+  "version_date": null
+}

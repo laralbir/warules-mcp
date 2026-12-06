@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1359",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 12\nDecember 2015\nEffective as of 1 April 2016\nBook 2, Chapter 7, Article 7.2.1.2\nBook 3, Appendix 1 (Target Faces and Equipment)\n7.2.1.2. Each butt shall have a target number. These numbers shall be minimum 30cm\ntall (for Outdoor Rounds) and minimum 15cm (for Indoor Rounds) with black figures on\na yellow background, alternating with yellow figures on a black background (e.g. no. 1\nblack on yellow, no. 2 yellow on black, etc.)..  Target numbers shall be fixed above or\nbelow the centre of each target butt, so they are clear of the target face.\nCorresponding amendments to Book 3, Appendix 1 (images 2 and 10)\n12 December 2015\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1359",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.2.1.2"
+      ],
+      "section_id": "extranet-1359#0000",
+      "status": "active",
+      "title": "Target Butt Equipment"
+    }
+  ],
+  "sha256": "216632a8902203a75ca783f3197138ae0c35fcff141558099cea0d449067fc5f",
+  "source_dir_id": "151",
+  "source_path": "Bylaws/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2015-2017/Bk2_Art7.2.1.2_Target_Butt_Equipment.pdf",
+  "status": "active",
+  "title": "Target Butt Equipment",
+  "uploaded_at": "2016-01-11 09:52",
+  "version_date": null
+}

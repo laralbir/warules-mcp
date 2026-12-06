@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1467",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 29 August 2009\nEffective as of 1 April 2010\nBook 2, article 7.6.5.2.1\n7.6.5.2.1 Ties deciding the entrance to the Elimination Round will be\nbroken on the distance shot last as soon as the results of the\nQualification Round have been  made official. At 30m the target\nset-up for the shoot-off will be as follows:\n• For individuals there will be one athlete per target butt on\nneutral target butts in the middle of the field;\n• For individuals when shooting on multiple centre faces the\nathlete will shoot at the centre in the same position (A, B, C\nor D) that he used in the competition;\n• For each team one target butt with one single target face, or\nthree 80cm-centres with triangular set-up in the middle of the\nfield will be used. The individual team members will decide\nwhich centre they will shoot at when multiple centres are\nused.\n26 November 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1467",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.6.5.2.1",
+        "7.6.5.2.1"
+      ],
+      "section_id": "extranet-1467#0000",
+      "status": "active",
+      "title": "Scoring"
+    }
+  ],
+  "sha256": "5b34bdf58f9db04664657d785a7c1157e283707b4c3ab4415cb58534d0045c08",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk2_Art7.6.5.2.1_Scoring.pdf",
+  "status": "active",
+  "title": "Scoring",
+  "uploaded_at": "2016-01-19 10:02",
+  "version_date": null
+}

@@ -1,0 +1,49 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-6538",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 3,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Please send to World Archery Office, attention Siret LUIK,\nsluik@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) x Interpretation (**)  Editorial Change  |\n| --- | --- |\n| 2. Submitted by: | Target Archery Committee |\n| 3. Capacity: | World Archery President  Executive Board Member  Member Association  Continental Association  Permanent Committee x |\n| 4. Date Submitted to WA Office: | 10 November 2023 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 2 – Chapter 7 – Article 7.2.6.4 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) 7.2.6.4 In the Olympic, Compound and the Indoor Match Round a name plate carrying the athlete’s number or name in the individual events, or the official acronym of the Team, shall be displayed in front of the shooting line. 7.2.6.54 In the Elimination Round a flip-score device to show three digits shall be displayed below each butt. 7.2.6.65 In the Finals Round, there shall be one remotely-operated scoreboard, one for each athlete (or team), with spaces for the scores of three individual arrows and the total score or sets for each match. There shall also be provision for the athlete’s name and country, or the country in the team competition. 7.2.6.76 Blinds for use in the Finals Rounds may be placed near the butts. They shall be used by Judges, scorers, and athletes' agents. 7.2.6.87 Outdoors wind flags, of any light material and easily visible colour (such as yellow) to serve as wind indicators, shall be placed above the centre of each butt. They shall be placed 40cm above the butt or the target number, whichever is higher. The flags shall |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\nPlease send to World Archery Office, attention Siret LUIK,\nsluik@archery.sport\nAcknowledgement with date of receipt will be sent in return.\nmeasure not more than 30cm and not less than 25cm in any\ndimension.\n7.2.6.98 Outdoors windsocks on both sides of the field and one in\nthe middle when there is a split between the two sides. The\nwindsocks are to be placed between 2.5 and 3.5m above the\nground, between the shooting line and the line of targets, and shall\nbe official World Archery windsocks.\n7.2.6.109 A raised platform with seating facilities for the Director of\nShooting.\n7.2.6.1110 An audio system and wireless radios.\n7.2.6.1211 On shooting fields other than the Finals Field or Finals\nArea of the main field, a sufficient number of chairs or benches\nplaced behind the waiting line for all athletes, Team Managers,\ncoaches and other officials.\nThe chairs for Judges, with some shelter from the weather, should\nbe placed at appropriate places along the waiting line at the\nQualification and Elimination Round fields.\n7.2.6.1312 An automatic scoring system may only be used in the\nFinals Rounds.\n7.2.6.1413 A small diameter television camera may be installed in\nthe centre of the butt/target face other than when a shoot-off is\noccurring.\n7. Reason(s):\n- It represents a paper consumption of about 400 A4 pages per\nWorld Cup event, more than the double for World Championships\n(outdoor, para and youth)\n- The information it provides to the athlete (target number\nprogression throughout the eliminations) can be reproduced on the\nback number of each athlete\n- It requires extra LOC staff and volunteers to coordinate the proper\ninstallation and removal, and is occasionally leading to delays in\nrounds start time\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\nPlease send to World Archery Office, attention Siret LUIK,\n|  | Please send to World Archery Office, attention Siret LUIK, sluik@archery.sport |\n| --- | --- |\n| Acknowledgement with date of receipt will be sent in return. |  |\n|  | - In general, information is easily accessible either through live scoring system, screens on venue, and tablets with dedicated app for the judges. |\n|  | Judge Committee This is a tricky one that we felt and all the members of the committee |\n|  | thought in the same line. While we do completely understand that |\n|  | replacing the amount of paper we are printing is going to help us |\n|  | meet the sustainability goals, but this will also mean the reference the archers/teams/judges had to find where the next target is, will |\n|  | now be not available instantly infront of them. Specifically speaking |\n|  | from a judge’s perspective, this will mean that each individual judge will need to have WA PDA/tablets so that they are aware of the |\n|  | progression and able to identify which archer or which team is going |\n|  | to be present. This becomes more important when you are shooting |\n|  | team matches for WRE events where you have more than 3 archers, |\n|  | and the names written in the paper is our reference on the field to |\n|  | ensure we have the right archers participating in the match. While we |\n|  | are not against the bylaw, we just want to make sure we raise the |\n|  | necessary requirements that we will need to have to do our judging |\n|  | work properly. |\n|  | Athletes no comment Medical no comment Field and 3D no specific comments |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-6538",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 3,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.2.6.4",
+        "2.1",
+        "7.2.6.54",
+        "7.2.6.65",
+        "7.2.6.76",
+        "7.2.6.87",
+        "6.6",
+        "7.2.6.98",
+        "2.5",
+        "7.2.6.109"
+      ],
+      "section_id": "extranet-6538#0000",
+      "status": "active",
+      "title": "03-Bylaw_Change_Bk2_Ch7_Art7.2.6.4"
+    }
+  ],
+  "sha256": "55b3b163cea7d276da69f6b6aaa49a7ee86d7ed0fc09f9ded47797bd3e96b28e",
+  "source_dir_id": "1107",
+  "source_path": "Bylaws/English/2023-2025/02_EB_Antalya_16_December_2023",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2023-2025/02_EB_Antalya_16_December_2023/03-Bylaw_Change_Bk2_Ch7_Art7.2.6.4.pdf",
+  "status": "active",
+  "title": "03-Bylaw_Change_Bk2_Ch7_Art7.2.6.4",
+  "uploaded_at": "2024-01-31 21:31",
+  "version_date": null
+}

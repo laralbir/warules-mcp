@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-170",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11,  Article 11.1.7.1\nThe Barbados Archery Association has requested an interpretation as to whether arrows\nmust be  numbered and, in international competition, have the three letter country code,\ni.e. BAR for Barbados, on the shaft.\n.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Judges Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Judges Committee:\nThe arrow shafts shall be marked with the athlete’s name or initials.  No additional\nmarkings are required.\nWorld Archery Judges Committee, 24 February 2014\nApproved by the World Archery C&R Committee, 16 March 2014\n16 March 2014\nINTERPRETATIONS OF RULES\n11546279.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-170",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.7.1"
+      ],
+      "section_id": "extranet-170#0000",
+      "status": "active",
+      "title": "Marking arrows"
+    }
+  ],
+  "sha256": "a170377dea7eccd933fbbc9aa85d619d2ca9c3db8a4cb652f44c5bb3f3eb4b4f",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk3_Art11.1.7.1_Marking_arrows.pdf",
+  "status": "active",
+  "title": "Marking arrows",
+  "uploaded_at": "2015-07-22 08:32",
+  "version_date": null
+}

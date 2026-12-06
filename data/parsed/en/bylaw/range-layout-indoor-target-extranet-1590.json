@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1590",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 8 October 2005\nEffective as of 1 April 2006\nBook 3, Article 8.1.1.5\n8.1.1.5\nThere will be a point marked on the shooting line directly\nopposite each target butt. There will also be a number corres-\nponding to that target butt between 1 and 2 meters in front of the\nshooting line. If two or more athletes are shooting at the same\ntarget butt at the same time the shooting positions will be marked\non the shooting line. A minimum space of 80cm per athlete will\nbe guaranteed. Where athletes in wheelchair are competing,\nadditional space will be necessary.\n.\nADDENDUM\nApril 1st, 2006\n16",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1590",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 8.1.1.5",
+        "8.1.1.5"
+      ],
+      "section_id": "extranet-1590#0000",
+      "status": "active",
+      "title": "Range layout - Indoor Target"
+    }
+  ],
+  "sha256": "8f115e4c8e0c7eaa3162e5126efed70cee6943be498b4392e30045f6d4c74082",
+  "source_dir_id": "171",
+  "source_path": "Bylaws/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2005-2007/Bk3_Art8.1.1.5_Range_layout_-_Indoor_Target.pdf",
+  "status": "active",
+  "title": "Range layout - Indoor Target",
+  "uploaded_at": "2016-01-25 15:29",
+  "version_date": null
+}

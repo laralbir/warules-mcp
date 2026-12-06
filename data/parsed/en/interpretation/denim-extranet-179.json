@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-179",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 20, Article 20.1.1, bullet point 4\nThe German Shooting Sport and Archery Federation (DSB) has requested an\ninterpretation on whether the prohibition against “denim” and “jeans” only prohibits\nthe colour blue or if it prohibits denim or jeans of any colour (such as white or black)?\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Target Archery Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Target Archery Committee:\nThe rule provides that  No denim, jeans or camouflage clothes may be worn nor any\noversize or baggy type pants or shorts”.\nIt is the opinion of the Target Archery Committee that the terms “denim” and “jeans”\nrefers to the type of material and that any color of denim or jeans is prohibited.\nC&R notes that this interpretation applies to International Events (see “Definitions”\nlocated in the Introduction at the beginning of Book 1 of the Rule Book) involving target\narchery.\nWorld Archery Target Archery Committee, 6 March 2015\nApproved by the World Archery C&R Committee, 26 March 2015\n26 March 2015\nINTERPRETATIONS OF RULES\n112341130.1",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-179",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "20.1.1"
+      ],
+      "section_id": "extranet-179#0000",
+      "status": "active",
+      "title": "Denim"
+    }
+  ],
+  "sha256": "ba5635df7cb12e9e8f31f15f3909aac8ed8d4182a6061e2fa3beb28f011f2d0c",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk3_Art20.1.1_Denim.pdf",
+  "status": "active",
+  "title": "Denim",
+  "uploaded_at": "2015-07-22 08:32",
+  "version_date": null
+}

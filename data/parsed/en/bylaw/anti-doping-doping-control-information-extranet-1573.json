@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1573",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 8 October 2005\nEffective as of 1 April 2006\nBook 1, Appendix 5, Article 14.3:\n14.3\nDoping Control Information Clearing House\nWhen a Member Association has received an Adverse Analytical Finding on one of\nits Athletes it shall report the following information to FITA and WADA within\nfourteen (14) days of the reception of the related laboratory report: the Athlete’s\nname, gender, date of birth, country, sport and discipline within the sport, whether\nthe test was In-Competition or Out-of-Competition, the date of Sample collection\nand the analytical result reported by the laboratory. The Member Association shall\nalso regularly update FITA and WADA on the status and findings of any review or\nproceedings conducted pursuant to Article 7 (Results Management), Article 8\n(Right to a Fair Hearing) or Article 13 (Appeals), and comparable information shall\nbe provided to FITA and WADA within 14 days of the notification described in\nArticle 7.1.9, with respect to other violations of these Anti-Doping Rules. In any\ncase in which the period of Ineligibility is eliminated under Article 10.5.1 (No Fault\nor Negligence) or reduced under Article 10.5.2 (No Significant Fault or\nNegligence), FITA and WADA shall be provided with a written reasoned decision\nexplaining the basis for the elimination or reduction. Neither FITA nor WADA\nshall disclose this information beyond those persons within their organisations with\na need to know until the Member Association has made public disclosure or has\nfailed to make public disclosure as required in Article 14.4 below.\nApril 1st, 2006\nADDENDUM\n7",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1573",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "14.3",
+        "7.1.9",
+        "10.5.1",
+        "10.5.2",
+        "14.4"
+      ],
+      "section_id": "extranet-1573#0000",
+      "status": "active",
+      "title": "Anti-Doping - Doping Control information"
+    }
+  ],
+  "sha256": "2f4651ab41ecc64d6c642d1c99cf41fa7e356e4ef9504cbef0e1eb25a15da984",
+  "source_dir_id": "171",
+  "source_path": "Bylaws/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2005-2007/Bk1_App5_Art14.3_Anti-Doping_-_Doping_Control_information.pdf",
+  "status": "active",
+  "title": "Anti-Doping - Doping Control information",
+  "uploaded_at": "2016-01-25 15:29",
+  "version_date": null
+}

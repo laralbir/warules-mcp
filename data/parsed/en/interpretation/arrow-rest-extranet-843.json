@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-843",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 5, Chapter 11, Article 11.10.3.2.3\nThe Federation of Canadian Archers has requested an interpretation on whether the pictured\narrow rest and mechanism would be allowed in the Instinctive Bow Division.\nThe Constitution and Rules Committee finds the question presented to be within terms of\nreference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation of the\nTechnical Committee is not contrary to the existing rules or Congress decisions.\nResponse from the Technical Committee:\nIt is the majority opinion of the Technical\nCommittee that the Federation of Canadian\nArchers is actually requesting a two part\nanswer to their submission concerning the\nlegality of an arrow rest and a mechanical\nattachment device.\nThe Technical Committee agrees that the\nactual arrow rest as shown in the diagram is\nlegal in the Instinctive Bow Division;\nhowever the mechanism that it is being\nattached to is not legal for the Instinctive\nBow Division. If the arrow rest alone is\nattached directly to the sight window of the\nbow and has no lateral adjustment, it is legal.\nIf it is attached to the lateral adjustment\ndevice shown in the same diagram, it is not\nlegal for use in the Instinctive Bow Division\nof FITA.\nThe rule under article 11.10.3.2.3 states that\na simple plastic industry standard arrow rest\nthat is glued on (glue or double stick tape,\netc.) is legal, with the intent that it is attached\ndirectly to the riser.  However, the lateral\nadjustment device it is being attached to in\nthe diagram is outside the scope of the rule\nand therefore contravenes the spirit and\nintent of the rule.\nFITA Technical Committee, 7 January 2011\nApproved by the FITA C&R Committee, 10 January 2011\n11 January 2011\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-843",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.10.3.2.3"
+      ],
+      "section_id": "extranet-843#0000",
+      "status": "active",
+      "title": "Arrow Rest"
+    }
+  ],
+  "sha256": "bc81b65f06b65a3f39dbfec4054148c5090f4494bc617e298866fd0451f04876",
+  "source_dir_id": "98",
+  "source_path": "Interpretations/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2009-2011/Bk5_Art11.10.3.2.3_Arrow_Rest.pdf",
+  "status": "active",
+  "title": "Arrow Rest",
+  "uploaded_at": "2015-08-20 13:32",
+  "version_date": null
+}

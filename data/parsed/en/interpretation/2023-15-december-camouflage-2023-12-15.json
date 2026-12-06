@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-6478",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11, Article 11.3.3\nThe South African Member Association has requested an interpretation with respect to the\nfollowing wording:\n“Athlete equipment shall not include camouflage colours of any kind”\nWhat does the definition of “camouflage” covers?\nThe Constitution and Rules Committee finds the question presented to be within their terms and\nhas referenced it also to the Judge and Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation is not\ncontrary to the existing rules or Congress decisions.\nThe following is the decision of the Constitiution & Rules Committee:\nWorld Archery’s definition of camouflage is:\n\" Camouflage is a method of concealment / dissimulation based on interweaving patterns and\ncolors. It enables a visible organism or object to pass unnoticed, by blending into its\nsurroundings and/or natural environment.\"\n‘Camouflage’ is covered by art. 20.1.1, art. 31.1 and art. 11.3.3\n11.3.3: Athlete equipment shall not include camouflage colors of any kind.\nCamouflage colors is defined mostly by military/hunting purposes, like\nhttps://en.wikipedia.org/wiki/List_of_military_clothing_camouflage_patterns +\nhttps://www.academy.com/expert-advice/hunting/types-of-camo\nOther colors or patterns (like the fishing pattern brought up by US Archery) might not be of the\nbest taste, but will not be illegal by these definitions. Any item that is sold as being described by\nthe manufacturer as being camo or camouflage colour or deemed to be camouflage is not\nallowed.  A carbon pattern is not considered to be camouflage and is therefore allowed.\nRegarding the specific interpretation request from RSA:\nbased on the perspective of the picture presented, it seems to be only a carbon pattern without the\nintention of camouflage\".\n15 December 2023\nINTERPRETATIONS OF RULES\nTo clarify further the following are clearly camouflage and therefore not allowed\nWhat would be allowed is\nApproved by the Constitution and Rules Committee: 6 Dec 23\nPublished and effective: 15 December 23\n-2-",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-6478",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.3.3",
+        "20.1.1",
+        "31.1"
+      ],
+      "section_id": "extranet-6478#0000",
+      "status": "active",
+      "title": "2023 - 15 December - Camouflage"
+    }
+  ],
+  "sha256": "2842c94ec0706ab3e220fcea9b196f16429ca0eb9a455d7780d6203b4fdc1f77",
+  "source_dir_id": "1073",
+  "source_path": "Interpretations/English/2023-2025",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2023-2025/2023_Dec_15_Camouflage.pdf",
+  "status": "active",
+  "title": "2023 - 15 December - Camouflage",
+  "uploaded_at": "2023-12-15 19:50",
+  "version_date": "2023-12-15"
+}

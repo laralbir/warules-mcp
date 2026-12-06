@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-886",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 4,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 4, Articles 22.5.1 and 22.5.1.1\nAn interpretation was raised by Archery Australia on the proper classification of the bow\nshown in the pictures.\nThe Constitution and Rules Committee finds the question presented to be within the\nterms of reference of the Technical Committee.\nThe Constitution and Rules Committee has determined that the following interpretation is\nnot contrary to the existing rules or Congress decisions.\nResponse from the Technical Committee:\nIt is the unanimous opinion of the Technical Committee that the bow shown below\nshould be classified in Long Bow and or Instinctive Bow divisions as well as legal in the\nBarebow division. The bow length of 167.5 cm conforms to the length guidelines set\nforth under Article 22.5.1.1 for Long Bow as well as the basic description pertaining to\nLong Bows listed in Article 22.5.1.\nNote: there appears to be some markings above the grip on this particular bow which\nwould need to be covered for competition.\nWorld Archery Technical Committee, 15 July 2012\nApproved by the World Archery Constitution and Rules Committee, 13 July\n2012",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-886",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.5.1",
+        "22.5.1.1"
+      ],
+      "section_id": "extranet-886#0000",
+      "status": "active",
+      "title": "Longbow (July 2012)"
+    }
+  ],
+  "sha256": "b43390792e29362256cb28abb5eea950754bf773490e30536b6e08b877c3097b",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk4_Art22.5.1_22.5.1.1_Longbow_Jul12.pdf",
+  "status": "active",
+  "title": "Longbow (July 2012)",
+  "uploaded_at": "2015-08-24 14:00",
+  "version_date": null
+}

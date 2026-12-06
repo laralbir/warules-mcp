@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-5815",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021-2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11, Article 11.3.1\nThe Judges Committees has noted that there are electronic or electrical devices that can be\nattached to the athletes equipment which are prohibited under Article 11.3.1. With the growing\npopularity of various devices, clarification is sought if such devices can be used during the\npractice periods undertaken during competition, including Official Practice, on the main Field of\nPlay.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the\nterms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules or\nCongress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the Mantis sight product or any\nadvanced electronic shot plotting devices are not legal for use on the competition field or\npractice targets next to the competition field. If the Mantis sight and like devices are used on a\nfully separate practice field, which is not part of the competition field, it is acceptable to the\nTechnical Committee. However, such devices may not be used at any time on the competition\nfield, regardless if it is official practice or used on targets set to the side of the competition field\nfor athletes to warm up just before a competition match. Athletes should not be allowed to use\nany electronics that would give them an advantage on the competition field or pre-match practice\ntargets adjacent to the competition field. The device is clearly an advantage for developing exact\nsight marks and therefore is not legal on or adjacent to the competition field, during competition\nor any practice sessions official or otherwise.\nAll electronics must be removed from the bow for competition. If the sighting devices\n(whichever type) mounting bracket/fixing has no electronics inside or on the bracket/fixing, and\nis incapable of any type of communication (telemetry), the mounting bracket/fixing may remain\non the bow during competition.\nWorld Archery Technical Committee, 13 October 2021\nApproved by the World Archery C&R Committee, 13 October 2021\nPublished and effective: 15 November 2021\n15 November 2021\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-5815",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.3.1"
+      ],
+      "section_id": "extranet-5815#0000",
+      "status": "active",
+      "title": "2021 - 15 Nov - Mantis Training Tool.pdf"
+    }
+  ],
+  "sha256": "ea6a03854a8c8bab85a96d49896ec94453a76a2579a35c01871179b6db2d2e29",
+  "source_dir_id": "846",
+  "source_path": "Interpretations/English/2021-2023",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2021-2023/2021_-_15_Nov_-_Mantis_Training_Tool.pdf.pdf",
+  "status": "active",
+  "title": "2021 - 15 Nov - Mantis Training Tool.pdf",
+  "uploaded_at": "2021-12-01 08:43",
+  "version_date": "2021-11-15"
+}

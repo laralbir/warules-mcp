@@ -1,0 +1,40 @@
+{
+  "book": "5.1",
+  "category": "rulebook_diff",
+  "doc_id": "extranet-7784",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 3,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": null,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Classification Rules and Regulations\nDifferences\nDifferences between Para Archery Classification Rules and Regulations\nVersions 2026-03-13 and 2026-08-15\nVersion 2026-08-15\nGeneral Changes\nChanges made throughout the Para Archery Classification Rules and Regulations.\n1. General basic edits\n1.1. Corrected spelling, typographical errors, grammar, punctuation, consistent\nformatting, missing words, etc.\nSpecific Changes\nThe original article is in grey Calibri font, and the revised article is in black Calibri font.\nDeleted text is denoted by the strike-through font. New text is highlighted in green. Editorial\nchanges and changes to Article numbers are not highlighted.\nArticles that were not changed, only had the Article numbers changed, or only had basic\neditorial edits are not included in the document.\nDisclaimer\nIf there is any difference between the articles in this document and those in the new Para\nArchery Classification Rules and Regulations, the articles in the new Para Archery\nClassification Rules and Regulations take precedence.\nNO DIFFERENCE",
+      "book": "5.1",
+      "category": "rulebook_diff",
+      "chapter": null,
+      "doc_id": "extranet-7784",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 3,
+      "page_start": 1,
+      "referenced_articles": [
+        "1.1"
+      ],
+      "section_id": "extranet-7784#0000",
+      "status": "reference",
+      "title": "EN-Book_5.1_Para_Archery_Classification_Rules_and_Regulations_-_Difference_2026-08-15_Version"
+    }
+  ],
+  "sha256": "9f57d90f7e56918dce000931b850aeabfa92ee20bad268331920b17336800287",
+  "source_dir_id": "1419",
+  "source_path": "Rule_Book_versions/2026-08-15/EN",
+  "source_url": "https://documents.worldarchery.sport/Rules/Rule_Book_versions/2026-08-15/EN/EN-Book_5.1_Para_Archery_Classification_Rules_and_Regulations_-_Difference_2026-08-15_Version.pdf",
+  "status": "reference",
+  "title": "EN-Book_5.1_Para_Archery_Classification_Rules_and_Regulations_-_Difference_2026-08-15_Version",
+  "uploaded_at": null,
+  "version_date": "2026-08-15"
+}

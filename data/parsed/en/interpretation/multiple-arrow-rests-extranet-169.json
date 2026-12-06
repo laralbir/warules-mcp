@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-169",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 4,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 3, Chapter 11, Article 11.1. 3, Book 4, Chapter 22, Articles\n22.1 and 22.3\nUSA Archery has requested an interpretation on whether the arrow rest shown below is\nallowed in the Recurve and the Barebow Divisions.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the decision of the Technical Committee that the arrow rest shown in the photo\nbelow is legal in the Recurve and Barebow divisions. Arrow rests with multiple contact\npoints have been used successfully in World Archery events for decades. As long as the\ncontact points for the arrow rest stay within the required distance back from the pivot\npoint of the bow grip (4 cm recurve, 2 cm barebow), the Technical Committee considers\nit legal.\nWorld Archery Technical Committee, 15 April 2015\nApproved by the World Archery C&R Committee, 16 April 2015\n16 April 2015\n16 April 2015\n16 April 2015\n16 April 2015",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-169",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 4,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1",
+        "22.1",
+        "22.3"
+      ],
+      "section_id": "extranet-169#0000",
+      "status": "active",
+      "title": "Multiple arrow rests"
+    }
+  ],
+  "sha256": "58cb5ece013decbe8203c0461b484b1ebd3cc6c2b02e830791c1518e3e032a20",
+  "source_dir_id": "62",
+  "source_path": "Interpretations/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2013-2015/Bk3_Art11.1.3_Bk4_Art22.1_22.3_Multiple_arrow_rests.pdf",
+  "status": "active",
+  "title": "Multiple arrow rests",
+  "uploaded_at": "2015-07-22 08:32",
+  "version_date": null
+}

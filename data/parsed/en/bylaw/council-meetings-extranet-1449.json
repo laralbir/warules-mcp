@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1449",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 8 November 2009\nEffective as of 1 April 2010\nBook 1, Article 1.11.3.1\n1.11.3.1\nThe Executive Director Secretary General will send the notice of\nthe meeting to all Council Members at least ten days before the\nmeeting and include the agenda of the meeting.\n26 November 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1449",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.11.3.1",
+        "1.11.3.1"
+      ],
+      "section_id": "extranet-1449#0000",
+      "status": "active",
+      "title": "Council Meetings"
+    }
+  ],
+  "sha256": "7392d6913b7b5ec8cef94f5915a8cb20ca8aca18013dc6045abd17bc743694f7",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk1_Art1.11.3.1_Council_Meetings.pdf",
+  "status": "active",
+  "title": "Council Meetings",
+  "uploaded_at": "2016-01-19 10:01",
+  "version_date": null
+}

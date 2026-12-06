@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1291",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 1, Article 3.19.1.2\n3.19.1.2\nFor World Archery Indoor Championships, this practice will be\nfor a minimum of 20 minutes and a maximum of 45 minutes on\nall days of the Qualification Round. The practice must cease 15\nminutes before the competition starts. When shooting the\nElimination Round and Finals Round, the organisers may decide\non the length of the practice period taking into account the\nschedule for each day.\nAt other FITA events practice will be for a maximum of 45\nminutes but may be less, and the competition will start as soon\nas possible.\n17 December 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1291",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 3.19.1.2",
+        "3.19.1.2"
+      ],
+      "section_id": "extranet-1291#0000",
+      "status": "active",
+      "title": "Break between Practice and Start of Indoor Competition"
+    }
+  ],
+  "sha256": "351e38235e3bb5fd1dcdaae0692bfaacd0e037129ce57d5bbbbedb6f9496af7a",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk1_Art3.19.1.2_Break_between_Practice_and_Start_of_Indoor_Competition.pdf",
+  "status": "active",
+  "title": "Break between Practice and Start of Indoor Competition",
+  "uploaded_at": "2016-01-05 09:12",
+  "version_date": null
+}

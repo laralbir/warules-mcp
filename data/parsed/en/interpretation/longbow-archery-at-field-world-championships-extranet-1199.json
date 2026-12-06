@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1199",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005-2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 1, Chapter 3, Article 3.1.1, bullet 3\nA question was raised by Council Member on whether a Longbow archer can participate\nin a Field World Championship in the Barebow division.\nResponse from the C&R Committee:\nThe FITA C&R Committee is unanimous that a Longbow archer may participate in the\nBarebow division on the condition that only Barebow rules apply and that this is not an\nattempt to open an extra Longbow division in the Championships. In that case a\nLongbow may be considered to be a very simple barebow.\nC&R Committee, 9 May 2006\nMay 9, 2006\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1199",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "3.1.1"
+      ],
+      "section_id": "extranet-1199#0000",
+      "status": "active",
+      "title": "Longbow archery at Field World Championships"
+    }
+  ],
+  "sha256": "097fd7da2c5c84a66ff835789e5bf840d4d00059b77fb96759af4c84aeb2936a",
+  "source_dir_id": "142",
+  "source_path": "Interpretations/English/2005-2007",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2005-2007/Bk1_Art3.1.1_Longbow_archery_at_Field_World_Championships.pdf",
+  "status": "active",
+  "title": "Longbow archery at Field World Championships",
+  "uploaded_at": "2015-12-17 12:50",
+  "version_date": null
+}

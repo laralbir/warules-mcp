@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1315",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 4, Article 9.3.10.1.1\n9.3.10.1.1\nThe following accessories are permitted, such as:\nBracers (arm guards), dress shield, bow sling, back, belt\nor ground quiver and tassel. Foot markers may not\nprotrude more than 1cm from the ground. Also permitted\nare limb savers, lightweight string material on the bow or\nstabilizer as a wind indicator.\n17 December 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1315",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 9.3.10.1.1",
+        "9.3.10.1.1"
+      ],
+      "section_id": "extranet-1315#0000",
+      "status": "active",
+      "title": "Back Quiver"
+    }
+  ],
+  "sha256": "a50e36700f4e1e302ca6a05aec9fcfacafc914a378a4d42552081b1234803112",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk4_Art9.3.10.1.1_Back_Quiver.pdf",
+  "status": "active",
+  "title": "Back Quiver",
+  "uploaded_at": "2016-01-05 09:13",
+  "version_date": null
+}

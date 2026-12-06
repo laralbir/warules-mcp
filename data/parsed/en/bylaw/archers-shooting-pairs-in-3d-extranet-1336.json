@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1336",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 5, Article 11.10.5.3.3, 11.10.5.3.4 and 11.10.5.3.5\n11.10.5.3.3\nWhen the target is free the first two athletes of the group at\nthe post with the animal picture must go to the shooting peg\nas soon as possible. The other members of the group stay\nbehind at an appropriate distance.\n11.10.5.3.4\nIt is not allowed for the athletes to walk in direction of the\nshooting peg, stand still at a short distance behind the\nshooting peg estimating the distance, before shooting.\n11.10.5.3.5\nEach pair of athletes in the group will shoot separately\ntogether rotating as follows:\nIn the shooting group, the athlete with the lowest athlete’s\nnumber will start shooting at the first target, followed by\nthe next higher athlete’s numbers etc;\n The last athlete of one target will start shooting first on\nthe next target assigned to the group; followed by the\nathlete who started shooting before.\n The athletes will rotate shooting at all subsequent targets\nthroughout the competition.\n17 December 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1336",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 11.10.5.3.3",
+        "11.10.5.3.4",
+        "11.10.5.3.5",
+        "11.10.5.3.3"
+      ],
+      "section_id": "extranet-1336#0000",
+      "status": "active",
+      "title": "Archers Shooting Pairs in 3D"
+    }
+  ],
+  "sha256": "07855e588497be29e5c7052a93d18c8083df9b5cdbdcee70ae0b12f67bb07af8",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk5_Art11.10.5.3.3_11.10.5.3.4_11.10.5.3.5_Archers_Shooting_Pairs_in_3D.pdf",
+  "status": "active",
+  "title": "Archers Shooting Pairs in 3D",
+  "uploaded_at": "2016-01-05 09:14",
+  "version_date": null
+}

@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1111",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2003-2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATION OF RULES – IR 04MAR04\n(refers to C&R Book 1, 1.16.7 to 1.16.10)\nBook 1, Appendix 1, Art. 6.6.2.2\nThe question has been raised concerning Book 1, Appendix 1, Art. 6.6.2.2, which reads:\n“The Secretary general will publish the approved new Bylaw with its effective start date\nwithin 30 days of the Council’s decision”.\nWho will decide on the effective start date ?\nC&R Committee response:\nIt is the unanimous opinion of the C&R Committee that Council as the decision –making\nbody should also decide on the effective start date and that the date should be between\n3-6 months after the decision.\nC&R Committee, 23 March 2004\nINTERPRETATION DES REGLEMENTS – IR 04MAR04\n(se réfère au Livre 1 des C&R, 1.16.7 à 1.16.10)\nLivre 1, Appendice 1, Art. 6.6.2.2\nUne question a été posée concernant le Livre 1, Appendice 1, Art. 6.6.2.2, qui est rédigé\nainsi:\n“Le secrétaire général publiera le nouveau texte d’application approuvé avec sa date\nd’entrée en vigueur effective dans les 30 jours suivant la décision du Conseil”.\nQui va décider de la date d’entrée en vigueur ?\nRéponse du Comité C&R:\nL’opinion unanime du Comité C&R est que le Conseil, en tant qu’organe décisionnaire,\ndoit également décider de la date d’entrée en vigueur, et que cette date devrait être\nétablie entre 3 et 6 mois après la décision.\nLe Comité C&R, 23 mars 2004",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1111",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.16.7",
+        "1.16.10",
+        "6.6.2.2",
+        "1.16.7"
+      ],
+      "section_id": "extranet-1111#0000",
+      "status": "active",
+      "title": "Effective start date of Council decision"
+    }
+  ],
+  "sha256": "74af8ccd8a5d872c6b4356fce490258750f90ab0cd2231ceef3178342b8253b8",
+  "source_dir_id": "143",
+  "source_path": "Interpretations/English/2003-2005",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2003-2005/Bk1_App1_Art6.6.2.2_Effective_start_date_of_Council_decision.pdf",
+  "status": "active",
+  "title": "Effective start date of Council decision",
+  "uploaded_at": "2015-12-14 15:59",
+  "version_date": null
+}

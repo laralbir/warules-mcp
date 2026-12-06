@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1482",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 29 August 2009\nEffective as of 1 April 2010\nBook 4, Article 9.3.8.2\n9.3.8.2\nRecurve and Bare Bow.\n9.3.8.2.1 The following equipment is permitted:\n•\nAn anchor plate or similar device attached to the finger\nprotection (tab) for the purpose of anchoring.\n9.3.8.2.2 For Bare Bow the stitching on the tabs shall be uniform in\ncolour. marks or lines shall be uniform in size, shape and\ncolour.  Additional memoranda and markings are not permitted\n26 November 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1482",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 9.3.8.2",
+        "9.3.8.2",
+        "9.3.8.2.1",
+        "9.3.8.2.2"
+      ],
+      "section_id": "extranet-1482#0000",
+      "status": "active",
+      "title": "Barebow Tabs"
+    }
+  ],
+  "sha256": "f8d0d7233f57a1b572904cd9d92553c39d7c8f9f104aa8a4979234957140d7e7",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk4_Art9.3.8.2_Barebow_Tabs.pdf",
+  "status": "active",
+  "title": "Barebow Tabs",
+  "uploaded_at": "2016-01-19 10:04",
+  "version_date": null
+}

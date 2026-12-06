@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-4628",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2017-2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 3, Chapter 11, Article 11.3.2, 11.4 and 12.6\nARCHERY GB has requested an interpretation as to whether an athlete who has to wear\nhearing aids may  use, together with their coach, the \"Loop\" system, as described below,\nwhich enables the athlete to hear coaching information from their coach.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee after consultation with the\nMedical Committee and the Athletes Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nWhen wearing hearing aids, athletes can hear and be able to respond to shooting and\nemergency sound signals, however, they are unable to clearly determine or distinguish\ninstructions/support from their coach which is delivered in a vocal level that does not\ndisturb other athletes. This is because the hearing aid raises all noises level thus making\ndistinguishing the right voice challenging. The \"Loop\" system (which is battery operated)\nenables the coach to speak in a normal voice into a microphone, and for the athlete to\nreceive that information through the system which links to the hearing aids. The\ninstructions from the coach cannot be heard by other athletes on the shooting line, and\nthere is no ability for the athlete to communicate back to the coach. The system does not\ninhibit the athletes ability to hear and react to shooting/emergency signals.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the Loop System is not legal\nin any bow division of World Archery. Although there may be a disadvantage to some\nhearing impaired athletes in receiving verbal communications from behind the shooting\nline, the Loop System would offer a much greater advantage to those athletes using such\na system over non-hearing impaired athletes. The Loop System has the ability to transfer\ninformation directly into the ear of the athlete, which is not legal for non-hearing\nimpaired athletes. For this reason, the following rules must apply.\n11.3.  For athletes of both divisions the following equipment is not permitted:\n11.3.1. Any electronic or electrical device that can be attached to the athlete's equipment.\n11.3.2. Any electronic communication device, headsets or noise reduction devices in\nfront of the waiting line provided that the use of software that simply allows the athlete to\nplot arrow impacts on the target as one would on printed paper used for the same purpose\nis permitted. No software that aids in bow sight adjustments may be used anywhere on\nthe archery field (which includes any space either in front of or behind the shooting line\nup to the spectator area).\n30  March  2019\n12.6.    While an athlete is on the shooting line he may receive non-electronic coaching\ninformation from the team management, provided that this does not disturb the other\nathletes.\nWorld Archery Technical Committee, March 21, 2019\nApproved by the World Archery C&R Committee, March 30, 2019\n30  March  2019",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-4628",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.3.2",
+        "11.4",
+        "12.6",
+        "11.3",
+        "11.3.1"
+      ],
+      "section_id": "extranet-4628#0000",
+      "status": "active",
+      "title": "Loop hearing aid"
+    }
+  ],
+  "sha256": "5406395a703dbbbb11d32944b870a0ddee4986728e4cbd8dddb453cb8cdb1a3b",
+  "source_dir_id": "546",
+  "source_path": "Interpretations/English/2017-2019",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2017-2019/Bk3_Art11.3.2_Art11.4_Art12.6_Loop_Hearing_Aid.pdf",
+  "status": "active",
+  "title": "Loop hearing aid",
+  "uploaded_at": "2019-04-24 07:34",
+  "version_date": null
+}

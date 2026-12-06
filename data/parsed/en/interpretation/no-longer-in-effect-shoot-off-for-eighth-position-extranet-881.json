@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-881",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 2, article 7.6.5.2\nA Council Member has requested an interpretation on whether there should be a shoot-\noff for the 8th place when using the 1/48 match play table since the top 8 start competing\nin 1/16 and have a clear advantage over the archers in 9th position and beyond.\nThe Constitution and Rules Committee finds the question presented to be within terms of\nreference of the Target Committee.\nThe Constitution and Rules Committee has determined that the following interpretation\nof the Target Committee is not contrary to the existing rules or Congress decisions.\nResponse from the Target Committee:\nThe Target Committee unanimously agrees that the same logic for determining\nthe last qualifying position of the 104th place should apply for the 8th place since\nthe impact on the competition has the same value. Therefore a single arrow\nshoot-off should be shot for all people tied for 8th place at the last distance shot\nindependent of the number of 10s or Xs.\nAfter the shoot-off they will be ranked based on 10s and Xs and in case of further\ntie a coin toss will decide.\nFITA Target Committee, 25 April 2011\nApproved by the FITA C&R Committee, 27 April 2011\n30 April 2011\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-881",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.6.5.2"
+      ],
+      "section_id": "extranet-881#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Shoot-off for eighth position"
+    }
+  ],
+  "sha256": "eea64163597835cfc26f6ed25f37ca0dc9ca1be9252b6414ac535cae4142c918",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk2_Art7.6.5.2_Shoot-off_for_eighth_position.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Shoot-off for eighth position",
+  "uploaded_at": "2022-08-23 11:49",
+  "version_date": null
+}

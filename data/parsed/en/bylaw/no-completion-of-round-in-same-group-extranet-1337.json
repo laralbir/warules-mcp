@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1337",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 17 December 2011\nEffective as of 1 April 2012\nBook 5, Article 11.10.5.3.17\n11.10.5.3.17 Completion of the competition with the assigned group\nOnce an athlete begins shooting a course he must finish with\nhis own group, or as re-assigned by a judge except as\npermitted under article 11.10.5.1.7. Any athlete or group that\nleaves a range without the authorisation of a judge will be\ndisqualified.\n17 December 2011\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1337",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 11.10.5.3.17",
+        "11.10.5.3.17",
+        "11.10.5.1.7"
+      ],
+      "section_id": "extranet-1337#0000",
+      "status": "active",
+      "title": "No Completion of Round in Same Group"
+    }
+  ],
+  "sha256": "4dd4bf7315aa0bb48f78556f5d75695a7d603c7fc50832631d676892cb9fef95",
+  "source_dir_id": "152",
+  "source_path": "Bylaws/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2011-2013/Bk5_Art11.10.5.3.17_No_Completion_of_Round_in_Same_Group.pdf",
+  "status": "active",
+  "title": "No Completion of Round in Same Group",
+  "uploaded_at": "2016-01-05 09:14",
+  "version_date": null
+}

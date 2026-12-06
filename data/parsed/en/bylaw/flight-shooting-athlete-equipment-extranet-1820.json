@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1820",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007-2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nApproved by FITA Council on 4 July 2007\nEffective as of 1 January 2008\nBook 5, Article 11.6.7.3, 3rd bullet:\n11.6.7.3\nAmerican Longbow Division\n• 3. A maximum handle riser length of 24 inches is allowed,\nincluding fade out inserts, and two piece take down\nLongbows are allowed.\nJanuary 1st, 2008\nADDENDUM",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1820",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 5, 11.6.7.3",
+        "11.6.7.3"
+      ],
+      "section_id": "extranet-1820#0000",
+      "status": "active",
+      "title": "Flight Shooting - Athlete Equipment"
+    }
+  ],
+  "sha256": "b0edb76b44813dfbf4cabc59c6f562aa4c6f61896758d90eadd92ebc93dc66e1",
+  "source_dir_id": "168",
+  "source_path": "Bylaws/English/2007-2009",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk5_Art11.6.7.3_Flight_Shooting_-_Athlete_Equipment.pdf",
+  "status": "active",
+  "title": "Flight Shooting - Athlete Equipment",
+  "uploaded_at": "2016-01-25 15:41",
+  "version_date": null
+}

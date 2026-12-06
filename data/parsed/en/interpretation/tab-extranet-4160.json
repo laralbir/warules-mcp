@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-4160",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 4, Chapter  22, Article 22.3.8.1\nA question was raised by USA Archery as to whether the tab shown below is legal for use\nin the Barebow Division.\nThe Constitution and Rules Committee finds the question presented to be within the\nterms of reference of the Technical Committee after consultation with the Field and 3D\nArchery Committee. The Constitution and Rules Committee has determined that the\nfollowing Interpretation of the Technical Committee is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the tab shown below is legal\nfor use in the Barebow Division of World Archery.  The tab has lines of uniform shape,\ncolor and spacing produced by the manufacturer of the product. Although there are two\nlines of differing length, both are uniform in their length and in all other aspects. Should\ntabs be produced with more than two differing line lengths for the Barebow Division, it\nwould be necessary for additional review by the World Archery Technical Committee\nand Field and 3D Archery Committee.\nWorld Archery Technical Committee, July 5, 2107\nApproved by the World Archery C&R Committee, July 22, 2017\nJuly 22, 2017\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-4160",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.3.8.1"
+      ],
+      "section_id": "extranet-4160#0000",
+      "status": "active",
+      "title": "Tab"
+    }
+  ],
+  "sha256": "e2614920d1a8152718d86716894b1ebc7187057cebb78e5bf1418aefba87efa5",
+  "source_dir_id": "63",
+  "source_path": "Interpretations/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2015-2017/Bk4_Ch22_Art22.3.8.1_Tab.pdf",
+  "status": "active",
+  "title": "Tab",
+  "uploaded_at": "2017-08-08 11:34",
+  "version_date": null
+}

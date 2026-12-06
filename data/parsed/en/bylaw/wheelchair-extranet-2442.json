@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-2442",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015-2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 2 June\n2016\nEffective as of 2 June 2016\nBook 3, Chapter 21, Art. 21.6.2\n21.6.2. Wheelchair:\n\nA wheelchair of any type (provided that it does not have more than four wheels)\nmay be used provided it subscribes to the accepted principle and meaning of the\nword “wheelchair”;\n\nNo part of the wheelchair may support the bow arm while shooting;\nFor wheelchair athletes, the sides of the back support of the chair may not be further\nforward than half the width of the athlete’s body at each side.\n[EXT=67]\n\nAll parts of the chair shall be at least 110mm below the athlete's armpit while\nshooting at any distance, for W1 sport class athletes, if there is a medical reason\nfor the back of chair height to be less than 110mm below the armpit, the\nadditional height may be approved by classifiers and noted on the athlete's\nclassification card;\n\nThe body support protruding forward from the main vertical frame of the chair\nback shall not be longer than 100mm and shall be at least 110mm below the\nathlete's armpit;\n\nThe wheelchair shall not exceed 1.25m in length;\n\nThe use of anti-roll devices is allowed.\n2 June 2016\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-2442",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "21.6.2"
+      ],
+      "section_id": "extranet-2442#0000",
+      "status": "active",
+      "title": "Wheelchair"
+    }
+  ],
+  "sha256": "65e1c10e495868e7f9cbbda8504049e38e709bb2844e84d6bfc4bf1fd1e38ef4",
+  "source_dir_id": "151",
+  "source_path": "Bylaws/English/2015-2017",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2015-2017/Bk3_Art21.6.2_Wheelchair.pdf",
+  "status": "active",
+  "title": "Wheelchair",
+  "uploaded_at": "2016-06-02 08:05",
+  "version_date": null
+}

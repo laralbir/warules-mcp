@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-5134",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook  3, Chapter 11, Articles 11.4 and Book 4, Chapter 22, Article 22.3\nUSA Archery has requested an interpretation whether a the thumb pad activated release trigger\ndeveloped to act as a subconscious trigger to release the arrow during the expansion phase of an archery\nshot is legal in the Barebow Division.  According the interpretation request: “It is a small and\nunobtrusive piece of spring steel wrapped under a vinyl covering that is carefully placed on the bow grip\nwhere it contacts the hand and thumb pad. It serves to activate a subconscious release while increasing\npressure on the bow string.  When positioned and used properly, a small increase in pressure on the grip\nduring expansion causes a crisp, tangible movement of the device, which is used through training to\ntrigger the subconscious release.”\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the terms of\nreference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules or Congress\ndecisions.\nResponse from the Technical Committee:\nIt is the majority decision of the Technical Committee that the device shown in the photos below and\ndescribed in the interpretation request from USA Archery is not legal in the Barebow Division. Under\nrule 11.4.4. and 22.3.4, no draw check device may be used.\nAlthough the argument in the interpretation request differentiates between a “draw check” and a\n“subconscious trigger device”, the two have always been determined under the spirit of the rule as being\nthe same thing. When the rule regarding draw checks was written, the device used in this rule\ndetermination was the commonly known “Clicker”. A standard clicker is both a draw check and a\nsubconscious trigger device. It is well understood that the main advantage of a “clicker” is as a\nsubconscious trigger device, not as a draw check. The common clicker was the only device at the time\nand was called a draw check, even though any experienced recurve archer knew the advantage of the\ndevice was that of the subconscious trigger action. What it was called in the rules and what it provided the\narcher was a dual purpose device, with both aspects of the device being legal in the Recurve Division, and\nillegal in the Barebow Division. In the Barebow Division, it was specifically disallowed because this\ndivision is to be one of having far less “additional aids”.\nAdditionally, there has been significant precedent set by the Technical Committee over many years in\ndisallowing many similar devices, all geared toward limiting “subconscious trigger devices” for the\nBarebow Division of World Archery.\nWorld Archery Technical Committee, July 18, 2020\nApproved by the World Archery C&R Committee July  21, 2020\nJuly 30, 2020\nINTERPRETATIONS OF RULES\n-2-\n36862264.2",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-5134",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.4",
+        "22.3",
+        "11.4.4",
+        "22.3.4"
+      ],
+      "section_id": "extranet-5134#0000",
+      "status": "active",
+      "title": "Subconscious Trigger Device Barebow"
+    }
+  ],
+  "sha256": "0f9c7b69e2265d8a86d4e1c0532385e4f7ac05df03787022fc90db082033c7c6",
+  "source_dir_id": "613",
+  "source_path": "Interpretations/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2019-2021/Bk3_Art11.4_subconscious_trigger_device_barebow.pdf",
+  "status": "active",
+  "title": "Subconscious Trigger Device Barebow",
+  "uploaded_at": "2020-07-30 06:49",
+  "version_date": null
+}

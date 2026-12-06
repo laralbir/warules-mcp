@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-1127",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2003-2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATION OF RULES – IR 04SEP01\n(refers to C&R Book 1, 1.16.7 to 1.16.10)\nBook 3, Art. 8.4.1.1, shooting order\nThe question was raised by a Member Association on the following:\nIf 2 different distance Indoor Rounds (e.g. an 18m & a 25m) which are to be separate\nrounds and not a combined round are shot on the same day, one in the morning and one\nin the afternoon.\na)            Must they be shot with the 25m in the morning and the 18m in the afternoon to\nclaim FITA Awards and Records, as this is the order in which they are listed in\n4.5.2?\nb)            Can they be shot with the 18m in the morning and the 25m in the afternoon\nand still claim FITA Awards and Records?\nResponse from the Target Archery Committee\nThe TAC does not know the history why the rules read that the 25m round must be shot\nfirst.  We feel that it makes no difference if the order is 25m first or 18m first.  We see no\nadvantage in either order of shooting and therefore recommend that either order can be\nused.\nTarget Archery Committee, 1 November 2004\nApproved by Constitution and Rules Committee, 7 November 2004\nINTERPRETATION DES REGLEMENTS – IR 04SEP01\n(se réfère au Livre 1 des C&R, 1.16.7 to 1.16.10)\nLivre 3, Art. 8.4.1.1, ordre de tir\nLa question suivante a été posée par une Association membre:\nSi 2 distances différentes d’épreuves en salle (par exemple un 18 m et un 25 m) devant\nêtre des épreuves séparées et non combinées, sont tirées le même jour, une le matin et\nune l’après-midi :\na)           Est-ce que les deux épreuves doivent être tirées avec le 25 m le matin et le 18\nm l’après-midi pour prétendre aux Distinctions et Records de la FITA, comme\ncela est l’ordre indiqué en 4.5.2?\nb)           Est-ce qu’il est possible de tirer le 18 m le matin et le 25 m l’après-midi, et\nquand même prétendre aux Distinctions et records de la FITA ?\nRéponse du Comité de Tir sur Cible\nLe Comité de Tir sur Cible ne connaît pas l’historique de la raison pour laquelle le\nrèglement dit que l’épreuve de 25 m doit être tirée en premier. Nous pensons que le fait\nde tirer le 25 m ou le 18 m en premier ne fait aucune différence. Nous ne voyons aucun\navantage à l’un ou l’autre ordre de tir et par conséquent nous recommandons que l’un\nou l’autre ordre puisse être pratiqué.\nLe Comité de Tir sur Cible, 1 Novembre 2004\nApprouvé par le Comité Constitution et Règlements, 7 Novembre 2004",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-1127",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 1, 1.16.7",
+        "1.16.10",
+        "Book 3, 8.4.1.1",
+        "4.5.2",
+        "1.16.7",
+        "8.4.1.1"
+      ],
+      "section_id": "extranet-1127#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Shooting order"
+    }
+  ],
+  "sha256": "6e557909f34a5fa53a8e024023b923f9b5c7c7ba67f79a289dbcc35df5b12ac5",
+  "source_dir_id": "143",
+  "source_path": "Interpretations/English/2003-2005",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2003-2005/Bk3_Art8.4.1.1_Shooting_order.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Shooting order",
+  "uploaded_at": "2022-08-25 09:38",
+  "version_date": null
+}

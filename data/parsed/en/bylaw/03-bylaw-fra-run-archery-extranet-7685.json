@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-7685",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Please send to World Archery Office, attention Constance TERRIER,\ncterrier@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*) X Interpretation (**)  Editorial Change  |\n| --- | --- |\n| 2. Submitted by: | FRENCH ARCHERY FEDERATION |\n| 3. Capacity: | World Archery President  Executive Board Member  Member Association X Continental Association  Permanent Committee  |\n| 4. Date Submitted to WA Office: |  |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) BOOK 5 – CHAPTER 34 34.3.2.7.4 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC) 34.3.2.7.4. With 21 to 30 athletes Only the 20 best athletes of the qualifications will participate to the semi-finals. Semi-finals are organized in two groups of 10 athletes The repartition in the semi-final groups shall be as follows: Group 1: 1st 4th 5th 8th 9th 12th 13th 16th 17th 20th Group 2: 2nd 3rd 6th 7th 10th 11th 14th 15th 18th 19th Final A participants will be the 3 best athletes of each group (2 semi- final groups) and the following 4 athletes from the both groups that have the subsequent best times (10 athletes). Final B participants will be the following 10 athletes in the semi-final rankings from both groups. |\n| 7. Reason(s): | The principle of elimination from one round to the next one is not being respected. This undermines the purpose of having two distinct rounds, as they become redundant if there is no actual elimination taking place. It is essential to adhere to the elimination format to maintain the integrity and competitiveness of the event. |\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6\nPlease send to World Archery Office, attention Constance TERRIER,\ncterrier@archery.sport\nAcknowledgement with date of receipt will be sent in return.\n* According to World Archery Constitution and Rules, Book 1 Appendix 1 Article 6.6",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-7685",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "2.1",
+        "34.3.2.7.4",
+        "6.6"
+      ],
+      "section_id": "extranet-7685#0000",
+      "status": "active",
+      "title": "03-Bylaw_FRA_Run_archery"
+    }
+  ],
+  "sha256": "7ec48a1c1099e033d4bf6c43bbaa0f6e84e3a5b1494db6057795005b2fe4d89b",
+  "source_dir_id": "1385",
+  "source_path": "Bylaws/English/2023-2025/03_EB_Istanbul_15_December_2024",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2023-2025/03_EB_Istanbul_15_December_2024/03-Bylaw_FRA_Run_archery.pdf",
+  "status": "active",
+  "title": "03-Bylaw_FRA_Run_archery",
+  "uploaded_at": "2026-04-23 14:06",
+  "version_date": null
+}

@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1246",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 14\nDecember 2014\nEffective as of 1 April 2015\nBook 4, Chapter 22, Article 22.5.3\nArrow rest. If the bow has an arrow shelf, that shelf may be used as an\narrow rest and it may be covered with any type of material (on the shelf\nonly). The vertical part of the sight window may be protected by material\nwhich shall not rise more than 1 cm above the resting arrow or be thicker\nthan 3 mm, measured from the riser directly adjacent to the material.\n14 December 2014\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1246",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.5.3"
+      ],
+      "section_id": "extranet-1246#0000",
+      "status": "active",
+      "title": "Longbow Arrow Rest Definition"
+    }
+  ],
+  "sha256": "19b9993af31d7f2a631ef55560a6435f9cffae11c71446e8ff0d78adf1dbfbc4",
+  "source_dir_id": "67",
+  "source_path": "Bylaws/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2013-2015/Bk4_Art22.5.3_Longbow_Arrow_Rest_Definition.pdf",
+  "status": "active",
+  "title": "Longbow Arrow Rest Definition",
+  "uploaded_at": "2016-01-05 08:24",
+  "version_date": null
+}

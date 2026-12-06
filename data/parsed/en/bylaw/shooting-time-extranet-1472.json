@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1472",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009-2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nFITA CONSTITUTION AND RULES\nBYLAW\nApproved by FITA Council on 8 November 2009\nEffective as of 1 April 2010\nBook 3  Chapter 8  Article 8.5.3  Shooting Time and Time Limits\nInsert new Clause 8.5.3.1\nTwenty (20) seconds is the time allowed for an athlete to shoot one arrow (including tie\nbreak) when shooting alternately in the Olympic Round Finals matches;\nNOTE:  Re-number exiating Clauses as appropriate, ie 8.5.3.2 becomes 8.5.3.3\netc.\n26 November 2009\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1472",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "8.5.3",
+        "8.5.3.1",
+        "8.5.3.2",
+        "8.5.3.3"
+      ],
+      "section_id": "extranet-1472#0000",
+      "status": "active",
+      "title": "Shooting Time"
+    }
+  ],
+  "sha256": "f4a868b0ea41bd49137f570856515b7a01a6e67f233c55fdc4a8eeb6b5152b98",
+  "source_dir_id": "162",
+  "source_path": "Bylaws/English/2009-2011",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2009-2011/Bk3_Art8.5.3.1_Shooting_Time.pdf",
+  "status": "active",
+  "title": "Shooting Time",
+  "uploaded_at": "2016-01-19 10:02",
+  "version_date": null
+}

@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1251",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 30 June 2013\nEffective as of 1 July 2013\nBook 4, Article 26.4.1.1\n26.4.1.1\nTime limit Qualification rounds : one and a half minute\nis the time limit for athletes in all divisions to shoot two\narrows in. As soon as the group in front has cleared the\nshooting peg the next group moves from the waiting\narea to the area with the picture of the animal target to\nbe shot. When the group in front has cleared the target\nand is assumed to be at safe distance, the group may go\nforward from the picture-area to the shooting peg (see\nArticle 23.2.) and the first athlete in the group starts\nshooting. Due to safety reasons and the time-limit, the\narrow can only be nocked at the shooting peg.\nTime limit Elimination and final Rounds: One minute is\nthe time limit for athletes in all Divisions to shoot one\narrow.\nBook 4, Article 26.4.1.2\n26.4.1.2\nThe appropriate time limit as stated in 26.4.1.1 of one\nand a half minute for each athlete in the group begins,\nwhen they arrive at the peg.\n1 July 2013\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1251",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 26.4.1.1",
+        "26.4.1.1",
+        "23.2",
+        "Book 4, 26.4.1.2",
+        "26.4.1.2"
+      ],
+      "section_id": "extranet-1251#0000",
+      "status": "active",
+      "title": "3D Time Limit"
+    }
+  ],
+  "sha256": "49e0fd25bb4067eca608c4470bc9bc81d7ba1812b04fcf9ecef0c42ab3b07a91",
+  "source_dir_id": "67",
+  "source_path": "Bylaws/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2013-2015/Bk4_Art26.4.1_26.4.2_3D_Time_Limit.pdf",
+  "status": "active",
+  "title": "3D Time Limit",
+  "uploaded_at": "2016-01-05 08:24",
+  "version_date": null
+}

@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-1245",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013-2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 14\nDecember 2014\nEffective as of 1 April 2015\nBook 4, Chapter 22, Article 22.5.1\nThe bow shall correspond to the traditional form (shape) of a longbow (or\nAmerican Flat Bow) conforming to a limb design that when strung the\nbowstring shall not touch any other part of the bow but the string nocks.\nThe bow may be a two piece take-down, having two sections of similar\nlength (take-down within the grip/arrow rest area), and may be made\nfrom any material or combination of materials. The shape of the grip (grip\narea only) is not restricted and centershot is allowed. The bow shall be\nfree from protrusions, sights or sight marks, marks or blemishes or\nlaminated pieces (within the bow window area) which could be of use in\naiming.\n14 December 2014\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-1245",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.5.1"
+      ],
+      "section_id": "extranet-1245#0000",
+      "status": "active",
+      "title": "Longbow Definition"
+    }
+  ],
+  "sha256": "21d9a5b554c1defa5a70382b7d38937bfdc47c5cd032ac412e32757da3a01fef",
+  "source_dir_id": "67",
+  "source_path": "Bylaws/English/2013-2015",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2013-2015/Bk4_Art22.5.1_Longbow_Definition.pdf",
+  "status": "active",
+  "title": "Longbow Definition",
+  "uploaded_at": "2016-01-05 08:24",
+  "version_date": null
+}

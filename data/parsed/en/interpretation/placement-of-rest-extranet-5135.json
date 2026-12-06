@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-5135",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019-2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nWORLD ARCHERY CONSTITUTION AND RULES\nBook 3, Chapter 11, Article 11.4.3 and Book 4, Chapter 22, Article\n22.3.3\nThe Indonesia Archery Association has asked whether the placement of an arrow rest on the\nriser as shown below is permitted in the Barebow Division.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be within the\nterms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules or\nCongress decisions.\nResponse from the Technical Committee:\nIt is the unanimous decision of the Technical Committee that an arrow rest may be placed above\nthe arrow shelf at any height within the sight window that the athlete desires (photo below).\nThere are no rules restricting variations in arrow rest height. The only restriction on arrow rest\nplacement is the distance toward the face side of the bow (i.e. creating an overdraw), and states,\n“the pressure point may be placed no further back than 2cm (inside) from the pivot point of the\ngrip\nWorld Archery Technical Committee, July 13, 2020\nApproved by the World Archery C&R Committee July 15, 2020\nJuly 30, 2020\nINTERPRETATIONS OF RULES\n37201407.2",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-5135",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.4.3",
+        "22.3.3"
+      ],
+      "section_id": "extranet-5135#0000",
+      "status": "active",
+      "title": "Placement Of Rest"
+    }
+  ],
+  "sha256": "9b3c3f21237c4015608baf6c0fde47dbc6e4c4cf24889cb81bc75daa30966fe7",
+  "source_dir_id": "613",
+  "source_path": "Interpretations/English/2019-2021",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2019-2021/Bk3_Art11.4.3_Placement_of_rest.pdf",
+  "status": "active",
+  "title": "Placement Of Rest",
+  "uploaded_at": "2020-07-30 06:51",
+  "version_date": null
+}

@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-4629",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2017-2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Book 3, Chapter 11, Article 11.1.7.1\nThe Judges Committee has requested clarification as to permitted use of arrow wraps\nunder Book 3, Chapter 11, Article 11.1.7.1: (1) what is the real change in meaning\nbetween these two wordings set forth below and (2) does the current wording mean that\nthe length of the wraps cannot exceed 22cm regardless of the actual size of the arrow\nshaft?\nIn the 2016 version of the rules book, the reference to arrow wraps was that... (arrow\nwraps shall not be considered as part of this limitation as long they do not extend further\nthan 22cm toward the point of the arrow when measured from the throat - nock hole\nwhere the string sits - of the nock to the end of the wrap.  İn the April 2018 version, the\nwording has been changed to: “(arrow wraps shall not be considered as part of this\nlimitation but may not extend further than 22cm toward the arrow point when\nmeasured from the nock groove where the string sits to the end of the wrap)”\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin the terms of reference of the Technical Committee.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Technical Committee:\nBasically, the two versions of the rule say the same thing. That is, an arrow wrap may not\nbe longer than 22 cm, measured from the bottom of the arrow nock groove where the\nnock contacts the bowstring toward the arrow point, regardless of the diameter of the\narrow. The arrows diameter has nothing to do with the 22 cm length restriction on the\nlength of the wrap.\nConcerning the wrap in regard to the allowable 9.3 mm maximum arrow diameter, an\nathlete may not add the thickness of an arrow wrap to an arrow shaft already measuring\n9.3 mm in diameter. Example: an athlete has arrow wraps on his or her arrows which\ncomply with the 22 cm rule. In a competition, the athlete shoots an arrow close to the Ten\nring line that may or not may not be touching the line. However, the arrow has penetrated\nthe target up onto the wrap. Since the arrow diameter is larger where it contacts the\ntargets Ten ring line than the maximum allowable diameter of 9.3 mm (due to the\nadditional thickness of the wrap), it becomes a challenging call. The athlete cannot\ninclude the thickness of the wrap when scoring the arrow if the arrow diameter and the\ncombined thickness of the wrap exceeds 9.3 mm.\nConcerning the wrap in regard to an arrow diameter less than 9.3 mm, the wrap may be\nconsidered as part the arrows diameter because the diameter is under the 9.3 mm\nlimitation. Example, an athlete has arrow wraps on their arrows which comply with the\n30 March  2019\n22 cm rule. In a competition, the athlete shoots an arrow close to the Ten ring line that\nmay or not may not be touching the line and the arrow has penetrated the target face to\nthe wrap. As long as the arrow diameter does not exceed the maximum allowable\ndiameter of 9.3 mm, the wrap may be considered as part of the arrows diameter for\nscoring.\nWorld Archery Technical Committee, March 21, 2019\nApproved by the World Archery C&R Committee, March 30, 2019\n30 March  2019",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-4629",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.7.1"
+      ],
+      "section_id": "extranet-4629#0000",
+      "status": "active",
+      "title": "Arrow wraps"
+    }
+  ],
+  "sha256": "e20b0334bd98b65c0d88ffeab2184cf6ad72cc664afb604dbd06d4197e99e9c9",
+  "source_dir_id": "546",
+  "source_path": "Interpretations/English/2017-2019",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2017-2019/Bk3_Art11.1.7.1_Arrow_Wraps.pdf",
+  "status": "active",
+  "title": "Arrow wraps",
+  "uploaded_at": "2019-04-24 07:37",
+  "version_date": null
+}

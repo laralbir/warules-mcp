@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-6536",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 3,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023-2025",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "Please send to World Archery Office, attention Thomas AUBERT,\ntaubert@archery.org\nAcknowledgement with date of receipt will be sent in return.\n| 1. Nature of Request : | Bylaw (*)  Interpretation (**)  Editorial Change  |\n| --- | --- |\n| 2. Submitted by: | WA Field and 3D Committee |\n| 3. Capacity: | World Archery President  Executive Board Member  Member Association  Continental Association  Permanent Committee X |\n| 4. Date Submitted to WA Office: | 20/01/2023, updated 29/10/2023 |\n| 5. Book, Chapter, Article: | MENTION PRECISELY – OR ALL ARTICLE NUMBERS IF IT CONCERNS SEVERAL ARTICLES (IE: Book 1, Chapter 2, Article 2.1) Book 1, Chapter 24, Article 24.8, 24.10 and 24.11 |\n| 6. Change Requested or Question: | USE THE CONSTITUTION & RULES BOOK FORMAT FOR CHANGE(S) REQUEST (UNDERLINE NEW WORDING, STRIKEOUT OLD WORDING, ALIGNMENT, ETC). 24.8. Only when an athlete, or a group of athletes, is causing undue delay for that group or for other groups during the Qualification and Elimination Rounds, will the judge observe and time the athletes. If the athletes exceed the time limit, they shall warn the athlete or group with a first written warning on the scorecard. • For qualification rounds, the time limit for Field is 180 seconds and for 3D is 90 seconds. 24.10. In the Elimination and Semi-Finals Round: • Whenever a judge accompanies a group, the judge will indicate to the athlete which shooting peg he or she is to shoot from and which target he or she is shooting at; |\nPlease send to World Archery Office, attention Thomas AUBERT,\ntaubert@archery.org\nAcknowledgement with date of receipt will be sent in return.\n•\nWhen the match is manually controlled by the judge he or\nshe shall start and stop the shooting verbally (\"go\" for the\nstart and \"stop\" when the time has passed). The Judge\nshall show a yellow card as an indication when 30 seconds\nof the appropriate time limit remain. The time will begin\nwhen the athletes are on the peg;\n•\nIf shooting is controlled by a DoS, then the timing system\nwill display time remaining and there is no requirement for\njudge to display yellow card;\n•\nIn Field Rounds, the time limit for individuals and teams is\ntwo minutes, and for mixed team is 160 seconds;\n•\nIn 3D Rounds, the time limit for individuals is one minute\n90 seconds, for teams 120 seconds, and for mixed\nteams 160 seconds;\n•\nWhen the match is DoS controlled the judge will signal to\nthe DoS that the athletes are ready and when the sound\nsignal is given, the athletes have 10 seconds to walk to the\npeg on the red light. Shooting will commence on the green\nlight and the sound signal, and conclude on the red light\nand on the start of sound signal.\n•\nNo shooting shall be allowed after the time limit has\nexpired;\n•\nIf an athlete shoots an arrow after the judge has stopped\nthe shooting, the athlete or team shall lose the highest\nscoring arrow at the target;\n•\nIn the Individual matches, the two athletes will shoot\nsimultaneously;\n•\nIn the Team rounds, the teams will shoot one at a time\nwith the highest ranked team choosing who shoots first, at\nthe next and subsequent targets the team with the lowest\nscore will shoot first and when there is a tie in score the\nteam who shot first at target one will shoot first.\n24.11.\nThe Medal Matches:\n•\nMedal matches may be controlled by a DoS or by a judge;\nPlease send to World Archery Office, attention Thomas AUBERT,\ntaubert@archery.org\nAcknowledgement with date of receipt will be sent in return.\n|  | • In Field Rounds, the time limit for individuals and teams is 120 seconds, and for mixed team is 160 seconds; • In 3D Rounds, the time limit for individuals is one minute 90 seconds, for teams 120 seconds, and for mixed teams 160 seconds; • When controlled by a judge the time will start for the individuals when they are standing at their appropriate peg and for the team when they are standing at the red peg, shooting one at a time with red peg athletes shooting first; • When the match is DoS controlled the judge will signal to the DoS that the athletes are ready and when the sound signal is given, the athletes have 10 seconds to walk to the peg on the red light. Shooting will commence on the green light and the sound signal, and conclude on the red light and on the start of sound signal. |\n| --- | --- |\n| 7. Reason(s): | This follows from the request to increase the number of arrows shot in elimination and finals – the timing must be adjusted to give time to shoot the additional arrow. |",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-6536",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 3,
+      "page_start": 1,
+      "referenced_articles": [
+        "2.1",
+        "24.8",
+        "24.10",
+        "24.11"
+      ],
+      "section_id": "extranet-6536#0000",
+      "status": "active",
+      "title": "01-41232727-v1-3D Timings 2023_updated_231029"
+    }
+  ],
+  "sha256": "64d46555c0cd6a9d10278403f53964e267b799148076a0d10a535ad50dc93bc3",
+  "source_dir_id": "1107",
+  "source_path": "Bylaws/English/2023-2025/02_EB_Antalya_16_December_2023",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2023-2025/02_EB_Antalya_16_December_2023/01-41232727-v1-3D_Timings_2023_updated_231029.pdf",
+  "status": "active",
+  "title": "01-41232727-v1-3D Timings 2023_updated_231029",
+  "uploaded_at": "2024-01-31 21:31",
+  "version_date": null
+}

@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "bylaw",
+  "doc_id": "extranet-4440",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2017-2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 17 July\n2018\nEffective as of 18 July 2018\nBook 2, Chapter 9, Art. 9.1.1.7.1\nRed Pegs\n•\nMen and Women Compound Bow;\nMaximum distance: 45m\nMinimum distance : 5m\nBook 2, Chapter 9, Art. 9.1.1.7.2\nBlue Pegs\n•\nMen and Women Barebow;\n•\nMen and Women Longbow;\n•\nMen and Women Instinctive Bow;\nMaximum distance: 30m\nMinimum distance : 5m\n04 September 2018\nBYLAW",
+      "book": null,
+      "category": "bylaw",
+      "chapter": null,
+      "doc_id": "extranet-4440",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.1.1.7.1",
+        "9.1.1.7.2"
+      ],
+      "section_id": "extranet-4440#0000",
+      "status": "active",
+      "title": "Minimum Distance 3D"
+    }
+  ],
+  "sha256": "07ee21fe3d58b99ddd988b534ab046d344eabba90ef7d29d2dc804638f9c1fa2",
+  "source_dir_id": "566",
+  "source_path": "Bylaws/English/2017-2019",
+  "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2017-2019/Bylaw_Bk2_9.1.1.7.1__9.1.1.7.2_Minimum_Distance_3D.pdf",
+  "status": "active",
+  "title": "Minimum Distance 3D",
+  "uploaded_at": "2018-09-06 06:50",
+  "version_date": null
+}

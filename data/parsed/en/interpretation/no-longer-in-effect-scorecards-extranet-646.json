@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "extranet-646",
+  "file_ext": "pdf",
+  "language": "en",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011-2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETATIONS\nFITA CONSTITUTION AND RULES\nBook 2, article 7.6.4.1 and Book 3, article 8.6.4.1\nA Council Member has requested an interpretation on whether there should be any\ncorrection made by the organisers on the scorecard(s) after it is signed and submitted by\nthe athlete. In some cases the total score is not correct and/or not the same on the\nscorecard and on the PDA.\nThe Constitution and Rules Committee (“C&R”) finds the question presented to be\nwithin its terms of reference.\nC&R has determined that the following interpretation is not contrary to the existing rules\nor Congress decisions.\nResponse from the Constitution and Rules Committee:\nC&R unanimously agrees that Council’s intention was to make athletes responsible for\nthe score card which they sign.\nIt is the athlete’s responsibility to calculate his scores correctly and organisers are not\nobligated to accept, verify or record scorecards which are incomplete or contain\nmathematical errors. An organizer should, in such instances, return the cards to the\nathletes if the error is identified at the time that the cards are being submitted by the\nathletes.  An organizer, however, does not have an obligation, to review the scorecard\nwhen submitted or to identify errors on the scorecard.  Acceptance by the organizers does\nnot mean that the score as written is accepted.\nIf the score listed on the signed and submitted paper score card(s) (and in case of double\nscoring are the same on each card) is lower than the actual score, the athlete will be\nrequired to accept the (lower) score listed on the scorecard. If the PDA score is lower\nthan the correct score on the scorecard,   the athlete will be entitled to the higher score\nlisted on the score card.  If an athlete submits two scorecards with two different totals, the\nlower total will be used.\nFITA C&R Committee, 10 June 2011\nApproved by the FITA C&R Committee, 10 June 2011\n22 June 2011\nINTERPRETATIONS OF RULES",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "extranet-646",
+      "language": "en",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 2, 7.6.4.1",
+        "Book 3, 8.6.4.1"
+      ],
+      "section_id": "extranet-646#0000",
+      "status": "active",
+      "title": "NO LONGER IN EFFECT - Scorecards"
+    }
+  ],
+  "sha256": "b32fa8bf4ca0801ef1178ab55584a806bd8b5766d52863eeb5852a4a96e99249",
+  "source_dir_id": "78",
+  "source_path": "Interpretations/English/2011-2013",
+  "source_url": "https://documents.worldarchery.sport/Rules/Interpretations/English/2011-2013/Bk2_Art7.6.4.1_Bk3_Art8.6.4.1_Scorecards.pdf",
+  "status": "active",
+  "title": "NO LONGER IN EFFECT - Scorecards",
+  "uploaded_at": "2022-08-23 11:48",
+  "version_date": null
+}
