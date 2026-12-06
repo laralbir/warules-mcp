@@ -22,21 +22,21 @@ El servidor indexa toda la rama oficial **`Rules`** de la extranet de World Arch
 - **Policies y Appeals:** políticas vigentes y procedimientos de apelación para organizadores y miembros del jurado.
 - **Diferencias entre versiones (`Differences`):** disponibles específicamente al consultar cambios recientes entre ediciones.
 
-> **Versión oficial:** La versión del corpus (`corpus_version`) corresponde siempre a la **fecha oficial publicada por el repositorio de World Archery**. La sincronización actual incluida en el repositorio corresponde a **`2026-08-15`** (`600` documentos PDF parseados y `2` formularios `.doc` registrados).
+> **Versión oficial:** La versión del corpus (`corpus_version`) corresponde siempre a la **fecha oficial publicada por el repositorio de World Archery**. La sincronización actual incluida en el repositorio corresponde a **`2026-08-15`** (`600` documentos PDF oficiales de World Archery en inglés + `2` formularios `.doc` + `167` interpretaciones oficiales traducidas al español por la **RFETA**).
 
 ---
 
-## 2. Idioma de la normativa (v1)
+## 2. Idiomas de la normativa (`en` + `es`)
 
-- En la **versión 1**, todos los documentos oficiales indexados están en **inglés (`en`)**, que es el texto oficial vinculante de World Archery en caso de discrepancia.
-- **¿Puedo preguntar en español?** **Sí.** El servidor MCP indica automáticamente al agente de IA que el corpus está en inglés, por lo que el asistente traducirá tus términos al inglés técnico (y el motor cuenta además con un glosario ES↔EN integrado), consultará la normativa oficial y te responderá **en español** citando el **Libro, Artículo, fecha de versión (`corpus_version`), estado de vigencia y enlace al PDF oficial**.
-- En futuras versiones está previsto ampliar el soporte a más idiomas (`es`, `fr`, etc.).
+- **Inglés (`en`) — Texto oficial vinculante de World Archery:** todos los Libros del Rulebook (1–7 y 5.1), Diferencias, Bylaws, Políticas, Apelaciones e Interpretaciones originales están indexados en inglés, que prevalece siempre en caso de discrepancia.
+- **Español (`es`) — Interpretaciones oficiales traducidas por la RFETA:** el corpus incluye además las `167` fichas de interpretaciones oficiales publicadas en español por la Real Federación Española de Tiro con Arco (`https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones`). En el buscador web y en las herramientas MCP puedes filtrar por `"en"`, `"es"` o usar `"all"` para consultar ambos idiomas a la vez.
+- **¿Puedo preguntar en español sobre artículos en inglés?** **Sí.** Tanto el buscador web como el servidor MCP incluyen un glosario ES↔EN automático y el asistente traduce tus términos técnicos al inglés para localizar el artículo exacto y responderte **en español** citando **Libro, Artículo, fecha de versión (`corpus_version`), estado de vigencia y enlace al PDF oficial**.
 
 ---
 
-## 3. Cómo conectarlo en tu cliente MCP
+## 3. Cómo conectarlo en tu cliente MCP o usarlo en la web
 
-Una vez implementado el servidor (tareas `T01`–`T14` de `specs/tasks.md`), puedes conectarlo en clientes compatibles con MCP (`Claude Desktop`, `Cline`, `Cursor`, etc.) añadiendo a su configuración:
+El servidor y el buscador web ya están operativos; puedes usar el buscador directamente en el navegador o conectarlo en clientes compatibles con MCP (`Claude Desktop`, `Cline`, `Cursor`, etc.):
 
 ### Opción A — Conexión local (`stdio`)
 ```json
@@ -63,8 +63,11 @@ Si tu federación o club despliega el servidor en la nube (Cloud Run, Fly.io, Re
 }
 ```
 
-### Opción C — Buscador web directo en GitHub Pages (Fase 2, sin MCP)
-Si solo quieres consultar artículos e interpretaciones desde el navegador o móvil sin usar un cliente MCP ni instalar nada, en la Fase 2 del proyecto ([specs/06-github-pages-web.md](../specs/06-github-pages-web.md)) se publicará un buscador web estático en `https://laralbir.github.io/warules-mcp` ejecutado localmente en tu navegador con SQLite WebAssembly (`sqlite-wasm`). *(Nota: GitHub Pages aloja el buscador web, no el endpoint remoto del protocolo MCP).*
+### Opción C — Buscador web directo en GitHub Pages (sin MCP ni instalación)
+Si solo quieres consultar artículos e interpretaciones desde el navegador o móvil sin usar un cliente MCP ni instalar nada, abre directamente:
+- **[https://laralbir.github.io/warules-mcp/](https://laralbir.github.io/warules-mcp/)**
+
+El buscador se ejecuta íntegramente en tu navegador mediante SQLite WebAssembly (`sqlite-wasm`) sobre los corpus `EN` (World Archery) y `ES` (RFETA), con texto enriquecido, enlaces clicables entre interpretaciones y artículos y botones directos al PDF oficial. *(Nota: GitHub Pages aloja el buscador web, no el endpoint remoto del protocolo MCP).*
 
 ---
 
@@ -101,11 +104,11 @@ Cuando World Archery publique nuevas interpretaciones o una nueva edición del R
 # 1. Activar entorno virtual
 source .venv/bin/activate
 
-# 2. Descargar y parsear solo las novedades (última versión + interpretaciones/bylaws/policies/appeals)
-warules-mcp sync --latest-only
+# 2. Descargar y parsear novedades (World Archery EN + interpretaciones RFETA ES)
+warules-mcp sync --latest-only --include-es
 
-# (Opcional) Si quieres incluir también todas las versiones históricas anteriores:
-warules-mcp sync --all-history
+# (Opcional) Si quieres incluir también todas las versiones históricas anteriores de WA:
+warules-mcp sync --all-history --include-es
 
 # 3. Ver estado y versión actual del corpus
 warules-mcp status
