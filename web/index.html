@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>World Archery Rules — Buscador oficial (warules-mcp)</title>
+    <meta
+      name="description"
+      content="Buscador rápido y gratuito de la normativa oficial de World Archery (Libros 1–7, Libro 5.1, Interpretaciones, Bylaws, Políticas y Apelaciones) para deportistas, entrenadores y jueces."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand-row">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                <circle cx="16" cy="16" r="14" fill="#ffffff" stroke="#0f172a" stroke-width="1.5" />
+                <circle cx="16" cy="16" r="10.5" fill="#0ea5e9" />
+                <circle cx="16" cy="16" r="7" fill="#ef4444" />
+                <circle cx="16" cy="16" r="3.5" fill="#facc15" />
+              </svg>
+            </span>
+            <div>
+              <h1 class="brand-title">World Archery Rules</h1>
+              <p class="brand-subtitle">
+                Buscador de normativa oficial para campo de tiro y jueces
+              </p>
+            </div>
+          </div>
+
+          <div class="header-actions toolbar">
+            <span id="corpus-version-badge" class="badge badge-version">
+              Versión: cargando…
+            </span>
+            <span id="db-status-badge" class="badge badge-loading" role="status">
+              Iniciando SQLite…
+            </span>
+            <div class="lang-control">
+              <label for="language-select" class="sr-only">Idioma del corpus</label>
+              <select id="language-select" aria-label="Idioma del corpus">
+                <option value="en">en — Inglés (oficial)</option>
+              </select>
+            </div>
+            <button
+              type="button"
+              id="open-mcp-btn"
+              class="btn btn-secondary"
+            >
+              Conectar por MCP
+            </button>
+          </div>
+        </div>
+
+        <div id="language-notice-banner" class="notice-banner" role="note">
+          <strong>Idioma oficial vinculante (v1):</strong>
+          El texto normativo indexado está en <strong>inglés (<code>en</code>)</strong>.
+          Puedes buscar en <strong>español</strong> (expansión automática ES↔EN), en inglés o por número de artículo (p. ej. <code>11.1.2</code>).
+          <span id="official-language-notice" class="official-notice-raw"></span>
+        </div>
+      </div>
+    </header>
+
+    <main class="container main-content">
+      <section
+        id="load-error-panel"
+        class="alert-error"
+        role="alert"
+        hidden
+      >
+        <div class="alert-error-body">
+          <h2 id="load-error-title">No se pudo cargar la base de normativa</h2>
+          <p id="load-error-message"></p>
+        </div>
+        <button type="button" id="retry-load-btn" class="btn btn-primary">
+          Reintentar carga
+        </button>
+      </section>
+
+      <section class="search-panel" aria-labelledby="search-heading">
+        <h2 id="search-heading" class="sr-only">Búsqueda y filtros</h2>
+
+        <form id="search-form" role="search" novalidate>
+          <label for="search-input" class="search-label">
+            Buscar por artículo, término (ES/EN) o libro
+          </label>
+          <div class="search-bar-row">
+            <input
+              id="search-input"
+              name="q"
+              type="search"
+              inputmode="search"
+              autocomplete="off"
+              autocapitalize="none"
+              spellcheck="false"
+              placeholder="Ej.: 11.1.2, Book 5.1 3.2, arco desnudo, flecha rebotada, bouncer…"
+              aria-describedby="search-help"
+            />
+            <button
+              type="button"
+              id="clear-search-btn"
+              class="btn btn-ghost"
+              hidden
+            >
+              Limpiar
+            </button>
+            <button
+              type="submit"
+              id="search-submit-btn"
+              class="btn btn-primary"
+            >
+              Buscar
+            </button>
+          </div>
+          <p id="search-help" class="search-help">
+            Detecta automáticamente referencias como <code>11.4.2.1</code> o <code>Book 3, 11.1.2</code> y traduce términos comunes de tiro con arco del español al inglés.
+          </p>
+        </form>
+
+        <div class="quick-chips-row">
+          <span class="quick-chips-label">Ejemplos rápidos:</span>
+          <div class="quick-chips" role="group" aria-label="Ejemplos rápidos de búsqueda">
+            <button type="button" class="chip" data-query="11.1.2">11.1.2</button>
+            <button type="button" class="chip" data-query="Book 5.1, 3.2">Book 5.1, 3.2</button>
+            <button type="button" class="chip" data-query="arco desnudo">arco desnudo</button>
+            <button type="button" class="chip" data-query="flecha rebotada">flecha rebotada</button>
+            <button type="button" class="chip" data-query="fallo de equipo">fallo de equipo</button>
+            <button type="button" class="chip" data-query="tarjeta amarilla">tarjeta amarilla</button>
+            <button type="button" class="chip" data-query="dactilera">dactilera</button>
+          </div>
+        </div>
+
+        <div class="filters-grid">
+          <div class="filter-field">
+            <label for="book-filter">Libro (Book)</label>
+            <select id="book-filter">
+              <option value="">Todos</option>
+              <option value="1">Book 1 — Constitución y Procedimientos</option>
+              <option value="2">Book 2 — Eventos</option>
+              <option value="3">Book 3 — Diana (Aire Libre / Sala)</option>
+              <option value="4">Book 4 — Campo y 3D</option>
+              <option value="5">Book 5 — Normas Varias</option>
+              <option value="5.1">Book 5.1 — Clasificación Para-Archery</option>
+              <option value="6">Book 6 — Antidopaje</option>
+              <option value="7">Book 7 — Salud y Normativa Médica</option>
+            </select>
+          </div>
+
+          <div class="filter-field">
+            <label for="category-filter">Categoría</label>
+            <select id="category-filter">
+              <option value="">Todas</option>
+              <option value="rulebook">Rulebook (reglamento)</option>
+              <option value="interpretation">Interpretaciones</option>
+              <option value="bylaw">Bylaws</option>
+              <option value="policy">Policies (políticas)</option>
+              <option value="appeal">Appeals (apelaciones)</option>
+              <option value="rulebook_diff">Diferencias entre versiones</option>
+            </select>
+          </div>
+
+          <div class="filter-field">
+            <label for="status-filter">Vigencia (status)</label>
+            <select id="status-filter">
+              <option value="active" selected>Solo vigentes (active)</option>
+              <option value="active_historical_inactive">
+                Incluir históricas e inactivas
+              </option>
+              <option value="all">Todas (incl. históricas, inactivas y reference)</option>
+              <option value="historical">Solo históricas (historical)</option>
+              <option value="inactive">Solo inactivas (inactive)</option>
+              <option value="reference">Solo referencia / diffs (reference)</option>
+            </select>
+          </div>
+
+          <div class="filter-actions">
+            <button type="button" id="reset-filters-btn" class="btn btn-ghost">
+              Restablecer filtros
+            </button>
+          </div>
+        </div>
+
+        <div id="glossary-hint" class="glossary-hint" hidden></div>
+      </section>
+
+      <section class="results-section" aria-live="polite" aria-labelledby="results-heading">
+        <div class="results-header">
+          <h2 id="results-heading" class="section-heading">Resultados</h2>
+          <div id="results-summary" class="results-summary">
+            Cargando corpus oficial…
+          </div>
+        </div>
+
+        <div id="corpus-overview" class="corpus-overview" hidden></div>
+
+        <div id="results-list" class="results-list"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          <strong>warules-mcp</strong> — Buscador estático en el navegador con
+          <code>@sqlite.org/sqlite-wasm</code> (FTS5). Fuente oficial:
+          <a
+            href="https://extranet.worldarchery.sport/documents/?dir=47"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            World Archery Extranet
+          </a>.
+        </p>
+        <p class="footer-note">
+          Ante cualquier discrepancia interpretativa prevalece el PDF oficial en inglés publicado por World Archery.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Modal de detalle de artículo / sección -->
+    <dialog
+      id="detail-dialog"
+      class="modal-dialog modal-detail"
+      closedby="any"
+      aria-labelledby="detail-title"
+    >
+      <div class="dialog-header">
+        <div class="dialog-header-main">
+          <div id="detail-badges" class="badge-row"></div>
+          <h1 id="detail-title" class="dialog-title">Detalle de norma</h1>
+        </div>
+        <button
+          type="button"
+          id="detail-close-btn"
+          class="btn btn-icon"
+          aria-label="Cerrar detalle"
+        >
+          ✕
+        </button>
+      </div>
+
+      <div class="dialog-meta" id="detail-meta"></div>
+
+      <div class="dialog-body">
+        <article id="detail-body" class="markdown-body"></article>
+
+        <section id="detail-children-section" class="related-section" hidden>
+          <h2 class="related-heading">Subsecciones incluidas en este artículo</h2>
+          <div id="detail-children-list" class="related-list"></div>
+        </section>
+
+        <section id="detail-related-section" class="related-section">
+          <h2 class="related-heading">
+            Interpretaciones y Bylaws vigentes relacionados
+          </h2>
+          <div id="detail-related-list" class="related-list"></div>
+        </section>
+
+        <section id="detail-targets-section" class="related-section" hidden>
+          <h2 class="related-heading">Artículos del reglamento referenciados</h2>
+          <div id="detail-targets-list" class="related-list"></div>
+        </section>
+      </div>
+
+      <div class="dialog-footer">
+        <a
+          id="detail-pdf-link"
+          class="btn btn-primary"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          hidden
+        >
+          Abrir PDF oficial de World Archery
+        </a>
+        <form method="dialog">
+          <button type="submit" class="btn btn-secondary">Cerrar</button>
+        </form>
+      </div>
+    </dialog>
+
+    <!-- Modal "Conectar por MCP" -->
+    <dialog
+      id="mcp-dialog"
+      class="modal-dialog modal-mcp"
+      closedby="any"
+      aria-labelledby="mcp-dialog-title"
+    >
+      <div class="dialog-header">
+        <div class="dialog-header-main">
+          <span class="badge badge-info">Model Context Protocol (MCP)</span>
+          <h1 id="mcp-dialog-title" class="dialog-title">Conectar por MCP</h1>
+        </div>
+        <button
+          type="button"
+          id="mcp-close-btn"
+          class="btn btn-icon"
+          aria-label="Cerrar información MCP"
+        >
+          ✕
+        </button>
+      </div>
+
+      <div class="dialog-body mcp-info-body">
+        <p>
+          <strong>GitHub Pages es el buscador web estático:</strong> funciona 100% en tu navegador mediante SQLite WebAssembly y no aloja un endpoint <code>POST</code> JSON-RPC de servidor MCP.
+        </p>
+        <p>
+          Si quieres consultar esta misma normativa desde un asistente de IA compatible con MCP (<strong>Claude Desktop</strong>, <strong>Cline</strong>, <strong>Cursor</strong>, etc.), puedes conectarte en modo local (<code>stdio</code>) o mediante un servidor remoto (<code>streamable-http</code>):
+        </p>
+
+        <section class="mcp-option">
+          <div class="mcp-option-head">
+            <h2>Opción 1 — Conexión local (<code>stdio</code>)</h2>
+            <button
+              type="button"
+              class="btn btn-ghost copy-btn"
+              data-copy-target="mcp-stdio-json"
+            >
+              Copiar JSON
+            </button>
+          </div>
+          <pre><code id="mcp-stdio-json">{
+  "mcpServers": {
+    "world-archery-rules": {
+      "command": "/ruta/a/warules-mcp/.venv/bin/warules-mcp",
+      "args": ["serve", "--transport", "stdio"]
+    }
+  }
+}</code></pre>
+        </section>
+
+        <section class="mcp-option">
+          <div class="mcp-option-head">
+            <h2>Opción 2 — Servidor remoto (<code>streamable-http</code>)</h2>
+            <button
+              type="button"
+              class="btn btn-ghost copy-btn"
+              data-copy-target="mcp-http-json"
+            >
+              Copiar JSON
+            </button>
+          </div>
+          <p class="mcp-option-note">
+            Desplegable en Cloud Run, Fly.io o Render ejecutando <code>warules-mcp serve --transport streamable-http --host 0.0.0.0 --port 8000</code>.
+          </p>
+          <pre><code id="mcp-http-json">{
+  "mcpServers": {
+    "world-archery-rules": {
+      "type": "streamable-http",
+      "url": "https://tu-servidor-warules.ejemplo/mcp"
+    }
+  }
+}</code></pre>
+        </section>
+      </div>
+
+      <div class="dialog-footer">
+        <a
+          class="btn btn-ghost"
+          href="https://github.com/laralbir/warules-mcp"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Ver repositorio en GitHub
+        </a>
+        <form method="dialog">
+          <button type="submit" class="btn btn-primary">Cerrar</button>
+        </form>
+      </div>
+    </dialog>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

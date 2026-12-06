@@ -1,0 +1,1300 @@
+const SQLITE_ESM_URLS = [
+  "https://cdn.jsdelivr.net/npm/@sqlite.org/sqlite-wasm@3.49.1-build1/index.mjs",
+  "https://esm.sh/@sqlite.org/sqlite-wasm@3.49.1-build1",
+];
+
+const SQLITE_WASM_LOCATE_BASE =
+  "https://cdn.jsdelivr.net/npm/@sqlite.org/sqlite-wasm@3.49.1-build1/sqlite-wasm/jswasm/";
+
+const BOOK_QUERY_RE = /\bBook\s+(5\.1|[1-7])\b/i;
+const ARTICLE_QUERY_RE = /\b(\d+(?:\.\d+){1,4})\b/g;
+const FTS_TOKEN_RE = /[0-9A-Za-zÀ-ÿ]+(?:[.\-][0-9A-Za-zÀ-ÿ]+)*/g;
+
+const CATEGORY_LABELS = {
+  rulebook: "Rulebook",
+  interpretation: "Interpretación",
+  bylaw: "Bylaw",
+  policy: "Policy",
+  appeal: "Appeal",
+  rulebook_diff: "Diferencias",
+  form: "Formulario",
+};
+
+const LANGUAGE_LABELS = {
+  en: "en — Inglés (oficial vinculante)",
+  es: "es — Español",
+  fr: "fr — Francés",
+};
+
+const state = {
+  db: null,
+  sqlite3: null,
+  meta: null,
+  glossary: [],
+  activeLanguage: "en",
+  debounceTimer: null,
+};
+
+const dom = {
+  versionBadge: document.getElementById("corpus-version-badge"),
+  dbStatusBadge: document.getElementById("db-status-badge"),
+  languageSelect: document.getElementById("language-select"),
+  officialNotice: document.getElementById("official-language-notice"),
+  loadErrorPanel: document.getElementById("load-error-panel"),
+  loadErrorMessage: document.getElementById("load-error-message"),
+  retryLoadBtn: document.getElementById("retry-load-btn"),
+
+  searchForm: document.getElementById("search-form"),
+  searchInput: document.getElementById("search-input"),
+  clearSearchBtn: document.getElementById("clear-search-btn"),
+  bookFilter: document.getElementById("book-filter"),
+  categoryFilter: document.getElementById("category-filter"),
+  statusFilter: document.getElementById("status-filter"),
+  resetFiltersBtn: document.getElementById("reset-filters-btn"),
+  glossaryHint: document.getElementById("glossary-hint"),
+
+  resultsSummary: document.getElementById("results-summary"),
+  corpusOverview: document.getElementById("corpus-overview"),
+  resultsList: document.getElementById("results-list"),
+
+  detailDialog: document.getElementById("detail-dialog"),
+  detailCloseBtn: document.getElementById("detail-close-btn"),
+  detailBadges: document.getElementById("detail-badges"),
+  detailTitle: document.getElementById("detail-title"),
+  detailMeta: document.getElementById("detail-meta"),
+  detailBody: document.getElementById("detail-body"),
+  detailChildrenSection: document.getElementById("detail-children-section"),
+  detailChildrenList: document.getElementById("detail-children-list"),
+  detailRelatedSection: document.getElementById("detail-related-section"),
+  detailRelatedList: document.getElementById("detail-related-list"),
+  detailTargetsSection: document.getElementById("detail-targets-section"),
+  detailTargetsList: document.getElementById("detail-targets-list"),
+  detailPdfLink: document.getElementById("detail-pdf-link"),
+
+  openMcpBtn: document.getElementById("open-mcp-btn"),
+  mcpDialog: document.getElementById("mcp-dialog"),
+  mcpCloseBtn: document.getElementById("mcp-close-btn"),
+};
+
+function escapeHtml(value) {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function escapeRegExp(str) {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function safeExternalUrl(rawUrl) {
+  if (!rawUrl || typeof rawUrl !== "string") return null;
+  try {
+    const parsed = new URL(rawUrl, window.location.href);
+    if (parsed.protocol === "https:" || parsed.protocol === "http:") {
+      return parsed.href;
+    }
+  } catch {
+    return null;
+  }
+  return null;
+}
+
+function formatCategory(category) {
+  return CATEGORY_LABELS[category] || category || "Documento";
+}
+
+function setDbStatus(label, variant) {
+  dom.dbStatusBadge.textContent = label;
+  dom.dbStatusBadge.className = `badge badge-${variant}`;
+}
+
+function showLoadError(message) {
+  dom.loadErrorMessage.textContent = message;
+  dom.loadErrorPanel.hidden = false;
+  setDbStatus("Error de carga", "error");
+}
+
+function hideLoadError() {
+  dom.loadErrorPanel.hidden = true;
+}
+
+function installDialogLightDismissFallback() {
+  if ("closedBy" in HTMLDialogElement.prototype) return;
+
+  const outside = (event, dialog) => {
+    const rect = dialog.getBoundingClientRect();
+    return (
+      event.clientX < rect.left ||
+      event.clientX > rect.right ||
+      event.clientY < rect.top ||
+      event.clientY > rect.bottom
+    );
+  };
+
+  for (const dialog of document.querySelectorAll('dialog[closedby="any"]')) {
+    let pressedOutside = false;
+    dialog.addEventListener("pointerdown", (event) => {
+      pressedOutside = outside(event, dialog);
+    });
+    dialog.addEventListener("pointerup", (event) => {
+      if (pressedOutside && outside(event, dialog)) {
+        dialog.close();
+      }
+      pressedOutside = false;
+    });
+  }
+}
+
+async function fetchJsonOptional(url) {
+  const response = await fetch(url, { cache: "no-cache" });
+  if (!response.ok) {
+    throw new Error(`HTTP ${response.status} al cargar ${url}`);
+  }
+  return response.json();
+}
+
+function applyCorpusMeta(meta) {
+  state.meta = meta;
+  const version = meta?.corpus_version || "sin fecha";
+  dom.versionBadge.textContent = `Versión oficial: ${version}`;
+
+  if (meta?.official_language_notice) {
+    dom.officialNotice.textContent = `(${meta.official_language_notice})`;
+  }
+
+  const langs = Array.isArray(meta?.available_languages) && meta.available_languages.length
+    ? meta.available_languages
+    : ["en"];
+  const defaultLang = meta?.default_language && langs.includes(meta.default_language)
+    ? meta.default_language
+    : langs[0];
+
+  dom.languageSelect.replaceChildren();
+  for (const code of langs) {
+    const opt = document.createElement("option");
+    opt.value = code;
+    opt.textContent = LANGUAGE_LABELS[code] || code;
+    if (code === defaultLang) opt.selected = true;
+    dom.languageSelect.appendChild(opt);
+  }
+  state.activeLanguage = defaultLang;
+
+  renderCorpusOverview(meta?.counts_by_category || null);
+}
+
+function renderCorpusOverview(countsByCategory) {
+  dom.corpusOverview.replaceChildren();
+  if (!countsByCategory || typeof countsByCategory !== "object") {
+    dom.corpusOverview.hidden = true;
+    return;
+  }
+
+  const entries = Object.entries(countsByCategory).filter(([, count]) => Number(count) > 0);
+  if (!entries.length) {
+    dom.corpusOverview.hidden = true;
+    return;
+  }
+
+  for (const [category, count] of entries) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "overview-chip";
+    btn.textContent = `${formatCategory(category)}: ${count} doc.`;
+    btn.addEventListener("click", () => {
+      dom.categoryFilter.value = category;
+      runSearch();
+    });
+    dom.corpusOverview.appendChild(btn);
+  }
+  dom.corpusOverview.hidden = false;
+}
+
+async function loadGlossary() {
+  try {
+    const raw = await fetchJsonOptional("./glossary.json");
+    state.glossary = Object.entries(raw)
+      .filter(([, values]) => Array.isArray(values) && values.length > 0)
+      .sort(([a], [b]) => b.length - a.length);
+  } catch (err) {
+    console.warn("No se pudo cargar glossary.json:", err);
+    state.glossary = [];
+  }
+}
+
+async function importSqliteModule() {
+  let lastError = null;
+  for (const url of SQLITE_ESM_URLS) {
+    try {
+      const mod = await import(url);
+      const initFn = mod.default || mod.sqlite3InitModule;
+      if (typeof initFn !== "function") {
+        throw new Error(`El módulo ${url} no exporta sqlite3InitModule`);
+      }
+      const sqlite3 = await initFn({
+        locateFile: (file) =>
+          url.includes("jsdelivr.net") ? `${SQLITE_WASM_LOCATE_BASE}${file}` : file,
+      });
+      return sqlite3;
+    } catch (err) {
+      lastError = err;
+    }
+  }
+  throw lastError || new Error("No se pudo inicializar @sqlite.org/sqlite-wasm");
+}
+
+async function loadDatabase(sqlite3) {
+  const response = await fetch("./data/warules.db", { cache: "no-cache" });
+  if (!response.ok) {
+    throw new Error(
+      `No se encontró ./data/warules.db (HTTP ${response.status}). Ejecuta "warules-mcp export-web" o despliega mediante GitHub Actions.`,
+    );
+  }
+  const buffer = await response.arrayBuffer();
+  if (!buffer || buffer.byteLength === 0) {
+    throw new Error("El archivo ./data/warules.db está vacío.");
+  }
+
+  const bytes = new Uint8Array(buffer);
+  const db = new sqlite3.oo1.DB();
+  const pMem = sqlite3.wasm.allocFromTypedArray(bytes);
+  const flags =
+    sqlite3.capi.SQLITE_DESERIALIZE_FREEONCLOSE |
+    sqlite3.capi.SQLITE_DESERIALIZE_READONLY;
+
+  const rc = sqlite3.capi.sqlite3_deserialize(
+    db.pointer,
+    "main",
+    pMem,
+    bytes.byteLength,
+    bytes.byteLength,
+    flags,
+  );
+  if (rc !== 0) {
+    sqlite3.wasm.dealloc(pMem);
+    db.close();
+    throw new Error(`Error al deserializar warules.db en SQLite WASM (rc=${rc}).`);
+  }
+  db.checkRc(rc);
+  return db;
+}
+
+function hydrateMetaFromDbIfMissing(db) {
+  if (state.meta) return;
+  try {
+    const rows = db.exec({
+      sql: "SELECT key, value FROM metadata",
+      rowMode: "object",
+      returnValue: "resultRows",
+    });
+    const raw = Object.fromEntries(rows.map((r) => [r.key, r.value]));
+    const countRows = db.exec({
+      sql: "SELECT category, COUNT(*) AS cnt FROM documents GROUP BY category ORDER BY category",
+      rowMode: "object",
+      returnValue: "resultRows",
+    });
+    const counts = Object.fromEntries(countRows.map((r) => [r.category, Number(r.cnt)]));
+    applyCorpusMeta({
+      corpus_version: raw.corpus_version || null,
+      default_language: raw.default_language || "en",
+      available_languages: JSON.parse(raw.available_languages || '["en"]'),
+      official_language_notice:
+        "World Archery binding rules in v1 are indexed in English ('en').",
+      counts_by_category: counts,
+    });
+  } catch (err) {
+    console.warn("No se pudo leer metadata desde SQLite:", err);
+  }
+}
+
+function queryRows(sql, bind = []) {
+  if (!state.db) return [];
+  return state.db.exec({
+    sql,
+    bind,
+    rowMode: "object",
+    returnValue: "resultRows",
+  });
+}
+
+function quoteFtsTerm(term) {
+  const escaped = term.replace(/"/g, '""').trim();
+  return `"${escaped}"`;
+}
+
+function buildFtsMatchQuery(rawQuery) {
+  const tokens = rawQuery.match(FTS_TOKEN_RE) || [];
+  const normalizedText = tokens.map((t) => t.toLowerCase()).join(" ");
+
+  const terms = [];
+  const seen = new Set();
+  const expandedNotes = [];
+
+  for (const tok of tokens) {
+    const lower = tok.toLowerCase();
+    if (!seen.has(lower)) {
+      seen.add(lower);
+      terms.push(quoteFtsTerm(tok));
+    }
+  }
+
+  for (const [esPhrase, enEquivalents] of state.glossary) {
+    const pattern = new RegExp(
+      `(?:^|[^\\p{L}\\p{N}_])${escapeRegExp(esPhrase)}(?:$|[^\\p{L}\\p{N}_])`,
+      "iu",
+    );
+    if (pattern.test(normalizedText)) {
+      expandedNotes.push(`${esPhrase} → ${enEquivalents.join(", ")}`);
+      for (const eq of enEquivalents) {
+        const eqLower = eq.toLowerCase();
+        if (!seen.has(eqLower)) {
+          seen.add(eqLower);
+          terms.push(quoteFtsTerm(eq));
+        }
+      }
+    }
+  }
+
+  return {
+    ftsQuery: terms.length ? terms.join(" OR ") : null,
+    expandedNotes,
+  };
+}
+
+function extractStructuralHints(query, explicitBook) {
+  let book = explicitBook || null;
+  if (!book) {
+    const bookMatch = query.match(BOOK_QUERY_RE);
+    if (bookMatch) {
+      book = bookMatch[1];
+    }
+  }
+  const refs = [];
+  const seen = new Set();
+  for (const match of query.matchAll(ARTICLE_QUERY_RE)) {
+    if (!seen.has(match[1])) {
+      seen.add(match[1]);
+      refs.push(match[1]);
+    }
+  }
+  return { book, articleRefs: refs };
+}
+
+function buildStatusClause(statusMode, category, alias = "s") {
+  if (statusMode === "active") {
+    if (category === "rulebook_diff") {
+      return {
+        sql: `${alias}.status IN ('active', 'reference')`,
+        params: [],
+        note: "Diferencias entre versiones usan estado reference.",
+      };
+    }
+    return { sql: `${alias}.status = ?`, params: ["active"], note: null };
+  }
+  if (statusMode === "active_historical_inactive") {
+    return {
+      sql: `${alias}.status IN ('active', 'historical', 'inactive')`,
+      params: [],
+      note: null,
+    };
+  }
+  if (statusMode === "all") {
+    return { sql: "1=1", params: [], note: null };
+  }
+  return { sql: `${alias}.status = ?`, params: [statusMode], note: null };
+}
+
+function countLinkedInterpretations(articleRef, book, language) {
+  if (!articleRef) return 0;
+  const rows = queryRows(
+    `
+    SELECT COUNT(DISTINCT cr.source_section_id) AS cnt
+    FROM cross_references cr
+    JOIN sections cs ON cs.section_id = cr.source_section_id
+    WHERE cs.category = 'interpretation'
+      AND cs.status = 'active'
+      AND cs.language = ?
+      AND (cr.target_article_ref = ? OR cr.target_article_ref LIKE ? || '.%')
+      AND (? IS NULL OR cr.target_book IS NULL OR cr.target_book = ?)
+    `,
+    [language, articleRef, articleRef, book || null, book || null],
+  );
+  return rows.length ? Number(rows[0].cnt) : 0;
+}
+
+function searchSections({ query, book, category, statusMode, language, limit = 25 }) {
+  const trimmed = query.trim();
+  const statusInfo = buildStatusClause(statusMode, category, "s");
+  const excludeCategories =
+    statusMode === "active" && !category ? ["rulebook_diff", "form"] : [];
+
+  // Browse mode when query is empty but at least one filter is active
+  if (!trimmed) {
+    if (!book && !category && statusMode === "active") {
+      return { mode: "idle", results: [], expandedNotes: [], statusNote: null };
+    }
+    const clauses = ["s.language = ?", statusInfo.sql];
+    const params = [language, ...statusInfo.params];
+    if (book) {
+      clauses.push("s.book = ?");
+      params.push(book);
+    }
+    if (category) {
+      clauses.push("s.category = ?");
+      params.push(category);
+    } else if (excludeCategories.length) {
+      clauses.push(`s.category NOT IN (${excludeCategories.map(() => "?").join(", ")})`);
+      params.push(...excludeCategories);
+    }
+    const rows = queryRows(
+      `
+      SELECT s.section_id, s.doc_id, s.book, s.chapter, s.article_ref,
+             s.title, s.body, s.category, s.status, d.version_date,
+             s.page_start, s.page_end, d.source_url, d.title AS doc_title
+      FROM sections s
+      JOIN documents d ON d.doc_id = s.doc_id
+      WHERE ${clauses.join(" AND ")}
+      ORDER BY CASE WHEN s.category = 'rulebook' THEN 0 ELSE 1 END,
+               s.book, s.order_index
+      LIMIT ?
+      `,
+      [...params, limit],
+    );
+    return {
+      mode: "browse",
+      results: rows.map((row) => ({
+        ...row,
+        score: null,
+        linked_interpretations_count: countLinkedInterpretations(
+          row.article_ref,
+          row.book,
+          language,
+        ),
+      })),
+      expandedNotes: [],
+      statusNote: statusInfo.note,
+    };
+  }
+
+  // Layer 1: structural exact/prefix lookup on detected article references
+  const { book: hintBook, articleRefs } = extractStructuralHints(trimmed, book);
+  const exactIds = [];
+  if (articleRefs.length) {
+    const clauses = ["s.language = ?", statusInfo.sql];
+    const params = [language, ...statusInfo.params];
+    if (hintBook) {
+      clauses.push("s.book = ?");
+      params.push(hintBook);
+    }
+    if (category) {
+      clauses.push("s.category = ?");
+      params.push(category);
+    } else if (excludeCategories.length) {
+      clauses.push(`s.category NOT IN (${excludeCategories.map(() => "?").join(", ")})`);
+      params.push(...excludeCategories);
+    }
+    const refClauses = [];
+    for (const ref of articleRefs) {
+      refClauses.push("(s.article_ref = ? OR s.article_ref LIKE ? || '.%')");
+      params.push(ref, ref);
+    }
+    const exactRows = queryRows(
+      `
+      SELECT s.section_id
+      FROM sections s
+      WHERE ${clauses.join(" AND ")} AND (${refClauses.join(" OR ")})
+      ORDER BY CASE WHEN s.category = 'rulebook' THEN 0 ELSE 1 END, s.order_index
+      LIMIT ?
+      `,
+      [...params, limit],
+    );
+    for (const r of exactRows) exactIds.push(r.section_id);
+  }
+
+  // Layer 2: FTS5 BM25 search with ES-EN glossary expansion
+  const { ftsQuery, expandedNotes } = buildFtsMatchQuery(trimmed);
+  const finalScores = new Map();
+  if (ftsQuery) {
+    const ftsClauses = ["sections_fts MATCH ?", "s.language = ?", statusInfo.sql];
+    const ftsParams = [ftsQuery, language, ...statusInfo.params];
+    if (book) {
+      ftsClauses.push("s.book = ?");
+      ftsParams.push(book);
+    }
+    if (category) {
+      ftsClauses.push("s.category = ?");
+      ftsParams.push(category);
+    } else if (excludeCategories.length) {
+      ftsClauses.push(`s.category NOT IN (${excludeCategories.map(() => "?").join(", ")})`);
+      ftsParams.push(...excludeCategories);
+    }
+
+    try {
+      const ftsRows = queryRows(
+        `
+        SELECT s.section_id, bm25(sections_fts, 0.0, 5.0, 3.0, 1.0) AS rank_score
+        FROM sections_fts
+        JOIN sections s ON s.section_id = sections_fts.section_id
+        WHERE ${ftsClauses.join(" AND ")}
+        ORDER BY rank_score ASC
+        LIMIT ?
+        `,
+        [...ftsParams, Math.max(limit * 4, 40)],
+      );
+      for (const row of ftsRows) {
+        finalScores.set(row.section_id, -Number(row.rank_score));
+      }
+    } catch (err) {
+      console.warn("Error en consulta FTS5:", err);
+    }
+  }
+
+  if (exactIds.length) {
+    const maxScore = Math.max(0, ...finalScores.values());
+    exactIds.forEach((sid, idx) => {
+      const boosted = maxScore + 10.0 - idx * 0.01;
+      finalScores.set(sid, Math.max(finalScores.get(sid) ?? 0, boosted));
+    });
+  }
+
+  const orderedIds = [...finalScores.entries()]
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, limit)
+    .map(([sid]) => sid);
+
+  if (!orderedIds.length) {
+    return {
+      mode: "search",
+      results: [],
+      expandedNotes,
+      statusNote: statusInfo.note,
+    };
+  }
+
+  const placeholders = orderedIds.map(() => "?").join(", ");
+  const detailRows = queryRows(
+    `
+    SELECT s.section_id, s.doc_id, s.book, s.chapter, s.article_ref,
+           s.title, s.body, s.category, s.status, d.version_date,
+           s.page_start, s.page_end, d.source_url, d.title AS doc_title
+    FROM sections s
+    JOIN documents d ON d.doc_id = s.doc_id
+    WHERE s.section_id IN (${placeholders})
+    `,
+    orderedIds,
+  );
+  const rowMap = new Map(detailRows.map((r) => [r.section_id, r]));
+
+  const results = [];
+  for (const sid of orderedIds) {
+    const row = rowMap.get(sid);
+    if (!row) continue;
+    if (
+      statusMode === "active" &&
+      !category &&
+      (row.status !== "active" || row.category === "rulebook_diff" || row.category === "form")
+    ) {
+      continue;
+    }
+    results.push({
+      ...row,
+      score: finalScores.get(sid) ?? 0,
+      linked_interpretations_count: countLinkedInterpretations(
+        row.article_ref,
+        row.book,
+        language,
+      ),
+    });
+  }
+
+  return {
+    mode: "search",
+    results,
+    expandedNotes,
+    statusNote: statusInfo.note,
+  };
+}
+
+function truncateSnippet(text, maxChars = 320) {
+  const clean = String(text || "").replace(/\s+/g, " ").trim();
+  if (clean.length <= maxChars) return clean;
+  return `${clean.slice(0, maxChars - 1).trimEnd()}…`;
+}
+
+function createBadge(text, className = "badge") {
+  const span = document.createElement("span");
+  span.className = className;
+  span.textContent = text;
+  return span;
+}
+
+function renderResults(payload) {
+  dom.resultsList.replaceChildren();
+
+  if (payload.expandedNotes.length) {
+    dom.glossaryHint.textContent = `Expansión ES↔EN aplicada: ${payload.expandedNotes.join(" · ")}`;
+    dom.glossaryHint.hidden = false;
+  } else {
+    dom.glossaryHint.hidden = true;
+  }
+
+  if (payload.mode === "idle") {
+    dom.resultsSummary.textContent =
+      "Introduce un término, artículo o selecciona un filtro para consultar el reglamento.";
+    const empty = document.createElement("div");
+    empty.className = "empty-state";
+    empty.innerHTML =
+      "Prueba con un número de artículo (<code>11.1.2</code>), una referencia (<code>Book 5.1, 3.2</code>) o una palabra en español (<code>arco desnudo</code>, <code>flecha rebotada</code>).";
+    dom.resultsList.appendChild(empty);
+    return;
+  }
+
+  const total = payload.results.length;
+  const noteSuffix = payload.statusNote ? ` (${payload.statusNote})` : "";
+  dom.resultsSummary.textContent = `${total} ${total === 1 ? "resultado" : "resultados"}${noteSuffix}`;
+
+  if (!total) {
+    const empty = document.createElement("div");
+    empty.className = "empty-state";
+    empty.textContent =
+      "No se encontraron coincidencias con los filtros actuales. Prueba con otro término en español o inglés, o amplía el filtro de vigencia.";
+    dom.resultsList.appendChild(empty);
+    return;
+  }
+
+  for (const item of payload.results) {
+    const card = document.createElement("article");
+    card.className = "result-card";
+
+    const top = document.createElement("div");
+    top.className = "result-card-top";
+
+    const badges = document.createElement("div");
+    badges.className = "badge-row";
+    badges.appendChild(createBadge(formatCategory(item.category), "badge badge-info"));
+    if (item.book) badges.appendChild(createBadge(`Book ${item.book}`));
+    if (item.article_ref) badges.appendChild(createBadge(`Art. ${item.article_ref}`));
+    badges.appendChild(createBadge(item.status, `badge badge-status-${item.status}`));
+    if (item.linked_interpretations_count > 0) {
+      badges.appendChild(
+        createBadge(
+          `${item.linked_interpretations_count} interp. vigente${item.linked_interpretations_count === 1 ? "" : "s"}`,
+          "badge badge-ready",
+        ),
+      );
+    }
+
+    top.appendChild(badges);
+
+    const title = document.createElement("h3");
+    title.className = "result-title";
+    title.textContent = item.article_ref
+      ? `${item.article_ref} — ${item.title}`
+      : item.title;
+
+    const snippet = document.createElement("p");
+    snippet.className = "result-snippet";
+    snippet.textContent = truncateSnippet(item.body);
+
+    const footer = document.createElement("div");
+    footer.className = "result-footer";
+
+    const metaText = document.createElement("span");
+    const pageRange =
+      item.page_start === item.page_end
+        ? `p. ${item.page_start}`
+        : `pp. ${item.page_start}–${item.page_end}`;
+    const ver = item.version_date ? ` · ${item.version_date}` : "";
+    metaText.textContent = `${item.doc_title || item.doc_id} · ${pageRange}${ver}`;
+
+    const actions = document.createElement("div");
+    actions.className = "result-actions";
+
+    const detailBtn = document.createElement("button");
+    detailBtn.type = "button";
+    detailBtn.className = "btn btn-primary";
+    detailBtn.textContent = "Ver texto completo";
+    detailBtn.addEventListener("click", () => openSectionDetail(item.section_id));
+    actions.appendChild(detailBtn);
+
+    const safePdf = safeExternalUrl(item.source_url);
+    if (safePdf) {
+      const pdfLink = document.createElement("a");
+      pdfLink.className = "btn btn-ghost";
+      pdfLink.href = safePdf;
+      pdfLink.target = "_blank";
+      pdfLink.rel = "noopener noreferrer";
+      pdfLink.textContent = "PDF oficial";
+      actions.appendChild(pdfLink);
+    }
+
+    footer.append(metaText, actions);
+    card.append(top, title, snippet, footer);
+    dom.resultsList.appendChild(card);
+  }
+}
+
+/* Safe Markdown + Markdown Table renderer (escapes HTML first) */
+function renderInlineMarkdown(escapedText) {
+  let out = escapedText;
+  // Inline code
+  out = out.replace(/`([^`]+)`/g, "<code>$1</code>");
+  // Bold
+  out = out.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+  // Italic
+  out = out.replace(/(^|[^*])\*([^*]+)\*(?!\*)/g, "$1<em>$2</em>");
+  // Safe links [label](https://...)
+  out = out.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, (_m, label, url) => {
+    const safe = safeExternalUrl(url.replace(/&amp;/g, "&"));
+    if (!safe) return label;
+    return `<a href="${escapeHtml(safe)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+  });
+  return out;
+}
+
+function splitTableCells(line) {
+  const trimmed = line.trim();
+  const stripped = trimmed.replace(/^\|/, "").replace(/\|$/, "");
+  return stripped.split("|").map((cell) => cell.trim());
+}
+
+function isTableSeparatorLine(line) {
+  const cells = splitTableCells(line);
+  return (
+    cells.length > 0 &&
+    cells.every((cell) => /^:?-{3,}:?$/.test(cell))
+  );
+}
+
+function renderMarkdownSafe(markdownText) {
+  const lines = String(markdownText || "").replace(/\r\n?/g, "\n").split("\n");
+  const blocks = [];
+  let i = 0;
+
+  while (i < lines.length) {
+    const line = lines[i];
+    const trimmed = line.trim();
+
+    if (!trimmed) {
+      i += 1;
+      continue;
+    }
+
+    // Fenced code block
+    if (trimmed.startsWith("```")) {
+      const codeLines = [];
+      i += 1;
+      while (i < lines.length && !lines[i].trim().startsWith("```")) {
+        codeLines.push(escapeHtml(lines[i]));
+        i += 1;
+      }
+      i += 1;
+      blocks.push(`<pre><code>${codeLines.join("\n")}</code></pre>`);
+      continue;
+    }
+
+    // Headings
+    const headingMatch = trimmed.match(/^(#{1,6})\s+(.+)$/);
+    if (headingMatch) {
+      const level = Math.min(headingMatch[1].length + 2, 6);
+      blocks.push(`<h${level}>${renderInlineMarkdown(escapeHtml(headingMatch[2]))}</h${level}>`);
+      i += 1;
+      continue;
+    }
+
+    // Markdown Table
+    if (
+      trimmed.includes("|") &&
+      i + 1 < lines.length &&
+      lines[i + 1].includes("|") &&
+      isTableSeparatorLine(lines[i + 1])
+    ) {
+      const headers = splitTableCells(line);
+      i += 2;
+      const bodyRows = [];
+      while (i < lines.length && lines[i].trim().includes("|") && lines[i].trim() !== "") {
+        bodyRows.push(splitTableCells(lines[i]));
+        i += 1;
+      }
+      const theadHtml = `<thead><tr>${headers
+        .map((h) => `<th scope="col">${renderInlineMarkdown(escapeHtml(h))}</th>`)
+        .join("")}</tr></thead>`;
+      const tbodyHtml = `<tbody>${bodyRows
+        .map(
+          (row) =>
+            `<tr>${headers
+              .map((h, colIdx) => {
+                const cellVal = row[colIdx] ?? "";
+                return `<td data-label="${escapeHtml(h)}">${renderInlineMarkdown(escapeHtml(cellVal))}</td>`;
+              })
+              .join("")}</tr>`,
+        )
+        .join("")}</tbody>`;
+      blocks.push(
+        `<div tabindex="0" role="region" aria-label="Tabla de normativa" class="table-wrapper"><table>${theadHtml}${tbodyHtml}</table></div>`,
+      );
+      continue;
+    }
+
+    // Blockquote
+    if (trimmed.startsWith(">")) {
+      const quoteLines = [];
+      while (i < lines.length && lines[i].trim().startsWith(">")) {
+        quoteLines.push(lines[i].trim().replace(/^>\s?/, ""));
+        i += 1;
+      }
+      blocks.push(
+        `<blockquote><p>${renderInlineMarkdown(escapeHtml(quoteLines.join(" ")))}</p></blockquote>`,
+      );
+      continue;
+    }
+
+    // Unordered list
+    if (/^[-*+]\s+/.test(trimmed)) {
+      const items = [];
+      while (i < lines.length && /^[-*+]\s+/.test(lines[i].trim())) {
+        items.push(
+          `<li>${renderInlineMarkdown(escapeHtml(lines[i].trim().replace(/^[-*+]\s+/, "")))}</li>`,
+        );
+        i += 1;
+      }
+      blocks.push(`<ul>${items.join("")}</ul>`);
+      continue;
+    }
+
+    // Ordered list
+    if (/^\d+\.\s+/.test(trimmed)) {
+      const items = [];
+      while (i < lines.length && /^\d+\.\s+/.test(lines[i].trim())) {
+        items.push(
+          `<li>${renderInlineMarkdown(escapeHtml(lines[i].trim().replace(/^\d+\.\s+/, "")))}</li>`,
+        );
+        i += 1;
+      }
+      blocks.push(`<ol>${items.join("")}</ol>`);
+      continue;
+    }
+
+    // Paragraph (stop at blank line or block starter)
+    const paraLines = [];
+    while (i < lines.length) {
+      const current = lines[i].trim();
+      if (
+        !current ||
+        current.startsWith("```") ||
+        /^#{1,6}\s+/.test(current) ||
+        current.startsWith(">") ||
+        /^[-*+]\s+/.test(current) ||
+        /^\d+\.\s+/.test(current) ||
+        (current.includes("|") && i + 1 < lines.length && isTableSeparatorLine(lines[i + 1]))
+      ) {
+        break;
+      }
+      paraLines.push(renderInlineMarkdown(escapeHtml(current)));
+      i += 1;
+    }
+    blocks.push(`<p>${paraLines.join("<br />")}</p>`);
+  }
+
+  return blocks.join("\n");
+}
+
+function fetchLinkedInterpretationsAndBylaws(articleRef, book, language) {
+  if (!articleRef) return [];
+  return queryRows(
+    `
+    SELECT DISTINCT
+        cs.section_id,
+        cs.doc_id,
+        cs.category,
+        cs.title,
+        d.title AS doc_title,
+        cs.article_ref,
+        cs.body,
+        d.version_date,
+        cs.page_start,
+        cs.page_end,
+        d.source_url,
+        cr.relation_type
+    FROM cross_references cr
+    JOIN sections cs ON cs.section_id = cr.source_section_id
+    JOIN documents d ON d.doc_id = cs.doc_id
+    WHERE cs.status = 'active'
+      AND d.status = 'active'
+      AND cs.language = ?
+      AND cs.category IN ('interpretation', 'bylaw')
+      AND (
+            cr.target_article_ref = ?
+            OR cr.target_article_ref LIKE ? || '.%'
+            OR ? LIKE cr.target_article_ref || '.%'
+          )
+      AND (? IS NULL OR cr.target_book IS NULL OR cr.target_book = ?)
+    ORDER BY d.version_date DESC, cs.doc_id, cs.order_index
+    `,
+    [language, articleRef, articleRef, articleRef, book || null, book || null],
+  );
+}
+
+function fetchTargetSectionsForSource(sourceSectionId, language) {
+  const refs = queryRows(
+    `
+    SELECT DISTINCT target_article_ref, target_book, relation_type
+    FROM cross_references
+    WHERE source_section_id = ?
+    ORDER BY target_book, target_article_ref
+    `,
+    [sourceSectionId],
+  );
+  if (!refs.length) return [];
+
+  const matched = [];
+  const seen = new Set();
+  for (const ref of refs) {
+    const rows = queryRows(
+      `
+      SELECT s.section_id, s.book, s.article_ref, s.title, s.category, s.status
+      FROM sections s
+      WHERE s.language = ?
+        AND s.status = 'active'
+        AND s.category = 'rulebook'
+        AND s.article_ref = ?
+        AND (? IS NULL OR s.book = ?)
+      ORDER BY s.order_index
+      LIMIT 3
+      `,
+      [language, ref.target_article_ref, ref.target_book || null, ref.target_book || null],
+    );
+    if (rows.length) {
+      for (const r of rows) {
+        if (!seen.has(r.section_id)) {
+          seen.add(r.section_id);
+          matched.push({ ...r, relation_type: ref.relation_type });
+        }
+      }
+    } else {
+      matched.push({
+        section_id: null,
+        book: ref.target_book,
+        article_ref: ref.target_article_ref,
+        title: "Referencia citada",
+        category: "rulebook",
+        status: "reference",
+        relation_type: ref.relation_type,
+      });
+    }
+  }
+  return matched;
+}
+
+function openSectionDetail(sectionId) {
+  const rows = queryRows(
+    `
+    SELECT s.section_id, s.doc_id, s.language, s.category, s.status,
+           s.book, s.chapter, s.article_ref, s.title, s.body,
+           s.page_start, s.page_end, d.title AS doc_title,
+           d.version_date, d.source_url
+    FROM sections s
+    JOIN documents d ON d.doc_id = s.doc_id
+    WHERE s.section_id = ?
+    LIMIT 1
+    `,
+    [sectionId],
+  );
+  if (!rows.length) return;
+  const sec = rows[0];
+
+  dom.detailBadges.replaceChildren(
+    createBadge(formatCategory(sec.category), "badge badge-info"),
+    ...(sec.book ? [createBadge(`Book ${sec.book}`)] : []),
+    ...(sec.article_ref ? [createBadge(`Art. ${sec.article_ref}`)] : []),
+    createBadge(sec.status, `badge badge-status-${sec.status}`),
+  );
+
+  dom.detailTitle.textContent = sec.article_ref
+    ? `${sec.article_ref} — ${sec.title}`
+    : sec.title;
+
+  const pageText =
+    sec.page_start === sec.page_end
+      ? `Página ${sec.page_start}`
+      : `Páginas ${sec.page_start}–${sec.page_end}`;
+
+  const metaParts = [
+    `Documento: ${sec.doc_title || sec.doc_id}`,
+    pageText,
+    ...(sec.chapter ? [`Capítulo: ${sec.chapter}`] : []),
+    ...(sec.version_date ? [`Fecha versión: ${sec.version_date}`] : []),
+    `Idioma: ${sec.language}`,
+  ];
+  dom.detailMeta.replaceChildren(
+    ...metaParts.map((txt) => {
+      const span = document.createElement("span");
+      span.textContent = txt;
+      return span;
+    }),
+  );
+
+  dom.detailBody.innerHTML = renderMarkdownSafe(sec.body);
+
+  const safePdf = safeExternalUrl(sec.source_url);
+  if (safePdf) {
+    dom.detailPdfLink.href = safePdf;
+    dom.detailPdfLink.textContent = `Abrir PDF oficial (${pageText})`;
+    dom.detailPdfLink.hidden = false;
+  } else {
+    dom.detailPdfLink.hidden = true;
+  }
+
+  // Direct child sections (if any)
+  dom.detailChildrenList.replaceChildren();
+  if (sec.article_ref) {
+    const childRows = queryRows(
+      `
+      SELECT section_id, article_ref, title, page_start, page_end
+      FROM sections
+      WHERE doc_id = ?
+        AND language = ?
+        AND article_ref LIKE ? || '.%'
+      ORDER BY order_index
+      LIMIT 20
+      `,
+      [sec.doc_id, sec.language, sec.article_ref],
+    );
+    if (childRows.length) {
+      for (const child of childRows) {
+        const card = document.createElement("div");
+        card.className = "related-card";
+        const row = document.createElement("div");
+        row.className = "related-card-header";
+        const label = document.createElement("strong");
+        label.textContent = `${child.article_ref} — ${child.title}`;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "btn btn-ghost";
+        btn.textContent = "Abrir";
+        btn.addEventListener("click", () => openSectionDetail(child.section_id));
+        row.append(label, btn);
+        card.appendChild(row);
+        dom.detailChildrenList.appendChild(card);
+      }
+      dom.detailChildrenSection.hidden = false;
+    } else {
+      dom.detailChildrenSection.hidden = true;
+    }
+  } else {
+    dom.detailChildrenSection.hidden = true;
+  }
+
+  // Linked Interpretations & Bylaws
+  dom.detailRelatedList.replaceChildren();
+  const linkedItems = fetchLinkedInterpretationsAndBylaws(
+    sec.article_ref,
+    sec.book,
+    sec.language,
+  ).filter((item) => item.section_id !== sec.section_id);
+
+  if (linkedItems.length) {
+    for (const item of linkedItems) {
+      const card = document.createElement("div");
+      card.className = "related-card";
+
+      const head = document.createElement("div");
+      head.className = "related-card-header";
+
+      const left = document.createElement("div");
+      left.className = "badge-row";
+      left.appendChild(createBadge(formatCategory(item.category), "badge badge-info"));
+      if (item.version_date) left.appendChild(createBadge(item.version_date));
+      left.appendChild(createBadge(item.relation_type));
+
+      const openBtn = document.createElement("button");
+      openBtn.type = "button";
+      openBtn.className = "btn btn-secondary";
+      openBtn.textContent = "Consultar";
+      openBtn.addEventListener("click", () => openSectionDetail(item.section_id));
+
+      head.append(left, openBtn);
+
+      const title = document.createElement("strong");
+      title.textContent = item.title || item.doc_title;
+
+      const excerpt = document.createElement("p");
+      excerpt.textContent = truncateSnippet(item.body, 220);
+
+      card.append(head, title, excerpt);
+      dom.detailRelatedList.appendChild(card);
+    }
+  } else {
+    const none = document.createElement("p");
+    none.className = "results-summary";
+    none.textContent = sec.article_ref
+      ? "No hay interpretaciones ni bylaws vigentes vinculados directamente a este artículo."
+      : "Esta sección no tiene un número de artículo estructurado para enlazar referencias cruzadas.";
+    dom.detailRelatedList.appendChild(none);
+  }
+
+  // Outgoing target articles (useful when viewing an Interpretation or Bylaw)
+  dom.detailTargetsList.replaceChildren();
+  const targetItems = fetchTargetSectionsForSource(sec.section_id, sec.language);
+  if (targetItems.length) {
+    for (const tgt of targetItems) {
+      const card = document.createElement("div");
+      card.className = "related-card";
+      const head = document.createElement("div");
+      head.className = "related-card-header";
+
+      const label = document.createElement("strong");
+      const bookPrefix = tgt.book ? `Book ${tgt.book}, ` : "";
+      label.textContent = `${bookPrefix}Art. ${tgt.article_ref} — ${tgt.title}`;
+
+      head.appendChild(label);
+      if (tgt.section_id) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "btn btn-ghost";
+        btn.textContent = "Abrir artículo";
+        btn.addEventListener("click", () => openSectionDetail(tgt.section_id));
+        head.appendChild(btn);
+      }
+      card.appendChild(head);
+      dom.detailTargetsList.appendChild(card);
+    }
+    dom.detailTargetsSection.hidden = false;
+  } else {
+    dom.detailTargetsSection.hidden = true;
+  }
+
+  if (!dom.detailDialog.open) {
+    dom.detailDialog.showModal();
+  }
+  dom.detailDialog.scrollTop = 0;
+}
+
+function runSearch() {
+  if (!state.db) return;
+  const payload = searchSections({
+    query: dom.searchInput.value,
+    book: dom.bookFilter.value || null,
+    category: dom.categoryFilter.value || null,
+    statusMode: dom.statusFilter.value || "active",
+    language: state.activeLanguage,
+  });
+  renderResults(payload);
+}
+
+function scheduleSearch() {
+  dom.clearSearchBtn.hidden = dom.searchInput.value.length === 0;
+  window.clearTimeout(state.debounceTimer);
+  state.debounceTimer = window.setTimeout(runSearch, 160);
+}
+
+async function initApp() {
+  hideLoadError();
+  setDbStatus("Cargando metadatos y WASM…", "loading");
+
+  try {
+    const [metaResult] = await Promise.allSettled([
+      fetchJsonOptional("./data/corpus-meta.json"),
+      loadGlossary(),
+    ]);
+
+    if (metaResult.status === "fulfilled") {
+      applyCorpusMeta(metaResult.value);
+    }
+
+    setDbStatus("Descargando warules.db…", "loading");
+    const sqlite3 = await importSqliteModule();
+    state.sqlite3 = sqlite3;
+
+    const db = await loadDatabase(sqlite3);
+    state.db = db;
+    hydrateMetaFromDbIfMissing(db);
+
+    const [{ cnt }] = queryRows("SELECT COUNT(*) AS cnt FROM sections");
+    setDbStatus(`Listo (${cnt} secciones)`, "ready");
+    runSearch();
+  } catch (err) {
+    console.error("Error inicializando buscador warules-mcp:", err);
+    const offlineHint = !navigator.onLine
+      ? "Parece que no tienes conexión para descargar el motor SQLite WebAssembly desde la CDN."
+      : "Comprueba tu conexión, si algún bloqueador impide cargar @sqlite.org/sqlite-wasm desde CDN, o si ./data/warules.db existe.";
+    showLoadError(`${err?.message || err} ${offlineHint}`);
+  }
+}
+
+function setupEventListeners() {
+  installDialogLightDismissFallback();
+
+  dom.searchForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    window.clearTimeout(state.debounceTimer);
+    runSearch();
+  });
+
+  dom.searchInput.addEventListener("input", scheduleSearch);
+  dom.searchInput.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" && event.isComposing) {
+      event.preventDefault();
+    }
+  });
+
+  dom.clearSearchBtn.addEventListener("click", () => {
+    dom.searchInput.value = "";
+    dom.clearSearchBtn.hidden = true;
+    dom.searchInput.focus();
+    runSearch();
+  });
+
+  for (const chip of document.querySelectorAll(".chip[data-query]")) {
+    chip.addEventListener("click", () => {
+      dom.searchInput.value = chip.dataset.query || "";
+      dom.clearSearchBtn.hidden = false;
+      runSearch();
+    });
+  }
+
+  dom.bookFilter.addEventListener("change", runSearch);
+  dom.categoryFilter.addEventListener("change", runSearch);
+  dom.statusFilter.addEventListener("change", runSearch);
+  dom.languageSelect.addEventListener("change", () => {
+    state.activeLanguage = dom.languageSelect.value || "en";
+    runSearch();
+  });
+
+  dom.resetFiltersBtn.addEventListener("click", () => {
+    dom.searchInput.value = "";
+    dom.clearSearchBtn.hidden = true;
+    dom.bookFilter.value = "";
+    dom.categoryFilter.value = "";
+    dom.statusFilter.value = "active";
+    runSearch();
+  });
+
+  dom.retryLoadBtn.addEventListener("click", initApp);
+
+  dom.detailCloseBtn.addEventListener("click", () => dom.detailDialog.close());
+  dom.openMcpBtn.addEventListener("click", () => dom.mcpDialog.showModal());
+  dom.mcpCloseBtn.addEventListener("click", () => dom.mcpDialog.close());
+
+  for (const btn of document.querySelectorAll(".copy-btn[data-copy-target]")) {
+    btn.addEventListener("click", async () => {
+      const target = document.getElementById(btn.dataset.copyTarget);
+      if (!target) return;
+      try {
+        await navigator.clipboard.writeText(target.textContent || "");
+        const prev = btn.textContent;
+        btn.textContent = "¡Copiado!";
+        window.setTimeout(() => {
+          btn.textContent = prev;
+        }, 1600);
+      } catch {
+        btn.textContent = "Copia manual";
+      }
+    });
+  }
+}
+
+setupEventListeners();
+initApp();
