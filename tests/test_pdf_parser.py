@@ -302,3 +302,36 @@ def test_parse_pdf_normalizes_private_use_bullet_glyphs(tmp_path: Path) -> None:
     from warules_mcp.pdf_parser import _normalize_pdf_line
 
     assert _normalize_pdf_line("\uf0a7 Direct glyph bullet") == "- Direct glyph bullet"
+
+
+def test_parse_rfeta_regulation_segments_spanish_headings(tmp_path: Path) -> None:
+    pdf_path = tmp_path / "rfeta_reg.pdf"
+    doc = pymupdf.open()
+    p1 = doc.new_page()
+    p1.insert_text((50, 50), "2201 Normativa de Campeonatos RFETA")
+    p1.insert_text((50, 80), "CAPÍTULO 1. DISPOSICIONES GENERALES")
+    p1.insert_text((50, 105), "Texto introductorio del capítulo primero.")
+    p1.insert_text((50, 140), "Artículo 2. Inscripciones")
+    p1.insert_text((50, 165), "Los deportistas deberán estar federados.")
+    p1.insert_text((50, 200), "ANEXO I. CATEGORÍAS")
+    p1.insert_text((50, 225), "Tabla oficial de categorías RFETA.")
+    doc.save(pdf_path)
+    doc.close()
+
+    result = parse_pdf_file(
+        pdf_path=pdf_path,
+        doc_id="rfeta-1780",
+        title="2201 Normativa de Campeonatos RFETA",
+        language="es",
+        category="rfeta_regulation",
+        status="active",
+    )
+
+    assert result.parse_status == "parsed"
+    titles = [s.title for s in result.sections]
+    assert titles == [
+        "2201 Normativa de Campeonatos RFETA",
+        "CAPÍTULO 1. DISPOSICIONES GENERALES",
+        "Artículo 2. Inscripciones",
+        "ANEXO I. CATEGORÍAS",
+    ]

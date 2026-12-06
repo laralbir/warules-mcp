@@ -14,6 +14,7 @@ from warules_mcp.classifier import ClassifiedDocument, classify_discovered_docum
 from warules_mcp.crawler import DEFAULT_BASE_URL, DEFAULT_ROOT_DIR_ID, crawl_extranet
 from warules_mcp.index_builder import build_index
 from warules_mcp.models import (
+    DocumentCategory,
     Manifest,
     ManifestEntry,
     ParsedDocument,
@@ -21,7 +22,11 @@ from warules_mcp.models import (
     ParseStatus,
 )
 from warules_mcp.pdf_parser import parse_pdf_file
-from warules_mcp.rfeta_crawler import crawl_rfeta_interpretations, extract_rfeta_concept
+from warules_mcp.rfeta_crawler import (
+    crawl_rfeta_interpretations,
+    crawl_rfeta_regulations,
+    extract_rfeta_concept,
+)
 from warules_mcp.storage import (
     load_manifest,
     load_parsed_document,
@@ -96,10 +101,16 @@ def _enrich_rfeta_title(
     raw_title: str,
     sections: list[ParsedSection],
     *,
+    category: DocumentCategory = "interpretation",
     raw_path: Path | None = None,
 ) -> str:
     """Enrich bare RFETA interpretation codes like '24 FEB 01' with their Concepto."""
-    if not doc_id.startswith("rfeta-") or " - " in raw_title or " — " in raw_title:
+    if (
+        category != "interpretation"
+        or not doc_id.startswith("rfeta-")
+        or " - " in raw_title
+        or " — " in raw_title
+    ):
         return raw_title
 
     sample_text = ""
@@ -158,11 +169,16 @@ async def _sync_with_client(
     included = [
         item for item in classified if _should_include(item, corpus_version, latest_only)
     ]
-    rfeta_items = (
-        await crawl_rfeta_interpretations(client=http_client)
-        if include_rfeta_es
-        else []
-    )
+    rfeta_items: list[ClassifiedDocument] = []
+    if include_rfeta_es:
+        seen_rfeta_ids: set[str] = set()
+        for rfeta_doc in (
+            *(await crawl_rfeta_interpretations(client=http_client)),
+            *(await crawl_rfeta_regulations(client=http_client)),
+        ):
+            if rfeta_doc.discovered.doc_id not in seen_rfeta_ids:
+                seen_rfeta_ids.add(rfeta_doc.discovered.doc_id)
+                rfeta_items.append(rfeta_doc)
     included.extend(rfeta_items)
     total_discovered = len(crawl.documents) + len(rfeta_items)
 
@@ -277,7 +293,11 @@ async def _sync_with_client(
             continue
 
         resolved_title = _enrich_rfeta_title(
-            disc.doc_id, disc.title, parse_result.sections, raw_path=raw_path
+            disc.doc_id,
+            disc.title,
+            parse_result.sections,
+            category=item.category,
+            raw_path=raw_path,
         )
         parsed_doc = ParsedDocument(
             doc_id=disc.doc_id,
@@ -403,7 +423,11 @@ def reparse_local(data_dir: Path) -> dict[str, object]:
             continue
 
         resolved_title = _enrich_rfeta_title(
-            entry.doc_id, entry.title, parse_result.sections, raw_path=raw_path
+            entry.doc_id,
+            entry.title,
+            parse_result.sections,
+            category=entry.category,
+            raw_path=raw_path,
         )
         parsed_doc = ParsedDocument(
             doc_id=entry.doc_id,

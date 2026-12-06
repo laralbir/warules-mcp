@@ -401,6 +401,8 @@ async def test_sync_with_rfeta_es_enriches_title_and_reparse_local(
     )
     rfeta_pdf_url = f"https://www.federarco.es{rfeta_rel}"
     rfeta_root = "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones"
+    reg_rel = "/normativas-reglamentos/normativas/1780-campeonatos/file"
+    reg_pdf_url = f"https://www.federarco.es{reg_rel}"
 
     book3_pdf = _make_pdf_bytes(
         [
@@ -420,6 +422,13 @@ async def test_sync_with_rfeta_es_enriches_title_and_reparse_local(
             "Libro 3, Capítulo 11, Artículo 11.3.3 sobre camuflaje.",
         ]
     )
+    rfeta_reg_pdf = _make_pdf_bytes(
+        [
+            "2201 Normativa de Campeonatos RFETA",
+            "CAPÍTULO 1. DISPOSICIONES GENERALES",
+            "Artículo 1. Objeto de los campeonatos nacionales.",
+        ]
+    )
     rfeta_html = (
         '<div class="com_docman"><table>'
         '<tr class="docman_item"><td>'
@@ -429,6 +438,17 @@ async def test_sync_with_rfeta_es_enriches_title_and_reparse_local(
         '</td><td class="koowa_table__dates">19 Dic 2023</td></tr>'
         "</table></div>"
     )
+    rfeta_norm_html = (
+        '<div class="com_docman"><table>'
+        '<tr class="docman_item"><td>'
+        '<a class="docman_track_download" data-id="1780" '
+        'data-title="2201 Normativa de Campeonatos RFETA" '
+        f'href="{reg_rel}" '
+        'title="2201.pdf" type="application/pdf"><span itemprop="name">2201</span></a>'
+        '</td><td class="koowa_table__dates">11 Nov 2026</td></tr>'
+        "</table></div>"
+    )
+    empty_docman = '<div class="com_docman"><table></table></div>'
 
     pages = {
         "47": _wrap_table(_folder_row("761", "Rule_Book_versions")),
@@ -444,7 +464,19 @@ async def test_sync_with_rfeta_es_enriches_title_and_reparse_local(
             mock.get(f"{BASE_URL}?dir={dir_id}").mock(return_value=httpx.Response(200, text=html))
         mock.get(book3_url).mock(return_value=httpx.Response(200, content=book3_pdf))
         mock.get(rfeta_root).mock(return_value=httpx.Response(200, text=rfeta_html))
+        mock.get("https://www.federarco.es/normativas-reglamentos/normativas").mock(
+            return_value=httpx.Response(200, text=rfeta_norm_html)
+        )
+        for empty_path in (
+            "/normativas-reglamentos/reglamentos",
+            "/normativas-reglamentos/guias",
+            "/jueces/normativas",
+        ):
+            mock.get(f"https://www.federarco.es{empty_path}").mock(
+                return_value=httpx.Response(200, text=empty_docman)
+            )
         mock.get(rfeta_pdf_url).mock(return_value=httpx.Response(200, content=rfeta_es_pdf))
+        mock.get(reg_pdf_url).mock(return_value=httpx.Response(200, content=rfeta_reg_pdf))
 
         summary = await sync_rules(
             data_dir=data_dir,
@@ -454,15 +486,18 @@ async def test_sync_with_rfeta_es_enriches_title_and_reparse_local(
         )
 
     assert summary.error_count == 0
-    assert summary.downloaded_count == 2
+    assert summary.downloaded_count == 3
     manifest = load_manifest(data_dir / "manifest.json")
     assert manifest.available_languages == ["en", "es"]
     assert "es" in manifest.detected_languages_upstream
     entries = {e.doc_id: e for e in manifest.documents}
     assert entries["rfeta-1792"].title == "23 DEC 06 — CAMUFLAJE"
     assert entries["rfeta-1792"].language == "es"
+    assert entries["rfeta-1780"].category == "rfeta_regulation"
+    assert entries["rfeta-1780"].title == "2201 Normativa de Campeonatos RFETA"
     assert (data_dir / "parsed" / entries["rfeta-1792"].parsed_path).exists()
+    assert (data_dir / "parsed" / entries["rfeta-1780"].parsed_path).exists()
 
     reparse_summary = reparse_local(data_dir)
-    assert reparse_summary["reparsed_count"] == 2
+    assert reparse_summary["reparsed_count"] == 3
     assert reparse_summary["error_count"] == 0

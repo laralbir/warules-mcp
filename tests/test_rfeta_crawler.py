@@ -9,7 +9,9 @@ import respx
 from warules_mcp.rfeta_crawler import (
     DEFAULT_RFETA_BASE_URL,
     DEFAULT_RFETA_INTERP_PATH,
+    DEFAULT_RFETA_REGULATION_PATHS,
     crawl_rfeta_interpretations,
+    crawl_rfeta_regulations,
     extract_rfeta_concept,
     parse_rfeta_date,
 )
@@ -186,3 +188,96 @@ async def test_crawl_rfeta_interpretations_traverses_folders_dedupes_and_classif
     legacy = by_id["rfeta-1602"]
     assert legacy.parse_status == "unsupported_format"
     assert legacy.discovered.file_ext == "doc"
+
+
+@pytest.mark.asyncio
+async def test_crawl_rfeta_regulations_deduplicates_filename_and_newer_code() -> None:
+    norm_path, reg_path, gui_path, jue_path = DEFAULT_RFETA_REGULATION_PATHS
+
+    norm_html = _docman_page(
+        _docman_row(
+            data_id="1780",
+            data_title="2201 Normativa de Campeonatos y Eventos de la RFETA",
+            href=f"{norm_path}/1780-campeonatos/file",
+            date_text="11 Nov 2026",
+            filename_attr="2201 Eventos RFETA 20261111.pdf",
+        ),
+        _docman_row(
+            data_id="1353",
+            data_title="1702 Normativa formación Jueces RFETA",
+            href=f"{norm_path}/1353-jueces/file",
+            date_text="16 Oct 2025",
+            filename_attr="Normativa 1702 Jueces 2025.pdf",
+        ),
+    )
+    reg_html = _docman_page(
+        _docman_row(
+            data_id="2074",
+            data_title="Reglamento Comité Nacional de Jueces",
+            href=f"{reg_path}/2074-cnj/file",
+            date_text="13 Oct 2025",
+            filename_attr="Reglamento CNJ 20251013.pdf",
+        ),
+    )
+    gui_html = _docman_page(
+        _docman_row(
+            data_id="1856",
+            data_title="Guía práctica Run-Archery",
+            href=f"{gui_path}/1856-run-archery/file",
+            date_text="17 Abr 2024",
+            filename_attr="RUN-ARCHERY-GUIA.pdf",
+        ),
+    )
+    jue_html = _docman_page(
+        _docman_row(
+            data_id="1358",
+            data_title="1702 Normativa formación Jueces RFETA",
+            href=f"{jue_path}/1358-jueces-old/file",
+            date_text="11 Oct 2021",
+            filename_attr="Normativa jueces 2021.pdf",
+        ),
+        _docman_row(
+            data_id="2077",
+            data_title="Reglamento del Comité Nacional de Jueces",
+            href=f"{jue_path}/2077-cnj-dup/file",
+            date_text="13 Oct 2025",
+            filename_attr="Reglamento CNJ 20251013.pdf",
+        ),
+        _docman_row(
+            data_id="1866",
+            data_title="Manual Jueces WA 2024",
+            href=f"{jue_path}/1866-manual/file",
+            date_text="07 May 2024",
+            filename_attr="Manual Jueces 2024 v.2.pdf",
+        ),
+    )
+
+    with respx.mock() as mock:
+        mock.get(f"{DEFAULT_RFETA_BASE_URL}{norm_path}").mock(
+            return_value=httpx.Response(200, text=norm_html)
+        )
+        mock.get(f"{DEFAULT_RFETA_BASE_URL}{reg_path}").mock(
+            return_value=httpx.Response(200, text=reg_html)
+        )
+        mock.get(f"{DEFAULT_RFETA_BASE_URL}{gui_path}").mock(
+            return_value=httpx.Response(200, text=gui_html)
+        )
+        mock.get(f"{DEFAULT_RFETA_BASE_URL}{jue_path}").mock(
+            return_value=httpx.Response(200, text=jue_html)
+        )
+
+        items = await crawl_rfeta_regulations()
+
+    by_id = {item.discovered.doc_id: item for item in items}
+    assert set(by_id.keys()) == {
+        "rfeta-1780",
+        "rfeta-1353",
+        "rfeta-2074",
+        "rfeta-1856",
+        "rfeta-1866",
+    }
+    assert by_id["rfeta-1780"].category == "rfeta_regulation"
+    assert by_id["rfeta-1780"].language == "es"
+    assert by_id["rfeta-1780"].status == "active"
+    assert by_id["rfeta-1780"].version_date == "2026-11-11"
+    assert by_id["rfeta-1353"].version_date == "2025-10-16"

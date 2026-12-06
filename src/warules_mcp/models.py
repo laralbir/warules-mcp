@@ -9,6 +9,7 @@ DocumentCategory = Literal[
     "rulebook",
     "rulebook_diff",
     "interpretation",
+    "rfeta_regulation",
     "bylaw",
     "policy",
     "appeal",

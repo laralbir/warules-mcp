@@ -17,11 +17,12 @@ SERVER_INSTRUCTIONS = (
     "You are connected to the official World Archery Rules MCP server (warules-mcp).\n"
     "CRITICAL CORPUS LANGUAGE & VERSION RULES:\n"
     '1. The binding World Archery Rulebook and normative documents are indexed in ENGLISH ("en"). '
-    'When "es" is listed in available_languages (check get_corpus_info), official Spanish '
-    "translations of World Archery Interpretations published by RFETA (federarco.es) are also "
-    'indexed under language="es" and can be searched together with English using language="all". '
-    "In case of any discrepancy between a Spanish translation and the English World Archery text, "
-    "the English text is strictly controlling and binding.\n"
+    'When "es" is listed in available_languages (check get_corpus_info), Spanish documents from '
+    "RFETA (federarco.es) are also indexed under language=\"es\": both Spanish translations of "
+    'World Archery Interpretations (category="interpretation") and RFETA national regulations, '
+    'rules, and guides (category="rfeta_regulation"). In case of any discrepancy between a Spanish '
+    "translation of WA rules and the English World Archery text, the English text is strictly "
+    "controlling and binding.\n"
     "2. If the user asks in Spanish or any other language, translate/expand key archery terms "
     'into official English terminology when calling search tools (e.g., "arco desnudo" -> '
     '"barebow", "flecha rebotada" -> "bouncer", "traspasa" -> "pass-through") or pass '

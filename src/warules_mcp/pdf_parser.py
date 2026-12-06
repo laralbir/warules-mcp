@@ -38,6 +38,11 @@ _OTHER_HEADING_RE = re.compile(
     r"^(?:Question\s+\d+|Interpretation\s+\d+|Decision\s+\d+|Section\s+\d+|Bylaw\s+\d+|Chapter\s+\d+)\b.*",
     re.IGNORECASE,
 )
+_RFETA_HEADING_RE = re.compile(
+    r"^(?:CAP[IÍ]TULO|T[IÍ]TULO|ART[IÍ]CULO|SECCI[OÓ]N|ANEXO|DISPOSICI[OÓ]N)"
+    r"\s+(?:\d+(?:\.\d+)*|[IVXLCDM]+|\w+)\b.*",
+    re.IGNORECASE,
+)
 _BULLET_PREFIX_RE = re.compile(r"^(?:[\uE000-\uF8FF•▪▫■□◦‣●]+\s*|·\s+)")
 _PRIVATE_USE_RE = re.compile(r"[\uE000-\uF8FF]+")
 
@@ -371,6 +376,19 @@ def _segment_rulebook(
     return sections
 
 
+def _is_general_heading(
+    line_text: str,
+    is_table: bool,
+    heading_re: re.Pattern[str],
+    max_heading_len: int | None,
+) -> bool:
+    return (
+        not is_table
+        and (max_heading_len is None or len(line_text.strip()) <= max_heading_len)
+        and bool(heading_re.match(line_text))
+    )
+
+
 def _segment_general_document(
     pages_lines: list[list[tuple[str, bool]]],
     *,
@@ -380,12 +398,14 @@ def _segment_general_document(
     category: DocumentCategory,
     status: DocumentStatus,
     book: str | None,
+    heading_re: re.Pattern[str] = _OTHER_HEADING_RE,
+    max_heading_len: int | None = None,
 ) -> list[ParsedSection]:
     heading_count = sum(
         1
         for page_lines in pages_lines
         for line_text, is_table in page_lines
-        if not is_table and _OTHER_HEADING_RE.match(line_text)
+        if _is_general_heading(line_text, is_table, heading_re, max_heading_len)
     )
 
     seen_ids: set[str] = set()
@@ -450,7 +470,7 @@ def _segment_general_document(
 
     for page_num, page_lines in enumerate(pages_lines, start=1):
         for line_text, is_table in page_lines:
-            if not is_table and _OTHER_HEADING_RE.match(line_text):
+            if _is_general_heading(line_text, is_table, heading_re, max_heading_len):
                 flush()
                 cur_title = line_text.strip()
                 cur_lines = [line_text]
@@ -515,6 +535,18 @@ def parse_pdf_file(
                 category=category,
                 status=status,
                 book=book,
+            )
+        elif category == "rfeta_regulation":
+            sections = _segment_general_document(
+                pages_lines,
+                doc_id=doc_id,
+                title=title,
+                language=language,
+                category=category,
+                status=status,
+                book=book,
+                heading_re=_RFETA_HEADING_RE,
+                max_heading_len=120,
             )
         else:
             sections = _segment_general_document(

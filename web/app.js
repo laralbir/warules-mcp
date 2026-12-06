@@ -13,6 +13,7 @@ const FTS_TOKEN_RE = /[0-9A-Za-zÀ-ÿ]+(?:[.\-][0-9A-Za-zÀ-ÿ]+)*/g;
 const CATEGORY_LABELS = {
   rulebook: "Rulebook",
   interpretation: "Interpretación",
+  rfeta_regulation: "Normativa RFETA",
   bylaw: "Bylaw",
   policy: "Policy",
   appeal: "Appeal",
@@ -23,7 +24,7 @@ const CATEGORY_LABELS = {
 const LANGUAGE_LABELS = {
   all: "Todos (EN oficial + ES RFETA)",
   en: "en — Inglés (World Archery oficial)",
-  es: "es — Español (Interpretaciones RFETA)",
+  es: "es — Español (RFETA: Normativa e Interpretaciones)",
   fr: "fr — Francés",
 };
 
@@ -199,8 +200,9 @@ function applyCorpusMeta(meta) {
     dom.languageNoticeBanner.innerHTML =
       "<strong>Idioma oficial y traducciones:</strong> " +
       "El texto vinculante de World Archery está en <strong>inglés (<code>en</code>)</strong> " +
-      "(prevalece en caso de discrepancia), y las interpretaciones oficiales traducidas al " +
-      "<strong>español (<code>es</code>)</strong> proceden de la <strong>RFETA</strong> (<code>federarco.es</code>).";
+      "(prevalece en caso de discrepancia), y en <strong>español (<code>es</code>)</strong> se " +
+      "incluyen las interpretaciones traducidas y la <strong>Normativa RFETA</strong> propia de " +
+      "<code>federarco.es</code>.";
   }
 
   renderCorpusOverview(meta?.counts_by_category || null);
