@@ -38,6 +38,7 @@ _OTHER_HEADING_RE = re.compile(
     r"^(?:Question\s+\d+|Interpretation\s+\d+|Decision\s+\d+|Section\s+\d+|Bylaw\s+\d+|Chapter\s+\d+)\b.*",
     re.IGNORECASE,
 )
+_TOC_LINE_RE = re.compile(r"(?:\.{4,}|(?:\.\s*){4,})\s*\d+\s*$")
 _RFETA_HEADING_RE = re.compile(
     r"^(?:CAP[IÍ]TULO|T[IÍ]TULO|ART[IÍ]CULO|SECCI[OÓ]N|ANEXO|DISPOSICI[OÓ]N)"
     r"\s+(?:\d+(?:\.\d+)*|[IVXLCDM]+|\w+)\b.*",
@@ -327,6 +328,9 @@ def _segment_rulebook(
 
     for page_num, page_lines in enumerate(pages_lines, start=1):
         for line_text, is_table in page_lines:
+            if not is_table and _TOC_LINE_RE.search(line_text):
+                continue
+
             if not is_table and _CHAPTER_RE.match(line_text):
                 flush()
                 current_chapter = line_text.strip()

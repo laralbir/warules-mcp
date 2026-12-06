@@ -471,13 +471,40 @@ function countLinkedInterpretations(articleRef, book, language) {
     SELECT COUNT(DISTINCT cr.source_section_id) AS cnt
     FROM cross_references cr
     JOIN sections cs ON cs.section_id = cr.source_section_id
+    JOIN documents d ON d.doc_id = cs.doc_id
     WHERE cs.category = 'interpretation'
       AND cs.status = 'active'
+      AND d.status = 'active'
       AND ${langFilter.sql}
       AND (cr.target_article_ref = ? OR cr.target_article_ref LIKE ? || '.%')
-      AND (? IS NULL OR cr.target_book IS NULL OR cr.target_book = ?)
+      AND (
+        ? IS NULL
+        OR cr.target_book = ?
+        OR (
+          cr.target_book IS NULL
+          AND (d.book IS NULL OR d.book = ?)
+          AND NOT EXISTS (
+            SELECT 1 FROM cross_references cr2
+            WHERE cr2.source_section_id = cs.section_id
+              AND cr2.target_book IS NOT NULL
+              AND cr2.target_book != ?
+          )
+          AND (
+            SELECT COUNT(*) FROM cross_references cr3
+            WHERE cr3.source_section_id = cs.section_id
+          ) <= 25
+        )
+      )
     `,
-    [...langFilter.params, articleRef, articleRef, book || null, book || null],
+    [
+      ...langFilter.params,
+      articleRef,
+      articleRef,
+      book || null,
+      book || null,
+      book || null,
+      book || null,
+    ],
   );
   return rows.length ? Number(rows[0].cnt) : 0;
 }
@@ -1202,7 +1229,8 @@ function fetchLinkedInterpretationsAndBylaws(articleRef, book, language) {
         cs.page_start,
         cs.page_end,
         d.source_url,
-        cr.relation_type
+        cr.relation_type,
+        CASE WHEN cr.target_book = ? THEN 0 ELSE 1 END AS book_rank
     FROM cross_references cr
     JOIN sections cs ON cs.section_id = cr.source_section_id
     JOIN documents d ON d.doc_id = cs.doc_id
@@ -1210,15 +1238,38 @@ function fetchLinkedInterpretationsAndBylaws(articleRef, book, language) {
       AND d.status = 'active'
       AND ${langFilter.sql}
       AND cs.category IN ('interpretation', 'bylaw')
+      AND (cr.target_article_ref = ? OR cr.target_article_ref LIKE ? || '.%')
       AND (
-            cr.target_article_ref = ?
-            OR cr.target_article_ref LIKE ? || '.%'
-            OR ? LIKE cr.target_article_ref || '.%'
+        ? IS NULL
+        OR cr.target_book = ?
+        OR (
+          cr.target_book IS NULL
+          AND (d.book IS NULL OR d.book = ?)
+          AND NOT EXISTS (
+            SELECT 1 FROM cross_references cr2
+            WHERE cr2.source_section_id = cs.section_id
+              AND cr2.target_book IS NOT NULL
+              AND cr2.target_book != ?
           )
-      AND (? IS NULL OR cr.target_book IS NULL OR cr.target_book = ?)
-    ORDER BY d.version_date DESC, cs.doc_id, cs.order_index
+          AND (
+            SELECT COUNT(*) FROM cross_references cr3
+            WHERE cr3.source_section_id = cs.section_id
+          ) <= 25
+        )
+      )
+    ORDER BY book_rank, d.version_date DESC, cs.doc_id, cs.order_index
+    LIMIT 15
     `,
-    [...langFilter.params, articleRef, articleRef, articleRef, book || null, book || null],
+    [
+      book || null,
+      ...langFilter.params,
+      articleRef,
+      articleRef,
+      book || null,
+      book || null,
+      book || null,
+      book || null,
+    ],
   );
 }
 
@@ -1246,7 +1297,10 @@ function fetchTargetSectionsForSource(sourceSectionId, language) {
         AND s.category = 'rulebook'
         AND s.article_ref = ?
         AND (? IS NULL OR s.book = ?)
-      ORDER BY CASE WHEN s.language = ? THEN 0 ELSE 1 END, s.order_index
+      ORDER BY CASE WHEN s.language = ? THEN 0 ELSE 1 END,
+               CASE WHEN s.title LIKE '%....%' THEN 1 ELSE 0 END,
+               length(s.body) DESC,
+               s.order_index
       LIMIT 3
       `,
       [language, ref.target_article_ref, ref.target_book || null, ref.target_book || null, language],
@@ -1586,7 +1640,11 @@ function setupEventListeners() {
         AND category = 'rulebook'
         AND (article_ref = ? OR article_ref LIKE ? || '.%')
         AND (? IS NULL OR book = ?)
-      ORDER BY CASE WHEN language = ? THEN 0 ELSE 1 END, LENGTH(article_ref), order_index
+      ORDER BY CASE WHEN language = ? THEN 0 ELSE 1 END,
+               CASE WHEN title LIKE '%....%' THEN 1 ELSE 0 END,
+               LENGTH(body) DESC,
+               LENGTH(article_ref),
+               order_index
       LIMIT 1
       `,
       [preferredLang, art, art, book, book, preferredLang],

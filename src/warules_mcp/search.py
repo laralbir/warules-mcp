@@ -23,6 +23,9 @@ OFFICIAL_LANGUAGE_NOTICE = (
 )
 
 _SNIPPET_MAX_CHARS = 1200
+_LINKED_BODY_MAX_CHARS = 1200
+_LINKED_MAX_ITEMS = 10
+_COMPENDIUM_REF_THRESHOLD = 25
 
 _BOOK_QUERY_RE = re.compile(r"\b(?:Book|Libro)\s*(?P<book>5\.1|[1-7])\b", re.IGNORECASE)
 _ARTICLE_QUERY_RE = re.compile(r"\b(\d+(?:\.\d+){1,4})\b")
@@ -223,13 +226,41 @@ class RulesSearchEngine:
             SELECT COUNT(DISTINCT cr.source_section_id)
             FROM cross_references cr
             JOIN sections cs ON cs.section_id = cr.source_section_id
+            JOIN documents d ON d.doc_id = cs.doc_id
             WHERE cs.category = 'interpretation'
               AND cs.status = 'active'
+              AND d.status = 'active'
               {lang_clause}
               AND (cr.target_article_ref = ? OR cr.target_article_ref LIKE ? || '.%')
-              AND (? IS NULL OR cr.target_book IS NULL OR cr.target_book = ?)
+              AND (
+                ? IS NULL
+                OR cr.target_book = ?
+                OR (
+                  cr.target_book IS NULL
+                  AND (d.book IS NULL OR d.book = ?)
+                  AND NOT EXISTS (
+                    SELECT 1 FROM cross_references cr2
+                    WHERE cr2.source_section_id = cs.section_id
+                      AND cr2.target_book IS NOT NULL
+                      AND cr2.target_book != ?
+                  )
+                  AND (
+                    SELECT COUNT(*) FROM cross_references cr3
+                    WHERE cr3.source_section_id = cs.section_id
+                  ) <= ?
+                )
+              )
             """,
-            (*lang_params, article_ref, article_ref, book, book),
+            (
+                *lang_params,
+                article_ref,
+                article_ref,
+                book,
+                book,
+                book,
+                book,
+                _COMPENDIUM_REF_THRESHOLD,
+            ),
         ).fetchone()
         return int(row[0]) if row else 0
 
@@ -257,7 +288,8 @@ class RulesSearchEngine:
                 cs.page_start,
                 cs.page_end,
                 d.source_url,
-                cr.relation_type
+                cr.relation_type,
+                CASE WHEN cr.target_book = ? THEN 0 ELSE 1 END AS book_rank
             FROM cross_references cr
             JOIN sections cs ON cs.section_id = cr.source_section_id
             JOIN documents d ON d.doc_id = cs.doc_id
@@ -265,20 +297,46 @@ class RulesSearchEngine:
               AND d.status = 'active'
               {lang_clause}
               AND cs.category IN ('interpretation', 'bylaw')
+              AND (cr.target_article_ref = ? OR cr.target_article_ref LIKE ? || '.%')
               AND (
-                    cr.target_article_ref = ?
-                    OR cr.target_article_ref LIKE ? || '.%'
-                    OR ? LIKE cr.target_article_ref || '.%'
+                ? IS NULL
+                OR cr.target_book = ?
+                OR (
+                  cr.target_book IS NULL
+                  AND (d.book IS NULL OR d.book = ?)
+                  AND NOT EXISTS (
+                    SELECT 1 FROM cross_references cr2
+                    WHERE cr2.source_section_id = cs.section_id
+                      AND cr2.target_book IS NOT NULL
+                      AND cr2.target_book != ?
+                  )
+                  AND (
+                    SELECT COUNT(*) FROM cross_references cr3
+                    WHERE cr3.source_section_id = cs.section_id
+                  ) <= ?
+                )
               )
-              AND (? IS NULL OR cr.target_book IS NULL OR cr.target_book = ?)
-            ORDER BY d.version_date DESC, cs.doc_id, cs.order_index
+            ORDER BY book_rank, d.version_date DESC, cs.doc_id, cs.order_index
             """,
-            (*lang_params, article_ref, article_ref, article_ref, book, book),
+            (
+                book,
+                *lang_params,
+                article_ref,
+                article_ref,
+                book,
+                book,
+                book,
+                book,
+                _COMPENDIUM_REF_THRESHOLD,
+            ),
         ).fetchall()
 
         interpretations: list[dict[str, Any]] = []
         bylaws: list[dict[str, Any]] = []
+        seen_interp: set[str] = set()
+        seen_bylaw: set[str] = set()
         for row in rows:
+            raw_body = row["body"] or ""
             item = {
                 "section_id": row["section_id"],
                 "doc_id": row["doc_id"],
@@ -286,7 +344,8 @@ class RulesSearchEngine:
                 "title": row["title"],
                 "doc_title": row["doc_title"],
                 "article_ref": row["article_ref"],
-                "body": row["body"],
+                "body": _truncate_snippet(raw_body, _LINKED_BODY_MAX_CHARS),
+                "truncated": len(raw_body) > _LINKED_BODY_MAX_CHARS,
                 "version_date": row["version_date"],
                 "page_start": row["page_start"],
                 "page_end": row["page_end"],
@@ -294,8 +353,14 @@ class RulesSearchEngine:
                 "relation_type": row["relation_type"],
             }
             if row["category"] == "interpretation":
-                interpretations.append(item)
-            else:
+                if (
+                    row["section_id"] not in seen_interp
+                    and len(interpretations) < _LINKED_MAX_ITEMS
+                ):
+                    seen_interp.add(row["section_id"])
+                    interpretations.append(item)
+            elif row["section_id"] not in seen_bylaw and len(bylaws) < _LINKED_MAX_ITEMS:
+                seen_bylaw.add(row["section_id"])
                 bylaws.append(item)
         return interpretations, bylaws
 
@@ -572,7 +637,10 @@ class RulesSearchEngine:
                 JOIN documents d ON d.doc_id = s.doc_id
                 WHERE {' AND '.join(clauses)} AND s.article_ref = ?
                 ORDER BY CASE WHEN s.category = 'rulebook' THEN 0 ELSE 1 END,
-                         d.version_date DESC, s.order_index
+                         CASE WHEN s.title LIKE '%....%' THEN 1 ELSE 0 END,
+                         d.version_date DESC,
+                         length(s.body) DESC,
+                         s.order_index
                 LIMIT 1
             """
             exact_row = conn.execute(exact_sql, [*params, norm_ref]).fetchone()

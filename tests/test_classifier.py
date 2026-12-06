@@ -249,3 +249,34 @@ def test_classify_discovered_documents_computes_corpus_version() -> None:
     assert classified[0].status == "historical"
     assert classified[1].status == "active"
     assert classified[2].parse_status == "unsupported_format"
+
+
+def test_classify_no_longer_in_effect_and_historical_bylaw_periods() -> None:
+    docs = [
+        _make_doc(
+            doc_id="interp-old",
+            title="NO LONGER IN EFFECT - Barebow Vibration Dampening",
+            source_path="Interpretations/English",
+        ),
+        _make_doc(
+            doc_id="bylaw-2013",
+            title="Antidoping Code",
+            source_path="Bylaws/English/2013-2015",
+        ),
+        _make_doc(
+            doc_id="bylaw-2019",
+            title="8.12.2019 EB 14 - Appendix 4 - Effective 15 Jan 2020",
+            source_path="Bylaws/English/2019-2021",
+        ),
+        _make_doc(
+            doc_id="bylaw-2023",
+            title="01-FRA-Bylaw-Run-Archery",
+            source_path="Bylaws/English/2023-2025",
+        ),
+    ]
+    _, classified = classify_discovered_documents(docs)
+    by_id = {c.discovered.doc_id: c for c in classified}
+    assert by_id["interp-old"].status == "inactive"
+    assert by_id["bylaw-2013"].status == "historical"
+    assert by_id["bylaw-2019"].status == "historical"
+    assert by_id["bylaw-2023"].status == "active"

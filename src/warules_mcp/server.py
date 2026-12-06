@@ -31,7 +31,10 @@ SERVER_INSTRUCTIONS = (
     "status (active/historical/inactive), corpus_version date, language, and source_url, and "
     "explicitly clarify that the binding World Archery text is in English.\n"
     "4. For any specific article lookup, verify linked active Interpretations and Bylaws "
-    "returned by get_article or search_interpretations before giving a ruling."
+    "returned by get_article or search_interpretations before giving a ruling. Note that some "
+    "older active Interpretations predate World Archery article renumberings (especially in Book "
+    "4), so verify topic alignment with the current article text before citing an older "
+    "interpretation on a renumbered clause."
 )
 
 

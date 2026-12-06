@@ -408,6 +408,252 @@ def test_get_article_not_found_and_language_errors(tmp_data_dirs: dict[str, Path
     assert {d["doc_id"] for d in listed_all["documents"]} == {"interp-2026-1", "rfeta-1792"}
 
 
+def test_get_article_prefers_full_body_and_tightens_linked_items(
+    tmp_data_dirs: dict[str, Path],
+) -> None:
+    data_dir = tmp_data_dirs["root"] / "data"
+    parsed_dir = data_dir / "parsed"
+
+    book3 = ParsedDocument(
+        doc_id="book3-2026",
+        title="EN-Book_3_-_2026-08-15_Version",
+        language="en",
+        category="rulebook",
+        status="active",
+        book="3",
+        version_date="2026-08-15",
+        source_dir_id="47",
+        source_path="Rules/Rule_Book_versions/2026-08-15/EN",
+        source_url="https://extranet.worldarchery.sport/documents/?id=7778",
+        file_ext="pdf",
+        page_count=40,
+        sections=[
+            ParsedSection(
+                section_id="book3-2026#toc13.3",
+                doc_id="book3-2026",
+                language="en",
+                category="rulebook",
+                status="active",
+                book="3",
+                article_ref="13.3",
+                title="LOSING THE SCORE OF AN ARROW: ................................. 27",
+                body="13.3. LOSING THE SCORE OF AN ARROW: ................................. 27",
+                page_start=2,
+                page_end=2,
+                order_index=0,
+            ),
+            ParsedSection(
+                section_id="book3-2026#0149",
+                doc_id="book3-2026",
+                language="en",
+                category="rulebook",
+                status="active",
+                book="3",
+                chapter="Chapter 13",
+                article_ref="13.3",
+                title="Losing the Score of an Arrow:",
+                body="Full rule text for losing the score of an arrow in competition.",
+                page_start=29,
+                page_end=30,
+                order_index=1,
+            ),
+            ParsedSection(
+                section_id="book3-2026#22.2.3",
+                doc_id="book3-2026",
+                language="en",
+                category="rulebook",
+                status="active",
+                book="3",
+                chapter="Chapter 22",
+                article_ref="22.2.3",
+                title="Scoring extra arrows",
+                body="Only the lowest value arrows shall be scored.",
+                page_start=32,
+                page_end=32,
+                order_index=2,
+            ),
+        ],
+    )
+
+    compendium_bylaw = ParsedDocument(
+        doc_id="bylaw-compendium",
+        title="Antidoping Code Compendium",
+        language="en",
+        category="bylaw",
+        status="active",
+        book=None,
+        version_date="2025-01-01",
+        source_dir_id="66",
+        source_path="Rules/Bylaws/English/2023-2025",
+        source_url="https://extranet.worldarchery.sport/documents/?id=1255",
+        file_ext="pdf",
+        page_count=50,
+        sections=[
+            ParsedSection(
+                section_id="bylaw-compendium#0",
+                doc_id="bylaw-compendium",
+                language="en",
+                category="bylaw",
+                status="active",
+                book=None,
+                title="Antidoping Code Compendium",
+                body="Unrelated code " + ("x " * 1000),
+                page_start=1,
+                page_end=50,
+                referenced_articles=["22.2.3"] + [f"99.{i}" for i in range(1, 27)],
+                order_index=0,
+            ),
+        ],
+    )
+
+    wrong_book_interp = ParsedDocument(
+        doc_id="interp-book4-only",
+        title="Book 4 Equipment Only",
+        language="en",
+        category="interpretation",
+        status="active",
+        book=None,
+        version_date="2024-01-01",
+        source_dir_id="48",
+        source_path="Rules/Interpretations/English",
+        source_url="https://extranet.worldarchery.sport/documents/?id=8001",
+        file_ext="pdf",
+        page_count=1,
+        sections=[
+            ParsedSection(
+                section_id="interp-book4-only#0",
+                doc_id="interp-book4-only",
+                language="en",
+                category="interpretation",
+                status="active",
+                book=None,
+                title="Book 4 Equipment Only",
+                body="Under Book 4 and Art. 22.2.3 specifically.",
+                page_start=1,
+                page_end=1,
+                referenced_articles=["Book 4, 1.1", "22.2.3"],
+                order_index=0,
+            ),
+        ],
+    )
+
+    parent_only_interp = ParsedDocument(
+        doc_id="interp-parent-22-2",
+        title="Parent 22.2 Sight Ruling",
+        language="en",
+        category="interpretation",
+        status="active",
+        book=None,
+        version_date="2024-05-01",
+        source_dir_id="48",
+        source_path="Rules/Interpretations/English",
+        source_url="https://extranet.worldarchery.sport/documents/?id=8002",
+        file_ext="pdf",
+        page_count=1,
+        sections=[
+            ParsedSection(
+                section_id="interp-parent-22-2#0",
+                doc_id="interp-parent-22-2",
+                language="en",
+                category="interpretation",
+                status="active",
+                book=None,
+                title="Parent 22.2 Sight Ruling",
+                body="Ruling strictly for Art. 22.2.",
+                page_start=1,
+                page_end=1,
+                referenced_articles=["Book 3, 22.2"],
+                order_index=0,
+            ),
+        ],
+    )
+
+    many_matching_interps = [
+        ParsedDocument(
+            doc_id=f"interp-match-{i:02d}",
+            title=f"Matching Interp {i:02d}",
+            language="en",
+            category="interpretation",
+            status="active",
+            book=None,
+            version_date=f"2025-01-{i + 1:02d}",
+            source_dir_id="48",
+            source_path="Rules/Interpretations/English",
+            source_url=f"https://extranet.worldarchery.sport/documents/?id={9000 + i}",
+            file_ext="pdf",
+            page_count=1,
+            sections=[
+                ParsedSection(
+                    section_id=f"interp-match-{i:02d}#0",
+                    doc_id=f"interp-match-{i:02d}",
+                    language="en",
+                    category="interpretation",
+                    status="active",
+                    book=None,
+                    title=f"Matching Interp {i:02d}",
+                    body="Long ruling body " + ("detail " * 250),
+                    page_start=1,
+                    page_end=1,
+                    referenced_articles=["Book 3, 22.2.3"],
+                    order_index=0,
+                ),
+            ],
+        )
+        for i in range(12)
+    ]
+
+    all_docs = [
+        book3,
+        compendium_bylaw,
+        wrong_book_interp,
+        parent_only_interp,
+        *many_matching_interps,
+    ]
+    entries = []
+    for d in all_docs:
+        rel = save_parsed_document(d, parsed_dir)
+        entries.append(
+            ManifestEntry(
+                doc_id=d.doc_id,
+                title=d.title,
+                language=d.language,
+                category=d.category,
+                status=d.status,
+                book=d.book,
+                version_date=d.version_date,
+                source_url=d.source_url,
+                file_ext=d.file_ext,
+                parsed_path=rel,
+                parse_status="parsed",
+                section_count=len(d.sections),
+            )
+        )
+    save_manifest(
+        Manifest(
+            corpus_version="2026-08-15",
+            latest_rulebook_version="2026-08-15",
+            documents=entries,
+        ),
+        data_dir / "manifest.json",
+    )
+
+    engine = RulesSearchEngine(data_dir)
+    art_13 = engine.get_article("13.3", book="3")
+    assert art_13["article"]["section_id"] == "book3-2026#0149"
+    assert art_13["article"]["page_start"] == 29
+
+    art_22 = engine.get_article("22.2.3", book="3")
+    linked_ids = {item["doc_id"] for item in art_22["linked_interpretations"]}
+    bylaw_ids = {item["doc_id"] for item in art_22["linked_bylaws"]}
+    assert "bylaw-compendium" not in bylaw_ids
+    assert "interp-book4-only" not in linked_ids
+    assert "interp-parent-22-2" not in linked_ids
+    assert len(art_22["linked_interpretations"]) == 10
+    for item in art_22["linked_interpretations"]:
+        assert len(item["body"]) <= 1200
+        assert item["truncated"] is True
+
+
 def test_search_rules_spanish_glossary_and_active_filtering(
     tmp_data_dirs: dict[str, Path],
 ) -> None:

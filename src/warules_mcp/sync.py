@@ -382,21 +382,39 @@ def reparse_local(data_dir: Path) -> dict[str, object]:
     parsed_root.mkdir(parents=True, exist_ok=True)
 
     manifest = load_manifest(manifest_path)
+    latest_bylaw_period = max(
+        (e.period for e in manifest.documents if e.category == "bylaw" and e.period),
+        default=None,
+    )
     updated_entries: list[ManifestEntry] = []
     reparsed_count = 0
     missing_raw_count = 0
     error_count = 0
 
     for entry in manifest.documents:
+        resolved_status = entry.status
+        title_lower = entry.title.lower()
+        if entry.category == "interpretation" and (
+            "inactive" in title_lower or "no longer in effect" in title_lower
+        ):
+            resolved_status = "inactive"
+        elif (
+            entry.category == "bylaw"
+            and latest_bylaw_period is not None
+            and entry.period is not None
+            and entry.period < latest_bylaw_period
+        ):
+            resolved_status = "historical"
+
         if entry.parse_status not in {"parsed", "scanned_no_text"}:
-            updated_entries.append(entry)
+            updated_entries.append(entry.model_copy(update={"status": resolved_status}))
             continue
 
         file_ext = entry.file_ext or "pdf"
         raw_path = raw_root / f"{entry.doc_id}.{file_ext}"
         if not raw_path.exists():
             missing_raw_count += 1
-            updated_entries.append(entry)
+            updated_entries.append(entry.model_copy(update={"status": resolved_status}))
             continue
 
         source_dir_id = ""
@@ -414,12 +432,12 @@ def reparse_local(data_dir: Path) -> dict[str, object]:
             title=entry.title,
             language=entry.language,
             category=entry.category,
-            status=entry.status,
+            status=resolved_status,
             book=entry.book,
         )
         if parse_result.parse_status == "error":
             error_count += 1
-            updated_entries.append(entry)
+            updated_entries.append(entry.model_copy(update={"status": resolved_status}))
             continue
 
         resolved_title = _enrich_rfeta_title(
@@ -434,7 +452,7 @@ def reparse_local(data_dir: Path) -> dict[str, object]:
             title=resolved_title,
             language=entry.language,
             category=entry.category,
-            status=entry.status,
+            status=resolved_status,
             book=entry.book,
             version_date=entry.version_date,
             period=entry.period,
@@ -457,7 +475,7 @@ def reparse_local(data_dir: Path) -> dict[str, object]:
                 title=resolved_title,
                 language=entry.language,
                 category=entry.category,
-                status=entry.status,
+                status=resolved_status,
                 book=entry.book,
                 version_date=entry.version_date,
                 period=entry.period,

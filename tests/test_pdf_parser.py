@@ -335,3 +335,40 @@ def test_parse_rfeta_regulation_segments_spanish_headings(tmp_path: Path) -> Non
         "Artículo 2. Inscripciones",
         "ANEXO I. CATEGORÍAS",
     ]
+
+
+def test_parse_rulebook_skips_toc_dot_leader_lines(tmp_path: Path) -> None:
+    pdf_path = tmp_path / "toc_rulebook.pdf"
+    doc = pymupdf.open()
+
+    p1 = doc.new_page()
+    p1.insert_text((50, 50), "TABLE OF CONTENTS")
+    p1.insert_text((50, 80), "Chapter 13 Shooting " + ("." * 40) + " 25")
+    p1.insert_text((50, 105), "13.3. LOSING THE SCORE OF AN ARROW: " + ("." * 40) + " 27")
+
+    p2 = doc.new_page()
+    p2.insert_text((50, 50), "Chapter 13 Shooting")
+    p2.insert_text((50, 80), "13.3 Losing the Score of an Arrow:")
+    p2.insert_text((50, 105), "An arrow leaves the bow accidentally and may lose its score.")
+
+    doc.save(pdf_path)
+    doc.close()
+
+    result = parse_pdf_file(
+        pdf_path=pdf_path,
+        doc_id="extranet-7778",
+        title="EN-Book_3_-_2026-08_15_Version",
+        language="en",
+        category="rulebook",
+        status="active",
+        book="3",
+    )
+
+    assert result.parse_status == "parsed"
+    matching = [s for s in result.sections if s.article_ref == "13.3"]
+    assert len(matching) == 1
+    assert matching[0].section_id == "extranet-7778#13.3"
+    assert matching[0].page_start == 2
+    assert "leaves the bow accidentally" in matching[0].body
+    assert "...." not in matching[0].title
+    assert all("...." not in s.body for s in result.sections)

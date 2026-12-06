@@ -147,9 +147,22 @@ def detect_latest_rulebook_version(docs: Sequence[DiscoveredDocument]) -> str | 
     return max(versions) if versions else None
 
 
+def detect_latest_bylaw_period(docs: Sequence[DiscoveredDocument]) -> str | None:
+    """Return the maximum YYYY-YYYY period among discovered bylaw paths."""
+    periods: list[str] = []
+    for doc in docs:
+        if "bylaws" not in doc.source_path.lower():
+            continue
+        period = _extract_period(doc.source_path)
+        if period is not None:
+            periods.append(period)
+    return max(periods) if periods else None
+
+
 def classify_document(
     doc: DiscoveredDocument,
     latest_rulebook_version: str | None,
+    latest_bylaw_period: str | None = None,
 ) -> ClassifiedDocument:
     """Classify a single DiscoveredDocument into domain category, status, and metadata."""
     language = _resolve_language(doc)
@@ -210,7 +223,10 @@ def classify_document(
 
     if "interpretations" in path_lower:
         is_inactive = (
-            "inactive" in title_lower or "inactive" in url_lower or "inactive" in path_lower
+            "inactive" in title_lower
+            or "no longer in effect" in title_lower
+            or "inactive" in url_lower
+            or "inactive" in path_lower
         )
         interp_status: DocumentStatus = "inactive" if is_inactive else "active"
         version_date = _extract_date_from_text(doc.title) or _extract_date_from_text(url_filename)
@@ -224,13 +240,23 @@ def classify_document(
         )
 
     if "bylaws" in path_lower:
+        period = _extract_period(doc.source_path)
+        bylaw_status: DocumentStatus = (
+            "historical"
+            if (
+                latest_bylaw_period is not None
+                and period is not None
+                and period < latest_bylaw_period
+            )
+            else "active"
+        )
         return ClassifiedDocument(
             discovered=doc,
             language=language,
             category="bylaw",
-            status="active",
+            status=bylaw_status,
             version_date=_extract_date_from_text(doc.title),
-            period=_extract_period(doc.source_path),
+            period=period,
         )
 
     if "policies" in path_lower:
@@ -265,5 +291,8 @@ def classify_discovered_documents(
 ) -> tuple[str | None, list[ClassifiedDocument]]:
     """Compute corpus_version and classify all discovered documents."""
     corpus_version = detect_latest_rulebook_version(docs)
-    classified = [classify_document(doc, corpus_version) for doc in docs]
+    latest_bylaw_period = detect_latest_bylaw_period(docs)
+    classified = [
+        classify_document(doc, corpus_version, latest_bylaw_period) for doc in docs
+    ]
     return corpus_version, classified
