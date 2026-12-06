@@ -7,14 +7,27 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 import httpx
+import pymupdf
 from pydantic import BaseModel
 
 from warules_mcp.classifier import ClassifiedDocument, classify_discovered_documents
 from warules_mcp.crawler import DEFAULT_BASE_URL, DEFAULT_ROOT_DIR_ID, crawl_extranet
 from warules_mcp.index_builder import build_index
-from warules_mcp.models import Manifest, ManifestEntry, ParsedDocument, ParseStatus
+from warules_mcp.models import (
+    Manifest,
+    ManifestEntry,
+    ParsedDocument,
+    ParsedSection,
+    ParseStatus,
+)
 from warules_mcp.pdf_parser import parse_pdf_file
-from warules_mcp.storage import load_manifest, save_manifest, save_parsed_document
+from warules_mcp.rfeta_crawler import crawl_rfeta_interpretations, extract_rfeta_concept
+from warules_mcp.storage import (
+    load_manifest,
+    load_parsed_document,
+    save_manifest,
+    save_parsed_document,
+)
 
 
 class SyncSummary(BaseModel):
@@ -78,12 +91,44 @@ def _make_manifest_entry(
     )
 
 
+def _enrich_rfeta_title(
+    doc_id: str,
+    raw_title: str,
+    sections: list[ParsedSection],
+    *,
+    raw_path: Path | None = None,
+) -> str:
+    """Enrich bare RFETA interpretation codes like '24 FEB 01' with their Concepto."""
+    if not doc_id.startswith("rfeta-") or " - " in raw_title or " — " in raw_title:
+        return raw_title
+
+    sample_text = ""
+    if raw_path is not None and raw_path.exists():
+        try:
+            with pymupdf.open(raw_path) as pdf_doc:
+                if pdf_doc.page_count > 0:
+                    sample_text = str(pdf_doc[0].get_text("text"))
+        except Exception:
+            sample_text = ""
+    if not sample_text:
+        sample_text = "\n".join(f"{sec.title}\n{sec.body}" for sec in sections[:2])
+
+    concept = extract_rfeta_concept(sample_text)
+    if not concept or "|" in concept:
+        return raw_title
+    enriched = f"{raw_title} — {concept}"
+    if sections and sections[0].title == raw_title:
+        sections[0].title = enriched
+    return enriched
+
+
 async def _sync_with_client(
     http_client: httpx.AsyncClient,
     *,
     data_dir: Path,
     latest_only: bool,
     force: bool,
+    include_rfeta_es: bool,
     root_dir_id: str,
     base_url: str,
 ) -> SyncSummary:
@@ -113,6 +158,13 @@ async def _sync_with_client(
     included = [
         item for item in classified if _should_include(item, corpus_version, latest_only)
     ]
+    rfeta_items = (
+        await crawl_rfeta_interpretations(client=http_client)
+        if include_rfeta_es
+        else []
+    )
+    included.extend(rfeta_items)
+    total_discovered = len(crawl.documents) + len(rfeta_items)
 
     entries: list[ManifestEntry] = []
     downloaded_count = 0
@@ -181,8 +233,18 @@ async def _sync_with_client(
             and (parsed_root / prev_entry.parsed_path).exists()
         ):
             entries.append(
-                _make_manifest_entry(
-                    item,
+                ManifestEntry(
+                    doc_id=disc.doc_id,
+                    title=prev_entry.title,
+                    language=item.language,
+                    category=item.category,
+                    status=item.status,
+                    book=item.book,
+                    version_date=item.version_date,
+                    period=item.period,
+                    uploaded_at=disc.uploaded_at,
+                    source_url=disc.source_url,
+                    file_ext=disc.file_ext,
                     sha256=sha256,
                     parsed_path=prev_entry.parsed_path,
                     parse_status=prev_entry.parse_status,
@@ -214,9 +276,12 @@ async def _sync_with_client(
             )
             continue
 
+        resolved_title = _enrich_rfeta_title(
+            disc.doc_id, disc.title, parse_result.sections, raw_path=raw_path
+        )
         parsed_doc = ParsedDocument(
             doc_id=disc.doc_id,
-            title=disc.title,
+            title=resolved_title,
             language=item.language,
             category=item.category,
             status=item.status,
@@ -236,8 +301,18 @@ async def _sync_with_client(
         )
         relpath = save_parsed_document(parsed_doc, parsed_root)
         entries.append(
-            _make_manifest_entry(
-                item,
+            ManifestEntry(
+                doc_id=disc.doc_id,
+                title=resolved_title,
+                language=item.language,
+                category=item.category,
+                status=item.status,
+                book=item.book,
+                version_date=item.version_date,
+                period=item.period,
+                uploaded_at=disc.uploaded_at,
+                source_url=disc.source_url,
+                file_ext=disc.file_ext,
                 sha256=sha256,
                 parsed_path=relpath,
                 parse_status=parse_result.parse_status,
@@ -246,13 +321,16 @@ async def _sync_with_client(
         )
 
     available_languages = sorted({entry.language for entry in entries}) or ["en"]
+    detected_upstream = sorted(
+        {*crawl.detected_languages_upstream, *(["es"] if rfeta_items else [])}
+    )
     manifest = Manifest(
         source_root_url=f"{base_url}?dir={root_dir_id}",
         corpus_version=corpus_version,
         latest_rulebook_version=corpus_version,
         default_language="en",
         available_languages=available_languages,
-        detected_languages_upstream=crawl.detected_languages_upstream,
+        detected_languages_upstream=detected_upstream,
         last_synced_at=datetime.now(UTC).isoformat(),
         documents=entries,
     )
@@ -261,7 +339,7 @@ async def _sync_with_client(
 
     return SyncSummary(
         corpus_version=corpus_version,
-        total_discovered=len(crawl.documents),
+        total_discovered=total_discovered,
         processed_count=len(included),
         downloaded_count=downloaded_count,
         skipped_count=skipped_count,
@@ -272,10 +350,123 @@ async def _sync_with_client(
     )
 
 
+def reparse_local(data_dir: Path) -> dict[str, object]:
+    """Re-parse all locally cached PDFs under data/raw/ and rebuild SQLite index."""
+    data_dir = Path(data_dir)
+    manifest_path = data_dir / "manifest.json"
+    if not manifest_path.exists():
+        raise FileNotFoundError(f"Manifest not found: {manifest_path}")
+
+    raw_root = data_dir / "raw"
+    parsed_root = data_dir / "parsed"
+    parsed_root.mkdir(parents=True, exist_ok=True)
+
+    manifest = load_manifest(manifest_path)
+    updated_entries: list[ManifestEntry] = []
+    reparsed_count = 0
+    missing_raw_count = 0
+    error_count = 0
+
+    for entry in manifest.documents:
+        if entry.parse_status not in {"parsed", "scanned_no_text"}:
+            updated_entries.append(entry)
+            continue
+
+        file_ext = entry.file_ext or "pdf"
+        raw_path = raw_root / f"{entry.doc_id}.{file_ext}"
+        if not raw_path.exists():
+            missing_raw_count += 1
+            updated_entries.append(entry)
+            continue
+
+        source_dir_id = ""
+        source_path = ""
+        if entry.parsed_path:
+            existing_json = parsed_root / entry.parsed_path
+            if existing_json.exists():
+                prev_doc = load_parsed_document(existing_json)
+                source_dir_id = prev_doc.source_dir_id
+                source_path = prev_doc.source_path
+
+        parse_result = parse_pdf_file(
+            pdf_path=raw_path,
+            doc_id=entry.doc_id,
+            title=entry.title,
+            language=entry.language,
+            category=entry.category,
+            status=entry.status,
+            book=entry.book,
+        )
+        if parse_result.parse_status == "error":
+            error_count += 1
+            updated_entries.append(entry)
+            continue
+
+        resolved_title = _enrich_rfeta_title(
+            entry.doc_id, entry.title, parse_result.sections, raw_path=raw_path
+        )
+        parsed_doc = ParsedDocument(
+            doc_id=entry.doc_id,
+            title=resolved_title,
+            language=entry.language,
+            category=entry.category,
+            status=entry.status,
+            book=entry.book,
+            version_date=entry.version_date,
+            period=entry.period,
+            uploaded_at=entry.uploaded_at,
+            source_dir_id=source_dir_id,
+            source_path=source_path,
+            source_url=entry.source_url,
+            file_ext=entry.file_ext,
+            sha256=entry.sha256,
+            parse_status=parse_result.parse_status,
+            parse_error=parse_result.parse_error,
+            page_count=parse_result.page_count,
+            sections=parse_result.sections,
+        )
+        relpath = save_parsed_document(parsed_doc, parsed_root)
+        reparsed_count += 1
+        updated_entries.append(
+            ManifestEntry(
+                doc_id=entry.doc_id,
+                title=resolved_title,
+                language=entry.language,
+                category=entry.category,
+                status=entry.status,
+                book=entry.book,
+                version_date=entry.version_date,
+                period=entry.period,
+                uploaded_at=entry.uploaded_at,
+                source_url=entry.source_url,
+                file_ext=entry.file_ext,
+                sha256=entry.sha256,
+                parsed_path=relpath,
+                parse_status=parse_result.parse_status,
+                section_count=len(parse_result.sections),
+            )
+        )
+
+    manifest.documents = updated_entries
+    manifest.available_languages = sorted({e.language for e in updated_entries}) or ["en"]
+    save_manifest(manifest, manifest_path)
+    db_path = build_index(data_dir)
+    return {
+        "corpus_version": manifest.corpus_version,
+        "total_documents": len(updated_entries),
+        "reparsed_count": reparsed_count,
+        "missing_raw_count": missing_raw_count,
+        "error_count": error_count,
+        "manifest_path": str(manifest_path),
+        "db_path": str(db_path),
+    }
+
+
 async def sync_rules(
     data_dir: Path,
     latest_only: bool = True,
     force: bool = False,
+    include_rfeta_es: bool = False,
     root_dir_id: str = DEFAULT_ROOT_DIR_ID,
     base_url: str = DEFAULT_BASE_URL,
     client: httpx.AsyncClient | None = None,
@@ -288,16 +479,22 @@ async def sync_rules(
             data_dir=data_dir,
             latest_only=latest_only,
             force=force,
+            include_rfeta_es=include_rfeta_es,
             root_dir_id=root_dir_id,
             base_url=base_url,
         )
 
-    async with httpx.AsyncClient(follow_redirects=True, timeout=30.0) as owned_client:
+    async with httpx.AsyncClient(
+        follow_redirects=True,
+        timeout=30.0,
+        headers={"User-Agent": "Mozilla/5.0 (compatible; warules-mcp/0.1)"},
+    ) as owned_client:
         return await _sync_with_client(
             owned_client,
             data_dir=data_dir,
             latest_only=latest_only,
             force=force,
+            include_rfeta_es=include_rfeta_es,
             root_dir_id=root_dir_id,
             base_url=base_url,
         )

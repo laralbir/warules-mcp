@@ -93,3 +93,20 @@ def test_extract_referenced_article_strings_compatible_with_models() -> None:
     assert strings == ["Book 3, 11.4.2.1", "Book 5.1, 3.2", "22.1"]
     parsed = [parse_book_and_article(item) for item in strings]
     assert parsed == [("3", "11.4.2.1"), ("5.1", "3.2"), (None, "22.1")]
+
+
+def test_extract_spanish_and_chapter_or_appendix_cross_references() -> None:
+    text = (
+        "Edición 21.11, versión 2.1, pág. 3.4: "
+        "Libro 3, Capítulo 11, Artículo 11.3.3; "
+        "Libro3, App. 2, Art. 3.3; "
+        "Book 3, Chapter 11, Article 11.3.3; "
+        "Artículo 22.3.6.1 y Artº 5.3.1.2."
+    )
+    refs = extract_cross_references(text, source_category="interpretation")
+    assert refs == [
+        CrossRef(target_book="3", target_article_ref="11.3.3", relation_type="interprets"),
+        CrossRef(target_book="3", target_article_ref="3.3", relation_type="interprets"),
+        CrossRef(target_book=None, target_article_ref="22.3.6.1", relation_type="interprets"),
+        CrossRef(target_book=None, target_article_ref="5.3.1.2", relation_type="interprets"),
+    ]

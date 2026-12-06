@@ -260,7 +260,46 @@ def _seed_full_corpus(data_dir: Path) -> None:
         ],
     )
 
-    docs = [book3_active, book3_hist, book3_diff, interp_active, interp_inactive, bylaw_active]
+    interp_es = ParsedDocument(
+        doc_id="rfeta-1792",
+        title="23 DEC 06 — CAMUFLAJE",
+        language="es",
+        category="interpretation",
+        status="active",
+        book=None,
+        version_date="2023-12-19",
+        source_dir_id="rfeta-ano-2023",
+        source_path="RFETA/Reglas_de_Tiro/Interpretaciones/ano-2023",
+        source_url="https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2023/1792-23-dec-06/file",
+        file_ext="pdf",
+        page_count=2,
+        sections=[
+            ParsedSection(
+                section_id="rfeta-1792#0000",
+                doc_id="rfeta-1792",
+                language="es",
+                category="interpretation",
+                status="active",
+                book=None,
+                title="23 DEC 06 — CAMUFLAJE",
+                body="Libro 3, Capítulo 11, Artículo 11.4.2.1 sobre camuflaje y arco desnudo.",
+                page_start=1,
+                page_end=2,
+                referenced_articles=["Book 3, 11.4.2.1"],
+                order_index=0,
+            ),
+        ],
+    )
+
+    docs = [
+        book3_active,
+        book3_hist,
+        book3_diff,
+        interp_active,
+        interp_inactive,
+        bylaw_active,
+        interp_es,
+    ]
     entries = []
     for d in docs:
         rel = save_parsed_document(d, parsed_dir)
@@ -286,8 +325,8 @@ def _seed_full_corpus(data_dir: Path) -> None:
         corpus_version="2026-08-15",
         latest_rulebook_version="2026-08-15",
         default_language="en",
-        available_languages=["en"],
-        detected_languages_upstream=["en", "fr"],
+        available_languages=["en", "es"],
+        detected_languages_upstream=["en", "es", "fr"],
         last_synced_at="2026-12-06T12:00:00Z",
         documents=entries,
     )
@@ -311,13 +350,13 @@ def test_get_corpus_info_returns_counts_and_metadata(tmp_data_dirs: dict[str, Pa
     assert info["latest_rulebook_version"] == "2026-08-15"
     assert info["corpus_language"] == "en"
     assert info["default_language"] == "en"
-    assert info["available_languages"] == ["en"]
-    assert info["detected_languages_upstream"] == ["en", "fr"]
+    assert info["available_languages"] == ["en", "es"]
+    assert info["detected_languages_upstream"] == ["en", "es", "fr"]
     assert info["search_mode"] == "hybrid_lexical"
     assert "official_language_notice" in info
     assert info["counts_by_category"]["rulebook"] == 2
     assert info["counts_by_category"]["rulebook_diff"] == 1
-    assert info["counts_by_category"]["interpretation"] == 2
+    assert info["counts_by_category"]["interpretation"] == 3
     assert info["counts_by_category"]["bylaw"] == 1
 
 
@@ -332,7 +371,7 @@ def test_get_article_returns_full_text_children_and_active_links(
 
     assert res["corpus_version"] == "2026-08-15"
     assert res["corpus_language"] == "en"
-    assert res["available_languages"] == ["en"]
+    assert res["available_languages"] == ["en", "es"]
     assert "official_language_notice" in res
     assert res["article"]["article_ref"] == "11.4.2.1"
     # Full text must NOT be truncated
@@ -354,9 +393,19 @@ def test_get_article_not_found_and_language_errors(tmp_data_dirs: dict[str, Path
     not_found = engine.get_article("999.999")
     assert not_found["error_code"] == "ARTICLE_NOT_FOUND"
 
-    bad_lang = engine.search_rules("barebow", language="es")
+    bad_lang = engine.search_rules("barebow", language="de")
     assert bad_lang["error_code"] == "LANGUAGE_NOT_AVAILABLE"
-    assert bad_lang["available_languages"] == ["en"]
+    assert bad_lang["available_languages"] == ["en", "es"]
+
+    es_only = engine.search_rules("camuflaje", language="es")
+    assert [r["doc_id"] for r in es_only["results"]] == ["rfeta-1792"]
+    assert es_only["results"][0]["language"] == "es"
+
+    both_langs = engine.search_interpretations(article_ref="11.4.2.1", language="all")
+    assert {r["doc_id"] for r in both_langs["results"]} == {"interp-2026-1", "rfeta-1792"}
+
+    listed_all = engine.list_documents(category="interpretation", status="active", language="all")
+    assert {d["doc_id"] for d in listed_all["documents"]} == {"interp-2026-1", "rfeta-1792"}
 
 
 def test_search_rules_spanish_glossary_and_active_filtering(

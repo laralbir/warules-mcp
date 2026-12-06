@@ -23,9 +23,15 @@ def dump_deterministic_json(payload: dict[str, Any]) -> str:
     return json.dumps(payload, ensure_ascii=False, sort_keys=True, indent=2) + "\n"
 
 
+_MAX_BASE_SLUG_LEN = 120
+
+
 def parsed_document_relpath(doc: ParsedDocument) -> str:
     """Return canonical path relative to data/parsed/."""
     base_slug = slugify(doc.title)
+    if len(base_slug) > _MAX_BASE_SLUG_LEN:
+        trimmed = base_slug[:_MAX_BASE_SLUG_LEN]
+        base_slug = trimmed.rsplit("-", 1)[0] or trimmed
     if doc.version_date and doc.version_date not in base_slug:
         filename = f"{base_slug}-{doc.version_date}.json"
     elif doc.doc_id and slugify(doc.doc_id) not in base_slug:

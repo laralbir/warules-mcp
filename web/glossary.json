@@ -24,5 +24,8 @@
   "apelación": ["appeal", "jury"],
   "apelacion": ["appeal", "jury"],
   "reclamación": ["appeal", "jury"],
-  "reclamacion": ["appeal", "jury"]
+  "reclamacion": ["appeal", "jury"],
+  "camuflaje": ["camouflage", "camo"],
+  "taburete": ["stool"],
+  "amortiguador": ["damper", "dampener"]
 }

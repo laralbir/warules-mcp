@@ -18,9 +18,15 @@ DocumentCategory = Literal[
 DocumentStatus = Literal["active", "historical", "inactive", "reference"]
 ParseStatus = Literal["parsed", "scanned_no_text", "unsupported_format", "error"]
 
-_BOOK_RE = re.compile(r"\bBook\s+(?P<book>5\.1|[1-7])\b", re.IGNORECASE)
-_APPENDIX_RE = re.compile(r"^\s*(Appendix\s+\d+)\.?\s*$", re.IGNORECASE)
-_PREFIX_RE = re.compile(r"^\s*(?:Art(?:icle|\.)?|Rule)\s*", re.IGNORECASE)
+_BOOK_RE = re.compile(r"\b(?:Book|Libro)\s*(?P<book>5\.1|[1-7])\b", re.IGNORECASE)
+_APPENDIX_RE = re.compile(
+    r"^\s*(?:Appendix|Ap[eé]ndice|App\.?)\s*(\d+)\.?\s*$",
+    re.IGNORECASE,
+)
+_PREFIX_RE = re.compile(
+    r"^\s*(?:Art(?:icle|[ií]culo|\.|[º°])?|Rule|Regla)\s*",
+    re.IGNORECASE,
+)
 _NUMERIC_REF_RE = re.compile(r"\b(\d+(?:\.\d+){1,4})\b")
 
 
@@ -31,6 +37,7 @@ def normalize_article_ref(raw: str | None) -> str | None:
         "Art. 11.4.2.1." -> "11.4.2.1"
         "Article 22.1.1" -> "22.1.1"
         "Appendix 1." -> "Appendix 1"
+        "Apéndice 2" -> "Appendix 2"
     """
     if raw is None:
         return None
@@ -40,7 +47,7 @@ def normalize_article_ref(raw: str | None) -> str | None:
 
     app_match = _APPENDIX_RE.match(cleaned)
     if app_match:
-        num = app_match.group(1).split()[-1]
+        num = app_match.group(1)
         return f"Appendix {num}"
 
     cleaned = _PREFIX_RE.sub("", cleaned).strip().rstrip(".").strip()

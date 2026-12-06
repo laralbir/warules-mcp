@@ -148,3 +148,21 @@ def test_load_all_parsed_documents_and_slugify(tmp_data_dirs: dict[str, Path]) -
 
     docs = load_all_parsed_documents(parsed_root)
     assert [d.doc_id for d in docs] == ["extranet-10", "extranet-20"]
+
+
+def test_parsed_document_relpath_caps_very_long_titles() -> None:
+    long_title = "18 DEC 02 — " + ("DERECHO DEL JUEZ PARA PEDIR DESMONTAJE DE EQUIPO " * 8)
+    doc = _sample_doc("rfeta-918", "3").model_copy(
+        update={
+            "doc_id": "rfeta-918",
+            "title": long_title,
+            "language": "es",
+            "category": "interpretation",
+            "version_date": "2019-12-17",
+        }
+    )
+    relpath = parsed_document_relpath(doc)
+    filename = Path(relpath).name
+    assert relpath.startswith("es/interpretation/")
+    assert filename.endswith("-2019-12-17.json")
+    assert len(filename.encode("utf-8")) < 180

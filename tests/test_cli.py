@@ -72,11 +72,18 @@ def _seed_corpus(data_dir: Path) -> None:
 
 def test_parser_flags() -> None:
     parser = build_parser()
-    args_sync = parser.parse_args(["sync", "--all-history", "--force", "--data-dir", "/tmp/wa"])
+    args_sync = parser.parse_args(
+        ["sync", "--all-history", "--force", "--include-es", "--data-dir", "/tmp/wa"]
+    )
     assert args_sync.command == "sync"
     assert args_sync.all_history is True
     assert args_sync.force is True
+    assert args_sync.include_es is True
     assert args_sync.data_dir == Path("/tmp/wa")
+
+    args_reparse = parser.parse_args(["reparse", "--data-dir", "/tmp/wa"])
+    assert args_reparse.command == "reparse"
+    assert args_reparse.data_dir == Path("/tmp/wa")
 
     args_serve = parser.parse_args(
         ["serve", "--transport", "streamable-http", "--host", "0.0.0.0", "--port", "9090"]
@@ -142,13 +149,39 @@ def test_cli_sync_invokes_sync_rules(tmp_data_dirs: dict[str, Path], capsys: obj
         db_path=str(data_dir / "index" / "warules.db"),
     )
     with patch("warules_mcp.cli.sync_rules", new=AsyncMock(return_value=fake_summary)) as mocked:
-        rc = main(["sync", "--latest-only", "--force", "--data-dir", str(data_dir)])
+        rc = main(["sync", "--latest-only", "--force", "--include-es", "--data-dir", str(data_dir)])
     assert rc == 0
-    mocked.assert_awaited_once_with(data_dir=data_dir, latest_only=True, force=True)
+    mocked.assert_awaited_once_with(
+        data_dir=data_dir,
+        latest_only=True,
+        force=True,
+        include_rfeta_es=True,
+    )
     captured = capsys.readouterr()  # type: ignore[attr-defined]
     out = json.loads(captured.out)
     assert out["corpus_version"] == "2026-08-15"
     assert out["downloaded_count"] == 3
+
+
+def test_cli_reparse_invokes_reparse_local(
+    tmp_data_dirs: dict[str, Path], capsys: object
+) -> None:
+    data_dir = tmp_data_dirs["root"] / "data"
+    fake_res = {
+        "corpus_version": "2026-08-15",
+        "total_documents": 1,
+        "reparsed_count": 1,
+        "missing_raw_count": 0,
+        "error_count": 0,
+        "manifest_path": str(data_dir / "manifest.json"),
+        "db_path": str(data_dir / "index" / "warules.db"),
+    }
+    with patch("warules_mcp.cli.reparse_local", return_value=fake_res) as mocked:
+        rc = main(["reparse", "--data-dir", str(data_dir)])
+    assert rc == 0
+    mocked.assert_called_once_with(data_dir)
+    payload = json.loads(capsys.readouterr().out)  # type: ignore[attr-defined]
+    assert payload["reparsed_count"] == 1
 
 
 def test_cli_serve_invokes_run_server(tmp_data_dirs: dict[str, Path]) -> None:

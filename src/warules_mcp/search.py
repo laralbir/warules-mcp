@@ -24,7 +24,7 @@ OFFICIAL_LANGUAGE_NOTICE = (
 
 _SNIPPET_MAX_CHARS = 1200
 
-_BOOK_QUERY_RE = re.compile(r"\bBook\s+(?P<book>5\.1|[1-7])\b", re.IGNORECASE)
+_BOOK_QUERY_RE = re.compile(r"\b(?:Book|Libro)\s*(?P<book>5\.1|[1-7])\b", re.IGNORECASE)
 _ARTICLE_QUERY_RE = re.compile(r"\b(\d+(?:\.\d+){1,4})\b")
 _FTS_TOKEN_RE = re.compile(r"[0-9A-Za-zÀ-ÿ]+(?:[.\-][0-9A-Za-zÀ-ÿ]+)*")
 
@@ -56,6 +56,9 @@ _ES_EN_GLOSSARY: tuple[tuple[str, tuple[str, ...]], ...] = (
     ("apelacion", ("appeal", "jury")),
     ("reclamación", ("appeal", "jury")),
     ("reclamacion", ("appeal", "jury")),
+    ("camuflaje", ("camouflage", "camo")),
+    ("taburete", ("stool",)),
+    ("amortiguador", ("damper", "dampener")),
 )
 
 
@@ -195,6 +198,15 @@ class RulesSearchEngine:
             **self._traceability(meta, language),
         }
 
+    def _is_language_valid(self, meta: dict[str, Any], language: str) -> bool:
+        return language == "all" or language in meta["available_languages"]
+
+    def _language_clause(self, language: str, alias: str = "s") -> tuple[str | None, list[Any]]:
+        if language == "all":
+            return None, []
+        prefix = f"{alias}." if alias else ""
+        return f"{prefix}language = ?", [language]
+
     def _count_linked_interpretations(
         self,
         conn: sqlite3.Connection,
@@ -204,18 +216,20 @@ class RulesSearchEngine:
     ) -> int:
         if not article_ref:
             return 0
+        lang_sql, lang_params = self._language_clause(language, "cs")
+        lang_clause = f"AND {lang_sql}" if lang_sql else ""
         row = conn.execute(
-            """
+            f"""
             SELECT COUNT(DISTINCT cr.source_section_id)
             FROM cross_references cr
             JOIN sections cs ON cs.section_id = cr.source_section_id
             WHERE cs.category = 'interpretation'
               AND cs.status = 'active'
-              AND cs.language = ?
+              {lang_clause}
               AND (cr.target_article_ref = ? OR cr.target_article_ref LIKE ? || '.%')
               AND (? IS NULL OR cr.target_book IS NULL OR cr.target_book = ?)
             """,
-            (language, article_ref, article_ref, book, book),
+            (*lang_params, article_ref, article_ref, book, book),
         ).fetchone()
         return int(row[0]) if row else 0
 
@@ -226,11 +240,14 @@ class RulesSearchEngine:
         book: str | None,
         language: str,
     ) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+        lang_sql, lang_params = self._language_clause(language, "cs")
+        lang_clause = f"AND {lang_sql}" if lang_sql else ""
         rows = conn.execute(
-            """
+            f"""
             SELECT DISTINCT
                 cs.section_id,
                 cs.doc_id,
+                cs.language,
                 cs.category,
                 cs.title,
                 d.title AS doc_title,
@@ -246,7 +263,7 @@ class RulesSearchEngine:
             JOIN documents d ON d.doc_id = cs.doc_id
             WHERE cs.status = 'active'
               AND d.status = 'active'
-              AND cs.language = ?
+              {lang_clause}
               AND cs.category IN ('interpretation', 'bylaw')
               AND (
                     cr.target_article_ref = ?
@@ -256,7 +273,7 @@ class RulesSearchEngine:
               AND (? IS NULL OR cr.target_book IS NULL OR cr.target_book = ?)
             ORDER BY d.version_date DESC, cs.doc_id, cs.order_index
             """,
-            (language, article_ref, article_ref, article_ref, book, book),
+            (*lang_params, article_ref, article_ref, article_ref, book, book),
         ).fetchall()
 
         interpretations: list[dict[str, Any]] = []
@@ -265,6 +282,7 @@ class RulesSearchEngine:
             item = {
                 "section_id": row["section_id"],
                 "doc_id": row["doc_id"],
+                "language": row["language"],
                 "title": row["title"],
                 "doc_title": row["doc_title"],
                 "article_ref": row["article_ref"],
@@ -328,7 +346,7 @@ class RulesSearchEngine:
 
         try:
             meta = self._load_metadata(conn)
-            if language not in meta["available_languages"]:
+            if not self._is_language_valid(meta, language):
                 return self._language_error(meta, language)
             if not query or not query.strip():
                 return self._invalid_query_error(meta, "Query must not be empty.", language)
@@ -341,12 +359,17 @@ class RulesSearchEngine:
             if status == "active" and category is None:
                 exclude_categories = ("rulebook_diff", "form")
 
+            lang_sql, lang_params = self._language_clause(language, "s")
+
             # Layer 1: structural exact/prefix lookup on detected article references
             hint_book, detected_refs = _extract_structural_hints(query, book)
             exact_ids: list[str] = []
             if detected_refs:
-                filter_clauses = ["s.language = ?", "s.status = ?"]
-                params: list[Any] = [language, status]
+                filter_clauses = ["s.status = ?"]
+                params: list[Any] = [status]
+                if lang_sql is not None:
+                    filter_clauses.append(lang_sql)
+                    params.extend(lang_params)
                 if hint_book is not None:
                     filter_clauses.append("s.book = ?")
                     params.append(hint_book)
@@ -379,10 +402,12 @@ class RulesSearchEngine:
             if fts_query is not None:
                 fts_clauses = [
                     "sections_fts MATCH ?",
-                    "s.language = ?",
                     "s.status = ?",
                 ]
-                fts_params: list[Any] = [fts_query, language, status]
+                fts_params: list[Any] = [fts_query, status]
+                if lang_sql is not None:
+                    fts_clauses.append(lang_sql)
+                    fts_params.extend(lang_params)
                 if book is not None:
                     fts_clauses.append("s.book = ?")
                     fts_params.append(book)
@@ -450,7 +475,7 @@ class RulesSearchEngine:
                 placeholders = ", ".join("?" for _ in ordered_ids)
                 rows = conn.execute(
                     f"""
-                    SELECT s.section_id, s.doc_id, s.book, s.chapter, s.article_ref,
+                    SELECT s.section_id, s.doc_id, s.language, s.book, s.chapter, s.article_ref,
                            s.title, s.body, s.category, s.status, d.version_date,
                            s.page_start, s.page_end, d.source_url
                     FROM sections s
@@ -473,6 +498,7 @@ class RulesSearchEngine:
                     item: dict[str, Any] = {
                         "section_id": row["section_id"],
                         "doc_id": row["doc_id"],
+                        "language": row["language"],
                         "book": row["book"],
                         "chapter": row["chapter"],
                         "article_ref": row["article_ref"],
@@ -632,7 +658,7 @@ class RulesSearchEngine:
 
         try:
             meta = self._load_metadata(conn)
-            if language not in meta["available_languages"]:
+            if not self._is_language_valid(meta, language):
                 return self._language_error(meta, language)
             has_query = bool(query and query.strip())
             has_ref = bool(article_ref and article_ref.strip())
@@ -647,8 +673,12 @@ class RulesSearchEngine:
                     meta, "Parameter 'limit' must be between 1 and 25.", language
                 )
 
-            clauses = ["s.category = 'interpretation'", "s.language = ?"]
-            params: list[Any] = [language]
+            clauses = ["s.category = 'interpretation'"]
+            params: list[Any] = []
+            lang_sql, lang_params = self._language_clause(language, "s")
+            if lang_sql is not None:
+                clauses.append(lang_sql)
+                params.extend(lang_params)
             if not include_inactive:
                 clauses.append("s.status = 'active'")
             else:
@@ -679,7 +709,7 @@ class RulesSearchEngine:
                         meta, "Query has no searchable tokens.", language
                     )
                 sql = f"""
-                    SELECT s.section_id, s.doc_id, s.book, s.chapter, s.article_ref,
+                    SELECT s.section_id, s.doc_id, s.language, s.book, s.chapter, s.article_ref,
                            s.title, s.body, s.category, s.status, d.version_date,
                            s.page_start, s.page_end, d.source_url,
                            (-bm25(sections_fts, 0.0, 5.0, 3.0, 1.0)) AS score
@@ -693,7 +723,7 @@ class RulesSearchEngine:
                 rows = conn.execute(sql, [fts_query, *params, limit]).fetchall()
             else:
                 sql = f"""
-                    SELECT s.section_id, s.doc_id, s.book, s.chapter, s.article_ref,
+                    SELECT s.section_id, s.doc_id, s.language, s.book, s.chapter, s.article_ref,
                            s.title, s.body, s.category, s.status, d.version_date,
                            s.page_start, s.page_end, d.source_url,
                            1.0 AS score
@@ -710,6 +740,7 @@ class RulesSearchEngine:
                 {
                     "section_id": row["section_id"],
                     "doc_id": row["doc_id"],
+                    "language": row["language"],
                     "book": row["book"],
                     "chapter": row["chapter"],
                     "article_ref": row["article_ref"],
@@ -848,11 +879,15 @@ class RulesSearchEngine:
 
         try:
             meta = self._load_metadata(conn)
-            if language not in meta["available_languages"]:
+            if not self._is_language_valid(meta, language):
                 return self._language_error(meta, language)
 
-            clauses = ["language = ?"]
-            params: list[Any] = [language]
+            clauses: list[str] = []
+            params: list[Any] = []
+            lang_sql, lang_params = self._language_clause(language, "")
+            if lang_sql is not None:
+                clauses.append(lang_sql)
+                params.extend(lang_params)
             if category is not None:
                 clauses.append("category = ?")
                 params.append(category)
@@ -863,12 +898,13 @@ class RulesSearchEngine:
                 clauses.append("book = ?")
                 params.append(book)
 
+            where_sql = " AND ".join(clauses) if clauses else "1=1"
             rows = conn.execute(
                 f"""
-                SELECT doc_id, title, category, status, book,
+                SELECT doc_id, title, language, category, status, book,
                        version_date, uploaded_at, parse_status, source_url
                 FROM documents
-                WHERE {' AND '.join(clauses)}
+                WHERE {where_sql}
                 ORDER BY category, book, version_date DESC, doc_id
                 """,
                 params,
@@ -878,6 +914,7 @@ class RulesSearchEngine:
                 {
                     "doc_id": row["doc_id"],
                     "title": row["title"],
+                    "language": row["language"],
                     "category": row["category"],
                     "status": row["status"],
                     "book": row["book"],

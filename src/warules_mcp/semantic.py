@@ -104,7 +104,7 @@ def _search_via_sqlite_vec(
     excluded = set(exclude_categories)
     filtered: list[tuple[str, float]] = []
     for section_id, similarity, sec_lang, sec_book, sec_cat, sec_status in rows:
-        if sec_lang != language:
+        if language != "all" and sec_lang != language:
             continue
         if book is not None and sec_book != book:
             continue
@@ -153,8 +153,11 @@ def semantic_search_sections(
     if vec_hits is not None:
         return vec_hits
 
-    clauses = ["language = ?"]
-    params: list[object] = [language]
+    clauses: list[str] = []
+    params: list[object] = []
+    if language != "all":
+        clauses.append("language = ?")
+        params.append(language)
     if book is not None:
         clauses.append("book = ?")
         params.append(book)
@@ -169,7 +172,7 @@ def semantic_search_sections(
         clauses.append(f"category NOT IN ({placeholders})")
         params.extend(exclude_categories)
 
-    where_sql = " AND ".join(clauses)
+    where_sql = " AND ".join(clauses) if clauses else "1=1"
     rows = conn.execute(
         f"SELECT section_id, article_ref, title, body FROM sections WHERE {where_sql}",
         params,

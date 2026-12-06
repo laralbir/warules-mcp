@@ -314,6 +314,28 @@ a:focus-visible,
   color: var(--warn-text);
 }
 
+.badge-lang-en {
+  background: #e0f2fe;
+  color: #075985;
+}
+
+.badge-lang-es {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+@media (prefers-color-scheme: dark) {
+  .badge-lang-en {
+    background: #0c4a6e;
+    color: #bae6fd;
+  }
+
+  .badge-lang-es {
+    background: #78350f;
+    color: #fde68a;
+  }
+}
+
 .btn {
   display: inline-flex;
   align-items: center;

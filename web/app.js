@@ -6,7 +6,7 @@ const SQLITE_ESM_URLS = [
 const SQLITE_WASM_LOCATE_BASE =
   "https://cdn.jsdelivr.net/npm/@sqlite.org/sqlite-wasm@3.49.1-build1/sqlite-wasm/jswasm/";
 
-const BOOK_QUERY_RE = /\bBook\s+(5\.1|[1-7])\b/i;
+const BOOK_QUERY_RE = /\b(?:Book|Libro)\s*(5\.1|[1-7])\b/i;
 const ARTICLE_QUERY_RE = /\b(\d+(?:\.\d+){1,4})\b/g;
 const FTS_TOKEN_RE = /[0-9A-Za-zÀ-ÿ]+(?:[.\-][0-9A-Za-zÀ-ÿ]+)*/g;
 
@@ -21,8 +21,9 @@ const CATEGORY_LABELS = {
 };
 
 const LANGUAGE_LABELS = {
-  en: "en — Inglés (oficial vinculante)",
-  es: "es — Español",
+  all: "Todos (EN oficial + ES RFETA)",
+  en: "en — Inglés (World Archery oficial)",
+  es: "es — Español (Interpretaciones RFETA)",
   fr: "fr — Francés",
 };
 
@@ -40,6 +41,7 @@ const dom = {
   versionBadge: document.getElementById("corpus-version-badge"),
   dbStatusBadge: document.getElementById("db-status-badge"),
   languageSelect: document.getElementById("language-select"),
+  languageNoticeBanner: document.getElementById("language-notice-banner"),
   officialNotice: document.getElementById("official-language-notice"),
   loadErrorPanel: document.getElementById("load-error-panel"),
   loadErrorMessage: document.getElementById("load-error-message"),
@@ -162,7 +164,7 @@ function applyCorpusMeta(meta) {
   const version = meta?.corpus_version || "sin fecha";
   dom.versionBadge.textContent = `Versión oficial: ${version}`;
 
-  if (meta?.official_language_notice) {
+  if (meta?.official_language_notice && dom.officialNotice) {
     dom.officialNotice.textContent = `(${meta.official_language_notice})`;
   }
 
@@ -174,14 +176,32 @@ function applyCorpusMeta(meta) {
     : langs[0];
 
   dom.languageSelect.replaceChildren();
+  if (langs.length > 1) {
+    const allOpt = document.createElement("option");
+    allOpt.value = "all";
+    allOpt.textContent = LANGUAGE_LABELS.all;
+    allOpt.selected = true;
+    dom.languageSelect.appendChild(allOpt);
+    state.activeLanguage = "all";
+  } else {
+    state.activeLanguage = defaultLang;
+  }
+
   for (const code of langs) {
     const opt = document.createElement("option");
     opt.value = code;
     opt.textContent = LANGUAGE_LABELS[code] || code;
-    if (code === defaultLang) opt.selected = true;
+    if (langs.length === 1 && code === defaultLang) opt.selected = true;
     dom.languageSelect.appendChild(opt);
   }
-  state.activeLanguage = defaultLang;
+
+  if (langs.includes("es") && dom.languageNoticeBanner) {
+    dom.languageNoticeBanner.innerHTML =
+      "<strong>Idioma oficial y traducciones:</strong> " +
+      "El texto vinculante de World Archery está en <strong>inglés (<code>en</code>)</strong> " +
+      "(prevalece en caso de discrepancia), y las interpretaciones oficiales traducidas al " +
+      "<strong>español (<code>es</code>)</strong> proceden de la <strong>RFETA</strong> (<code>federarco.es</code>).";
+  }
 
   renderCorpusOverview(meta?.counts_by_category || null);
 }
@@ -434,8 +454,16 @@ function buildStatusClause(statusMode, category, alias = "s") {
   return { sql: `${alias}.status = ?`, params: [statusMode], note: null };
 }
 
+function buildLanguageClause(language, alias = "s") {
+  if (!language || language === "all") {
+    return { sql: "1=1", params: [] };
+  }
+  return { sql: `${alias}.language = ?`, params: [language] };
+}
+
 function countLinkedInterpretations(articleRef, book, language) {
   if (!articleRef) return 0;
+  const langFilter = buildLanguageClause(language, "cs");
   const rows = queryRows(
     `
     SELECT COUNT(DISTINCT cr.source_section_id) AS cnt
@@ -443,11 +471,11 @@ function countLinkedInterpretations(articleRef, book, language) {
     JOIN sections cs ON cs.section_id = cr.source_section_id
     WHERE cs.category = 'interpretation'
       AND cs.status = 'active'
-      AND cs.language = ?
+      AND ${langFilter.sql}
       AND (cr.target_article_ref = ? OR cr.target_article_ref LIKE ? || '.%')
       AND (? IS NULL OR cr.target_book IS NULL OR cr.target_book = ?)
     `,
-    [language, articleRef, articleRef, book || null, book || null],
+    [...langFilter.params, articleRef, articleRef, book || null, book || null],
   );
   return rows.length ? Number(rows[0].cnt) : 0;
 }
@@ -455,16 +483,17 @@ function countLinkedInterpretations(articleRef, book, language) {
 function searchSections({ query, book, category, statusMode, language, limit = 25 }) {
   const trimmed = query.trim();
   const statusInfo = buildStatusClause(statusMode, category, "s");
+  const langFilter = buildLanguageClause(language, "s");
   const excludeCategories =
     statusMode === "active" && !category ? ["rulebook_diff", "form"] : [];
 
   // Browse mode when query is empty but at least one filter is active
   if (!trimmed) {
-    if (!book && !category && statusMode === "active") {
+    if (!book && !category && statusMode === "active" && (language === "en" || language === "all")) {
       return { mode: "idle", results: [], expandedNotes: [], highlightTerms: [], statusNote: null };
     }
-    const clauses = ["s.language = ?", statusInfo.sql];
-    const params = [language, ...statusInfo.params];
+    const clauses = [langFilter.sql, statusInfo.sql];
+    const params = [...langFilter.params, ...statusInfo.params];
     if (book) {
       clauses.push("s.book = ?");
       params.push(book);
@@ -478,7 +507,7 @@ function searchSections({ query, book, category, statusMode, language, limit = 2
     }
     const rows = queryRows(
       `
-      SELECT s.section_id, s.doc_id, s.book, s.chapter, s.article_ref,
+      SELECT s.section_id, s.doc_id, s.language, s.book, s.chapter, s.article_ref,
              s.title, s.body, s.category, s.status, d.version_date,
              s.page_start, s.page_end, d.source_url, d.title AS doc_title
       FROM sections s
@@ -511,8 +540,8 @@ function searchSections({ query, book, category, statusMode, language, limit = 2
   const { book: hintBook, articleRefs } = extractStructuralHints(trimmed, book);
   const exactIds = [];
   if (articleRefs.length) {
-    const clauses = ["s.language = ?", statusInfo.sql];
-    const params = [language, ...statusInfo.params];
+    const clauses = [langFilter.sql, statusInfo.sql];
+    const params = [...langFilter.params, ...statusInfo.params];
     if (hintBook) {
       clauses.push("s.book = ?");
       params.push(hintBook);
@@ -546,8 +575,8 @@ function searchSections({ query, book, category, statusMode, language, limit = 2
   const { ftsQuery, expandedNotes, highlightTerms } = buildFtsMatchQuery(trimmed);
   const finalScores = new Map();
   if (ftsQuery) {
-    const ftsClauses = ["sections_fts MATCH ?", "s.language = ?", statusInfo.sql];
-    const ftsParams = [ftsQuery, language, ...statusInfo.params];
+    const ftsClauses = ["sections_fts MATCH ?", langFilter.sql, statusInfo.sql];
+    const ftsParams = [ftsQuery, ...langFilter.params, ...statusInfo.params];
     if (book) {
       ftsClauses.push("s.book = ?");
       ftsParams.push(book);
@@ -606,7 +635,7 @@ function searchSections({ query, book, category, statusMode, language, limit = 2
   const placeholders = orderedIds.map(() => "?").join(", ");
   const detailRows = queryRows(
     `
-    SELECT s.section_id, s.doc_id, s.book, s.chapter, s.article_ref,
+    SELECT s.section_id, s.doc_id, s.language, s.book, s.chapter, s.article_ref,
            s.title, s.body, s.category, s.status, d.version_date,
            s.page_start, s.page_end, d.source_url, d.title AS doc_title
     FROM sections s
@@ -649,20 +678,37 @@ function searchSections({ query, book, category, statusMode, language, limit = 2
 }
 
 function cleanPdfDisplayText(rawText) {
-  return String(rawText || "")
+  const rawLines = String(rawText || "")
     .replace(/\r\n?/g, "\n")
-    .split("\n")
-    .map((line) => {
-      const trimmed = line.trim();
-      if (!trimmed) return "";
-      const bulletReplaced = trimmed.replace(/^(?:[\uE000-\uF8FF•▪▫■□◦‣●]+\s*|·\s+)/, "- ");
-      return bulletReplaced.replace(/[\uE000-\uF8FF]+/g, "").trim();
-    })
-    .join("\n");
+    .split("\n");
+  const normalized = [];
+  for (let idx = 0; idx < rawLines.length; idx += 1) {
+    const trimmed = rawLines[idx].trim();
+    if (!trimmed) {
+      normalized.push("");
+      continue;
+    }
+    if (/^(?:[\uE000-\uF8FF•▪▫■□◦‣●*\-·]+)$/.test(trimmed)) {
+      let nextIdx = idx + 1;
+      while (nextIdx < rawLines.length && !rawLines[nextIdx].trim()) {
+        nextIdx += 1;
+      }
+      if (nextIdx < rawLines.length) {
+        normalized.push(`- ${rawLines[nextIdx].trim()}`);
+        idx = nextIdx;
+        continue;
+      }
+    }
+    const bulletReplaced = trimmed.replace(/^(?:[\uE000-\uF8FF•▪▫■□◦‣●]+\s*|·\s+)/, "- ");
+    normalized.push(bulletReplaced.replace(/[\uE000-\uF8FF]+/g, "").trim());
+  }
+  return normalized.join("\n");
 }
 
 function truncateSnippet(text, maxChars = 320) {
   const clean = cleanPdfDisplayText(text)
+    .replace(/\|(?:\s*:?-{3,}:?\s*\|)+/g, " ")
+    .replace(/\|/g, " ")
     .replace(/^-\s+/gm, "• ")
     .replace(/\s+/g, " ")
     .trim();
@@ -737,6 +783,11 @@ function renderResults(payload) {
     const badges = document.createElement("div");
     badges.className = "badge-row";
     badges.appendChild(createBadge(formatCategory(item.category), "badge badge-info"));
+    if (item.language) {
+      badges.appendChild(
+        createBadge(String(item.language).toUpperCase(), `badge badge-lang-${item.language}`),
+      );
+    }
     if (item.book) badges.appendChild(createBadge(`Book ${item.book}`));
     if (item.article_ref) badges.appendChild(createBadge(`Art. ${item.article_ref}`));
     badges.appendChild(createBadge(item.status, `badge badge-status-${item.status}`));
@@ -802,12 +853,13 @@ function renderResults(payload) {
 }
 
 /* Safe Rich-Text Markdown + Table + Callout renderer (escapes HTML first) */
-const REF_BANNER_LINE_RE = /^(?:Book\s+(?:5\.1|[1-7])|Chapter\s+\d+|Art(?:icle|\.)\s*\d+(?:\.\d+)+)/i;
+const REF_BANNER_LINE_RE =
+  /^(?:(?:Book|Libro)\s*(?:5\.1|[1-7])|(?:Chapter|Cap[ií]tulo|Cap\.?|Appendix|Ap[eé]ndice|App\.?)\s*\d+|Art(?:icle|[ií]culo|\.|[º°])?\s*\d+(?:\.\d+)+|Art[ií]culos\s+concernidos)/i;
 const RULING_HEAD_RE =
-  /^(Response(?:\s+as\s+approved[^:]*)?|Decision|Answer|Interpretation(?:\s+of[^:]*)?|Conclusion|Ruling)\s*:\s*(.*)$/i;
+  /^(Response(?:\s+as\s+approved[^:]*)?|Decision|Answer|Interpretation(?:\s+of[^:]*)?|Conclusion|Ruling|Respuesta(?:\s+aprobada[^:]*)?|Decisi[oó]n|Resoluci[oó]n|Interpretaci[oó]n(?:\s+de[^:]*)?|Conclusi[oó]n|Texto\s+de\s+la\s+Interpretaci[oó]n)\s*:\s*(.*)$/i;
 const SUB_ARTICLE_START_RE = /^(\d+(?:\.\d+){1,4}\.?)(?=\s|$)/;
 const INLINE_REF_RE =
-  /(?:Book\s+(5\.1|[1-7])(?:\s*,\s*Chapter\s+\d+)?\s*,\s*)?(?:Art(?:icle|\.)?|Rule)\s+(\d+(?:\.\d+){1,4})\.?/gi;
+  /(?:(?:Book|Libro)\s*(5\.1|[1-7])(?:\s*[,;\-]?\s*(?:Chapter|Cap[ií]tulo|Cap\.?|Appendix|Ap[eé]ndice|App\.?)\s+\d+)?\s*,\s*)?(?:Art(?:icle|[ií]culo|\.|[º°])?|Rule|Regla)\s+(\d+(?:\.\d+){1,4})\.?/gi;
 const ABBREV_END_RE = /(?:etc|e\.g|i\.e|Art|No|Fig|vs|v|Ch|Sec)\.$|,$/i;
 const SENTENCE_END_RE = /[.!?:”"’']$/;
 
@@ -958,7 +1010,9 @@ function renderMarkdownSafe(markdownText, highlightTerms = []) {
     let rulingConsumedLines = 1;
     if (
       !rulingMatch &&
-      /^(?:Response|Decision|Answer|Interpretation|Conclusion|Ruling)\b/i.test(trimmed) &&
+      /^(?:Response|Decision|Answer|Interpretation|Conclusion|Ruling|Respuesta|Decisi[oó]n|Resoluci[oó]n|Interpretaci[oó]n|Conclusi[oó]n|Texto)\b/i.test(
+        trimmed,
+      ) &&
       i + 1 < lines.length &&
       lines[i + 1].trim()
     ) {
@@ -1130,11 +1184,13 @@ function renderMarkdownSafe(markdownText, highlightTerms = []) {
 
 function fetchLinkedInterpretationsAndBylaws(articleRef, book, language) {
   if (!articleRef) return [];
+  const langFilter = buildLanguageClause(language, "cs");
   return queryRows(
     `
     SELECT DISTINCT
         cs.section_id,
         cs.doc_id,
+        cs.language,
         cs.category,
         cs.title,
         d.title AS doc_title,
@@ -1150,7 +1206,7 @@ function fetchLinkedInterpretationsAndBylaws(articleRef, book, language) {
     JOIN documents d ON d.doc_id = cs.doc_id
     WHERE cs.status = 'active'
       AND d.status = 'active'
-      AND cs.language = ?
+      AND ${langFilter.sql}
       AND cs.category IN ('interpretation', 'bylaw')
       AND (
             cr.target_article_ref = ?
@@ -1160,7 +1216,7 @@ function fetchLinkedInterpretationsAndBylaws(articleRef, book, language) {
       AND (? IS NULL OR cr.target_book IS NULL OR cr.target_book = ?)
     ORDER BY d.version_date DESC, cs.doc_id, cs.order_index
     `,
-    [language, articleRef, articleRef, articleRef, book || null, book || null],
+    [...langFilter.params, articleRef, articleRef, articleRef, book || null, book || null],
   );
 }
 
@@ -1181,17 +1237,17 @@ function fetchTargetSectionsForSource(sourceSectionId, language) {
   for (const ref of refs) {
     const rows = queryRows(
       `
-      SELECT s.section_id, s.book, s.article_ref, s.title, s.category, s.status
+      SELECT s.section_id, s.language, s.book, s.article_ref, s.title, s.category, s.status
       FROM sections s
-      WHERE s.language = ?
+      WHERE s.language IN (?, 'en')
         AND s.status = 'active'
         AND s.category = 'rulebook'
         AND s.article_ref = ?
         AND (? IS NULL OR s.book = ?)
-      ORDER BY s.order_index
+      ORDER BY CASE WHEN s.language = ? THEN 0 ELSE 1 END, s.order_index
       LIMIT 3
       `,
-      [language, ref.target_article_ref, ref.target_book || null, ref.target_book || null],
+      [language, ref.target_article_ref, ref.target_book || null, ref.target_book || null, language],
     );
     if (rows.length) {
       for (const r of rows) {
@@ -1234,6 +1290,9 @@ function openSectionDetail(sectionId) {
 
   dom.detailBadges.replaceChildren(
     createBadge(formatCategory(sec.category), "badge badge-info"),
+    ...(sec.language
+      ? [createBadge(String(sec.language).toUpperCase(), `badge badge-lang-${sec.language}`)]
+      : []),
     ...(sec.book ? [createBadge(`Book ${sec.book}`)] : []),
     ...(sec.article_ref ? [createBadge(`Art. ${sec.article_ref}`)] : []),
     createBadge(sec.status, `badge badge-status-${sec.status}`),
@@ -1316,10 +1375,11 @@ function openSectionDetail(sectionId) {
 
   // Linked Interpretations & Bylaws
   dom.detailRelatedList.replaceChildren();
+  const linkedLang = state.activeLanguage === "all" ? "all" : sec.language;
   const linkedItems = fetchLinkedInterpretationsAndBylaws(
     sec.article_ref,
     sec.book,
-    sec.language,
+    linkedLang,
   ).filter((item) => item.section_id !== sec.section_id);
 
   if (linkedItems.length) {
@@ -1333,6 +1393,11 @@ function openSectionDetail(sectionId) {
       const left = document.createElement("div");
       left.className = "badge-row";
       left.appendChild(createBadge(formatCategory(item.category), "badge badge-info"));
+      if (item.language) {
+        left.appendChild(
+          createBadge(String(item.language).toUpperCase(), `badge badge-lang-${item.language}`),
+        );
+      }
       if (item.version_date) left.appendChild(createBadge(item.version_date));
       left.appendChild(createBadge(item.relation_type));
 
@@ -1509,19 +1574,20 @@ function setupEventListeners() {
     const art = btn.dataset.refArticle;
     const book = btn.dataset.refBook || null;
     if (!art) return;
+    const preferredLang = state.activeLanguage === "all" ? "en" : state.activeLanguage;
     const matched = queryRows(
       `
       SELECT section_id
       FROM sections
-      WHERE language = ?
+      WHERE language IN (?, 'en')
         AND status = 'active'
         AND category = 'rulebook'
         AND (article_ref = ? OR article_ref LIKE ? || '.%')
         AND (? IS NULL OR book = ?)
-      ORDER BY LENGTH(article_ref), order_index
+      ORDER BY CASE WHEN language = ? THEN 0 ELSE 1 END, LENGTH(article_ref), order_index
       LIMIT 1
       `,
-      [state.activeLanguage, art, art, book, book],
+      [preferredLang, art, art, book, book, preferredLang],
     );
     if (matched.length) {
       openSectionDetail(matched[0].section_id);

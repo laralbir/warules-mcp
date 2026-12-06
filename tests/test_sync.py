@@ -11,7 +11,7 @@ import pytest
 import respx
 
 from warules_mcp.storage import load_manifest
-from warules_mcp.sync import SyncSummary, sync_rules
+from warules_mcp.sync import SyncSummary, reparse_local, sync_rules
 
 BASE_URL = "https://extranet.worldarchery.sport/documents/"
 
@@ -387,3 +387,82 @@ async def test_sync_handles_scanned_and_http_error_pdfs_gracefully(
     entries = {e.doc_id: e for e in manifest.documents}
     assert entries["extranet-7701"].parse_status == "scanned_no_text"
     assert entries["extranet-7702"].parse_status == "error"
+
+
+@pytest.mark.asyncio
+async def test_sync_with_rfeta_es_enriches_title_and_reparse_local(
+    tmp_data_dirs: dict[str, Path],
+) -> None:
+    data_dir = tmp_data_dirs["root"] / "data"
+    book3_url = "https://documents.worldarchery.sport/Rule_Book_versions/2026-08-15/EN/EN-Book_3_-_2026-08_15_Version.pdf"
+    rfeta_rel = (
+        "/normativas-reglamentos/reglas-de-tiro/interpretaciones/"
+        "ano-2023/1792-23-dec-06/file"
+    )
+    rfeta_pdf_url = f"https://www.federarco.es{rfeta_rel}"
+    rfeta_root = "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones"
+
+    book3_pdf = _make_pdf_bytes(
+        [
+            "Chapter 11 Barebow",
+            "11.3.3 Camouflage Rules",
+            "Athlete equipment shall not include camouflage colours of any kind.",
+        ]
+    )
+    rfeta_es_pdf = _make_pdf_bytes(
+        [
+            "INTERPRETACION OFICIAL WA",
+            "Concepto:",
+            "CAMUFLAJE",
+            "Número:",
+            "23 DEC 06",
+            "Artículos concernidos actuales: 11.3.3",
+            "Libro 3, Capítulo 11, Artículo 11.3.3 sobre camuflaje.",
+        ]
+    )
+    rfeta_html = (
+        '<div class="com_docman"><table>'
+        '<tr class="docman_item"><td>'
+        '<a class="docman_track_download" data-id="1792" data-title="23 DEC 06" '
+        f'href="{rfeta_rel}" '
+        'title="23 DEC 06.pdf" type="application/pdf"><span itemprop="name">23 DEC 06</span></a>'
+        '</td><td class="koowa_table__dates">19 Dic 2023</td></tr>'
+        "</table></div>"
+    )
+
+    pages = {
+        "47": _wrap_table(_folder_row("761", "Rule_Book_versions")),
+        "761": _wrap_table(_folder_row("762", "2026-08-15")),
+        "762": _wrap_table(_folder_row("764", "EN")),
+        "764": _wrap_table(
+            _doc_row("6021", "EN-Book_3_-_2026-08_15_Version.pdf", book3_url, "2026-08-15 10:00")
+        ),
+    }
+
+    with respx.mock(assert_all_called=False) as mock:
+        for dir_id, html in pages.items():
+            mock.get(f"{BASE_URL}?dir={dir_id}").mock(return_value=httpx.Response(200, text=html))
+        mock.get(book3_url).mock(return_value=httpx.Response(200, content=book3_pdf))
+        mock.get(rfeta_root).mock(return_value=httpx.Response(200, text=rfeta_html))
+        mock.get(rfeta_pdf_url).mock(return_value=httpx.Response(200, content=rfeta_es_pdf))
+
+        summary = await sync_rules(
+            data_dir=data_dir,
+            latest_only=True,
+            force=False,
+            include_rfeta_es=True,
+        )
+
+    assert summary.error_count == 0
+    assert summary.downloaded_count == 2
+    manifest = load_manifest(data_dir / "manifest.json")
+    assert manifest.available_languages == ["en", "es"]
+    assert "es" in manifest.detected_languages_upstream
+    entries = {e.doc_id: e for e in manifest.documents}
+    assert entries["rfeta-1792"].title == "23 DEC 06 — CAMUFLAJE"
+    assert entries["rfeta-1792"].language == "es"
+    assert (data_dir / "parsed" / entries["rfeta-1792"].parsed_path).exists()
+
+    reparse_summary = reparse_local(data_dir)
+    assert reparse_summary["reparsed_count"] == 2
+    assert reparse_summary["error_count"] == 0

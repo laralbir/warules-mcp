@@ -12,7 +12,7 @@ from pathlib import Path
 from warules_mcp.index_builder import build_index
 from warules_mcp.search import RulesSearchEngine
 from warules_mcp.server import run_server
-from warules_mcp.sync import sync_rules
+from warules_mcp.sync import reparse_local, sync_rules
 from warules_mcp.web_export import export_web
 
 
@@ -49,6 +49,22 @@ def build_parser() -> argparse.ArgumentParser:
         help="Force re-download and re-parse even if metadata matches.",
     )
     sync_cmd.add_argument(
+        "--include-es",
+        action="store_true",
+        help="Also crawl and index RFETA official Spanish WA interpretations (federarco.es).",
+    )
+    sync_cmd.add_argument(
+        "--data-dir",
+        type=Path,
+        default=_default_data_dir(),
+        help="Base data directory (default: ./data or WARULES_DATA_DIR).",
+    )
+
+    reparse_cmd = subparsers.add_parser(
+        "reparse",
+        help="Re-parse cached PDFs under data/raw/ and rebuild data/index/warules.db.",
+    )
+    reparse_cmd.add_argument(
         "--data-dir",
         type=Path,
         default=_default_data_dir(),
@@ -143,10 +159,29 @@ def main(argv: Sequence[str] | None = None) -> int:
                 data_dir=args.data_dir,
                 latest_only=latest_only,
                 force=args.force,
+                include_rfeta_es=args.include_es,
             )
         )
         print(json.dumps(summary.model_dump(mode="json"), ensure_ascii=False, indent=2))
         return 0 if summary.error_count == 0 else 1
+
+    if args.command == "reparse":
+        try:
+            result = reparse_local(args.data_dir)
+        except FileNotFoundError as exc:
+            print(
+                json.dumps(
+                    {
+                        "error_code": "INDEX_NOT_READY",
+                        "message": str(exc),
+                    },
+                    ensure_ascii=False,
+                    indent=2,
+                )
+            )
+            return 1
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        return 0 if result["error_count"] == 0 else 1
 
     if args.command == "build-index":
         try:

@@ -13,20 +13,22 @@ RelationType = Literal["interprets", "amends_or_cites"]
 
 _REF_PATTERN = re.compile(
     r"(?:"
-    r"\bBook\s+(?P<book>5\.1|[1-7])"
-    r"(?:\s*[,;:\-]?\s*(?:(?P<book_prefix>Art(?:icle|\.)?|Rule)\s*)?"
+    r"\b(?:Book|Libro)\s*(?P<book>5\.1|[1-7])"
+    r"(?:\s*[,;:\-]?\s*(?:Chapter|Cap[ií]tulo|Cap\.?|Appendix|Ap[eé]ndice|App\.?)\s+\d+)?"
+    r"(?:\s*[,;:\-]?\s*(?:(?P<book_prefix>Art(?:icle|[ií]culo|\.|[º°])?|Rule|Regla)\s*)?"
     r"(?P<book_art>\d+(?:\.\d+){1,4}))?"
     r")"
     r"|"
     r"(?:"
-    r"(?:(?P<prefix>Art(?:icle|\.)?|Rule)\s*)?"
+    r"(?:(?P<prefix>Art(?:icle|[ií]culo|\.|[º°])?|Rule|Regla)\s*)?"
     r"(?<![\d.])(?P<art>\d+(?:\.\d+){1,4})(?!\.\d|\d)"
     r")",
     re.IGNORECASE,
 )
 
 _PRECEDING_NOISE_RE = re.compile(
-    r"\b(?:version|ver\.?|v\.?|schema|release|rev\.?|page|p\.?|pp\.?|fig\.?|table)\s*$",
+    r"\b(?:version|ver\.?|v\.?|schema|release|rev\.?|page|p\.?|pp\.?|fig\.?|table"
+    r"|edici[oó]n|versi[oó]n|fecha|p[aá]g\.?)\s*$",
     re.IGNORECASE,
 )
 

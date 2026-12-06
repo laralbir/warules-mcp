@@ -16,15 +16,19 @@ SERVER_NAME = "World Archery Rules (warules-mcp)"
 SERVER_INSTRUCTIONS = (
     "You are connected to the official World Archery Rules MCP server (warules-mcp).\n"
     "CRITICAL CORPUS LANGUAGE & VERSION RULES:\n"
-    '1. All indexed normative documents in v1 are in ENGLISH ("en"), which is the binding '
-    "official language of World Archery. The current corpus version matches World Archery's "
-    "official repository date (check get_corpus_info).\n"
+    '1. The binding World Archery Rulebook and normative documents are indexed in ENGLISH ("en"). '
+    'When "es" is listed in available_languages (check get_corpus_info), official Spanish '
+    "translations of World Archery Interpretations published by RFETA (federarco.es) are also "
+    'indexed under language="es" and can be searched together with English using language="all". '
+    "In case of any discrepancy between a Spanish translation and the English World Archery text, "
+    "the English text is strictly controlling and binding.\n"
     "2. If the user asks in Spanish or any other language, translate/expand key archery terms "
     'into official English terminology when calling search tools (e.g., "arco desnudo" -> '
-    '"barebow", "flecha rebotada" -> "bouncer", "traspasa" -> "pass-through").\n'
+    '"barebow", "flecha rebotada" -> "bouncer", "traspasa" -> "pass-through") or pass '
+    'language="all" to retrieve both English rules and RFETA Spanish interpretations.\n'
     "3. Always answer in the user's language, citing the exact Book, Article number, document "
-    "status (active/historical/inactive), corpus_version date, and source_url, and explicitly "
-    "clarify that the binding World Archery text is in English.\n"
+    "status (active/historical/inactive), corpus_version date, language, and source_url, and "
+    "explicitly clarify that the binding World Archery text is in English.\n"
     "4. For any specific article lookup, verify linked active Interpretations and Bylaws "
     "returned by get_article or search_interpretations before giving a ruling."
 )
