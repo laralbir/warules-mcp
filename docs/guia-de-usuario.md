@@ -21,15 +21,16 @@ El servidor indexa toda la rama oficial **`Rules`** de la extranet de World Arch
 - **Bylaws:** enmiendas y disposiciones aprobadas entre congresos.
 - **Policies y Appeals:** políticas vigentes y procedimientos de apelación para organizadores y miembros del jurado.
 - **Diferencias entre versiones (`Differences`):** disponibles específicamente al consultar cambios recientes entre ediciones.
+- **Normativa nacional RFETA (`rfeta_regulation`, en español):** normativas propias de Campeonatos y Eventos RFETA, Reglamento del Comité Nacional de Jueces, Jueces Nacionales de Seguridad, formación de jueces/técnicos, Clasificación Nacional de Arco Adaptado, Guías (Instalaciones, Run-Archery) y Manual de Jueces WA en español.
 
-> **Versión oficial:** La versión del corpus (`corpus_version`) corresponde siempre a la **fecha oficial publicada por el repositorio de World Archery**. La sincronización actual incluida en el repositorio corresponde a **`2026-08-15`** (`600` documentos PDF oficiales de World Archery en inglés + `2` formularios `.doc` + `167` interpretaciones oficiales traducidas al español por la **RFETA**).
+> **Versión oficial:** La versión del corpus (`corpus_version`) corresponde siempre a la **fecha oficial publicada por el repositorio de World Archery**. La sincronización actual incluida en el repositorio corresponde a **`2026-08-15`** (`600` documentos PDF oficiales de World Archery en inglés + `2` formularios `.doc` + `167` interpretaciones oficiales traducidas al español y `16` normativas/reglamentos nacionales de la **RFETA**).
 
 ---
 
 ## 2. Idiomas de la normativa (`en` + `es`)
 
 - **Inglés (`en`) — Texto oficial vinculante de World Archery:** todos los Libros del Rulebook (1–7 y 5.1), Diferencias, Bylaws, Políticas, Apelaciones e Interpretaciones originales están indexados en inglés, que prevalece siempre en caso de discrepancia.
-- **Español (`es`) — Interpretaciones oficiales traducidas por la RFETA:** el corpus incluye además las `167` fichas de interpretaciones oficiales publicadas en español por la Real Federación Española de Tiro con Arco (`https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones`). En el buscador web y en las herramientas MCP puedes filtrar por `"en"`, `"es"` o usar `"all"` para consultar ambos idiomas a la vez.
+- **Español (`es`) — Interpretaciones y normativa RFETA:** el corpus incluye además las `167` fichas de interpretaciones oficiales traducidas y los `16` documentos de normativa nacional, reglamentos y guías publicados en español por la Real Federación Española de Tiro con Arco (`federarco.es`). En el buscador web y en las herramientas MCP puedes filtrar por `"en"`, `"es"` o usar `"all"` para consultar ambos idiomas a la vez.
 - **¿Puedo preguntar en español sobre artículos en inglés?** **Sí.** Tanto el buscador web como el servidor MCP incluyen un glosario ES↔EN automático y el asistente traduce tus términos técnicos al inglés para localizar el artículo exacto y responderte **en español** citando **Libro, Artículo, fecha de versión (`corpus_version`), estado de vigencia y enlace al PDF oficial**.
 
 ---

@@ -1,22 +1,24 @@
 # `warules-mcp` — Servidor MCP y Buscador Web de Normativa World Archery
 
-Servidor **Model Context Protocol (MCP)**, pipeline incremental de sincronización y buscador web estático para consultar la normativa oficial de **World Archery** (Libros 1–7, Libro 5.1 de Clasificación Para-Archery, Interpretaciones, Bylaws, Políticas, Apelaciones y Diferencias) junto con las **interpretaciones oficiales traducidas al español por la RFETA**, pensado para **deportistas, jueces y entrenadores**.
+Servidor **Model Context Protocol (MCP)**, pipeline incremental de sincronización y buscador web estático para consultar la normativa oficial de **World Archery** (Libros 1–7, Libro 5.1 de Clasificación Para-Archery, Interpretaciones, Bylaws, Políticas, Apelaciones y Diferencias) junto con las **interpretaciones traducidas y la normativa nacional de la RFETA** (Normativas, Reglamentos, Guías y Manual de Jueces), pensado para **deportistas, jueces y entrenadores**.
 
 - **Buscador web directo (sin instalar nada):** [https://laralbir.github.io/warules-mcp/](https://laralbir.github.io/warules-mcp/)
 - **Repositorio:** [https://github.com/laralbir/warules-mcp](https://github.com/laralbir/warules-mcp)
 - **Fuentes oficiales indexadas:**
   - World Archery Extranet — Rules (`?dir=47`, corpus vinculante en inglés `en`): [extranet.worldarchery.sport/documents/?dir=47](https://extranet.worldarchery.sport/documents/?dir=47)
-  - RFETA — Interpretaciones oficiales WA traducidas al español (`es`): [federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones](https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones)
+  - RFETA — Interpretaciones WA traducidas al español (`es`): [federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones](https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones)
+  - RFETA — Normativas, Reglamentos, Guías y Jueces (`es`, `rfeta_regulation`): [federarco.es/normativas-reglamentos](https://www.federarco.es/normativas-reglamentos)
 
 ---
 
 ## Estado actual y cobertura del corpus
 
 - **Versión oficial del Rulebook (`corpus_version`):** `2026-08-15`
-- **Idiomas indexados:** `["en", "es"]` (`en` oficial vinculante de World Archery + `es` traducciones oficiales de interpretaciones publicadas por la RFETA; en caso de discrepancia prevalece siempre el texto en inglés).
-- **Documentos indexados (769 total / 767 PDFs parseados + 2 formularios `.doc`):**
+- **Idiomas indexados:** `["en", "es"]` (`en` oficial vinculante de World Archery + `es` traducciones de interpretaciones y normativa nacional propia de la RFETA; en caso de discrepancia en reglas internacionales prevalece siempre el texto en inglés de World Archery).
+- **Documentos indexados (785 total / 783 PDFs parseados + 2 formularios `.doc`):**
   - `8` Rulebooks (Libros 1–7 y Libro 5.1) + `8` documentos de Diferencias (`2026-08-15`)
   - `379` Interpretaciones (`en` World Archery + `167` en `es` RFETA)
+  - `16` Normativas y Reglamentos nacionales RFETA (`es` · categoría `rfeta_regulation`: Campeonatos/Eventos, CNJ, Seguridad, Formación Jueces/Técnicos, Arco Adaptado, Guías y Manual Jueces)
   - `366` Bylaws · `3` Policies · `3` Appeals · `2` Formularios `.doc`
 
 ---
@@ -53,7 +55,7 @@ warules-mcp build-index
 # Consultar estado, versión del corpus e idiomas indexados
 warules-mcp status
 
-# Sincronizar últimas reglas WA (EN) + interpretaciones RFETA (ES)
+# Sincronizar últimas reglas WA (EN) + interpretaciones y normativa RFETA (ES)
 warules-mcp sync --latest-only --include-es
 
 # Re-parsear PDFs cacheados en data/raw/ y regenerar índice SQLite
