@@ -1,0 +1,58 @@
+name: Sincronización Semanal de Normativa
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync-rules:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout develop branch
+        uses: actions/checkout@v4
+        with:
+          ref: develop
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install warules-mcp
+        run: pip install -e .
+
+      - name: Sync World Archery (EN) and RFETA (ES) documents
+        run: warules-mcp sync --latest-only --include-es
+
+      - name: Check for corpus changes
+        id: check_diff
+        run: |
+          if [ -n "$(git status --porcelain data/manifest.json data/parsed/)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Create Pull Request with rule updates
+        if: steps.check_diff.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          base: develop
+          branch: chore/sync-rules
+          delete-branch: true
+          commit-message: "chore(data): sync world archery and rfeta rules"
+          title: "chore(data): sync world archery and rfeta rules"
+          body: |
+            Actualización automática de normativa ejecutada mediante `warules-mcp sync --latest-only --include-es`.
+
+            - Fuente oficial (EN): World Archery Extranet (`?dir=47`)
+            - Interpretaciones en español (ES): RFETA (`federarco.es`)
+          add-paths: |
+            data/manifest.json
+            data/parsed/
