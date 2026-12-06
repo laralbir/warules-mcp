@@ -1,0 +1,39 @@
+# Entornos virtuales y Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Archivos temporales / IDE
+.DS_Store
+*.swp
+*.swo
+
+# Caché local de PDFs descargados (no versionar binarios pesados en Git)
+data/raw/*
+!data/raw/.gitkeep
+
+# Índice SQLite y embeddings (regenerables desde data/parsed/ con `warules-mcp build-index`)
+data/index/*
+!data/index/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+
+# Nota: data/manifest.json y data/parsed/** SÍ se versionan en Git

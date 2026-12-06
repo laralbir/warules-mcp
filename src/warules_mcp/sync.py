@@ -1,0 +1,303 @@
+"""End-to-end incremental sync orchestration from World Archery extranet to SQLite index."""
+
+from __future__ import annotations
+
+import hashlib
+from datetime import UTC, datetime
+from pathlib import Path
+
+import httpx
+from pydantic import BaseModel
+
+from warules_mcp.classifier import ClassifiedDocument, classify_discovered_documents
+from warules_mcp.crawler import DEFAULT_BASE_URL, DEFAULT_ROOT_DIR_ID, crawl_extranet
+from warules_mcp.index_builder import build_index
+from warules_mcp.models import Manifest, ManifestEntry, ParsedDocument, ParseStatus
+from warules_mcp.pdf_parser import parse_pdf_file
+from warules_mcp.storage import load_manifest, save_manifest, save_parsed_document
+
+
+class SyncSummary(BaseModel):
+    """Summary statistics produced by an incremental or full sync run."""
+
+    corpus_version: str | None
+    total_discovered: int
+    processed_count: int
+    downloaded_count: int
+    skipped_count: int
+    unsupported_count: int
+    error_count: int
+    manifest_path: str
+    db_path: str
+
+
+def _should_include(
+    item: ClassifiedDocument,
+    corpus_version: str | None,
+    latest_only: bool,
+) -> bool:
+    """Determine whether a classified document should be synced under latest_only rules."""
+    if not latest_only:
+        return True
+    if item.category == "rulebook" and item.status == "historical":
+        return False
+    return not (
+        item.category == "rulebook_diff"
+        and corpus_version is not None
+        and item.version_date is not None
+        and item.version_date != corpus_version
+    )
+
+
+def _make_manifest_entry(
+    item: ClassifiedDocument,
+    *,
+    sha256: str | None,
+    parsed_path: str | None,
+    parse_status: ParseStatus,
+    section_count: int,
+) -> ManifestEntry:
+    """Build a ManifestEntry from a ClassifiedDocument and parse result metadata."""
+    disc = item.discovered
+    return ManifestEntry(
+        doc_id=disc.doc_id,
+        title=disc.title,
+        language=item.language,
+        category=item.category,
+        status=item.status,
+        book=item.book,
+        version_date=item.version_date,
+        period=item.period,
+        uploaded_at=disc.uploaded_at,
+        source_url=disc.source_url,
+        file_ext=disc.file_ext,
+        sha256=sha256,
+        parsed_path=parsed_path,
+        parse_status=parse_status,
+        section_count=section_count,
+    )
+
+
+async def _sync_with_client(
+    http_client: httpx.AsyncClient,
+    *,
+    data_dir: Path,
+    latest_only: bool,
+    force: bool,
+    root_dir_id: str,
+    base_url: str,
+) -> SyncSummary:
+    """Execute the sync workflow using an already-open httpx.AsyncClient."""
+    raw_root = data_dir / "raw"
+    parsed_root = data_dir / "parsed"
+    index_root = data_dir / "index"
+    raw_root.mkdir(parents=True, exist_ok=True)
+    parsed_root.mkdir(parents=True, exist_ok=True)
+    index_root.mkdir(parents=True, exist_ok=True)
+
+    manifest_path = data_dir / "manifest.json"
+    prev_by_doc_id: dict[str, ManifestEntry] = {}
+    prev_by_url: dict[str, ManifestEntry] = {}
+    if manifest_path.exists():
+        prev_manifest = load_manifest(manifest_path)
+        prev_by_doc_id = {entry.doc_id: entry for entry in prev_manifest.documents}
+        prev_by_url = {entry.source_url: entry for entry in prev_manifest.documents}
+
+    crawl = await crawl_extranet(
+        root_dir_id=root_dir_id,
+        base_url=base_url,
+        client=http_client,
+    )
+    corpus_version, classified = classify_discovered_documents(crawl.documents)
+
+    included = [
+        item for item in classified if _should_include(item, corpus_version, latest_only)
+    ]
+
+    entries: list[ManifestEntry] = []
+    downloaded_count = 0
+    skipped_count = 0
+    unsupported_count = 0
+    error_count = 0
+
+    for item in included:
+        disc = item.discovered
+        prev_entry = prev_by_doc_id.get(disc.doc_id) or prev_by_url.get(disc.source_url)
+
+        if item.parse_status == "unsupported_format":
+            unsupported_count += 1
+            entries.append(
+                _make_manifest_entry(
+                    item,
+                    sha256=None,
+                    parsed_path=None,
+                    parse_status="unsupported_format",
+                    section_count=0,
+                )
+            )
+            continue
+
+        if (
+            not force
+            and prev_entry is not None
+            and (prev_entry.uploaded_at, prev_entry.status, prev_entry.version_date)
+            == (disc.uploaded_at, item.status, item.version_date)
+            and prev_entry.parsed_path is not None
+            and (parsed_root / prev_entry.parsed_path).exists()
+        ):
+            skipped_count += 1
+            entries.append(prev_entry)
+            continue
+
+        try:
+            response = await http_client.get(disc.source_url)
+            response.raise_for_status()
+            content = response.content
+        except httpx.HTTPError:
+            error_count += 1
+            entries.append(
+                _make_manifest_entry(
+                    item,
+                    sha256=None,
+                    parsed_path=None,
+                    parse_status="error",
+                    section_count=0,
+                )
+            )
+            continue
+
+        file_ext = disc.file_ext or "pdf"
+        raw_path = raw_root / f"{disc.doc_id}.{file_ext}"
+        raw_path.write_bytes(content)
+        downloaded_count += 1
+        sha256 = hashlib.sha256(content).hexdigest()
+
+        if (
+            not force
+            and prev_entry is not None
+            and prev_entry.sha256 == sha256
+            and prev_entry.status == item.status
+            and prev_entry.parsed_path is not None
+            and (parsed_root / prev_entry.parsed_path).exists()
+        ):
+            entries.append(
+                _make_manifest_entry(
+                    item,
+                    sha256=sha256,
+                    parsed_path=prev_entry.parsed_path,
+                    parse_status=prev_entry.parse_status,
+                    section_count=prev_entry.section_count,
+                )
+            )
+            continue
+
+        parse_result = parse_pdf_file(
+            pdf_path=raw_path,
+            doc_id=disc.doc_id,
+            title=disc.title,
+            language=item.language,
+            category=item.category,
+            status=item.status,
+            book=item.book,
+        )
+
+        if parse_result.parse_status == "error":
+            error_count += 1
+            entries.append(
+                _make_manifest_entry(
+                    item,
+                    sha256=sha256,
+                    parsed_path=None,
+                    parse_status="error",
+                    section_count=0,
+                )
+            )
+            continue
+
+        parsed_doc = ParsedDocument(
+            doc_id=disc.doc_id,
+            title=disc.title,
+            language=item.language,
+            category=item.category,
+            status=item.status,
+            book=item.book,
+            version_date=item.version_date,
+            period=item.period,
+            uploaded_at=disc.uploaded_at,
+            source_dir_id=disc.source_dir_id,
+            source_path=disc.source_path,
+            source_url=disc.source_url,
+            file_ext=disc.file_ext,
+            sha256=sha256,
+            parse_status=parse_result.parse_status,
+            parse_error=parse_result.parse_error,
+            page_count=parse_result.page_count,
+            sections=parse_result.sections,
+        )
+        relpath = save_parsed_document(parsed_doc, parsed_root)
+        entries.append(
+            _make_manifest_entry(
+                item,
+                sha256=sha256,
+                parsed_path=relpath,
+                parse_status=parse_result.parse_status,
+                section_count=len(parse_result.sections),
+            )
+        )
+
+    available_languages = sorted({entry.language for entry in entries}) or ["en"]
+    manifest = Manifest(
+        source_root_url=f"{base_url}?dir={root_dir_id}",
+        corpus_version=corpus_version,
+        latest_rulebook_version=corpus_version,
+        default_language="en",
+        available_languages=available_languages,
+        detected_languages_upstream=crawl.detected_languages_upstream,
+        last_synced_at=datetime.now(UTC).isoformat(),
+        documents=entries,
+    )
+    save_manifest(manifest, manifest_path)
+    db_path = build_index(data_dir)
+
+    return SyncSummary(
+        corpus_version=corpus_version,
+        total_discovered=len(crawl.documents),
+        processed_count=len(included),
+        downloaded_count=downloaded_count,
+        skipped_count=skipped_count,
+        unsupported_count=unsupported_count,
+        error_count=error_count,
+        manifest_path=str(manifest_path),
+        db_path=str(db_path),
+    )
+
+
+async def sync_rules(
+    data_dir: Path,
+    latest_only: bool = True,
+    force: bool = False,
+    root_dir_id: str = DEFAULT_ROOT_DIR_ID,
+    base_url: str = DEFAULT_BASE_URL,
+    client: httpx.AsyncClient | None = None,
+) -> SyncSummary:
+    """Crawl, download, parse, persist manifest, and rebuild SQLite index."""
+    data_dir = Path(data_dir)
+    if client is not None:
+        return await _sync_with_client(
+            client,
+            data_dir=data_dir,
+            latest_only=latest_only,
+            force=force,
+            root_dir_id=root_dir_id,
+            base_url=base_url,
+        )
+
+    async with httpx.AsyncClient(follow_redirects=True, timeout=30.0) as owned_client:
+        return await _sync_with_client(
+            owned_client,
+            data_dir=data_dir,
+            latest_only=latest_only,
+            force=force,
+            root_dir_id=root_dir_id,
+            base_url=base_url,
+        )
