@@ -38,6 +38,19 @@ _OTHER_HEADING_RE = re.compile(
     r"^(?:Question\s+\d+|Interpretation\s+\d+|Decision\s+\d+|Section\s+\d+|Bylaw\s+\d+|Chapter\s+\d+)\b.*",
     re.IGNORECASE,
 )
+_BULLET_PREFIX_RE = re.compile(r"^(?:[\uE000-\uF8FF•▪▫■□◦‣●]+\s*|·\s+)")
+_PRIVATE_USE_RE = re.compile(r"[\uE000-\uF8FF]+")
+
+
+def _normalize_pdf_line(raw: str) -> str:
+    """Normalize PDF private-use bullet glyphs into clean Markdown list prefixes."""
+    stripped = raw.strip()
+    if not stripped:
+        return ""
+    if _BULLET_PREFIX_RE.match(stripped):
+        remainder = _BULLET_PREFIX_RE.sub("", stripped).strip()
+        stripped = f"- {remainder}" if remainder else ""
+    return _PRIVATE_USE_RE.sub("", stripped).strip()
 
 
 class PdfParseResult(BaseModel):
@@ -119,7 +132,9 @@ def _extract_page_lines(page: pymupdf.Page) -> list[tuple[str, bool]]:
         block_rect = pymupdf.Rect(x0, y0, x1, y1)
         if _overlaps_table(block_rect, table_rects):
             continue
-        lines = [ln.strip() for ln in str(text).splitlines() if ln.strip()]
+        lines = [
+            norm for ln in str(text).splitlines() if (norm := _normalize_pdf_line(ln))
+        ]
         if lines:
             text_items.append((y0, x0, lines, False))
 

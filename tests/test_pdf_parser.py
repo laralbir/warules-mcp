@@ -269,3 +269,36 @@ def test_parse_bylaw_with_multiple_headings(tmp_path: Path) -> None:
     assert result.sections[0].referenced_articles == ["Book 3, 11.4.2.1"]
     assert result.sections[1].title == "Bylaw 2 Scoring Update"
     assert result.sections[1].referenced_articles == ["14.2"]
+
+
+def test_parse_pdf_normalizes_private_use_bullet_glyphs(tmp_path: Path) -> None:
+    pdf_path = tmp_path / "bullets.pdf"
+    doc = pymupdf.open()
+    page = doc.new_page()
+    page.insert_text((50, 60), "11.1.2 Positions on shooting line")
+    page.insert_text((50, 85), "\uf0a7 Athlete A shoots on the left.")
+    page.insert_text((50, 110), "\uf0b7 Athlete B shoots on the right.")
+    doc.save(pdf_path)
+    doc.close()
+
+    result = parse_pdf_file(
+        pdf_path=pdf_path,
+        doc_id="extranet-107",
+        title="Bullets Rulebook",
+        language="en",
+        category="rulebook",
+        status="active",
+        book="3",
+    )
+
+    assert result.parse_status == "parsed"
+    assert len(result.sections) == 1
+    body = result.sections[0].body
+    assert "- Athlete A shoots on the left." in body
+    assert "- Athlete B shoots on the right." in body
+    assert "\uf0a7" not in body
+    assert "\uf0b7" not in body
+
+    from warules_mcp.pdf_parser import _normalize_pdf_line
+
+    assert _normalize_pdf_line("\uf0a7 Direct glyph bullet") == "- Direct glyph bullet"
