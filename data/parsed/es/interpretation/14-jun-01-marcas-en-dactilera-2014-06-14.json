@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-463",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2014",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Concepto: Original: 08/06/14 MARCAS EN DACTILERA Actual: 01/04/16 |  | Número: 14 JUN 01 |\n| --- | --- | --- | --- |\n| FC C&R | Artículos concernidos en el original 22.3.8.1 | Artículos concernidos 22.3.8.1 | actuales |\nTexto de la Interpretación.\nLa Federación de tiro con arco Finlandesa ha solicitado una interpretación sobre\nsi una dactilera a la que se han añadido las marcas (uniformes en tamaño forma\ny color) por el atleta está permitida en la división de arco Desnudo. Vea a\ncontinuación imágenes de las dactileras (¿?).\nRespuesta del Comité técnico:\nEs la decisión mayoritaria del Comité técnico de que aplicación de cintas u otros\nmateriales puestos temporalmente para producir marcas o líneas en una\ndactilera no es legal en la división de arco Desnudo.\nEn este caso en particular, el uso de cinta adhesiva en cada una de las dactileras\nde las fotos adjuntas representa recordatorios. Puesto que la cinta no es una\nparte permanente de la dactilera, sino simplemente una tira de adhesivo, no es\nfísicamente parte de la construcción de la dactilera. La cinta utilizada en las\ndactileras de muestra es similar a la cinta de visor de arco que se coloca en la\nventana del arco donde los atletas se marcan la distancia.\nComité Técnico WA, 22 de mayo de 2014 aprobado por el Comité C&R, 08 de\njunio de 2014\n(¿?) NOTA: en la interpretación original no viene ninguna imagen",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-463",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.3.8.1"
+      ],
+      "section_id": "rfeta-463#0000",
+      "status": "active",
+      "title": "14 JUN 01 - Marcas en dactilera"
+    }
+  ],
+  "sha256": "1230737ab97bc09428f0f938c20f28d3c301e1e09e4bd9b926e218ad02ab7e6b",
+  "source_dir_id": "rfeta-ano-2014",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2014",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2014/463-marcas-en-dactilera/file",
+  "status": "active",
+  "title": "14 JUN 01 - Marcas en dactilera",
+  "uploaded_at": "2014-06-14",
+  "version_date": "2014-06-14"
+}

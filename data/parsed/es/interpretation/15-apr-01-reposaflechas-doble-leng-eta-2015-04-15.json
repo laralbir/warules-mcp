@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-476",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: | Número: |\n| --- | --- | --- |\n| relacionados: | Original: 16/04/15 APOYAFLECHAS DOBLE 15 APR 01 |  |\n| C&R | Actual: 01/04/16 LENGUETA |  |\n|  | Artículos concernidos en el original 11.1.3 22.1 22.3 | Artículos concernidos actuales 11.1.3 22.1.3, 22.3.3 |\nTexto de la Interpretación.\nTiro con arco de Estados Unidos ha pedido una interpretación sobre si se permite\nel reposaflechas que se muestra a continuación en las divisiones de Recurvo y\narco Desnudo.\nRespuesta del Comité Técnico:\nLa decisión del Comité Técnico es que el reposaflechas que se muestra en la\nfoto de abajo es legal en las divisiones de arco Recurvo y Desnudo. Los\nreposaflechas donde la flecha queda en contacto con varios puntos han sido\nutilizados con éxito en pruebas WA durante décadas. Siempre que los puntos de\ncontacto del reposaflechas queden dentro de la distancia requerida desde el\npunto de pivote de la empuñadura del arco (Recurvo 4 cm, 2 cm arco Desnudo),\nel Comité técnico considera que es legal.\nComité Técnico WA, 15 de abril de 2015 aprobado por el Comité C&R, 16 de\nabril de 2015",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-476",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.3",
+        "22.1",
+        "22.3",
+        "22.1.3",
+        "22.3.3"
+      ],
+      "section_id": "rfeta-476#0000",
+      "status": "active",
+      "title": "15 APR 01 - Reposaflechas doble lengüeta"
+    }
+  ],
+  "sha256": "4950da2ac887c6e30d4420e50310f6dbfd4859a2facdd669bbf2d6b6307ab8f5",
+  "source_dir_id": "rfeta-ano-2015",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2015",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2015/476-apoyaflechas-doble-lengueeta/file",
+  "status": "active",
+  "title": "15 APR 01 - Reposaflechas doble lengüeta",
+  "uploaded_at": "2015-04-15",
+  "version_date": "2015-04-15"
+}

@@ -1,0 +1,47 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1936",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2024",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: | Original: 23/09/24 | USO EL DEDO PÙLGAR PARA |  | 24 SEP 01 |\n| C&R | Actual: 21/11/24 | TENSAR Y SOLTAR LA CUERDA DEL ARCO |  |  |\n|  | Artículos concernidos en el original |  | Artículos concernidos actuales |  |\n|  | 11.1.1, 11.2.4, 11.4.1, 22.1.1, 22.2.4 |  | 11.1.1, 11.2.4, 11.4.1, 22.1.1, 22.2.4 |  |\n|  | Y 22.3.1 |  | Y 22.3.1 |  |\nLibro 3, Capítulo 11.1.1, 11.2.4 y 11.4.1\nLibro 4, Capítulo 22.1.1, 22.2.4 y 22.3.1\nArchery Australia planteó una pregunta sobre utilizar el dedo pulgar  para tensar\ny soltar la cuerda.\nEl Comité de Constitución y Reglas (\"C&R\") considera que la pregunta\npresentada está dentro de los términos de referencia del Comité Técnico.\nC&R ha determinado que la siguiente interpretación no es contraria a las reglas\nexistentes o a las decisiones del Congreso.\nRespuesta del Comité Técnico:\nEs la opinión mayoritaria del Comité Técnico que el pulgar es generalmente\nconsiderado como uno de los dedos de la mano.\nPara las divisiones Compuesto, Recurvo y Desnudo es legal usar el pulgar y/o\ndedo(s) para tensar y soltar la cuerda.\nSe puede usar cinta adhesiva en el pulgar para protegerlo, siempre que sea\nsuave y flexible, que no haga que el pulgar se vuelva rígido o incorpore\ncualquier cosa que pueda proporcionar cualquier ayuda para sujetar, tensar o\nsoltar la cuerda.\nLos artículos 11.1.1, 11.2.4 y 11.4.1 del Libro 3 y los artículos 22.1.1, 22.2.4 y\n22.3.1 del Libro 4 se refieren a tensar y soltar la cuerda con los dedos.\nPara las divisiones Tradicional y Longbow no es legal usar el pulgar para tensar\ny soltar la cuerda, ya que esto no cumpliría con los requisitos especificados en\nel Libro 4 Artículos 22.4.7.1 y 22.5.7.1.\nLa interpretación actual debe leerse en conjunción con:\nhttps://extranet.worldarchery.sport/documents/index.php/Rules/Interpretations/\nEnglish/2021-2023/2021_-_15_Nov_-_Thumb_ring.pdf.pdf\nComité Técnico WA, 23.09.2024\nAprobado por el Comité WA C&R  dd.mm.2024",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1936",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.1",
+        "11.2.4",
+        "11.4.1",
+        "22.1.1",
+        "22.2.4",
+        "22.3.1",
+        "22.4.7.1",
+        "22.5.7.1"
+      ],
+      "section_id": "rfeta-1936#0000",
+      "status": "active",
+      "title": "24 SEP 01 — USO EL DEDO PÙLGAR PARA TENSAR Y SOLTAR LA CUERDA DEL ARCO"
+    }
+  ],
+  "sha256": "10b116220d15b2573dfe3f1cf4b180df371d16df7ffb207dde8b6bc45c7cfde0",
+  "source_dir_id": "rfeta-ano-2024",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2024",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2024/1936-24-sep-01/file",
+  "status": "active",
+  "title": "24 SEP 01 — USO EL DEDO PÙLGAR PARA TENSAR Y SOLTAR LA CUERDA DEL ARCO",
+  "uploaded_at": "2024-12-10",
+  "version_date": "2024-12-10"
+}

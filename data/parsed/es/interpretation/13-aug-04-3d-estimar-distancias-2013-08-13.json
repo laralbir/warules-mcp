@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-453",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: FC | Fechas: Concepto: Original: 28/08/13 3D – ESTIMAR DISTANCIA Actual: 01/04/16 |  | Número: 13 AUG 04 |\n| --- | --- | --- | --- |\n| JC C&R | Artículos concernidos en el original 26.3.2 29 | Artículos concernidos 26.3.2, 29 | actuales |\nTexto de la Interpretación.\nLa Federación de tiro con arco de Austria ha pedido una interpretación sobre las\nconsecuencias de que un atleta, durante un recorrido 3D, vaya a la piqueta de\ntiro y permanezca de pie cerca y detrás de la piqueta estimando la distancia\nantes de tirar, en violación del libro 4, artículo 26.3.2.\nRespuestas de los Comités de Campo y de Jueces:\nEl Comité de Campo y el Comité de Jueces están de acuerdo en que el libro 4,\nartículo 26.3.2 claramente requiere que los atletas vayan a la piqueta de tiro tan\npronto como esté disponible. Un juez, observando una infracción de esta regla,\nrequerirá al atleta que lo haga. Si el atleta se niega a hacerlo, el conteo de tiempo\nse iniciará desde el momento en que el juez le dice al atleta que vaya a la piqueta\nde tiro, incluso si el atleta no está en la piqueta. Prácticamente hablando, la\nconsecuencia será que el atleta está perdiendo tiempo.\nComité WA de Campo, 16 de agosto de 2013 aprobado por el Comité C&R, 28\nde agosto de 2013",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-453",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "26.3.2",
+        "Book 4, 26.3.2"
+      ],
+      "section_id": "rfeta-453#0000",
+      "status": "active",
+      "title": "13 AUG 04 - 3D: Estimar distancias"
+    }
+  ],
+  "sha256": "ccfa64b6078b870f0b11fc7b78045e40d438952c6fc474c7fe391256d0fa96a7",
+  "source_dir_id": "rfeta-ano-2013",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2013",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2013/453-3d-estimar-distancias/file",
+  "status": "active",
+  "title": "13 AUG 04 - 3D: Estimar distancias",
+  "uploaded_at": "2013-08-13",
+  "version_date": "2013-08-13"
+}

@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-387",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: |  | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: CAMPO DE PRACTICAS Actual: 01/04/16 |  | 05 FEB 01 |\n| C&R | Artículos concernidos en el original 3.19 | Artículos concernidos Capítulo 16 | actuales |\nTexto de la Interpretación.\n¿Se puede practicar a distancias que no sean la distancia más larga durante una\ncompetición de estrella FITA, que no es un Campeonato del Mundo de FITA o\nCampeonato Continental?\nC&R es unánime en definir que esas flechas de práctica o flechas de calentamiento\npueden ser tiradas a cualquier distancia en los descansos entre distancias de un torneo\nde estrella FITA, si las dianas de práctica no están en el campo de competición y el\nprograma no se altera por estas prácticas. Por otra parte consideramos estas flechas de\npráctica como un servicio del organizador y no como parte de la competición.",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-387",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "3.19"
+      ],
+      "section_id": "rfeta-387#0000",
+      "status": "active",
+      "title": "05 FEB 01 - Campo de prácticas"
+    }
+  ],
+  "sha256": "b56e619d49b20de443eb372d2e73a30ad92e452e0e9cc37f71d10b4c5d35ea9e",
+  "source_dir_id": "rfeta-ano-2005",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2005",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2005/387-campo-de-practicas/file",
+  "status": "active",
+  "title": "05 FEB 01 - Campo de prácticas",
+  "uploaded_at": "2005-02-05",
+  "version_date": "2005-02-05"
+}

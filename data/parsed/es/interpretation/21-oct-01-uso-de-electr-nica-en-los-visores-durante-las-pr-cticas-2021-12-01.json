@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1376",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: | Original: 13/10/21 | Uso de electrónica en los visores |  | 21 OCT 01 |\n| C&R | Actual: 30/11/21 | durante las prácticas. |  |  |\n| TC | Artículos concernidos en el original 11.3.1 |  | Artículos concernidos 11.3.1 | actuales |\nTexto de la Interpretación.\nLos Comités de Jueces han observado que hay dispositivos electrónicos o eléctricos,\nque se pueden conectar a los equipos de los atletas, que están prohibidos por el Artículo\n11.3.1. Debido a la creciente popularidad de diversos dispositivos, se pide una\naclaración sobre si dichos dispositivos se pueden usar durante los períodos de práctica\nrealizados durante la competición, incluida la práctica oficial, en el campo principal de\ntiro.\nEl Comité de Constitución y Reglas (\"C&R\") considera que la pregunta presentada está\ndentro de los términos de referencia del Comité Técnico, y ha determinado que la\nsiguiente interpretación no es contraria a las reglas existentes o a las decisiones del\nCongreso.\nRespuesta del Comité Técnico: La decisión mayoritaria del Comité Técnico es que el\nproducto “visor Mantis”, o cualquier otro dispositivo electrónico avanzado de\nrepresentación de trayectorias y/o localización de tiros no son legales para su uso en el\ncampo de competición o en dianas de práctica junto al campo de competición. Si la mira\nMantis u otros dispositivos similares se utilizan en un campo de prácticas\ncompletamente separado, que no forma parte del campo de competición, es aceptable\npara el Comité Técnico.\nSin embargo, dichos dispositivos no se pueden usar en ningún momento en el campo\nde competición, independientemente de si se trata de una práctica oficial o se usa en\ndianas situadas al costado del campo de competición para que los atletas calienten justo\nantes de un encuentro de competición. No se debe permitir que los atletas usen ningún\ndispositivo electrónico que les dé una ventaja en el campo de competición, o en las\ndianas de prácticas previas a encuentros, adyacentes al campo de competición. El\ndispositivo es claramente una ventaja para la determinación de marcas exactas en el\nvisor y, por tanto, no es legal en el campo de competición, o adyacente al mismo, durante\nla competición, o durante cualquier sesión de práctica oficial o de otro tipo.\nToda la electrónica debe ser retirada del arco para la competición. Si el soporte de\nmontaje o fijación de los dispositivos de visor (de cualquier tipo) no tiene electrónica, y\nes incapaz de cualquier tipo de comunicación (a distancia), el soporte de montaje o\nfijación puede permanecer en el arco durante la competición.\nComité Técnico WA, 13 de octubre de 2021\nAprobado por el Comité C&R WA, 13 de octubre de 2021\nPublicado y efectivo: 15 de noviembre de 2021",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1376",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.3.1"
+      ],
+      "section_id": "rfeta-1376#0000",
+      "status": "active",
+      "title": "21 OCT 01 — Uso de electrónica en los visores durante las prácticas."
+    }
+  ],
+  "sha256": "a165286ccaea63dcd6899da78a3f7dde3e5959140a46b6447e2e53718716080a",
+  "source_dir_id": "rfeta-ano-2021",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2021",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2021/1376-21-oct-01/file",
+  "status": "active",
+  "title": "21 OCT 01 — Uso de electrónica en los visores durante las prácticas.",
+  "uploaded_at": "2021-12-01",
+  "version_date": "2021-12-01"
+}

@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-443",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2012",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC C&R | Fechas: Concepto: Número: Original: 25/09/12 VISOR DE PUNTOS DE MIRA 12 SEP 01 Actual: 01/04/16 MULTIPLES |\n| --- | --- |\n|  | Artículos concernidos en el original Artículos concernidos actuales 11.2.5 11.2.3 22.2.3.3 |\nTexto de la Interpretación.\nLa Fed. de tiro con arco de Canadá ha pedido una interpretación sobre si se\npermite el visor de puntos de mira múltiples que se muestra a continuación para\nla división Compuesto.\nRespuesta del Comité Técnico:\nLa opinión de la mayoría del Comité Técnico es que el uso de un visor como el\nque se muestra a continuación con varios puntos de mira es legal para uso en\ntiro con arco de sobre Diana, en competiciones WA. Nuestra opinión es que el\nvisor es legal excepto en los recorridos de distancias desconocidas de Tiro de\nCampo, donde los puntos de mira múltiples podrían ser utilizados como un medio\nde estimar la distancia.\nComité Técnico WA, 24 de septiembre de 2012 aprobado por el Comité C&R, 25\nde septiembre de 2012",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-443",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.2.5",
+        "11.2.3",
+        "22.2.3.3"
+      ],
+      "section_id": "rfeta-443#0000",
+      "status": "active",
+      "title": "12 SEP 01 - Visor de puntos de mira múltiples"
+    }
+  ],
+  "sha256": "a6743e5fe1e9f85b8637b36432dcb89fd7a64ee10861b1087057ce7f7c3995fd",
+  "source_dir_id": "rfeta-ano-2012",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2012",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2012/443-visor-de-puntos-de-mira-multiples/file",
+  "status": "active",
+  "title": "12 SEP 01 - Visor de puntos de mira múltiples",
+  "uploaded_at": "2012-09-12",
+  "version_date": "2012-09-12"
+}

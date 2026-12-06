@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-455",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC FC | Fechas: Concepto: Número: Original: 02/10/13 PESOS INSERTADOS EN 13 OCT 01 Actual: 01/04/16 CUERPOS DE ARCOS |\n| --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos actuales 22.4.1 22.5.5 22.4.1, 22.5.5 |\nTexto de la Interpretación.\nLa asociación Austríaca de tiro con arco ha solicitado una interpretación sobre la\nlegalidad de pesos insertados en el cuerpo del arco por el fabricante que no son\nvisibles en las divisiones de arco Instintivo y Longbow.\nRespuesta del Comité técnico:\nCon respecto a agregar peso al cuerpo del arco en las divisiones de arco\nInstintivo y arco Longbow, la decisión mayoritaria del Comité Técnico es que es\nlegal dentro de los siguientes parámetros: el peso interno puede ser instalado\ndentro de un cuerpo de arco sólo durante el proceso de fabricación del arco y no\nse puede agregar después de la construcción básica. La decisión de no permitir\ninsertar peso después de la construcción es debido al posible compromiso de la\nintegridad estructural del arco que podría resultar en un problema de seguridad.\nEn cada categoría de arco, cualquier peso interno debe ser parte del proceso de\nconstrucción y totalmente invisible en el exterior del cuerpo del arco. Cualquier\npeso interno debe estar completamente cubierto por laminados aplicados\ndurante la construcción sin agujeros visibles, agujeros tapados, cubiertas, tapas,\netc., con la excepción del logotipo del fabricante original incrustado o embutido.\nComité Técnico WA, 01 de octubre de 2013 aprobado por el Comité C&R, 02 de\noctubre de 2013",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-455",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.4.1",
+        "22.5.5"
+      ],
+      "section_id": "rfeta-455#0000",
+      "status": "active",
+      "title": "13 OCT 01 - Pesos insertados en cuerpos de arcos"
+    }
+  ],
+  "sha256": "5b7614d91face903555fa9600de27457cb8c354c767fdb99597723cc85a04890",
+  "source_dir_id": "rfeta-ano-2013",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2013",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2013/455-pesos-insertados-en-cuerpos-de-arcos/file",
+  "status": "active",
+  "title": "13 OCT 01 - Pesos insertados en cuerpos de arcos",
+  "uploaded_at": "2013-10-13",
+  "version_date": "2013-10-13"
+}

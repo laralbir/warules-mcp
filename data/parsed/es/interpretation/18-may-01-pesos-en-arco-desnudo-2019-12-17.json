@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-921",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2018",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: | Original: 20/05/18 Actual: 22/05/19 | PESOS EN ARCO DESNUDO |  | 18 MAY 01 |\n| C&R TC F&3D C | Artículos concernidos en el original 22.3.6.2 |  | Artículos concernidos 22.3.6.2 | actuales |\nTexto de la Interpretación.\nFITARCO (Federación Italiana de Tiro con Arco) ha pedido una interpretación en\ncuanto a si los pesos que se muestran a continuación están permitidos en el libro\n4, capítulo 22, artículo 22.3.6.2.  El Comité de Constitución y Reglamentos  (C &\nR) encuentra la pregunta presentada dentro de los términos de referencia del\nComité Técnico, previa consulta con el Comité de Tiro de Campo y 3D.\nEl Comité C & R ha determinado que la siguiente interpretación no es contraria\na las normas vigentes o a las decisiones del Congreso.\nRespuesta del Comité Técnico:\nLa decisión de la mayoría del Comité Técnico es que los pesos de las fotos más\nabajo son legales para uso en la división de arco Desnudo WA. Los pesos se\najustan a las normas establecidas relativas a lo que es permisible en la división\nde arco Desnudo para sujetar el peso al cuerpo del arco, en el artículo 22.3.6.2.\nComité Técnico WA, 08 de mayo de 2018\nAprobado por el Comité C & R  WA, 20 de mayo de 2018",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-921",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.3.6.2",
+        "Book 4, 22.3.6.2"
+      ],
+      "section_id": "rfeta-921#0000",
+      "status": "active",
+      "title": "18 MAY 01 — PESOS EN ARCO DESNUDO"
+    }
+  ],
+  "sha256": "63e4e0a406d62eeed409abd1a2633df026628b57f071207a066916e31a9a5d44",
+  "source_dir_id": "rfeta-ano-2018",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2018",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2018/921-18-may-01/file",
+  "status": "active",
+  "title": "18 MAY 01 — PESOS EN ARCO DESNUDO",
+  "uploaded_at": "2019-12-17",
+  "version_date": "2019-12-17"
+}

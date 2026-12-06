@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-480",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC JC | Fechas: Concepto: Número: Original: 30/06/15 PESO EN LA PUNTA DE LA 15 JUN 01 Actual: 01/04/16 FLECHA |\n| --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos actuales 11.1.7.1 22.1.7.1, 22.3.7.1, 11.1.7.1 22.1.7.1, 22.3.7.1, 22.4.6.1, 22.5.6.1 22.4.6.1, 22.5.6.1 |\n22.4.6.1, 22.5.6.1\nTexto de la Interpretación.\nTiro con arco de Austria ha pedido una interpretación en cuanto a si el requisito\nde que todas las flechas deben ser iguales exige que las flechas tengan el mismo\npeso. Tiro con arco de Austria señala que al utilizar flechas con puntas de peso\nvariable, es posible que las puntas tengan diferentes pesos, aunque las flechas\nparezcan idénticas.\nRespuesta del Comité técnico: cuando las reglas requieren que todas las flechas\nsean idénticas, esto significa en todos los aspectos visuales, incluyendo longitud,\npero no incluye el peso.\nComité Técnico WA, 30 de junio de 2015 aprobado por el Comité C&R, 30 de\njunio de 2015\nPunta de peso variable (”break-off point”)",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-480",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.7.1",
+        "22.1.7.1",
+        "22.3.7.1",
+        "22.4.6.1",
+        "22.5.6.1"
+      ],
+      "section_id": "rfeta-480#0000",
+      "status": "active",
+      "title": "15 JUN 01 - Peso en la punta de la flecha"
+    }
+  ],
+  "sha256": "e19daa5ebabff650f6a27cd75a392be00c0f4904fb5fea3b77401363e27fc038",
+  "source_dir_id": "rfeta-ano-2015",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2015",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2015/480-peso-en-la-punta-de-la-flecha/file",
+  "status": "active",
+  "title": "15 JUN 01 - Peso en la punta de la flecha",
+  "uploaded_at": "2015-06-15",
+  "version_date": "2015-06-15"
+}

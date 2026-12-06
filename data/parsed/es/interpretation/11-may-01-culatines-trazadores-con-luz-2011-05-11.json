@@ -1,0 +1,51 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-429",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: Número: |\n| --- | --- | --- |\n| relacionados: | Original: 15/05/11 | CULATINES TRAZADORES 11 MAY 01 |\n| C&R | Actual: 01/04/16 | (CON LUZ) |\n|  | Artículos concernidos en el original Artículos concernidos actuales 7.3.1.7, 7.3.3.7, 8.3.1.7, 11.1.7.1, 22.1.7.1, 22.3.7.1 8.3.2.7, 9.3.7.1, 9.3.11 22.4.6.1, 22.5.6.1, 34.8.2.15 |  |\nTexto de la Interpretación.\nTiro con arco Australia Inc. solicitó una interpretación sobre si se permiten los\nculatines trazadores (culatines de flecha iluminados eléctrica/electrónicamente).\nRespuesta del Comité Técnico:\nLa opinión del Comité Técnico es que el uso de cualquier dispositivo que forme\nparte integrante del equipo del deportista en el proceso de disparar una flecha,\nque sea eléctrico o electrónico, no es legal en cualquier división. El espíritu de la\nnorma sobre el equipo de tiro del atleta no permite el uso de dispositivos\neléctricos o electrónicos. Se pueden encontrar referencias sobre tales artículos\nde equipo como apoyaflechas, visores, dispositivos de control de tensión, y\nayudas de suelta. Puesto que la flecha (incluyendo cualquiera de sus\ncomponentes) es una parte integral del sistema del arco y la flecha como se\nutiliza en el proceso físico de tiro, creemos que se inscribe en esta misma\ncategoría de equipos ilegales.\nAdemás, el elemento de distracción de tener un culatín de la flecha iluminado\nbrillantemente en la diana, y la probabilidad de que sea una distracción\nimportante a otros atletas en la línea, también lo desautoriza para eventos\ncompetitivos.\nLos dispositivos electrónicos que están fuera del proceso físico de disparar una\nflecha pueden estar exentos. Por ejemplo, un cronómetro utilizado para\nverificación del tiempo de disparo, un telescopio electrónico, reloj personal, etc.,\nninguno de los cuales son necesarios para el acto físico de tirar flechas.\nComité Técnico de FITA, 13 de mayo de 2011 aprobado por el Comité C&R, 15\nde mayo de 2011",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-429",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3.1.7",
+        "7.3.3.7",
+        "8.3.1.7",
+        "11.1.7.1",
+        "22.1.7.1",
+        "22.3.7.1",
+        "8.3.2.7",
+        "9.3.7.1",
+        "9.3.11",
+        "22.4.6.1",
+        "22.5.6.1",
+        "34.8.2.15"
+      ],
+      "section_id": "rfeta-429#0000",
+      "status": "active",
+      "title": "11 MAY 01 - Culatines trazadores (con luz)"
+    }
+  ],
+  "sha256": "aa6d918b4af6d935d495ad94bcb4f19771cfd8f3b3a7d2eb5297ada8410d1f6d",
+  "source_dir_id": "rfeta-ano-2011",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2011",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2011/429-culatines-trazadores-con-luz/file",
+  "status": "active",
+  "title": "11 MAY 01 - Culatines trazadores (con luz)",
+  "uploaded_at": "2011-05-11",
+  "version_date": "2011-05-11"
+}

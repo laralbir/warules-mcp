@@ -1,0 +1,48 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-919",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2018",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: | Número: |\n| --- | --- | --- |\n| relacionados: | Original: 15/01/18 DEPORTISTAS | DE ARCO 18 JAN 01 |\n| C&R | Actual: 20/05/19 ADAPTADO. |  |\n| TADC | Artículos concernidos en el original 13.9, 15.4.3, 21.5.3, 21.11.3, 21.11.4 | Artículos concernidos actuales 13.9, 15.4.3, 21.5.3, 21.11.3, 21.11.4 |\nLa Federación Holandesa de Tiro con Arco ha formulado tres preguntas:\n1). Teniendo en cuenta el artículo 21.5.3, ¿es aceptable negar la inscripción a un atleta\nde Arco Adaptado sin clasificación válida si el organizador (por ejemplo, en un\ncampeonato nacional) puede ocupar todas las plazas disponibles con atletas que no son\nde Arco Adaptado y atletas de Arco Adaptado con clasificación válida?\n2). Artículo 21.11.3, ¿Pueden los atletas de Arco Adaptado reclamar un espacio mínimo\nde 1,25 m en la línea de tiro en una prueba no específica de Arco Adaptado?\n3). Artículos 13.9 y 15.4.3. Establecen que los atletas con discapacidad clasificada\npueden permanecer en la línea de tiro. ¿Esto debe interpretarse como un favor, o como\nalgo a lo que tienen derecho (todo el tiempo)?\nEl Comité de Constitución y Reglamentos encuentra la pregunta presentada dentro de\nlos términos de referencia del Comité de Tiro con Arco Adaptado. El Comité C&R ha\ndeterminado que la siguiente interpretación del Comité de Tiro con Arco Adaptado no es\ncontraria a las normas vigentes o las decisiones del Congreso.\nRespuesta de la Comisión de Tiro con Arco Adaptado:\nRespuesta 1 – La prueba parece ser una donde hay oportunidades separadas para\ncompetir por atletas de Arco Adaptado y atletas que no lo son. La cuestión no es acerca\nde \"negar\" entrada, sino en que división puede competir el atleta. De hecho, si un atleta\ntiene una tarjeta de clasificación válida (internacional o nacional dependiendo del nivel de\ntorneo) la persona tiene el derecho a competir en la sección de Arco Adaptado de la\nprueba. Si no tiene una tarjeta de clasificación válida, entonces el atleta tiene derecho a\ntomar parte en la otra sección (Arco no Adaptado). Además, según el artículo 1.4.2.3, los\norganizadores no pueden discriminar contra la participación de cualquier atleta o clase\nde deportistas, basados en que tire en Arco Adaptado o no. La determinación de quién\ntiene derecho a participar debe aplicarse a todos los atletas por criterios no\ndiscriminatorios, como el momento de la inscripción, la clasificación en un ranking, el nivel\nde puntuaciones, o de otro tipo.\nRespuesta 2 – El artículo 21.11 se refiere a pruebas de Arco Adaptado; de otra forma se\naplica la regla del espacio estándar. Sin embargo, la mayoría de los comités\norganizadores locales, cuando tienen atletas en silla de ruedas, sitúan (pero esto sigue\nsiendo discrecional) a sólo dos atletas, uno en silla de ruedas y otro atleta sin silla en una\ndiana.\nRespuesta 3 - Esto no es un \"favor\" y el término \"pueden\" debe interpretarse como un\nderecho para el atleta, es decir, da al atleta la posibilidad de permanecer en la línea de\ntiro, o no, de acuerdo a sus preferencias personales. Algunos atletas de Arco Adaptado\ndejan la línea de tiro, especialmente si el clima es particularmente frío/húmedo o caluroso.\nSin embargo, la mayoría decide permanecer en la línea de tiro durante la serie entera,\ncomo es su derecho. Ver el libro 3, artículo 13.2.2, que establece que los atletas en silla\nde ruedas pueden permanecer en la línea de tiro durante un encuentro entero y el libro\n3, artículo 21.11.3, que prevé que los atletas en silla de ruedas u otros sentados pueden\npermanecer en la línea de tiro en todo momento.\nComité de Arco Adaptado WA, 15 de enero de 2018.\nAprobado por el Comité C & R  WA, 15 de enero de 2018",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-919",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "13.9",
+        "15.4.3",
+        "21.5.3",
+        "21.11.3",
+        "21.11.4",
+        "1.4.2.3",
+        "21.11",
+        "Book 3, 13.2.2",
+        "Book 3, 21.11.3"
+      ],
+      "section_id": "rfeta-919#0000",
+      "status": "active",
+      "title": "18 JAN 01 — DEPORTISTAS DE ARCO ADAPTADO."
+    }
+  ],
+  "sha256": "eda6aa40aaa96181aac1e33c4c6f890a528769e8f25244ccab210f7dc486972f",
+  "source_dir_id": "rfeta-ano-2018",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2018",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2018/919-18-jan-01/file",
+  "status": "active",
+  "title": "18 JAN 01 — DEPORTISTAS DE ARCO ADAPTADO.",
+  "uploaded_at": "2019-12-17",
+  "version_date": "2019-12-17"
+}

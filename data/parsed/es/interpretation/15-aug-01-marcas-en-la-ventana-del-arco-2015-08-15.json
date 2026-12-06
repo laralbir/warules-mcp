@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-483",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC FC | Fechas: Concepto: Original: 29/08/15 MARCAS EN LA Actual: 01/04/16 ARCO | Número: VENTANA DEL 15 AUG 01 |\n| --- | --- | --- |\n| C&R | Artículos concernidos en el original 22.1.1.1, 22.2.1, 22.3.1.1, | Artículos concernidos actuales 22.1.1.1, 22.2.1, 22.3.1.1, |\n|  | 22.4.1.1, 22.7.4 | 22.4.1.1, 22.7.4 |\nTexto de la Interpretación.\nWA Gran Bretaña ha solicitado una interpretación sobre qué marcas se permiten\nen la parte posterior de la ventana del cuerpo del arco (hacia el atleta) en pruebas\nde tiro de campo y 3D.\nRespuesta del Comité de tiro de Campo y 3D:\nEn la opinión del Comité de tiro de Campo y 3D, la respuesta depende de la\ndivisión que se considere. Con respecto a las divisiones de Compuesto y\nRecurvo, Se permiten las marcas en la parte posterior de la ventana del cuerpo\ndel arco si han sido aplicadas por el fabricante durante el proceso de fabricación.\nEn todas las otras divisiones, la parte posterior de la ventana del cuerpo del arco\ndebe ser lisa, sin marcas, manchas o diseños, incluyendo marcas de punta de\nflecha, rasguños, logotipos, textos o diseños laminados que puedan ser usados\ncon el propósito de apuntar. Si la parte posterior del cuerpo del arco muestra\ncualquier marca dentro del área de la ventana como se describe anteriormente,\ntoda la longitud de la ventana deberá ser tapada.\nComité de tiro de Campo y 3D, 28 de agosto de 2015 aprobado por el Comité\nC&R, 29 de agosto de 2015",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-483",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.1.1.1",
+        "22.2.1",
+        "22.3.1.1",
+        "22.4.1.1",
+        "22.7.4"
+      ],
+      "section_id": "rfeta-483#0000",
+      "status": "active",
+      "title": "15 AUG 01 - Marcas en la ventana del arco"
+    }
+  ],
+  "sha256": "cbb655479ed42d5cd7086a507a971094520e314b9bdcdfd90e26721c3e2c424d",
+  "source_dir_id": "rfeta-ano-2015",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2015",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2015/483-marcas-en-la-ventana-del-arco/file",
+  "status": "active",
+  "title": "15 AUG 01 - Marcas en la ventana del arco",
+  "uploaded_at": "2015-08-15",
+  "version_date": "2015-08-15"
+}

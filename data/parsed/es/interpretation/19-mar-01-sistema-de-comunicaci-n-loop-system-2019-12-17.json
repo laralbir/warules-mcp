@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-930",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: 30/03/19 | SISTEMA DE COMUNICACIÓN 19 MAR 01 |  |\n| C&R | Actual: 20/05/19 | “LOOP SYSTEM” |  |\n| TC MC AC | Artículos concernidos en el original 11.3.2, 11.4, 12.6 |  | Artículos concernidos actuales 11.3.2, 11.4, 12.6 |\nTexto de la Interpretación.\nLa Federación de Tiro con Arco de Gran Bretaña ha solicitado una interpretación\nen cuanto a si un atleta que tiene que usar audífonos puede utilizar, junto con su\nentrenador, el sistema LOOP, que se describe a continuación, que permite al\natleta escuchar información técnica de su entrenador.\nEl Comité de Constitución y reglas (\"C & R\") encuentra la pregunta presentada\ndentro de los términos de referencia del Comité Técnico, previa consulta con el\nComité Médico y el Comité de Atletas.\nC & R ha determinado que la siguiente interpretación no es contraria a las normas\nvigentes o las decisiones del Congreso.\nCuando usan los audífonos, los atletas pueden escuchar y ser capaces de\nresponder a las señales sonoras de tiro y de emergencia; sin embargo, no son\ncapaces de escuchar o distinguir claramente las instrucciones o ayudas de su\nentrenador, que se dan en un nivel vocal que no molesta otros atletas. Esto es\nporque la prótesis de oído aumenta todos los niveles de ruidos de forma que no\nse puede distinguir la voz directa del entrenador. El sistema “LOOP” (que es con\npilas) permite el entrenador hablar en una voz normal en un micrófono y para el\natleta recibir esa información a través del sistema que conecta a los audífonos.\nLas instrucciones del entrenador no pueden ser escuchadas por otros atletas en\nla línea de tiro, y no existe capacidad para el atleta para comunicarse con el\nentrenador. El sistema no inhibe la capacidad de los atletas para escuchar y\nreaccionar a las señales de tiro o de emergencia.\nRespuesta del Comité Técnico: La decisión mayoritaria del Comité técnico es\nque el sistema “LOOP” no es legal en cualquier división WA. Aunque puede ser\nuna desventaja para algunos atletas con problemas auditivos respecto a recibir\ncomunicaciones verbales desde detrás de la línea de tiro, el sistema “LOOP”\nofrecería una ventaja mucho mayor a los atletas utilizando este sistema que a\nlos atletas no afectados por estos problemas auditivos. El sistema “LOOP” tiene\nla capacidad de transferir información directamente al oído de la atleta, que no\nes legal para los atletas sin problemas auditivos. Por esta razón, se deben aplicar\nlas reglas siguientes:\n11.3. Para los atletas de ambas divisiones no se permite el siguiente equipo:\n11.3.1. Cualquier dispositivo electrónico o eléctrico que pueda acoplarse al\nequipo del atleta.\n11.3.2. Cualquier dispositivo de comunicación electrónico, auriculares o\ndispositivos de reducción de ruido por delante de la línea de espera,……\n…..Los dispositivos móviles, como los teléfonos móviles, pueden usarse\ndelante de la línea de espera para ejecutar software que permita al atleta\nregistrar impactos de flecha en el blanco, como lo haría en papel impreso\nutilizado para la misma finalidad. No se permite software que ayude en el\najuste del visor del arco en cualquier lugar del campo de tiro (que incluye\ncualquier espacio delante o detrás de la línea de tiro hasta la zona de\nespectadores).\n12.6. Mientras un atleta esté en la línea de tiro, puede recibir información de\nentrenamiento no electrónica de su capitán de su equipo, siempre que esto no\ndisturbe a los otros atletas\nComité Técnico WA, 21 de Marzo 2019\nAprobado por el Comité C&R WA, 30 de Marzo 2019",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-930",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.3.2",
+        "11.4",
+        "12.6",
+        "11.3",
+        "11.3.1"
+      ],
+      "section_id": "rfeta-930#0000",
+      "status": "active",
+      "title": "19 MAR 01 — SISTEMA DE COMUNICACIÓN “LOOP SYSTEM”"
+    }
+  ],
+  "sha256": "a0605af2cd8d6a8e68f80fc8eb4dd5dbfd86d067d095193b0b9a5baafd2b4288",
+  "source_dir_id": "rfeta-ano-2019",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2019",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2019/930-19-mar-01/file",
+  "status": "active",
+  "title": "19 MAR 01 — SISTEMA DE COMUNICACIÓN “LOOP SYSTEM”",
+  "uploaded_at": "2019-12-17",
+  "version_date": "2019-12-17"
+}

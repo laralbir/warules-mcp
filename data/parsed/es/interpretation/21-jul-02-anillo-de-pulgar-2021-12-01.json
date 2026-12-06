@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1374",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: 30/07/21 | Anillo de pulgar | (*) 21 JUL 02 |\n|  | Actual: 30/11/21 |  |  |\n| C&R TC | Artículos concernidos en el original 11.1.8, 11.4.8, 22.1.8, 22.3.8, 22.4.7 y 22.5.7 |  | Artículos concernidos actuales 11.1.8, 11.4.8, 22.1.8, 22.3.8, 22.4.7 y 22.5.7 |\nArtículos concernidos actuales\n11.1.8, 11.4.8, 22.1.8, 22.3.8,\n22.4.7 y 22.5.7\nTexto de la Interpretación.\nEl Comité de Jueces WA ha preguntado si el uso de \"anillos de pulgar\" está\npermitido para cualquier categoría de arco cubierta por el Libro 3 o el Libro 4 de\nlos reglamentos WA.\nEl Comité de Constitución y Reglas (\"C&R\") considera que la pregunta\npresentada está dentro de los términos de referencia del Comité Técnico, y ha\ndeterminado que la siguiente interpretación no es contraria a las reglas\nexistentes o a las decisiones del Congreso.\nRespuesta del Comité Técnico: La decisión mayoritaria del Comité Técnico es\nque los \"anillos de pulgar\" no son legales en ninguna división WA, excepto en la\ndivisión de arco Compuesto. Los anillos para el pulgar se pueden convertir\nfácilmente en ayudas de suelta, que solo son legales en la división de\nCompuesto.\nAdemás, no creemos que agregar otra división en WA sea lo mejor para el\ndeporte, ya que los anillos de pulgar no deben permitirse en ninguna división de\nsuelta por dedos.\nComité Técnico WA, 7 de julio de 2021\nAprobado por el Comité C&R WA, 30 de julio de 2021\nPublicado y efectivo: 15 noviembre 2021\n(*) N.T.: También llamado “six gold ring”",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1374",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.8",
+        "11.4.8",
+        "22.1.8",
+        "22.3.8",
+        "22.4.7",
+        "22.5.7"
+      ],
+      "section_id": "rfeta-1374#0000",
+      "status": "active",
+      "title": "21 JUL 02 — Anillo de pulgar (*)"
+    }
+  ],
+  "sha256": "fe7d5b7dd5f41c7d406382f6ae8128b14f86130fe045147a23d9482341745eb9",
+  "source_dir_id": "rfeta-ano-2021",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2021",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2021/1374-21-jul-02/file",
+  "status": "active",
+  "title": "21 JUL 02 — Anillo de pulgar (*)",
+  "uploaded_at": "2021-12-01",
+  "version_date": "2021-12-01"
+}

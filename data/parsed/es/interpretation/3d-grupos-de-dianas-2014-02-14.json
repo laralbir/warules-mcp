@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-457",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2014",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: FC | Fechas: Original: 25/02/14 Actual: 01/04/16 | Concepto: 3D – GRUPOS DE DIANAS | Número: 14 FEB 03 |\n| --- | --- | --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos 22.7.5 22.7.5 |  | actuales |\nTexto de la Interpretación.\nLa Federación Italiana de tiro con arco ha pedido una interpretación sobre si,\ndurante la competición 3D, un atleta puede llevar consigo (mientras compite)\nfotos o dibujos de animales especificando en que grupo de dianas 3D (1, 2, 3, ó\n4) se incluyen los animales\nRespuesta de la Comisión de Campo:\nEn la opinión de la Comisión del Campo, un atleta que llevara consigo, mientras\ncompite, imágenes/fotos con especificación del grupo de dianas 3D en el que se\nincluyen los animales, ayudaría al atleta en la determinación de la distancia de\nla diana.\nEsto violaría el libro 4, artículo 22.7 y 22.7.5 que dicen:\n22.7. Para los atletas de todas las divisiones no se permite el siguiente equipo:\n….      …..   22.7.5. Ningún apunte escrito o medio electrónico de almacenar\ndatos que pueda ser utilizado para calcular distancias y ángulos, aparte de las\nnotas concernientes a las marcas normales de visor de los atletas (para aquellas\nDivisiones que permiten el visor) o de las anotaciones de los tanteos actuales\npersonales, o cualquier parte del reglamento World Archery\nPor consiguiente, no se permiten tales imágenes/fotos.\nEsta interpretación está limitada por la pregunta concreta de si un atleta puede\ntener, o no, en su poder imágenes de dianas 3D que especifiquen el grupo de\ndiana 3D aplicable  a la diana.\nComité de Campo WA, 25 de febrero de 2014 aprobado por el Comité C&R, 25\nde febrero de 2014",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-457",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.7.5",
+        "Book 4, 22.7",
+        "22.7"
+      ],
+      "section_id": "rfeta-457#0000",
+      "status": "active",
+      "title": "3D - Grupos de dianas"
+    }
+  ],
+  "sha256": "5d60c5e7defe273255b6a31ef482cc2be19f61792faae32bf30acd4db4377b9a",
+  "source_dir_id": "rfeta-ano-2014",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2014",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2014/457-3d-grupos-de-dianas/file",
+  "status": "active",
+  "title": "3D - Grupos de dianas",
+  "uploaded_at": "2014-02-14",
+  "version_date": "2014-02-14"
+}

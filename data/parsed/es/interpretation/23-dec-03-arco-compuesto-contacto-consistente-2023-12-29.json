@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1796",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: Número: |\n| --- | --- |\n| relacionados: | Original: 15/12/2023 ARCO COMPUESTO 23 DEC 03 |\n| C&R | Actual: 19/12/2023 CONTACTO CONSISTENTE |\n| TC | Artículos concernidos en el original Artículos concernidos actuales |\n| JC | 11.2.1.3 y 22.2.1.3 11.2.1.3 y 22.2.1.3 |\nTexto de la Interpretación.\nLibro 3, Capítulo 11 Artículo 11.2.1.3 / Libro 4, Capítulo 22 Artículo 22.2.1.3\nLa Asociación Miembro de Israel ha solicitado una interpretación con respecto a la\nsiguiente redacción:\n11.2.1.3. Se permite puente trasero y cables separados, siempre que no toquen\nconsistentemente la mano, la muñeca o el brazo del atleta.\nEl Comité de Constitución y Reglas (\"C&R\") considera que la pregunta presentada está\ndentro de los términos de referencia del Comité Técnico\nC&R ha determinado que la siguiente interpretación no es contraria a las reglas\nexistentes o a las decisiones del Congreso.\nLa decisión del Comité Técnico en consulta con el Comité de Jueces es:\nLa intención de la regla es que el atleta no obtendrá ninguna ventaja al estabilizar el\narco utilizando cualquier parte del arco o accesorio del arco como apoyo contra cualquier\nparte del cuerpo mientras sostiene, apunta y suelta la flecha.\nEl contacto durante la sujeción, el apunte y la liberación de la flecha se considerará un\n\"toque consistente\".\nEl atleta puede hacer contacto con la empuñadura, la dragonera de arco o de dedos, la\ncuerda y los accesorios de la cuerda. Una vez que el atleta ha llegado a la tensión\ncompleta, no se permite el contacto con el cuerpo del arco, guía de cable, tope de\ncuerda, estabilizador o cualquier otro accesorio al arco.\nEn caso de que se detecte una infracción de este tipo, el artículo 15.1.5. establece:\n“Cualquier atleta que se encuentre utilizando equipo que contravenga los Reglamentos\nWA, puede tener sus tanteos parcial o totalmente descalificados”.\nEl Juez seguirá el procedimiento que se ha descrito en el Manual de Jueces y también\nse menciona a continuación:\n1. El Juez debe observar y confirmar que dicho equipo o proceso está en contradicción\ncon las reglas, lo que también sirve como confirmación basada en \"pruebas\" y esto\nserá discutido y confirmado con el presidente de los Jueces\n2. Acérquese al capitán del equipo (o al atleta en caso de que no haya un capitán de\nequipo) para dar un aviso y ordenar al atleta que rectifique el problema.\n3. Dependiendo de la situación, el presidente decidirá si los valores de las flechas se\neliminan parcial o totalmente, lo que se desprende del Artículo 15.1.5, que utiliza la\npalabra \"podrá\", lo que significa que será una decisión subjetiva basada en la\nsituación que el presidente de los Jueces considere adecuada\n4. Si el problema persiste, incluso después de la advertencia oficial, esto se considerará\nuna violación de 15.1.7, donde el atleta habría infringido la regla a sabiendas y, por lo\ntanto, será elegible para una descalificación, que será llevada a cabo por el presidente\nde los Jueces.\nComité Técnico30 octubre 2023\nAprobado por el Comité C&R: 14 noviembre 2023\nPublicado y efectivo: 15 diciembre 2023",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1796",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.2.1.3",
+        "22.2.1.3",
+        "Book 3, 11.2.1.3",
+        "Book 4, 22.2.1.3",
+        "15.1.5",
+        "15.1.7"
+      ],
+      "section_id": "rfeta-1796#0000",
+      "status": "active",
+      "title": "23 DEC 03 — ARCO COMPUESTO CONTACTO CONSISTENTE"
+    }
+  ],
+  "sha256": "7a123a0ea01c8f2353ded5c0e95c5cd481bf4fd14896166a567992ea2001505d",
+  "source_dir_id": "rfeta-ano-2023",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2023",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2023/1796-23-dec-03/file",
+  "status": "active",
+  "title": "23 DEC 03 — ARCO COMPUESTO CONTACTO CONSISTENTE",
+  "uploaded_at": "2023-12-29",
+  "version_date": "2023-12-29"
+}

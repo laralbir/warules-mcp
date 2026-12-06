@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-927",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: |  | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: 14/08/19 FLECHAS DE BAMBÚ Actual: 18/09/19 |  | 19 AUG 06 |\n| C&R TC | Artículos concernidos en el original 22.5.6.1 | Artículos concernidos 22.5.6.1 | actuales |\nTexto de la Interpretación.\nLibro 4, Capítulo 22, Artículo 22.5.6.1\nLa Federación Sueca de Tiro con Arco ha solicitado una interpretación sobre si\nlas flechas construidas de bambú están permitidas en la división de arco\nLongbow WA.\nEl Comité de Constitución y Reglas (\"C&R\") considera que la cuestión que se\npresenta está dentro de los términos de referencia del Comité Técnico.\nC&R ha determinado que la siguiente interpretación no es contraria a las normas\nexistentes o a las decisiones del Congreso.\nRespuesta del Comité Técnico:\nEl bambú puede considerarse igual que la madera en la división de arco\nLongbow WA. El Comité Técnico no ve ninguna ventaja en el uso de flechas de\nbambú sobre flechas de madera y, por lo tanto, se les permite ser utilizadas en\nla División Longbow. Ambos son materiales naturales que crecen en la\nnaturaleza y se han utilizado tradicionalmente en la práctica del tiro con arco\ndurante cientos de años.\nComité Técnico WA, 12 de agosto de 2019\nAprobado por el Comité WA C&R, 14 de agosto de 2019",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-927",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.5.6.1",
+        "Book 4, 22.5.6.1"
+      ],
+      "section_id": "rfeta-927#0000",
+      "status": "active",
+      "title": "19 AUG 06 — FLECHAS DE BAMBÚ"
+    }
+  ],
+  "sha256": "c8d7b1c5918d3d25813337932725305ae9c041b67adee2d781376578956c017b",
+  "source_dir_id": "rfeta-ano-2019",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2019",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2019/927-19-aug-06/file",
+  "status": "active",
+  "title": "19 AUG 06 — FLECHAS DE BAMBÚ",
+  "uploaded_at": "2019-12-17",
+  "version_date": "2019-12-17"
+}

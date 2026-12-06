@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-920",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2018",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: |  | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: 04/07/18 CULATINES INSERTABLES Actual: 20/05/19 |  | 18 JUL 01 |\n| C&R | Artículos concernidos en el original 22.5.6 | Artículos concernidos 22.5.6 | actuales |\nTexto de la Interpretación.\nLa Federación de Tiro con Arco de Gran Bretaña ha pedido una interpretación\nen cuanto a si el culatín insertable, como se muestra en las fotografías está\npermitido en la disciplina de Longbow para tiro con arco 3D.\nEl Comité de Constitución y Reglamento WA (\"C & R\") encuentra la pregunta\npresentada dentro de los términos de referencia del Comité técnico, previa\nconsulta con el Comité de Tiro de Campo y 3D. C & R ha determinado que la\nsiguiente interpretación no es contraria a las normas vigentes o las decisiones\ndel Congreso.\nRespuesta del Comité Técnico: La decisión de la mayoría del Comité Técnico\nes que el sistema de culatín insertable para flechas de madera es legal para su\nuso en la división de Longbow WA. Como aclaración para el uso, el sistema de\nculatín insertable debe de ajustarse directamente al astil de madera y no puede\nde ninguna manera estar en contacto con las plumas de la flecha.\nComité Técnico WA, 02 de junio de 2018.\nAprobado por el Comité C&R WA, 04 de julio de 2018",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-920",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.5.6"
+      ],
+      "section_id": "rfeta-920#0000",
+      "status": "active",
+      "title": "18 JUL 01 — CULATINES INSERTABLES"
+    }
+  ],
+  "sha256": "a8d17dfde9b8ebee43e2cd2f8e661cdf3db24f8cb1d7e4e6cb18d28eda03f842",
+  "source_dir_id": "rfeta-ano-2018",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2018",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2018/920-18-jul-01/file",
+  "status": "active",
+  "title": "18 JUL 01 — CULATINES INSERTABLES",
+  "uploaded_at": "2019-12-17",
+  "version_date": "2019-12-17"
+}

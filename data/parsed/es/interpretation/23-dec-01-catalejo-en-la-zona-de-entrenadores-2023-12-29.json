@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1798",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: | Original: 15/12/23 | CATALEJO EN LA ZONA DE |  | 23 DEC 01 |\n| C&R | Actual: 19/12/23 | ENTRENADORES |  |  |\n| TC | Artículos concernidos en el original |  | Artículos concernidos | actuales |\n|  | 3.20.1.2 |  | 3.20.1.2 |  |\nTexto de la Interpretación.\nLibro 2, Artículo 3.20.1.2\nEl Comité de Jueces WA ha solicitado una interpretación con respecto a la siguiente\nredacción:\n“3.20.1.2. El siguiente equipamiento está permitido para los oficiales del equipo:\n- una riñonera para transportar accesorios para el atleta o el equipo;\n- unos prismáticos o un telescopio con trípode.”\nEn concreto, en caso de que un equipo no tenga entrenador, ¿se permitirá seguir\ncolocando el trípode para que los atletas lo utilicen?\n¿Qué pasa con las finales, en las que WA puede proporcionar tanteadores que se\nmantienen para todos los encuentros?.\nEl Comité de Constitución y Reglas (\"C&R\") considera que la pregunta presentada está\ndentro de los términos de referencia del Comité de Tiro sobre Diana.\nC&R ha determinado que la siguiente interpretación no es contraria a las reglas\nexistentes o a las decisiones del Congreso.\nLa decisión del Comité de Tiro sobre Diana es:\nUn atleta siempre puede tener y usar binoculares para ver flechas en la diana, durante\nlas finales de tiro alternado, tenga o no tenga un entrenador en el área de tiro. En caso\nde que no se disponga de una pantalla visible adecuada para que los atletas puedan\ncomprobar sus flechas en la diana, se permitirá a los atletas y equipos sin entrenador\ndurante el encuentro, colocar y usar un catalejo en la zona del entrenador. Es\nresponsabilidad de los atletas y equipos tener personal debidamente acreditado para\nayudar a colocar y quitar un catalejo en la zona indicada.\nCualquiera que sea la circunstancia, la aplicación será universal para todos los\ncompetidores de una categoría.\nComité de Tiro sobre Diana: 13 de diciembre de 2023\nAprobado por el Comité C&R: 15 de diciembre de 2023\nPublicado y en vigor: 15 de diciembre de 2023",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1798",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "3.20.1.2",
+        "Book 2, 3.20.1.2"
+      ],
+      "section_id": "rfeta-1798#0000",
+      "status": "active",
+      "title": "23 DEC 01 — CATALEJO EN LA ZONA DE ENTRENADORES"
+    }
+  ],
+  "sha256": "6e958180d30b7815af5a6c58df5fe3703de720445723ddf20e8e74e1df08ad73",
+  "source_dir_id": "rfeta-ano-2023",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2023",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2023/1798-23-dec-01/file",
+  "status": "active",
+  "title": "23 DEC 01 — CATALEJO EN LA ZONA DE ENTRENADORES",
+  "uploaded_at": "2023-12-29",
+  "version_date": "2023-12-29"
+}

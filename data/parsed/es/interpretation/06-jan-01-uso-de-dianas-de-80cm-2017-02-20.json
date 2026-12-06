@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-396",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2006",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: | Original: Actual: 01/04/16 | USO E DIANAS DE 80 CM |  | 06 JAN 01 |\n| C&R | Artículos concernidos en el original 7.2.1.1 |  | Artículos concernidos 7.2.2.1 | actuales |\nTexto de la Interpretación.\nSe plantea una cuestión por una Asociación Miembro sobre las normas para el\nuso de dianas de 80cm:\nPara las tiradas de Recompensas FITA o de Ranking, ¿Deben todos los\ncompetidores de una División tirar sobre el mismo estilo de diana? (es decir,\ntodas reducidas de 80 cm con disposición triple, o todas enteras de 80cm), o\npueden algunos utilizar diana reducida con disposición triple y otros la diana\ncompleta de 80cm (es decir, dar a los arqueros la opción de tirar sobre el tipo\nde diana)\nRespuesta del Comité C&R:\nEl Comité C&R acuerda por unanimidad que los organizadores tienen derecho\na proponer o una diana fija de 80 cm, o dar los arqueros la elección (diana\nreducida con disposición triple de 80 cm o 80 cm completa). Se trata de\nrespetar la misma filosofía que aplica al tiro con arco en Sala (libro 3, artículo\n8.2.1.1). Sin embargo, para el Campeonato del Mundo,  la diana reducida con\ndisposición triple de 80 cm es obligatoria.\nComité C&R, 24 de enero de 2006",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-396",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.2.1.1",
+        "7.2.2.1",
+        "Book 3, 8.2.1.1"
+      ],
+      "section_id": "rfeta-396#0000",
+      "status": "active",
+      "title": "06 JAN 01 - Uso de dianas de 80cm"
+    }
+  ],
+  "sha256": "8abef46d01b38e343842c0e389421b6047a15e7cfa59738b596648c3663f11d7",
+  "source_dir_id": "rfeta-ano-2006",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2006",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2006/396-uso-de-dianas-de-80cm/file",
+  "status": "active",
+  "title": "06 JAN 01 - Uso de dianas de 80cm",
+  "uploaded_at": "2017-02-20",
+  "version_date": "2017-02-20"
+}

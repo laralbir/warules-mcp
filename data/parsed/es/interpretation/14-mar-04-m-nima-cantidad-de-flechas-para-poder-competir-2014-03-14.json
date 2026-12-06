@@ -1,0 +1,38 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-461",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2014",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: JC C&R | Fechas: Concepto: Original: 16/03/14 MINIMA CANTIDAD DE Actual: 01/04/16 FLECHAS PARA PODER COMPETIR | Número: 14 MAR 04 |\n| --- | --- | --- |\n|  | Artículos concernidos en el original Artículos concernidos Cap 11 Cap 11 | actuales |\nTexto de la Interpretación.\nLa Asociación de tiro con arco de Barbados ha pedido una interpretación sobre\nsi un atleta debe poseer un mínimo número de flechas para entrar en un torneo.\nRespuesta del Comité de jueces:\nNo existen requisitos en la normativa en relación con el mínimo número de\nflechas, excepto por el hecho de que las tandas se describen como de 3 o 6\nflechas respectivamente.\nPrácticamente, las flechas no tiradas constituyen ceros (M).\nLos atletas que compiten en las finales, donde hay agentes y retornadores de\nflechas, deben ser conscientes de que es posible que sus flechas no les sean\ndevueltas antes de la próxima tanda en que tengan que tirar. Por ejemplo, en tal\nsituación, para un atleta podría ser necesario tirar seis flechas antes de que sus\nflechas anteriores sean devueltas. Esto es para mantener el ritmo de la prueba\ny está determinado por el organizador del torneo. Por consiguiente, el atleta debe\ntener suficientes flechas. Si no lo hace, el encuentro no se retrasará mientras se\ndevuelven las flechas, y al atleta se le considerará como nula (M) cada flecha no\ntirada. Por ejemplo, supongamos que el deportista sólo tiene 5 flechas; después\nde que cada atleta ha tirado tres flechas, estas flechas serán tanteadas y\nretiradas de la diana por el agente del deportista. Se espera del atleta que tire\notras 3 flechas antes de tener sus flechas devueltas. Si sólo tiene 2 otras flechas,\nse le asignará un nulo (M).\nComité WA de Jueces, 24 de febrero de 2014 aprobado por el Comité C&R, 16\nde marzo de 2014",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-461",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [],
+      "section_id": "rfeta-461#0000",
+      "status": "active",
+      "title": "14 MAR 04 - Mínima cantidad de flechas para poder competir"
+    }
+  ],
+  "sha256": "f01041107a600ead56c1258a956e79821ff9823da0a5a53021fbed73237d563d",
+  "source_dir_id": "rfeta-ano-2014",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2014",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2014/461-minima-cantidad-de-flechas-para-poder-competir/file",
+  "status": "active",
+  "title": "14 MAR 04 - Mínima cantidad de flechas para poder competir",
+  "uploaded_at": "2014-03-14",
+  "version_date": "2014-03-14"
+}

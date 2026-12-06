@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-465",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2014",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: |  | Número: |\n| --- | --- | --- | --- |\n| relacionados: TC | Original: 09/08/14 MASCARA PARA VISOR Actual: 01/04/16 |  | 14 AUG 01 |\n| C&R | Artículos concernidos en el original 11.2.3.1 | Artículos concernidos actuales 11.1.5.1, 11.2.3.1, 22.1.5.1, 22.2.3.1 |  |\nTexto de la Interpretación.\nLa Real Federación de Bélgica ha solicitado una interpretación sobre si se\npermite la placa de tapa de visor que se muestra a continuación.\nRespuesta del Comité Técnico:\nLa decisión del Comité Técnico es que el dispositivo de tapa/visor de arco que\nse muestra en la foto de abajo, o cualquier dispositivo como él, no es legal en\ncualquier división WA.\nEsta decisión obedece a razones de seguridad. Sin entrar en considerar si el\ndispositivo puede entrar en controversia como un dispositivo de medición u otro\nmedio de juzgar la distancia, el tema de la seguridad reemplaza a cualquier otra\npreocupación. El dispositivo crea una considerable discapacidad visual de una\nbuena parte del campo de tiro y limita mucho la capacidad del arquero de ver\npersonas, animales u otros problemas de seguridad en la zona bloqueada por la\ntapa del visor. Así, el dispositivo se define como ilegal en todas las divisiones\nWA, debido a cuestiones de seguridad.\nComité Técnico WA, 04 de agosto de 2014. Aprobado por el Comité C&R, 09 de\nagosto de 2014",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-465",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.2.3.1",
+        "11.1.5.1",
+        "22.1.5.1",
+        "22.2.3.1"
+      ],
+      "section_id": "rfeta-465#0000",
+      "status": "active",
+      "title": "14 AUG 01 - Máscara para visor"
+    }
+  ],
+  "sha256": "b1f240593e27513815c1a3d4561d8ee6db04808660cad20c87f734f86cc50867",
+  "source_dir_id": "rfeta-ano-2014",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2014",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2014/465-mascara-para-visor/file",
+  "status": "active",
+  "title": "14 AUG 01 - Máscara para visor",
+  "uploaded_at": "2014-08-14",
+  "version_date": "2014-08-14"
+}

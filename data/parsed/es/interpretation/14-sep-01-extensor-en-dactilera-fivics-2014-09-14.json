@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-467",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2014",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: 22/09/14 | EXTENSOR EN DACTILERA 14 SEP 01 |  |\n| C&R | Actual: 01/04/16 | FIVICs |  |\n|  | Artículos concernidos en el original 11.1.8 22.1.8 |  | Artículos concernidos actuales 11.1.8 22.1.8 |\nTexto de la Interpretación.\nLa pregunta es sobre si el extensor FIVICs puede adjuntarse a la dactilera\nFIVICS Saker. Vea la foto adjunta (¿).\nEl Comité Técnico decidió en 2012 que la extensión era legal puesto que no\nhabía un apoyo adicional, mensurable o real, mientras se tensa el arco o durante\nla suelta. Esta conclusión se basó en el supuesto de que la barra de extensión\nno se proyecta más allá de la mano y se está utilizando para apoyar la muñeca\nque tensa. El Comité técnico concluyó que si la barra se extiende hasta la\nmuñeca, pero no más allá (se extiende hasta o antes del punto de contacto entre\nla mano y la muñeca), la extensión es legal.\nComité C&R, 22 de septiembre de 2014\nNOTA: En la interpretación original no aparece la foto mencionada, ni hemos podido localizar la\ninterpretación de 2012 del Comité Técnico, donde pudiera aparecer dicha foto. Las únicas\nextensiones FIVICs que hemos encontrado son de soportes de barras estabilizadoras, sin\nconexión con el tema dactilera.",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-467",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.8",
+        "22.1.8"
+      ],
+      "section_id": "rfeta-467#0000",
+      "status": "active",
+      "title": "14 SEP 01 - Extensor en dactilera Fivics"
+    }
+  ],
+  "sha256": "c3790dafe9001f0989d3bde5a66864e40dc361dab64f90ffd92cb8300be8d6f2",
+  "source_dir_id": "rfeta-ano-2014",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2014",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2014/467-extensor-en-dactilera-fivics/file",
+  "status": "active",
+  "title": "14 SEP 01 - Extensor en dactilera Fivics",
+  "uploaded_at": "2014-09-14",
+  "version_date": "2014-09-14"
+}

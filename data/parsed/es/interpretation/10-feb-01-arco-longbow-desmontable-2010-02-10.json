@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-423",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2010",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC C&R | Fechas: Concepto: Original: 11/02/10 ARCO LONGBOW Actual: 01/04/16 DESMONTABLE | Número: 10 FEB 01 |\n| --- | --- | --- |\n|  | Artículos concernidos en el original Artículos concernidos 9.3.1.4, 11.10.3.4.1 22.5 | actuales |\nTexto de la Interpretación.\nLa Federación Noruega de tiro con arco ha pedido una interpretación sobre un\narco longbow desmontable.\nRespuesta del Comité Técnico:\nSe describe el arco en el equipo de atletas en el libro 4, artículo 9.3.1.4 y libro\n5, artículo 11.10.3.4.1 como sigue: \"el arco se corresponde a la forma\ntradicional de un arco longbow...\" Una mayoría de la Comisión técnica ha\nconcluido que un arco longbow desmontable que cumpla este requisito cuando\nse monte, es un arco longbow a los efectos de estos artículos.\nSiempre y cuando el arco tenga la forma tradicional de un arco longbow como\nse permite en la actualidad en diversas competiciones FITA, y que no se desvíe\nde este principio, el Comité técnico considera que un longbow desmontable es\naceptable.\nComité Técnico de FITA, 05 de febrero de 2010 aprobado por el Comité C&R,\n11 de febrero de 2010",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-423",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.3.1.4",
+        "11.10.3.4.1",
+        "22.5",
+        "Book 4, 9.3.1.4",
+        "Book 5, 11.10.3.4.1"
+      ],
+      "section_id": "rfeta-423#0000",
+      "status": "active",
+      "title": "10 FEB 01 - Arco Longbow desmontable"
+    }
+  ],
+  "sha256": "171ffe4e62f198143fa32912fa787de2d65143227194907b4730bb4a5acd0420",
+  "source_dir_id": "rfeta-ano-2010",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2010",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2010/423-arco-longbow-desmontable/file",
+  "status": "active",
+  "title": "10 FEB 01 - Arco Longbow desmontable",
+  "uploaded_at": "2010-02-10",
+  "version_date": "2010-02-10"
+}

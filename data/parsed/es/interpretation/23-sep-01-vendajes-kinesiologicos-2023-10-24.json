@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1754",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: C&R - TC – | Fechas: Concepto: Original: 15/09/23 VENDAJES KINESIOLOGICOS Actual: 13/10/23 |  | Número: 23 SEP 01 |\n| --- | --- | --- | --- |\n| MC - AC | Artículos concernidos en el original 11.1.10 | Artículos concernidos 11.1.10 - 11.3 | actuales |\nTexto de la Interpretación.\nEl Comité de Jueces ha solicitado una interpretación sobre si está permitido el uso\nde vendajes de kinesiología (*) y camisetas de compresión. El Comité de\nConstitución y Reglas (\"C&R\") considera que la cuestión presentada está dentro de\nlos términos de referencia del Comité Técnico después de consultar con el Comité\nde Atletas y el Comité Médico. C&R ha determinado que la siguiente interpretación\nno es contraria a las normas vigentes ni a las decisiones del Congreso.\n(*) Nota de la traducción (fuente Wikipedia):\n“Kinesiología……. La kinesiología, conocida también como la cinética humana, es el\nestudio científico del movimiento humano. Aborda los mecanismos fisiológicos, mecánicos\ny psicológicos. ……”\nRespuesta del Comité Técnico:\nLa decisión mayoritaria del Comité Técnico es que el vendaje de kinesiología y la\nropa de compresión son legales en todas las divisiones de WA. Sin embargo, estos\ntipos de soporte elástico y ropa de compresión no pueden contener refuerzos o\napuntalamientos rígidos, que soporten las articulaciones de los hombros, los codos,\nlas muñecas o cualquier articulación del cuerpo. Ya se ha permitido el uso del\nvendaje de kinesiología en todas las divisiones de WA, según la interpretación de\n2005 (que se indica a continuación).\nInterpretación de 2005 sobre vendajes:\n“Se ha planteado una pregunta sobre soportes y vendajes de articulaciones,\nespecialmente refiriéndose a áreas de la muñeca, codo y hombro. Respuesta del\nComité C&R, previa consulta con el Comité médico y el Comité Técnico: El vendaje\nde las articulaciones humanas, es decir, dedos, muñecas, codos, hombros, rodillas\netc. es legal dentro de las normas de la FITA. Aunque no hay ninguna regla que\nadmite esta pregunta, en el mismo sentido no hay ninguna regla que lo impide.\nAdemás, el vendaje de las articulaciones ha sido una práctica de mucho tiempo por\nmuchas décadas y por lo tanto se inscribe en un marco de equipamiento\nampliamente aceptado y permitido. En los últimos 50 años, que sepamos, ningún\njuez ha propuesto que el vendaje no sea legal. Por lo tanto, tenemos que asumir\nque en estas condiciones, es legal. Sin embargo, se debe prever que dicho vendaje\nno puede contener un soporte o similar que de alguna manera ayude a soportar el\nbrazo o ayude a los dedos a tensar o soltar la cuerda. Comité C&R, 28 de agosto\nde 2005”\nComité Técnico WA:  21 Junio 2023\nAprobado por el Comité WA C&R: 29 Junio 2023\nPublicado y efectivo: 15 Septiembre 2023",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1754",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.10",
+        "11.3"
+      ],
+      "section_id": "rfeta-1754#0000",
+      "status": "active",
+      "title": "23 SEP 01 — VENDAJES KINESIOLOGICOS"
+    }
+  ],
+  "sha256": "7eee33160b292a54dd165bec5e009ecbf953d19e8c4c5ff31fb19c5f3c383ae9",
+  "source_dir_id": "rfeta-ano-2023",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2023",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2023/1754-23-sep-01/file",
+  "status": "active",
+  "title": "23 SEP 01 — VENDAJES KINESIOLOGICOS",
+  "uploaded_at": "2023-10-24",
+  "version_date": "2023-10-24"
+}

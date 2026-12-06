@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-477",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC C&R | Fechas: Concepto: Número: Original: 11/04/15 SILENCIADOR DE CUERDA Y 15 APR 02 Actual: 01/04/16 AMORTIGUADOR DE PALA |\n| --- | --- |\n|  | Artículos concernidos en el original Artículos concernidos actuales 11.3.10.1 22.3.10.1 22.4.9.1 11.1.10.1, 22.1.10.1, 22.3.10.1, 22.4.9.1, |\nTexto de la Interpretación.\nLas Federaciones de tiro con arco de Suiza y de Alemania han solicitado una\ninterpretación sobre si se permite el dispositivo que se muestra a continuación\nen las divisiones de arco Recurvo, Instintivo y Desnudo.\nRespuesta del Comité Técnico:\nLa decisión del Comité Técnico es que el dispositivo de  silenciador de cuerda y\namortiguación de las palas situado en las palas del arco que se muestra en las\nfotos de abajo es legal en arco Recurvo, Desnudo e Instintivo.\nDebido al precedente durante largo tiempo por los atletas usando dispositivos\nsimilares en grandes competiciones, hay una larga historia de estos dispositivos\nsiendo legales. Se permiten silenciadores de cuerda en la división de arco\nInstintivo, aunque la norma no indica si tienen que sujetarse a la cuerda o no.\nComité técnico del tiro con arco de mundo, 09 de abril de 2015 aprobado por el\nComité C&R, 11 Abril 2015.",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-477",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.3.10.1",
+        "22.3.10.1",
+        "22.4.9.1",
+        "11.1.10.1",
+        "22.1.10.1"
+      ],
+      "section_id": "rfeta-477#0000",
+      "status": "active",
+      "title": "15 APR 02 - Silenciador de cuerda y amortiguador de pala"
+    }
+  ],
+  "sha256": "7d1d0aab526b551376de9e69bb9e33cdd225bbeab5eb9f4704c01f36ef0d985b",
+  "source_dir_id": "rfeta-ano-2015",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2015",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2015/477-silenciador-de-cuerda-y-amortiguador-de-pala/file",
+  "status": "active",
+  "title": "15 APR 02 - Silenciador de cuerda y amortiguador de pala",
+  "uploaded_at": "2015-04-15",
+  "version_date": "2015-04-15"
+}

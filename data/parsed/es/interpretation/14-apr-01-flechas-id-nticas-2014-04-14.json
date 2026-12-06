@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-462",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2014",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: 19/04/14 Actual: 01/04/16 | FLECHAS IDENTICAS 14 APR 01 |  |\n| C&R | Artículos concernidos en el original 22.1.7.1 22.3.7.1 22.4.6.1 |  | Artículos concernidos actuales 22.1.7.1, 22.3.7.1, 22.4.6.1, 22.5.6.1 |\nTexto de la Interpretación.\nLa Federación de Austria ha presentado las siguientes solicitudes de\ninterpretación:\nPregunta 1: en las divisiones de arco Recurvo y Compuesto para tiro de Campo\ny tiro 3D, las 3 flechas en cada diana (por separado) en el campo o 2 flechas en\ncada diana (por separado) en 3D, ¿deben ser idénticas a lo largo de toda la\ncompetición, o pueden cambiarse a cada diana?\nPregunta 2: En las divisiones de arco Instintivo y Desnudo para tiro de Campo y\ntiro 3D, ¿los atletas deben utilizar flechas idénticas durante toda la competición,\no puede un atleta cambiar las flechas a cada diana durante la competición? (por\nejemplo, usar diferentes flechas para distancias cortas y largas)\nRespuesta del Comité Técnico:\nPregunta 1: Las flechas deben ser idénticas en cada diana, pero un deportista\npuede cambiar a un conjunto de flechas que son diferentes de las utilizadas en\nlas dianas anteriores, siempre que las flechas utilizadas en cualquier diana sean\nidénticas.\nPregunta 2: Las flechas de un atleta deben ser idénticas a lo largo de toda la\ncompetición.\nComité Técnico WA, 17 de abril de 2014 aprobado por el Comité C&R, 19 de\nabril de 2014",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-462",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.1.7.1",
+        "22.3.7.1",
+        "22.4.6.1",
+        "22.5.6.1"
+      ],
+      "section_id": "rfeta-462#0000",
+      "status": "active",
+      "title": "14 APR 01 - Flechas idénticas"
+    }
+  ],
+  "sha256": "ca34d344f643be2677fe632513c4ed951d2da8ae8fd7cb860e599267b3f38aab",
+  "source_dir_id": "rfeta-ano-2014",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2014",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2014/462-flechas-identicas/file",
+  "status": "active",
+  "title": "14 APR 01 - Flechas idénticas",
+  "uploaded_at": "2014-04-14",
+  "version_date": "2014-04-14"
+}

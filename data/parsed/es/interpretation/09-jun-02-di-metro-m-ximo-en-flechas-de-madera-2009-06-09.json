@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-414",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC C&R | Fechas: Concepto: Original: 11/06/09 DIAMETRO MAXIMO EN Actual: 01/04/16 FLECHAS DE MADERA |  | Número: 09 JUN 02 |\n| --- | --- | --- | --- |\n|  | Artículos concernidos en el original 9.3.7.1.1 | Artículos concernidos 22.5.6.1 | actuales |\nTexto de la Interpretación.\nSe planteó la cuestión por una Asociación Miembro sobre si la regla del diámetro\nmáximo también se aplica a las flechas de madera utilizadas para arcos\nLongbow.\nRespuesta del Comité técnico:\nTambién se aplica la regla de 9,3 mm para flechas de arco de madera. El Comité\ntécnico observa que las flechas de madera disponibles en el mercado, de mayor\ntamaño, son de 23/64\" de diámetro - 9,126 mm (0,3593\").\nAdemás, dentro de las categorías comunes de diámetro de las flechas de\nmadera de 5/16\", 11/32\" y el más grande 23/64\", se clasifican por rigidez.\nPor lo tanto, una flecha de diámetro 23/64\" puede ser clasificada de 50#,-55# o\n90# +, dependiendo de la compactación del grano y la rigidez de las fibras de\nmadera dentro del astil. No es tanto una cuestión del diámetro de la flecha, sino\ndel tipo de madera utilizada y las características dentro de un tipo específico de\nmadera. Si los arqueros de arco Longbow requieren flechas con una rigidez\n(“spine”) por encima del rango de 90# y no se puede encontrar esta rigidez dentro\nde la categoría 23/64\" de diámetro, el Comité técnico examinará las solicitudes\npara flechas de madera mayores en diámetro para satisfacer esa necesidad en\nuna base de caso por caso.\nComité Técnico de FITA, 11 de junio de 2009, aprobado por el Comité C&R, 11\nde junio de 2009",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-414",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.3.7.1.1",
+        "22.5.6.1"
+      ],
+      "section_id": "rfeta-414#0000",
+      "status": "active",
+      "title": "09 JUN 02 - Diámetro máximo en flechas de madera"
+    }
+  ],
+  "sha256": "7348f52f8ef81f1d3d76d12e741174c57eb69d76e3542d4b2f711b2ff56ea9a1",
+  "source_dir_id": "rfeta-ano-2009",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2009",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2009/414-diametro-maximo-en-flechas-de-madera/file",
+  "status": "active",
+  "title": "09 JUN 02 - Diámetro máximo en flechas de madera",
+  "uploaded_at": "2009-06-09",
+  "version_date": "2009-06-09"
+}

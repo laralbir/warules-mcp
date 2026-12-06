@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-494",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2016",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: | Número: |\n| --- | --- | --- |\n| relacionados: | Original: 17/04/2016 DRAGONERA Y PESO EN | 16 APR 03 |\n| C&R | Actual: 01/01/2017 ARCO DESNUDO |  |\n| TC F&3DC | Artículos concernidos en el original Artículos concernidos 22.3.6.2 22.3.6.2 | actuales |\nTexto de la Interpretación.\nLa Federación Austríaca de Tiro con Arco ha pedido una interpretación sobre si\nlos siguientes elementos están prohibidos como dispositivos amortiguadores\nsegún el art. 22.3.6.2: (1) la dragonera del arco que se muestra a continuación\nentre el arco y el peso, y (2) una arandela de plástico duro entre el arco y el peso.\nEl Comité C&R encuentra la pregunta presentada dentro de los términos de\nreferencia del Comité técnico, previa consulta con el Comité de Campo y 3D\nEl Comité C&R ha determinado que la siguiente interpretación no es contraria a\nlas normas vigentes o las decisiones del Congreso.\nRespuesta del Comité técnico:\nLa decisión mayoritaria del Comité técnico es que la dragonera del arco y la\narandela dura que se muestran en las fotos de abajo son legales en la división\nde arco Desnudo. Una arandela dura no es un dispositivo amortiguador. Al\nexaminar la dragonera del arco, hay un ojal metálico en el que pasa a través el\ntornillo de conexión del peso estabilizador. Este ojal actúa como una arandela\nproporcionando una superficie de apoyo sólida entre el peso y el cuerpo del arco,\nlo mismo como lo haría una arandela típica. Incluso si la dragonera fuera de\ncuero sólido, una vez que el peso se atornilla firmemente al arco, el material se\ncomprime lo suficiente para producir una superficie de apoyo sólida donde no\npuede lograrse desplazamiento vertical o lateral del peso. Un dispositivo\namortiguador permite la amortiguación de la vibración producida en el arco en el\nmomento de la suelta y durante el recorrido de impulso de la flecha.\nTécnicamente, podemos ver que no hay pruebas de que esta dragonera actuaría\npara amortiguar la vibración o producir algún tipo de ventaja.\nAdemás, ni la dragonera del arco ni la arandela dura infringen cualquier otra regla\nen 22.3.6.2 (o reglas relacionadas en el libro 3). No proporcionan una alargadera,\nextensión o montaje.\nComité Técnico WA, 14 de abril de 2016\nAprobado por el Comité C&R: 17 de abril de 2016",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-494",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.3.6.2"
+      ],
+      "section_id": "rfeta-494#0000",
+      "status": "active",
+      "title": "16 APR 03 - Dragoneras y peso en arco desnudo"
+    }
+  ],
+  "sha256": "64f516753ca0291249b0b7be92cf83a15e4cec09a71ac8a50e92ff3b4cba6f2f",
+  "source_dir_id": "rfeta-ano-2016",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2016",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2016/494-dragoneras-y-peso-en-arco-desnudo/file",
+  "status": "active",
+  "title": "16 APR 03 - Dragoneras y peso en arco desnudo",
+  "uploaded_at": "2016-04-16",
+  "version_date": "2016-04-16"
+}

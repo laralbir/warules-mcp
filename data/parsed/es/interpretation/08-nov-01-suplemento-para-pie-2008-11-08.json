@@ -1,0 +1,51 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-408",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2008",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Concepto: Original: 06/11/08 SUPLEMENTO Actual: 01/04/16 | Número: PARA PIE 08 NOV 01 |\n| --- | --- | --- |\n| C&R | Artículos concernidos en el original 7.3, 8.3, 9.3 11.6.7 y 10.10.3 | Artículos concernidos actuales 11.1.10.1, 22.1.10.1, 22.3.10.1, 22.4.9.1, 22.5.9.1, 34.8.2.18 |\n11.1.10.1,   22.1.10.1,  22.3.10.1,\n22.4.9.1,    22.5.9.1,   34.8.2.18\nTexto de la Interpretación.\nSe planteó la cuestión por una asociación miembro de FITA sobre la legalidad\ndel uso de un suplemento de pie: el dispositivo lo utiliza un atleta para estabilizar\nsu postura, estando sobre él.\nRespuesta del Comité técnico:\nEl Comité técnico fue solicitado para determinar la legalidad de una pieza de\nmaterial sobre la que un atleta podría estar situado estando en la línea de tiro.\nEl Comité técnico primero tenía que examinar lo que el dispositivo no era. Una\nparte de la regla 8.3.2.10.1 establece que los marcadores de pie no pueden\nsobresalir más de 1 cm desde el suelo. Sin embargo, por definición, los\nmarcadores de pie permanecen siempre en la línea de tiro como “posición de las\nmarcas de pies”. La restricción de altura en marcadores de pie de 1 cm es un\ntema de seguridad para no causar un peligro a cualquier participante o miembro\ndel personal auxiliar al caminar. Si el dispositivo en cuestión debe ser trasladado\no retirado de la línea de tiro, o si molesta a otro atleta, el atleta mediante el\npropio dispositivo simplemente puede moverlo para cada sesión de tiro\nindividual, o tanda de flechas. Por lo tanto, el objeto claramente no puede\nconsiderarse como un marcador de pie, sino más bien un dispositivo de\nelevación del pie para ayudar a los atletas en adoptar una postura estable.\nEste dispositivo puede ser utilizado para compensar discapacidades físicas o de\notro tipo. Los miembros del Comité Técnico están todos de acuerdo en que es\nbásicamente una parte del equipo técnico. Es la opinión del Comité Técnico que\nuna \"elevación de los pies\" (dispositivo para levantar la parte delantera o parte\ntrasera del pie, unido o independiente del zapato) es legal bajo las normas de\ncompetición FITA en todas las divisiones, con las siguientes restricciones:\n1) Asumiendo que el dispositivo no representa cualquier obstrucción a otros\natletas en la línea de tiro, una pieza de cualquier material puede usarse por un\natleta para estar de pie en la línea de tiro.\n2) Si a otro atleta en esa diana le molesta este dispositivo, éste debe ser\ntrasladado a una zona neutral o quitado de la línea de tiro en cada cambio de\ntanda de tiro.\n. 3) El dispositivo no debe constituir una plataforma que puede formar un puente\no plataforma de la línea de tiro, anclar el pie a una plataforma, y/o anclar la\nplataforma al suelo.\n4) No debe sobrepasar más de 2 cm en cualquier dirección la huella del zapato.\nSon legales las piezas independientes para levantar la parte frontal o la parte\nposterior del pie, para uno o ambos pies.\nComité Técnico de FITA, 27 de octubre de 2008 aprobado por el Comité C&R,\n06 de noviembre de 2008",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-408",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3",
+        "8.3",
+        "9.3",
+        "11.6.7",
+        "10.10.3",
+        "11.1.10.1",
+        "22.1.10.1",
+        "22.3.10.1",
+        "22.4.9.1",
+        "22.5.9.1",
+        "34.8.2.18",
+        "8.3.2.10.1"
+      ],
+      "section_id": "rfeta-408#0000",
+      "status": "active",
+      "title": "08 NOV 01 - Suplemento para pie"
+    }
+  ],
+  "sha256": "20d0c3032f06927c74d3fa1ace1b824b77c723f33c3d8ae9aa68f1d490b699c8",
+  "source_dir_id": "rfeta-ano-2008",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2008",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2008/408-suplemento-para-pie/file",
+  "status": "active",
+  "title": "08 NOV 01 - Suplemento para pie",
+  "uploaded_at": "2008-11-08",
+  "version_date": "2008-11-08"
+}

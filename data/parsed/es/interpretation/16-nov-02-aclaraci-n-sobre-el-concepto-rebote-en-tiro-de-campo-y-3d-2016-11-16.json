@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-498",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2016",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: | Número: |\n| --- | --- | --- |\n| relacionados: | Original: 22/11/2016 ACLARACIÓN SOBRE EL | 16 NOV 02 |\n| C&R JC | Actual: 01/04/16 CONCEPTO “REBOTE” EN TIRO DE CAMPO Y 3D |  |\n| F&3DC | Artículos concernidos en el original Artículos concernidos 27.2.4 27.2.4 | act16 NOVuales |\nTexto de la Interpretación.\nSe ha planteado una cuestión por la Federación Suiza de Tiro con Arco sobre\ncuál es el significado de \"rebote\" cuando se aplican reglas de puntuación\nestablecidas en el libro 4, capítulo 27, artículo 27.2.4.\nEspecíficamente, la pregunta es: en el caso de un rebote, ¿debe quedar la\nflecha entre el puesto de tiro y la diana, o puede estar la flecha detrás de la\ndiana?.... ¿Cómo es el tanteo de una flecha desviada?\nEl Comité C&R encuentra la pregunta presentada dentro de los términos de\nreferencia del Comité de Jueces después de consultar con el Comité de Tiro\nde Campo y 3D.\nEl Comité C&R ha determinado que la siguiente interpretación del Comité de\nJueces no es contraria a las normas vigentes o las decisiones del Congreso.\nRespuesta del Comité de Jueces: un rebote es cuando la flecha golpea la\ndiana y rebota hacia atrás entre la diana y el puesto de tiro (en lugar de\ndesviarse fuera de la diana). Si la flecha se desvía fuera de la diana (en lugar\nde rebotar o pasar a través de la diana), la flecha se tantea como cero (M)\nincluso si la flecha desviada hubiera dejado una marca en la diana.\nEn 3D, si una parte de la diana se desprende causando que la flecha no quede\nclavada en la diana, la flecha se tanteará como un pase a través, bajo el\nartículo 27.2.4.\nComité de Jueces WA 24 de Noviembre de 2016\nAprobado por el Comité C&R, 22 de Noviembre de 2016",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-498",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "27.2.4",
+        "Book 4, 27.2.4"
+      ],
+      "section_id": "rfeta-498#0000",
+      "status": "active",
+      "title": "16 NOV 02 - Aclaración sobre el concepto \"rebote\" en tiro de campo y 3D"
+    }
+  ],
+  "sha256": "740a3d2d35d6843a2acda347de411165bde39f3dfde1629df1e5196d251835c0",
+  "source_dir_id": "rfeta-ano-2016",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2016",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2016/498-aclaracion-sobre-el-concepto-rebote-en-tiro-de-campo-y-3d/file",
+  "status": "active",
+  "title": "16 NOV 02 - Aclaración sobre el concepto \"rebote\" en tiro de campo y 3D",
+  "uploaded_at": "2016-11-16",
+  "version_date": "2016-11-16"
+}

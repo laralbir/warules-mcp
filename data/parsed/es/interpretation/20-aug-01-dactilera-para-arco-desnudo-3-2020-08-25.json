@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1078",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2020",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: 08/08/20 | DACTILERA PARA ARCO 20 AUG 01 |  |\n| C&R | Actual: 18/08/20 | DESNUDO - 3 |  |\n| CT | Artículos concernidos en el original |  | Artículos concernidos actuales |\n| CF&3D | 11.4.8.1 y 22.3.8.1 |  | 11.4.8.1 Y 22.3.8.1 |\nTexto de la Interpretación.\nEl Comité de Jueces WA señaló que en una Interpretación de fecha 5 de julio de\n2017 el Comité Técnico declaró que, si se producen dactileras con más de dos\nlongitudes de línea diferentes para la División de Arco Desnudo, el Comité\nTécnico y el Comité de Tiro de Campo y 3D tendrían que considerar si esas\ndactileras estarían permitidas en la División de Arco Desnudo. El Comité de\nJueces ha preguntado si se permitiría o no una dactilera con más de dos\nlongitudes de línea diferentes en la División de Arco Desnudo.\nEl Comité WA de Constitución y Reglamento (\"C&R\") considera que la cuestión\nse presenta dentro del ámbito del Comité Técnico con consulta con el Comité de\nTiro de Campo y 3D. El comité C&R ha determinado que la siguiente\ninterpretación no es contraria a las normas existentes o a las decisiones del\nCongreso.\nRespuesta del Comité Técnico: El Comité Técnico, previa consulta con el\nComité de Tiro de Campo y 3D, desea responder a la pregunta formulada, así\ncomo abordar ciertas cuestiones relativas a las dactileras permitidas en la\nDivisión de Arco Desnudo.\nLa interpretación del Comité Técnico del 5 de julio de 2017 para USA Archery\ndeclaró que se permiten hasta dos longitudes de las líneas/marcas de los\nfabricantes de dactileras.\n- A partir de este año (2020), la interpretación ahora se aplica a las marcas\npersonales del atleta, permitiendo hasta dos longitudes de líneas.\n- No se permiten más de dos longitudes de línea.\n- La regla actual 22.3.8.1 y 11.4.8.1 con respecto a la protección de los dedos no\nrequiere un espaciado uniforme entre las líneas o marcas.\n- La misma regla se aplica a la costura de las dactileras. Puede haber hasta dos\nlongitudes de puntada sin regulación sobre el espaciado.\n- La costura debe ser de un solo color uniforme (las manchas normales de\nsuciedad, etc. son aceptables).\nComité Técnico WA, 22 de julio de 2020\nAprobado por el Comité C&R  WA, 8 de Agosto de 2020",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1078",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.4.8.1",
+        "22.3.8.1"
+      ],
+      "section_id": "rfeta-1078#0000",
+      "status": "active",
+      "title": "20 AUG 01 — DACTILERA PARA ARCO DESNUDO - 3"
+    }
+  ],
+  "sha256": "0a243b99ccf012520d60eb0989ab84cde884e2ac130386bc197bad6da0375a8c",
+  "source_dir_id": "rfeta-ano-2020",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2020",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2020/1078-20-aug-01/file",
+  "status": "active",
+  "title": "20 AUG 01 — DACTILERA PARA ARCO DESNUDO - 3",
+  "uploaded_at": "2020-08-25",
+  "version_date": "2020-08-25"
+}

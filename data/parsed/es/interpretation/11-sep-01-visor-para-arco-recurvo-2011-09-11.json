@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-430",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC C&R | Fechas: Concepto: Número: Original: 06/09/11 VISOR PARA ARCO 11 SEP 01 Actual: 01/04/16 RECURVO |\n| --- | --- |\n|  | Artículos concernidos en el original Artículos concernidos actuales 7.3.1.5, 8.3.1.5, 9.3.5.1 11.1.5.1, 22.1.5.1 |\nTexto de la Interpretación.\nTiro con arco Australia Inc. ha solicitado una interpretación sobre si el visor de\narco de la foto es legal para la división de arco Recurvo.\nRespuesta del Comité Técnico:\nLa opinión de la mayoría del Comité Técnico es que el visor presentado por\nAustralia de tiro con arco, (ver foto) no es legal para la competición en la división\nde arco Recurvo. El Comité Técnico considera que el visor de la foto viola las\nreglas 7.3.1.5 y 7.3.1.5.1\nComité Técnico WA, 30 de agosto de 2011 aprobado por el Comité C&R, 06 de\nseptiembre de 2011",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-430",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3.1.5",
+        "8.3.1.5",
+        "9.3.5.1",
+        "11.1.5.1",
+        "22.1.5.1",
+        "7.3.1.5.1"
+      ],
+      "section_id": "rfeta-430#0000",
+      "status": "active",
+      "title": "11 SEP 01 - Visor para arco recurvo"
+    }
+  ],
+  "sha256": "42743f73d9a172ad23c098638ca936782934814d7c3341809b791e60d1d62afe",
+  "source_dir_id": "rfeta-ano-2011",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2011",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2011/430-visor-para-arco-recurvo/file",
+  "status": "active",
+  "title": "11 SEP 01 - Visor para arco recurvo",
+  "uploaded_at": "2011-09-11",
+  "version_date": "2011-09-11"
+}

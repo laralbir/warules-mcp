@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1375",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: |  | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: 30/03/21 Amortiguadores en arco desnudo Actual: 30/11/21 |  | 21 MAR 01 |\n| C&R TC | Artículos concernidos en el original 11.4.6.1, 11.4.6.2, 22.3.6.1 y 22.3.6.2 | Artículos concernidos actuales 11.4.6.1, 11.4.6.2, 22.3.6.1 y 22.3.6.2 |  |\nArtículos concernidos actuales\n11.4.6.1, 11.4.6.2, 22.3.6.1 y\n22.3.6.2\nTexto de la Interpretación.\nEl Secretario General WA ha solicitado una interpretación sobre si el cuerpo de arco que\nse muestra a continuación está permitido en la división de arco desnudo. El Comité de\nConstitución y Reglas WA (\"C&R\") considera que la pregunta presentada está dentro de\nlos términos de referencia del Comité Técnico WA, y ha determinado que la siguiente\ninterpretación no es contraria a las reglas existentes o a las decisiones del Congreso.\nRespuesta del Comité Técnico: La decisión unánime del Comité Técnico es que el\ncuerpo de arco que se muestra abajo es legal en la división de arco desnudo WA,\nsiempre que se eliminen los pesos montados en los amortiguadores de vibración.\nAunque un cuerpo de arco en la división de arco desnudo puede incorporar\namortiguadores de vibración instalados por el fabricante, las reglas establecen que los\nestabilizadores o pesos no pueden estar unidos o incorporados a los amortiguadores de\nvibraciones. Los artículos 11.4.6.1 y 23.3.6.1 establecen que los estabilizadores no\npueden estar unidos a los amortiguadores de vibración instalados por el fabricante, y los\nartículos 11.4.6.2 y 23.3.6.2 establecen que los pesos no pueden estar conectados a\ndispositivos de absorción de impactos (también conocidos como amortiguadores de\nvibraciones). Si los \"amortiguadores de vibración\" instalados en cualquier cuerpo de\narco no son flexibles, entonces no se consideran como amortiguadores de vibraciones\ny deben considerarse como \"pesos\", lo cual no es legal si se instala en cualquier lugar\npor encima de la empuñadura del arco.\nNuestro examen del cuerpo de arco revela que hay pesos montados en los\namortiguadores de vibración (vea las imágenes a continuación con las flechas indicando\nlos pesos). Por lo tanto, el cuerpo de arco sería legal, si se eliminan los pesos unidos a\nlos amortiguadores de vibración.\nNormas actuales:\n11.4.6.1. “Se permiten los amortiguadores de vibraciones integrados en el arco, siempre\nque no tengan montados estabilizadores”.\n11.4.6.2. “Se pueden añadir pesos en la parte inferior del cuerpo central. Todos los\npesos, independientemente de su forma, deben estar montados en el cuerpo\ndirectamente, sin varillas, extensiones, conexiones de montaje angular o dispositivos de\nabsorción de impactos.”\nComité Técnico WA, 29 de marzo 2021\nAprobado por el Comité C&R WA, 30 Marzo 2021\nPublicado y efectivo: 15 Abril 2021\nExamen del Comité Técnico WA indicando los pesos. Los pesos, que están\ninsertados en los amortiguadores de vibraciones, deben retirarse para que el\ncuerpo de arco sea legal en la división de arco Desnudo WA. Las flechas azules\nindican dónde se encuentran los pesos.",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1375",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.4.6.1",
+        "11.4.6.2",
+        "22.3.6.1",
+        "22.3.6.2",
+        "23.3.6.1",
+        "23.3.6.2"
+      ],
+      "section_id": "rfeta-1375#0000",
+      "status": "active",
+      "title": "21 MAR 01 — Amortiguadores en arco desnudo"
+    }
+  ],
+  "sha256": "4dc1bad106b235bb64245712af0a97dc082a2ab9f009f99e9819465b5644947e",
+  "source_dir_id": "rfeta-ano-2021",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2021",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2021/1375-21-mar-01/file",
+  "status": "active",
+  "title": "21 MAR 01 — Amortiguadores en arco desnudo",
+  "uploaded_at": "2021-12-01",
+  "version_date": "2021-12-01"
+}

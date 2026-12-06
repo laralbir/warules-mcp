@@ -1,0 +1,47 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-411",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Concepto: Número: Original:13/05/09 VISORES DE FIBRA OPTICA 09 MAY 01 Actual: 01/04/16 |\n| --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos actuales 7.3.1.5.2, 7.3.1.5.3 11.1.5.3 8.3.1.5.2, 8.3.1.5.3 22.1.5.3 9.3.1.5.2, 9.3.1.5.3 |\nTexto de la Interpretación.\nSe preguntó por un miembro del Consejo sobre cual o cuales de los visores\nennumerados  a continuación son legales bajo las reglas de la FITA:\nLongitud del túnel 1 cm, longitud del punto de\nmira de fibra óptica 2 cm, longitud total 2,5 cm\nLongitud del túnel 1 cm, longitud del punto de\nmira de fibra óptica 2 cm, longitud total 2 cm\nLongitud del túnel 2 cm, longitud del punto de\nmira de fibra óptica 2 cm, longitud total 3,5 cm\nRespuesta del Comité Técnico:\nEn cuanto a la longitud total del visor, el punto de mira de fibra óptica se\nconsidera una unidad separada que puede ser de un máximo de 2cm en línea\nrecta. El alojamiento del soporte del punto de mira de fibra óptica puede tener\nun máximo de 2 cm de longitud.\nEl soporte y el punto de mira de fibra óptica del visor se miden\nindependientemente. Por lo tanto, todas las variaciones que se ilustran arriba\nson legales, pues el punto de mira de fibra óptica  del visor no supera 2cm. El\npunto de mira de fibra óptica puede ser de más de 2 cm pero debe estar\ndoblado o curvado después de la sección recta de 2 cm.\nComité técnico de FITA, 12 de mayo de 2009 aprobado por el Comité de C & R\nde FITA, 13 de mayo de 2009",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-411",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3.1.5.2",
+        "7.3.1.5.3",
+        "11.1.5.3",
+        "8.3.1.5.2",
+        "8.3.1.5.3",
+        "22.1.5.3",
+        "9.3.1.5.2",
+        "9.3.1.5.3"
+      ],
+      "section_id": "rfeta-411#0000",
+      "status": "active",
+      "title": "09 MAY 01 - Visores de fibra óptica"
+    }
+  ],
+  "sha256": "2b8429ed52a0006256b908c21ea223c1a3c88d23d44ed2ea2d7c21889eb7b02b",
+  "source_dir_id": "rfeta-ano-2009",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2009",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2009/411-visores-de-fibra-optica/file",
+  "status": "active",
+  "title": "09 MAY 01 - Visores de fibra óptica",
+  "uploaded_at": "2009-05-09",
+  "version_date": "2009-05-09"
+}

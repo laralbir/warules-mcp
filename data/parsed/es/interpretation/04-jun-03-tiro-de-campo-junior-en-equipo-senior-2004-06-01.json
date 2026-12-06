@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-384",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2004",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: Número: |\n| --- | --- |\n| relacionados: | Original: TIRO DE CAMPO. JUNIOR 04 JUN 03 |\n| C&R | Actual: 01/04/16 EN EQUIPO SENIOR |\n|  | Artículos concernidos en el original Artículos concernidos actuales 4.5.3.6.2 4.2.2.1 y 4.2.4 |\nTexto de la Interpretación.\nPor un miembro del Consejo se planteó la cuestión sobre si es posible que un Junior\nque participó en la categoría Junior también puede ser un miembro del equipo en la\ncompetición de equipos.\nRespuesta del Comité C & R: Esto es contrario a las clases de edad en la competición\nFITA. Por lo tanto en campeonatos del mundo que combinan clases de equipos Senior\ny Junior, los equipos sólo pueden estar compuestos de arqueros de la misma clase de\nedad. No es posible bajo reglas de la FITA que un Junior compita en la clase Senior en\nun Campeonato del Mundo, a menos que se registrara para esa clase (Senior o\nAbsoluta) en el concurso. Este ha sido el caso para el Mundial de pista cubierta y por lo\ntanto Campo debe seguir el mismo procedimiento.\nComité C & R, 25 de junio de 2004",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-384",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "4.5.3.6.2",
+        "4.2.2.1",
+        "4.2.4"
+      ],
+      "section_id": "rfeta-384#0000",
+      "status": "active",
+      "title": "04 JUN 03 - Tiro de campo: junior en equipo senior"
+    }
+  ],
+  "sha256": "922a5ad109e441cf1e617f198165fcca147c8170bfee96abc9072e108ef0c5a5",
+  "source_dir_id": "rfeta-ano-2004",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2004",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2004/384-tiro-de-campo-junior-en-equipo-senior/file",
+  "status": "active",
+  "title": "04 JUN 03 - Tiro de campo: junior en equipo senior",
+  "uploaded_at": "2004-06-01",
+  "version_date": "2004-06-01"
+}

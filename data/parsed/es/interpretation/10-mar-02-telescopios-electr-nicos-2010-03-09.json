@@ -1,0 +1,49 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-425",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2010",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC C&R | Fechas: Original: 02/03/10 Actual: 01/04/16 | Concepto: TELESCOPIOS ELECTRONICOS |  | Número: 10 MAR 02 |\n| --- | --- | --- | --- | --- |\n|  | Artículos concernidos en el original 7.3.3.9 |  | Artículos concernidos actuales 11.1.9, 11.4, 22.1.9, 22.3.9, 22.4.8, 22.5.8 |  |\nTexto de la Interpretación.\nLa Federación Noruega de  tiro con arco ha pedido una interpretación sobre si\nel uso de un telescopio sería legal en la línea de tiro.\nRespuesta del Comité Técnico: La opinión de la mayoría del Comité Técnico es\nque los telescopios electrónicos son legales al igual que los típicos ópticos que\nse utilizan en la competición. La electrónica utilizada en los telescopios no\nconstituye un dispositivo de comunicación con la intención de comunicar\ninformación a cualquier otro más que el arquero que está utilizando el\ndispositivo. Como no hay ningún dispositivo en la electrónica que se pueda\nutilizar para la comunicación más allá de la línea de espera mientras que el\narquero está compitiendo, no vemos ninguna razón para determinar el\ndispositivo como inaceptable para la competición.\nAdemás, como la pantalla de visualización se utiliza exclusivamente para\npermitir al arquero determinar el impacto de la flecha de la misma manera que\nun dispositivo óptico común y es utilizada solamente para tal fin, el aparato es\nlegal.\nLas siguientes reglas se refieren a la comunicación más allá de la línea de\nespera y por lo tanto no se aplican a este dispositivo. Vemos un telescopio\nelectrónico de la misma manera que un cronómetro electrónico quedaría\nexento bajo estas reglas.\n7.3.4 Para atletas de todas las divisiones no se permite el siguiente equipo:\n7.3.4.1 Cualquier dispositivo de comunicación electrónico y auriculares delante\nde la línea de espera.\n7.3.5 Para Juegos Olímpicos, no se permite en la competición ningún\ndispositivo electrónico de comunicación.\nComité Técnico de FITA, 08 de febrero de 2010 aprobado por el Comité C&R,\n02 de marzo de 2010",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-425",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3.3.9",
+        "11.1.9",
+        "11.4",
+        "22.1.9",
+        "22.3.9",
+        "22.4.8",
+        "22.5.8",
+        "7.3.4",
+        "7.3.4.1",
+        "7.3.5"
+      ],
+      "section_id": "rfeta-425#0000",
+      "status": "active",
+      "title": "10 MAR 02 - Telescopios electrónicos"
+    }
+  ],
+  "sha256": "09771afba5e8127bd3791c739a74f4cec64d61524b912a1e542f8298f2e56d16",
+  "source_dir_id": "rfeta-ano-2010",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2010",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2010/425-telescopios-electronicos/file",
+  "status": "active",
+  "title": "10 MAR 02 - Telescopios electrónicos",
+  "uploaded_at": "2010-03-09",
+  "version_date": "2010-03-09"
+}

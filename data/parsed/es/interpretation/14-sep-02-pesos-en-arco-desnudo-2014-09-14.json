@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-468",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2014",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Concepto: Original: 10/09/14 PESOS EN ARCO DESNUDO Actual: 01/04/16 | Número: 14 SEP 02 |\n| --- | --- | --- |\n| FC C&R | Artículos concernidos en el original Artículos concernidos 22.3.6.2 22.3.6.2 | actuales |\nTexto de la Interpretación.\nLa Federación Rusa de tiro con arco ha pedido una interpretación en cuanto a si\nse permiten los pesos como se muestra a continuación en arco Desnudo.\nRespuesta del Comité Técnico:\nLa opinión del Comité Técnico es que los pesos representados en las siguientes\nimágenes son permisibles para acoplarse a un arco Desnudo, ya que el arco con\nlos pesos parece entrar en un anillo de 12,2 cm y cumple con los requisitos del\nartículo 22.3.6.2. A efectos de esta interpretación, se supone que los pesos no\ncontienen un dispositivo amortiguador.\nComité Técnico WA, 10 de septiembre de 2014 aprobado por el Comité C&R, 10\nde septiembre de 2014",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-468",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.3.6.2"
+      ],
+      "section_id": "rfeta-468#0000",
+      "status": "active",
+      "title": "14 SEP 02 - Pesos en arco desnudo"
+    }
+  ],
+  "sha256": "3caae01b15f6fe58b78d8cba17e9d6b188021cd3a4e5277a3889a3cff9103151",
+  "source_dir_id": "rfeta-ano-2014",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2014",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2014/468-pesos-en-arco-desnudo/file",
+  "status": "active",
+  "title": "14 SEP 02 - Pesos en arco desnudo",
+  "uploaded_at": "2014-09-14",
+  "version_date": "2014-09-14"
+}

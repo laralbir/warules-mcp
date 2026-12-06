@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-932",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 3,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: | Original: | TIRO DE CAMPO – TIRO ARRODILLADO |  | 19 Mar 03 |\n| C&R | 19/803/19 Actual: 18/09/19 |  |  |  |\n|  | Artículos concernidos en el original 23.1 |  | Artículos concernidos 23.1 | actuales |\nTexto de la Interpretación.\nLibro 4, Capítulo 23, Artículo 23.1\nEl Comité de Tiro con Arco de Campo y 3D ha solicitado una interpretación\nsobre lo que constituye tirar arrodillado, según lo permitido en el Artículo 23.1.\nEl Comité de Constitución y Reglas (\"C&R\") considera que la pregunta\npresentada está dentro de los términos de referencia del Comité C&R.\nC&R ha determinado que la siguiente interpretación no es contraria a las\nnormas existentes o a las decisiones del Congreso.\nRespuesta de C&R:\nC&R ha concluido que arrodillarse es un acto en el que una o ambas rodillas\nestán en el suelo, pero el peso del atleta no está siendo soportado además por\nel hecho de sentarse o descansar sobre sus pies, talones o piernas. Arrodillarse\nno está destinado a permitir que el atleta tenga estabilidad adicional apoyando\nsu peso en piernas, pies o talones.\nAplicando este análisis a las imágenes de abajo:\nImagen 1 – Legal\nImagen 2 – No legal ya que el peso está en las piernas y los talones\nImagen 3 – No es legal ya que el peso está en las piernas y los pies\nImagen 4 – Legal\nImagen 5 – Legal, si el atleta no está apoyando en la parte posterior de la pierna\nizquierda, talón o pie.\nComité WA C&R,  19 de marzo de 2019\nImagen 1\nImagen 2\nImagen 3\nImagen 4\nImagen 5",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-932",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 3,
+      "page_start": 1,
+      "referenced_articles": [
+        "23.1",
+        "Book 4, 23.1"
+      ],
+      "section_id": "rfeta-932#0000",
+      "status": "active",
+      "title": "19 MAR 03"
+    }
+  ],
+  "sha256": "f0e82a1be366b5330d5ca36882eb5e37d766da9f23d822e5b592c61a5194900c",
+  "source_dir_id": "rfeta-ano-2019",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2019",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2019/932-19-mar-03/file",
+  "status": "active",
+  "title": "19 MAR 03",
+  "uploaded_at": "2019-12-17",
+  "version_date": "2019-12-17"
+}

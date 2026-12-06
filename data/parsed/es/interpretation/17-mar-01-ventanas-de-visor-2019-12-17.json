@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-916",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 3,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: 21/03/2017 Actual: 19/09/2017 | VENTANAS DE VISOR 17MAR01 |  |\n| C&R | Artículos concernidos en el original |  | Artículos concernidos actuales |\n| TC F&3D | 22.4.1 |  | 22.3.1 y 22.4.1 |\nTexto de la Interpretación.\nPor la  Asociación Suiza de Tiro con Arco se ha planteado la cuestión sobre si\nlos cuerpos de arco que se muestran a continuación se permiten para la División\nde Arco Desnudo.\nEl Comité C&R encuentra la pregunta presentada dentro de los términos de\nreferencia del Comité Técnico, previa consulta con el Comité de tiro de Campo y\n3D.\nEl Comité C&R ha determinado que la siguiente interpretación del Comité\nTécnico no es contraria a las normas vigentes o las decisiones del Congreso.\nRespuesta del Comité Técnico:\nLa decisión mayoritaria del Comité Técnico es que el estilo de ventana con cortes\nadicionales (como se muestra en las fotos de las tres primeras ventanas) no es\nlegal en cualquier división sin visor. La parte superior del segundo recorte, por\ndefinición crea un saliente, contraviniendo por tanto todas las reglas asociadas\ncon las divisiones de arco sin visor. En una aplicación técnica, la esquina de la\nprotuberancia queda dentro del campo de visión, suficientemente cerca a la\nflecha para ser útil en apuntar como una referencia de mira.\nEl arco se permitiría en divisiones sin visor, si se tapa la ventana para eliminar la\nfigura de la \"esquina\". Sería permisible una cinta fuerte, y si es necesario una\nfina tira de cartón debajo de la cinta, colocada en un ángulo para crear un borde\nrecto natural a lo largo de la ventana.\nEl tapado debe  asegurar que el “punto de mira” (la esquina) sigue siendo\ninvisible para el arquero durante el tiro y no debe de moldearse la cinta alrededor\nde ese punto.\nA continuación se muestran ejemplos de ventana con cinta aceptables.\nComité Técnico WA, 17 de marzo de 2017\nAprobado por el Comité C&R WA, 21 de marzo de 2017\nNO PERMITIDOS:\nACEPTABLES:",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-916",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 3,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.4.1",
+        "22.3.1"
+      ],
+      "section_id": "rfeta-916#0000",
+      "status": "active",
+      "title": "17 MAR 01 - Ventanas de visor"
+    }
+  ],
+  "sha256": "2f7dc9cca3febc1f2d8195d0b3055610b3cc1eb338f975da797b5389eb025ec0",
+  "source_dir_id": "rfeta-ano-2017",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2017",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2017/916-17-mar-01/file",
+  "status": "active",
+  "title": "17 MAR 01 - Ventanas de visor",
+  "uploaded_at": "2019-12-17",
+  "version_date": "2019-12-17"
+}

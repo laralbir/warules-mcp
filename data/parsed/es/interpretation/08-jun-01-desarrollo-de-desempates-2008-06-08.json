@@ -1,0 +1,49 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-405",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2008",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TAC C&R | Fechas: Original: 18/06/08 Actual: 01/04/16 | Concepto: DESARROLLO DE DESEMPATES | Número: 08 JUN 01 |\n| --- | --- | --- | --- |\n|  | Artículos concernidos en el original Artículos concernidos 7.6.5.2, 8.6.5.1, 8.6.5.2 14.5.2 |  | actuales |\nTexto de la Interpretación.\nSe plantearon algunas preguntas por una Asociación Miembro de la FITA\nacerca de desempates para entrar en la Serie de Eliminación.\nRespuestas de la Comisión de Tiro sobre Diana:\nPregunta 1: ¿Cuáles son las disposiciones de dianas a utilizar para romper los\nempates para la entrada a las Series de Eliminación tras la Serie de 70 m\n(ó 60 m. para Cadetes) utilizada como Serie de Calificaci9ón?.... ¿Son las\nmismas indicadas en el libro 2, art. 7.6.5.2.1 después de la serie de Tiro\nsobre Diana al Aire Libre, con la excepción de que se utilizan las\ndistancias de 70 o 60 metros?\nRespuesta: Sí, será la última distancia de tiro y las disposiciones será las\nmismas en cuanto a utilizar una diana neutral. Para equipos, tirarán a una\ndiana por equipo.\nPregunta 2: Cuando una serie FITA de tiro sobre Diana al Aire Libre (144 flechas)\nse tira como Serie de Calificación en orden inverso (primero la menor\ndistancia, según lo permitido por el libro 1, 4.5.1.2), a qué distancia y con qué\ndisposición de dianas se tirarán los desempates para entrar en las Series de\nEliminación? …. ¿Son lo mismo que se indica en el art. 7.6.5.2.1, con la\nsalvedad de que se tirarán a la última distancia (90 ó 70 metros)?\nRespuesta: Sí, en ese caso el desempate tendría lugar a 90 metros o 70 metros.\nNota: Las preguntas y respuestas 1 y 2 son de aplicación solo al tiro sobre Diana\nal Aire Libre. Las preguntas que siguen son de aplicación a Aire Libre y a Sala.\nPregunta 3: No hay ninguna especificación del procedimiento a seguir cuando se\nestá rompiendo un empate por equipos o individuales para entrar en la serie\nde Eliminación. Las especificaciones para desempates (por ejemplo, una\nflecha por atleta, etc.) aparecen en las secciones sobre desempates en\nencuentros (art. 7.6.5.2.2 Encuentros para Individuales ó 7.6.5.2.3\nencuentros para Equipos)…. ¿Se utilizará el mismo formato especificado\npara encuentros  en otros desempates?\nRespuesta: El procedimiento de desempate es el mismo que para Individuales en\nencuentros. Para los equipos, los tres miembros del equipo tirarán al mismo\ntiempo y el tiempo límite es de 40 segundos.\nPregunta 4: ¿Cuáles son las disposiciones de dianas y procedimientos de\ndesempate para decidir los puestos de medalla en un torneo en el que no\nhay serie de encuentros (por ejemplo,  solo una Serie FITA de Diana al Aire\nLibre – 144 flechas – o una serie FITA de 70 metros -72 flechas) ¿Son lo\nmismo que se indican 7.6.5.2.1, 7.6.5.2.2 y 7.6.5.2.3?\nRespuesta: Serían tal como se expresa en el libro 2, 7.6.5.1.\nComité de Tiro sobre Diana, 13 de junio de 2008, aprobado por el Comité C&R, 18\nde junio de 2008",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-405",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.6.5.2",
+        "8.6.5.1",
+        "8.6.5.2",
+        "14.5.2",
+        "Book 2, 7.6.5.2.1",
+        "Book 1, 4.5.1.2",
+        "7.6.5.2.1",
+        "7.6.5.2.2",
+        "7.6.5.2.3",
+        "Book 2, 7.6.5.1"
+      ],
+      "section_id": "rfeta-405#0000",
+      "status": "active",
+      "title": "08 JUN 01 - Desarrollo de desempates"
+    }
+  ],
+  "sha256": "a1b7fb505447f026ac809f0172a32351609d4d7ee9cead2200263a775ca4b437",
+  "source_dir_id": "rfeta-ano-2008",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2008",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2008/405-desarrollo-de-desempates/file",
+  "status": "active",
+  "title": "08 JUN 01 - Desarrollo de desempates",
+  "uploaded_at": "2008-06-08",
+  "version_date": "2008-06-08"
+}

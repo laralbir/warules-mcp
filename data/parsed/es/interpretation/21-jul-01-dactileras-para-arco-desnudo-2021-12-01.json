@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1373",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 3,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: | Original: 30/07/21 | Dactileras para arco desnudo |  | 21 JUL 01 |\n|  | Actual: 30/11/21 |  |  |  |\n| C&R | Artículos concernidos en el original 11.4.4, 11.4.8, 11.4.8.1, 22.3.4, 22.3.8 y 22.3.8.1 |  | Artículos concernidos 11.4.4, 11.4.8.1, 22.3.4 y 22.3.8.1 | actuales |\nTexto de la Interpretación.\nLa Federación USA ha solicitado una interpretación respecto a unas modificaciones de\nlas dactileras, permitiendo que la placa de las dactileras se use como un dispositivo de\nverificación de tensado, o un dispositivo subconsciente de activación de la suelta. USA\nArchery ha indicado que los atletas de arco Desnudo están modificando la placa de las\ndactileras. Colocan la uña del pulgar de la mano de tensar en la parte modificada de la\ndactilera, y disminuyen lentamente la presión de sus dedos medio y anular, lo que\npermite que la dactilera gire ligeramente, permitiendo que la uña del pulgar se mueva\nhacia arriba y fuera de la dactilera, desencadenando la liberación de la cuerda. Están\nutilizando la placa modificada de la pestaña como un dispositivo subconsciente de\nactivación de la suelta y como un dispositivo de verificación de tensado. Se le ha\ndenominado dactilera “sear” o dactilera de suelta.\nImágenes de las dactileras.\nEn la dactilera 1 parece como si la uña del pulgar, en la mano de tensado del atleta,\npudiera colocarse en la muesca.\nLa dactilera 2 tiene un botón; al tensar completamente, el pulgar se coloca sobre el\nbotón y cuando aumenta la presión de tensado, el botón se presiona y la dactilera tiene\nun clic audible.\nLa dactilera 3 tiene un rebaje que se mecanizó en el borde exterior para que la uña del\npulgar pueda subir hasta que haga clic en el rebaje.\nLa dactilera 4 está sin modificar.\nEl Comité de Constitución y Reglas (\"C&R\") considera que la pregunta presentada está\ndentro de los términos de referencia del Comité Técnico, y ha determinado que la\nsiguiente interpretación no es contraria a las reglas existentes o a las decisiones del\nCongreso.\nRespuesta del Comité Técnico: La decisión mayoritaria del Comité Técnico es que la\nvariedad de dactileras que se muestran en las siguientes fotos definen los tipos de\ndactileras que son legales e ilegales en la división de Arco Desnudo WA.\nLa dactilera 1 es legal siempre que no tenga partes móviles que creen una respuesta\ntáctil o audible. Esta parece tener una muesca en la parte posterior de la placa que\nposiblemente sea usada como \"sear\"\nLa dactilera 2, probablemente no sea legal. Hay un botón en la parte posterior de la\ndactilera. Si ese botón es móvil de alguna manera y crea una respuesta táctil o audible,\nno es legal.\nLa dactilera 3 es legal. La cresta / muesca inferior no es movible y posiblemente sea\nsolo un reposa-pulgares y, por lo tanto, es legal.\nLa dactilera 4 es de fábrica sin modificación, y es legal.\nPara facilitar la interpretación: si una parte de la dactilera se modifica para crear una\npieza elástica o flexible que produce una respuesta audible o táctil, o algo se mueve en\nla dactilera para producir una respuesta táctil o audible, no es legal. Si la placa está\nestriada, independientemente de si es la placa de la dactilera, o una pieza sólida\natornillada a la dactilera y no se mueve, es legal. Tener una placa de dactilera sólida\nque tenga una muesca, rasguño, labio, atornillada en una pieza estriada, como un\nreposa-pulgares, debe permitirse, siempre y cuando no sea móvil. Cualquier dispositivo\nhecho con el propósito específico de crear una respuesta audible o táctil que se\nproduzca por ese mecanismo no es legal en la división de Arco Desnudo, ni en ninguna\ndivisión que no sea la división de Recurvo o Compuesto.\nComité Técnico WA, 8 de julio de 2021\nAprobado por el Comité C&R  WA, 30 de julio de 2021\nPublicado y efectivo: 15 de noviembre de 2021",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1373",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 3,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.4.4",
+        "11.4.8",
+        "11.4.8.1",
+        "22.3.4",
+        "22.3.8",
+        "22.3.8.1"
+      ],
+      "section_id": "rfeta-1373#0000",
+      "status": "active",
+      "title": "21 JUL 01 — Dactileras para arco desnudo"
+    }
+  ],
+  "sha256": "6cf79bed8c6964ca221a3f4ca3a85a8e2baad0c4976c476bb8ecc865f018a54e",
+  "source_dir_id": "rfeta-ano-2021",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2021",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2021/1373-21-jul-01/file",
+  "status": "active",
+  "title": "21 JUL 01 — Dactileras para arco desnudo",
+  "uploaded_at": "2021-12-01",
+  "version_date": "2021-12-01"
+}

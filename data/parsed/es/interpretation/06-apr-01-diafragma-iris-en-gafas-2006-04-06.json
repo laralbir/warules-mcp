@@ -1,0 +1,49 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-398",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2006",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Original: 27/04/06 Actual: 01/04/16 | Concepto: Número: DIAFRAGMA IRIS EN GAFAS 06 APR 01 |\n| --- | --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos actuales 7.3.1.9.3 7.1.9.3, 22.1.9.2, 22.3.9.2 8.3.2.9.3 22.4.8.2 y 22.5.8.2, 9.3.9.1.2 |  |\nTexto de la Interpretación.\nSe planteó la cuestión por una Asociación Miembro sobre el uso de lente de\niris:\n¿Puede un arquero utilizar un sistema de lente de iris ajustable (como la\nabertura ajustable de una cámara) en sus gafas de tiro, para el ojo que apunta?\nRespuesta del Comité Técnico:\nEl Comité Técnico de FITA acuerda por unanimidad que el uso de una lente de\niris ajustable en el cristal de las gafas de tiro no es legal.\nComité técnico, 24 de febrero de 2006 aprobado por el Comité C&R, 27 de abril\nde 2006\nNOTA: es de señalar que para Arco Compuesto si está permitido (ver arts.\n11.2.7 y 22.2.5)",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-398",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3.1.9.3",
+        "7.1.9.3",
+        "22.1.9.2",
+        "22.3.9.2",
+        "8.3.2.9.3",
+        "22.4.8.2",
+        "22.5.8.2",
+        "9.3.9.1.2",
+        "11.2.7",
+        "22.2.5"
+      ],
+      "section_id": "rfeta-398#0000",
+      "status": "active",
+      "title": "06 APR 01 - Diafragma iris en gafas"
+    }
+  ],
+  "sha256": "65a053da86c7561dff5c9293d114a185f0c3f26607d978b1250de74180e78606",
+  "source_dir_id": "rfeta-ano-2006",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2006",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2006/398-diafragma-iris-en-gafas/file",
+  "status": "active",
+  "title": "06 APR 01 - Diafragma iris en gafas",
+  "uploaded_at": "2006-04-06",
+  "version_date": "2006-04-06"
+}

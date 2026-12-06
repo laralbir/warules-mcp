@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-495",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2016",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: Número: |\n| --- | --- |\n| relacionados: | Original: 25/09/2016 CUERPO DE ARCO CON 16 SEP 01 |\n| C&R | Actual: 01/01/2017 VENTANAS |\n| TC | Artículos concernidos en el original Artículos concernidos actuales 11.1.1, 11.1.1.2, 22.2.1, 22.1.1.2 11.1.1, 11.1.1.2, 22.1.1, 22.1.1.2 |\nTexto de la Interpretación.\nLa Federación de Tiro con Arco de Canadá ha pedido una interpretación en\ncuanto a si el cuerpo de arco que se muestra a continuación se permite en la\ndivisión de arco recurvo.\nEl Comité R&C encuentra la pregunta presentada dentro de los términos de\nreferencia del Comité técnico. El Comité C&R ha determinado que la siguiente\ninterpretación no es contraria a las normas vigentes o las decisiones del\nCongreso.\nRespuesta del Comité Técnico: la decisión unánime del Comité técnico es que\nel cuerpo de arco que se muestra a continuación es legal en todas las divisiones\ndonde se permite el visor. No es sin embargo legal para arco Desnudo u otras\ndivisiones sin visor. Además, el Comité Técnico también ha determinado este\ncuerpo de arco como ilegal para su uso en recorridos de campo con distancias\ndesconocidas, debido a la facilidad de encuadre y posibilidades de medir\ndistancia que proporciona la segunda “ventana” (vista centrada en el cuerpo del\narco) creada por el diseño específico del cuerpo.\nNota: Esta interpretación está limitada a este cuerpo de arco específico y no\nestá pensada para ser utilizada para excluir a otros modelos de cuerpos de arco.\nComité C&R WA, 25 de septiembre de 2016",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-495",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.1",
+        "11.1.1.2",
+        "22.2.1",
+        "22.1.1.2",
+        "22.1.1"
+      ],
+      "section_id": "rfeta-495#0000",
+      "status": "active",
+      "title": "16 SEP 01 - Cuerpo de arco con ventanas"
+    }
+  ],
+  "sha256": "ef5153396f5aa706c5bf73e55a6ce2348be62494fb207aa016b2c3c57df105fc",
+  "source_dir_id": "rfeta-ano-2016",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2016",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2016/495-cuerpo-de-arco-con-ventanas/file",
+  "status": "active",
+  "title": "16 SEP 01 - Cuerpo de arco con ventanas",
+  "uploaded_at": "2016-09-16",
+  "version_date": "2016-09-16"
+}

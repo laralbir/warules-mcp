@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1795",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fchas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: | Original: 15/12/2023 | PRESENCIA AL COMENZAR UN |  | 23 DEC 04 |\n| C&R | Actual: 19/12/2023 | ENCUENTRO |  |  |\n| TC | Artículos concernidos en el original |  | Artículos concernidos | actuales |\n|  | 13.8 y 24.1 |  | 13.8 y 24.1 |  |\nTexto de la Interpretación.\nLibro 3, artículo 13.8; Libro 4; Artículo 24.1\nEl Comité de Jueces ha solicitado una interpretación con respecto a la siguiente\nredacción:\n“13.8 …… En las series Olímpica, de arco Compuesto o de Sala, con tiro alterno, un\nencuentro perdido es un encuentro en el que uno de los dos atletas/equipos no está\npresente cuando se decide el orden de tiro, o en el que un atleta/equipo no está presente\nen el inicio del encuentro (ambos atletas o equipos con tiro no alternado). El atleta/equipo\npresente cuando el orden de tiro se decide, o presente en la diana designada al comienzo\ndel encuentro, será declarado ganador de ese encuentro. “\n¿Qué abarca la definición de \"no presente\"?\n¿Estar físicamente presente, pero sin equipos de tiro, o no poder tirar debido a alguna\ncondición, permitirá que el arquero/equipo participe en el encuentro?\nAdemás, dadas las finales televisadas, ¿habrá alguna diferencia en la aplicación de la\nregla entre tiro simultáneo o tiro alternativo?\nY en tales casos, ¿es necesario consultar con el equipo de organización y medios de\ncomunicación de WA por parte del presidente de los jueces antes de tomar una\ndecisión?\nEl Comité de Constitución y Reglas (\"C&R\") considera que la pregunta presentada está\ndentro de los términos de referencia del Comité de Tiro sobre Diana.\nC&R ha determinado que la siguiente interpretación no es contraria a las reglas\nexistentes o a las decisiones del Congreso.\nLa decisión del Comité de Tiro sobre Diana es:\nHay una diferencia entre estar presente en el tiro simultáneo, donde no se determina\n\"quién tira primero\", y el tiro alterno, donde es esencial determinar, y notificar a las\ndiferentes áreas de responsabilidades de manera adecuada, el orden de tiro.\nPara pruebas de encuentros simultáneos, los atletas/equipos deben ser reconocidos\nvisualmente dentro de la zona definida para la posición de tiro, por los oficiales y jueces\nde la prueba. Esta zona puede ser en la línea de espera, en la zona de asientos de los\narqueros, o tal vez en alguna fuente de agua potable cercana donde los atletas/equipos\nestén a la vista de su posición en la línea de tiro. En los encuentros de tiro simultáneo,\nestar adecuadamente \"presente\" significa que los atletas/equipos están listos para\ncompetir como arquero/equipo, lo que incluye estar preparado con su equipo de tiro,\ncuando comienza el período de tiempo de tiro del encuentro.\nPara el tiro alternado, en las series finales, la intención de estar \"presentes\" a la \"hora\ndeterminada\" es que los atletas/equipos puedan participar en persona en la\ndeterminación del orden de tiro y comunicación del mismo, que se lleva a cabo en la\n“zona definida”, por ejemplo, en la sala de llamadas. Los arqueros no necesitan tener su\nequipo de tiro con ellos para determinar, y que se les comunique, quién dispara primero.\nLos atletas/equipos deben estar presentes con su equipo de tiro cuando llegue el\nmomento de entrar y competir en el campo de tiro de finales.\nEs una buena práctica que se haga una presentación del programa deportivo, y se\ndiscutan los tiempos y los protocolos con los oficiales y jueces de la prueba. El Comité\nde Organización Local, que está involucrado en muchas áreas de trabajo\ninterrelacionadas que se ven afectadas por el cronograma, puede verse involucrado y\ntambién debe participar en la discusión.\nEl Comité de Campo y 3D está de acuerdo con el texto preparado por el Comité de Tiro\nsobre Diana, sin embargo, para los eventos de Campo y 3D solo se aplicaría el párrafo\nsobre las Finales.\nPara las series eliminatorias y semifinales en pruebas de campo o 3D, el Comité de\nCampo y 3D opina que estar presente significa que un arquero o un equipo está en su\nprimera diana de esa serie eliminatoria/semifinal en el momento en el que el juez\nresponsable verifica esto antes de que comience el tiro.\nComité de Tiro sobre Diana: 30 de noviembre de 2023\nAprobado por el Comité C&R: 6 de diciembre de 2023\nPublicado y en vigor: 15 de diciembre de 2023\n.",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1795",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "13.8",
+        "24.1",
+        "Book 3, 13.8",
+        "Book 4, 24.1"
+      ],
+      "section_id": "rfeta-1795#0000",
+      "status": "active",
+      "title": "23 DEC 04 — PRESENCIA AL COMENZAR UN ENCUENTRO"
+    }
+  ],
+  "sha256": "e59e0afbd508767cd9c71282169cf0201ca5998dcf6f28f39ae04a778533c873",
+  "source_dir_id": "rfeta-ano-2023",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2023",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2023/1795-23-dec-04/file",
+  "status": "active",
+  "title": "23 DEC 04 — PRESENCIA AL COMENZAR UN ENCUENTRO",
+  "uploaded_at": "2023-12-29",
+  "version_date": "2023-12-29"
+}

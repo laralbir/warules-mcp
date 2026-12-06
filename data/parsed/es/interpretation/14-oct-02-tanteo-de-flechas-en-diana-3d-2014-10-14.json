@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-470",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2014",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: Número: |\n| --- | --- | --- |\n| relacionados: | Original: 02/10/14 | TANTEO DE FLECHA EN 14 OCT 02 |\n| C&R | Actual: 01/04/16 | DIANA 3D |\n|  | Artículos concernidos en el original Artículos concernidos actuales 9.2.2 punto 5º 9.2.2. punto 5º |  |\nTexto de la Interpretación.\nLa Federación de Tiro con arco de Austria solicitó una interpretación de la\npuntuación correcta de una flecha que impacta en un cuerno de una diana 3D,\npasa a través del mismo y luego llega a la zona de puntuación de la diana.\nRespuesta desde el Comité de Campo y 3D:\nLa opinión del Comité de Campo y 3D, es que si la flecha pasa a través del\ncuerno o pezuñas de una diana 3D y luego entra en contacto con una zona de\npuntuación, la flecha tanteará el valor de donde toca a la zona de color del\ncuerpo. Sin embargo, si la flecha pasa a través del cuerno o pezuñas pero no\nentra en contacto con una zona de color del cuerpo, la flecha tanteará como un\ncero (M).\nComité WA de Campo y 3D, 29 de septiembre de 2014 aprobado por el Comité\nC&R, 02 de octubre de 2014",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-470",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.2.2"
+      ],
+      "section_id": "rfeta-470#0000",
+      "status": "active",
+      "title": "14 OCT 02 - Tanteo de flechas en diana 3D"
+    }
+  ],
+  "sha256": "7fe5a0f39387ff84b1bb478ea6c19c47e76b318cda03e14a05357120d73fb56d",
+  "source_dir_id": "rfeta-ano-2014",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2014",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2014/470-tanteo-de-flechas-en-diana-3d/file",
+  "status": "active",
+  "title": "14 OCT 02 - Tanteo de flechas en diana 3D",
+  "uploaded_at": "2014-10-14",
+  "version_date": "2014-10-14"
+}

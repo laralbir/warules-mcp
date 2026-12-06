@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-399",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2006",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: | Original: 09/05/06 | ARCO LONGBOW EN TIRO DE |  | 06 MAY 01 |\n| C&R | Actual: 01/04/16 | CAMPO |  |  |\n|  | Artículos concernidos en el original 3.1.1 |  | Artículos concernidos 4.3.3 | actuales |\nTexto de la Interpretación.\nPor miembros del Consejo se planteó la cuestión sobre si un arquero de arco longbow\npuede participar en un Campeonato del Mundo de campo en la división de Arco\nDesnudo.\nRespuesta del Comité C&R: el Comité C&R de FITA es unánime en que un arquero de\nLongbow puede participar en la división de Arco Desnudo, a condición de que sólo se\naplicarán las reglas de Arco Desnudo, y que esto no es un intento de abrir una división\nextra de Longbow en el campeonato. En este caso un arco longbow puede considerarse\ncomo un Arco Desnudo muy simple.\nComité C&R, 09 de mayo de 2006",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-399",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "3.1.1",
+        "4.3.3"
+      ],
+      "section_id": "rfeta-399#0000",
+      "status": "active",
+      "title": "06 MAY 01 - Arco longbow en tiro de campo"
+    }
+  ],
+  "sha256": "314bcf9e133a9f5a5df577eeec8086310a5422c639402b45c3a59c35ffba6ff2",
+  "source_dir_id": "rfeta-ano-2006",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2006",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2006/399-arco-longbow-en-tiro-de-campo/file",
+  "status": "active",
+  "title": "06 MAY 01 - Arco longbow en tiro de campo",
+  "uploaded_at": "2006-05-06",
+  "version_date": "2006-05-06"
+}

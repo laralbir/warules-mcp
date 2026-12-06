@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-448",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Concepto: Número: Original: 24/04/13 VISOR “PEEP ELIMINATOR” 13 APR 02 Actual: 01/04/16 |\n| --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos actuales 11.2.5, 22.2.3 11.2.7 22.2.3.3 |\nTexto de la Interpretación.\nLa Fed. Gran Bretaña ha pedido una interpretación sobre si se permite el  visor\nde la foto en las divisiones de arco compuesto para todos los concursos WA.\nRespuesta del Comité Técnico:\nLa decisión de la mayoría del Comité Técnico que el visor \"Peep Eliminator\" es\nlegal para la división Compuesto WA, excepto que, debido a la posible facilidad\nde medición de distancias de este diseño, no es legal para uso en cualquier\nrecorrido de distancias desconocidas, incluyendo pero no limitado a, recorridos\nde tiro de Campo de distancias desconocidas y 3D. Además, el visor no debe\nincorporar ningún dispositivo eléctrico o electrónico.\nComité Técnico WA, 24 de abril de 2013 aprobado por el Comité C&R,  24 de\nabril de 2013",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-448",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.2.5",
+        "22.2.3",
+        "11.2.7",
+        "22.2.3.3"
+      ],
+      "section_id": "rfeta-448#0000",
+      "status": "active",
+      "title": "13 APR 02 - Visor \"peep eliminator\""
+    }
+  ],
+  "sha256": "38380591bb61518e8b70e7336785913a1cddfd012990380c74ca46817148fa9a",
+  "source_dir_id": "rfeta-ano-2013",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2013",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2013/448-visor-peep-eliminator/file",
+  "status": "active",
+  "title": "13 APR 02 - Visor \"peep eliminator\"",
+  "uploaded_at": "2013-04-13",
+  "version_date": "2013-04-13"
+}

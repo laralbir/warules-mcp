@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-445",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC C&R | Fechas: Concepto: Original: 21/02/13 DISPARADOR CON CORREAS Actual: 01/04/16 DE CODO | Número: 13 FEB 01 |\n| --- | --- | --- |\n|  | Artículos concernidos en el original Artículos concernidos 11.2.6 11.2.6 | actuales |\nTexto de la Interpretación.\nLa Federación de Ucrania ha solicitado una interpretación sobre si es legal o no\nuna versión de disparador que utiliza correas de codo (ver imagen abajo) en la\ndivisión Compuesto.\nRespuesta del Comité Técnico:\nEl Comité Técnico ya había determinado previamente que un disparador que\nutiliza correas de codo como se muestra en la imagen es legal en la división\nCompuesto. De acuerdo con esta previa determinación, el disparador que se\nmuestra es legal en la división compuesto.\nComité Técnico WA, 20 de febrero de 2013 aprobado por el Comité C&R, 21 de\nfebrero de 2013",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-445",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.2.6"
+      ],
+      "section_id": "rfeta-445#0000",
+      "status": "active",
+      "title": "13 FEB 01 - Disparador con correas de codo"
+    }
+  ],
+  "sha256": "3895f70c7d157ccce8d4a850a81e7356877237b757d09bfa829c35f371600d97",
+  "source_dir_id": "rfeta-ano-2013",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2013",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2013/445-disparador-con-correas-de-codo/file",
+  "status": "active",
+  "title": "13 FEB 01 - Disparador con correas de codo",
+  "uploaded_at": "2013-02-13",
+  "version_date": "2013-02-13"
+}

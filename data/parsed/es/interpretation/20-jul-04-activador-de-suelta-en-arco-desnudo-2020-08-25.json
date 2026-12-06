@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1082",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2020",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: |  | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: 21/07/20 ACTIVADOR DE SUELTA EN |  | 20 JUL 04 |\n| C&R | Actual: 18/08/20 ARCO DESNUDO |  |  |\n| CT | Artículos concernidos en el original 11.4 y 22.3 | Artículos concernidos actuales 11.4.4 y 22.3.4 |  |\nTexto de la Interpretación.\nUSA Archery ha solicitado una interpretación sobre si, un activador de suelta en\ncontacto con el pulpejo del pulgar, desarrollado para actuar como un avisador\nsubconsciente para soltar la flecha durante la fase de tensión del arco, es legal\nen la División de Arco Desnudo. Según la solicitud de interpretación: \"Es una\npieza pequeña y discreta de acero de resorte envuelta bajo una cubierta de vinilo\nque se coloca cuidadosamente en la empuñadura del arco donde entra en\ncontacto con el pulpejo del pulgar en la mano. Sirve para activar una suelta\nsubconsciente mientras aumenta la presión sobre la cuerda del arco. Cuando se\ncoloca y se utiliza correctamente, un pequeño aumento de la presión sobre la\nempuñadura durante la expansión provoca un movimiento nítido y tangible del\ndispositivo, que se utiliza a través del entrenamiento para desencadenar una\nsuelta subconsciente.\"\nEl Comité de Constitución y Reglamento (\"C&R\") considera que la cuestión se\npresenta dentro del ámbito del Comité Técnico. El comité C&R ha determinado\nque la siguiente interpretación no es contraria a las normas existentes o a las\ndecisiones del Congreso.\nRespuesta del Comité Técnico: La decisión mayoritaria del Comité Técnico es\nque el dispositivo que se muestra en las fotos a continuación y descrito en la\nsolicitud de interpretación de USA Archery no es legal en la División de Arco\nDesnudo. Según la regla 11.4.4. y 22.3.4, no se puede utilizar ningún dispositivo\nde indicador de tensión. Aunque el argumento de la solicitud de interpretación\ndiferencia entre un \"control de tensión\" y un \"dispositivo de disparo\nsubconsciente\", los dos se han definido bajo el espíritu de la regla como lo\nmismo. Cuando se escribió la regla relativa a los controles de tensión, el\ndispositivo utilizado en esta definición de reglas era el conocido comúnmente\ncomo \"Clicker\".\nUn clicker estándar es tanto un comprobador de tensión como un dispositivo de\ndisparo subconsciente. Se entiende bien que la principal ventaja de un \"clicker\"\nes como un dispositivo de disparo subconsciente, no como un control de tensión.\nEl clicker común era el único dispositivo en ese momento y se llamaba un\ncomprobador de tensión, a pesar de que cualquier arquero de arco recurvo\nexperimentado sabía que la ventaja del dispositivo era la de la acción de disparo\nsubconsciente. Lo que se llamaba en las reglas y lo que proporcionaba al arquero\nera un dispositivo de doble propósito, con ambos aspectos del dispositivo siendo\nlegales en la División de Arco Recurvo, e ilegales en la División de Arco Desnudo.\nEn la División de Arco Desnudo fue específicamente desautorizado porque esta\ndivisión debe tener menos \"ayudas adicionales\". Además, ha habido un\nprecedente significativo establecido por el Comité Técnico durante muchos años\nen la desautorización de muchos dispositivos similares, todos orientados a imitar\nlos \"dispositivos de disparo subconsciente\" para la División de Arco Desnudo\nWA.\nComité Técnico WA, 18 de julio, 2020\nAprobado por el comité C&R   WA: 21 de Julio de 2020",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1082",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.4",
+        "22.3",
+        "11.4.4",
+        "22.3.4"
+      ],
+      "section_id": "rfeta-1082#0000",
+      "status": "active",
+      "title": "20 JUL 04 — ACTIVADOR DE SUELTA EN ARCO DESNUDO"
+    }
+  ],
+  "sha256": "c4ab0815b42480fb1699bdacf3aef99cc9c8fb28a9be7132f50f0093ff78aab1",
+  "source_dir_id": "rfeta-ano-2020",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2020",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2020/1082-20-jul-04/file",
+  "status": "active",
+  "title": "20 JUL 04 — ACTIVADOR DE SUELTA EN ARCO DESNUDO",
+  "uploaded_at": "2020-08-25",
+  "version_date": "2020-08-25"
+}

@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1934",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2024",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: | Original: 15-02-24 | TABURETE DE TIRO |  | 24 FEB 01 |\n|  | Actual: 21-11-24 |  |  |  |\n| PA | Artículos concernidos en | el original | Artículos concernidos actuales |  |\n| C&R | Libro3, App. 2, Art. 3.3 |  | Libro3, App. 2, Art. 3.3 |  |\nArtículos concernidos actuales\nLibro3, App. 2, Art. 3.3\nTexto de la Interpretación.\nLIBRO 3 – Apéndice 2, Artículo 3.3\nArchery Austria ha solicitado una interpretación con respecto a las siguientes\ncuestiones:\n1] ¿Está permitido el taburete que se muestra en las imágenes para un atleta\nparalímpico?. (En la tarjeta de clasificación  está anotado \"taburete\").\nMedidas del taburete en el suelo: fondo 47 cm, frente 40 cm, ancho en la línea de\ntiro 55 cm Altura de la placa frontal: 0,5 cm\n2] ¿Está permitido al atleta paralímpico poner sus pies, o una parte de sus pies,\nen la placa delantera durante el tiro para evitar que el taburete se vuelque?\nEl Comité de Constitución y Reglas (\"C&R\") considera que la pregunta presentada está\ndentro de los términos de referencia del comité de Tiro con arco Adaptado. C&R ha\ndeterminado que la siguiente interpretación no es contraria a las reglas existentes, o a las\ndecisiones del Congreso.\nA continuación, la decisión del Comité de Tiro con Arco Adaptado:\n1) Este es un taburete y cumple el carácter de un taburete\n2) El contacto de los pies con la placa frontal no parece proporcionar ninguna\nventaja al arquero.\nPor lo tanto, nuestra interpretación es que se trata de un equipo legal.\nComité WA de Tiro con Arco Adaptado 5 de Febrero de 2024\nAprobado por el Comité WA C&R, 5 de Febrero de 2024\nPublicado y efectivo: 15 de Febrero de 2024",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1934",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 3, 3.3",
+        "3.3"
+      ],
+      "section_id": "rfeta-1934#0000",
+      "status": "active",
+      "title": "24 FEB 01 — TABURETE DE TIRO"
+    }
+  ],
+  "sha256": "1fb4b86444a4432222e4824de68638d8b1ced3e7bd5edb65e45ab83fdecbc500",
+  "source_dir_id": "rfeta-ano-2024",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2024",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2024/1934-24-feb-01/file",
+  "status": "active",
+  "title": "24 FEB 01 — TABURETE DE TIRO",
+  "uploaded_at": "2024-12-10",
+  "version_date": "2024-12-10"
+}

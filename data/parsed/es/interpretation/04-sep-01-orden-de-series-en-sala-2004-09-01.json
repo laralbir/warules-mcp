@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-385",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2004",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: Actual: 01/04/16 | ORDEN DE SERIES EN SALA | 04 SEP 01 |\n| TAC C&R | Artículos concernidos en el original Artículos concernidos actuales 8.4.1.1 4.5.2.1, 4.5.2.2 y 4.5.2.3 |  |  |\nTexto de la Interpretación.\nSi 2 diferentes series de distancias de Sala (por ejemplo 18m y 25m) que son series\nseparadas y no una Serie combinada se tiran en el mismo día, uno en la mañana y otro\npor la tarde:\na) ¿Deben ser tiradas con 25 m en la mañana y 18 m en la tarde para reclamar\nRecompensas FITA y Récords, ya que este es el orden en que se enumeran en\n4.5.2?\nb) ¿Pueden ser tiradas con 18 m de la mañana y 25 m en la tarde y todavía\nreclamar premios de FITA y registros?\nRespuesta del Comité de Tiro sobre Diana: El TAC no conoce nada en las reglas por\nlo que la serie de 25 metros deba ser tirada primera. Creemos que no hay diferencia\nsi el orden es 25 m primero o después. No vemos ninguna ventaja en cualquiera de\nlos órdenes de tiro, por ello recomendamos que se puede utilizar cualquiera de ellos.\nComisión de tiro con arco blanco, 01 de noviembre de 2004 aprobado por la\nConstitución y de la Comisión de Reglamento, 07 de noviembre de 2004\nNOTA: resaltamos de que la cuestión trata de una competición que no es una Serie\nCombinada en Sala, que según el art. 4.5.2.3, debe de comenzar por la Serie de 25 m.",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-385",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "8.4.1.1",
+        "4.5.2.1",
+        "4.5.2.2",
+        "4.5.2.3",
+        "4.5.2"
+      ],
+      "section_id": "rfeta-385#0000",
+      "status": "active",
+      "title": "04 SEP 01 - Orden de series en sala"
+    }
+  ],
+  "sha256": "9f2c431d669d60807bc44ba0dc061693ec9540f1ded90d5287229df4e9b4ca55",
+  "source_dir_id": "rfeta-ano-2004",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2004",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2004/385-orden-de-series-en-sala/file",
+  "status": "active",
+  "title": "04 SEP 01 - Orden de series en sala",
+  "uploaded_at": "2004-09-01",
+  "version_date": "2004-09-01"
+}

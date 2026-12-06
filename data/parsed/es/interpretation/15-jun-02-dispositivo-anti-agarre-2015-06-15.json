@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-481",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Original: 27/06/15 Actual: 01/04/16 | Concepto: DISPOSITIVO ANTI-AGARRE |  | Número: 15 JUN 02 |\n| --- | --- | --- | --- | --- |\n| C&R | Artículos concernidos en el original 11.2, 22.2 |  | Artículos concernidos 11.2, 22.2 | actuales |\nTexto de la Interpretación.\nLa Federación Francesa de tiro con arco ha solicitado una interpretación sobre\nsi se permite el dispositivo de anti-agarre que se muestra a continuación para la\ndivisión de arco Compuesto.\nRespuesta del Comité Técnico:\nLa decisión mayoritaria del Comité Técnico es que el dispositivo que se muestra\na continuación es legal para la división de arco Compuesto.\nEl artículo 11.2 indica que se permite el siguiente equipo en la división\ncompuesto: se permiten todos los tipos de dispositivos adicionales, a menos que\nsean eléctricos, electrónicos, comprometan la seguridad o creen perturbación\ninjusta a otros atletas.\nEs nuestra decisión de que el dispositivo de anti-agarre no contraviene las\nnormas existentes para la división de arco Compuesto y por lo tanto es legal para\ndicha División para la competición en general y para la clase  de Open\nCompuesto de Arco Adaptado. Sin embargo, no se permitirá la división de W1\nde Arco Adaptado, ni en la División Recurvo en general\nComité Técnico WA, 25 de junio de 2015 aprobado por el Comité C&R, 27 de\njunio de 2015",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-481",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.2",
+        "22.2"
+      ],
+      "section_id": "rfeta-481#0000",
+      "status": "active",
+      "title": "15 JUN 02 - Dispositivo anti-agarre"
+    }
+  ],
+  "sha256": "6e7e529186d3daaa2fd4d3dd84c611f1b128b59827e17832019fd2a682ef7c5c",
+  "source_dir_id": "rfeta-ano-2015",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2015",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2015/481-dispositivo-anti-agarre/file",
+  "status": "active",
+  "title": "15 JUN 02 - Dispositivo anti-agarre",
+  "uploaded_at": "2015-06-15",
+  "version_date": "2015-06-15"
+}

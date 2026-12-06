@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-413",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Concepto: Original: 11/06/09 LEGALIDAD DE LONGBOW Actual: 01/04/16 | Número: 09 JUN 01 |\n| --- | --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos 9.3.1.4, 11.10.3.4.1 22.5 | actuales |\nTexto de la Interpretación.\nSe planteó la cuestión por una Asociación Miembro sobre la legalidad de los\narcos que  se muestran a continuación:\nRespuesta del Comité Técnico: los arcos indicados son legales como un arco\nlongbow según los art. 11.10.3.4.1 y 9.3.1.4.\nComité Técnico de FITA, 11 de junio de 2009 aprobado por el Comité C&R, 11\nde junio de 2009",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-413",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.3.1.4",
+        "11.10.3.4.1",
+        "22.5"
+      ],
+      "section_id": "rfeta-413#0000",
+      "status": "active",
+      "title": "09 JUN 01 - Legalidad de Longbow"
+    }
+  ],
+  "sha256": "4cf117116568089927c44094a6d48057c280f377e64109ae24695912c3fd20bf",
+  "source_dir_id": "rfeta-ano-2009",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2009",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2009/413-legalidad-de-longbow/file",
+  "status": "active",
+  "title": "09 JUN 01 - Legalidad de Longbow",
+  "uploaded_at": "2009-06-09",
+  "version_date": "2009-06-09"
+}

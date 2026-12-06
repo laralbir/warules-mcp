@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-926",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: | Número: |\n| --- | --- | --- |\n| relacionados: | Original: 26/08/19 ARCO INSTINTIVO. SISTEMA | 19 AUG 05 |\n| C&R | Actual: 18/09/19 DE FIJACION DE PALAS ILF |  |\n| TC | Artículos concernidos en el original Artículos concernidos 22.4.1 22.4.1 | actuales |\nTexto de la Interpretación.\nLibro 4, Capítulo 22, Artículo 22.4.1\nEl Comité de Tiro con Arco de Campo & 3D ha solicitado una interpretación de lo que constituye\nun sistema apropiado de bloqueo de palas para la segunda pala en los arcos utilizados en la\nDivisión de Arco Instintivo y si un arco con sistema internacional de fijación de palas (\"ILF\") se\npuede utilizar en la División de Arco Instintivo.\nEl artículo 22.4.1 dispone, en parte: \"El arco puede incluir un ajuste simple para el “tiller” de las\npalas, pero no puede incluir cajetines ajustables de las palas para modificar la potencia”.\nEl Comité de Constitución y Reglas (\"C&R\") considera que la cuestión que se presenta está dentro\nde los términos de referencia del Comité Técnico.\nC&R ha determinado que la siguiente interpretación no es contraria a las normas existentes o a\nlas decisiones del Congreso.\nRespuesta del Comité Técnico:\nLa cuestión de qué constituye un sistema de bloqueo de pala apropiado para la segunda pala de la\nDivisión de Arco Instintivo es subjetiva.\nEl artículo 22.4.1 establece que el arco no puede tener cajetines ajustables para las palas. Sin\nembargo, mientras un cajetín esté bloqueado y no pueda ajustarse durante la competición, el\nComité Técnico cree que se trata de una solución adecuada para la División de Arco Instintivo.\nLos cajetines ajustables para las palas no estarían permitidos si seguimos la definición absoluta\nde la regla.\nSin embargo, y este es un punto crítico, casi no hay arcos en el mercado que puedan seguir\nrealmente  esta regla al pie de la letra.\nEntendemos que no hay una mejor solución para bloquear una pala en un cajetín ajustable para la\npala. Los jueces, a su discreción, determinarán si el \"ajuste\" de una pala está adecuadamente\nbloqueado y no se puede mover durante la competición. En este caso, las palas con ILF serían\nlegales siempre y cuando la pala se bloquee satisfactoriamente hasta un punto en que los jueces\nestén satisfechos de que no pueda ser alterada durante la competición.\nUna alternativa para bloquear la pala es la siguiente: Aunque los dos cuerpos de arco en las fotos\nde abajo no son arcos permitidos en la División de Arco Instintivo, el perno de ajuste de potencia\nes prácticamente el mismo. Hay otros tipos de pernos de palas y métodos de bloqueo de palas,\npero la idea de bloquear una pala para que no se pueda volver a ajustar es la misma. El concepto\nes colocar arandelas separadoras de metal o plástico duro entre el cuerpo y el tornillo de ajuste de\nlas palas (donde apuntan las flechas azules). La pala se bloquearía en la parte superior de la\narandela espaciadora a tope, proporcionando un tope duro, no ajustable. Si durante la competición\nun juez encuentra holgura entre la arandela y el cuerpo del arco, el juez sabría que el perno fue\nmanipulado. Esta solución le da al/la atleta la oportunidad de establecer la potencia del arco que\nél o ella quiere, encontrar o fabricar arandelas duras que cumplan esa potencia y bloquear la pala\nde forma segura.\nO bien, el atleta podría meter el perno de una pala al máximo sin espaciador, siempre y cuando\nno se pudiera ajustar más. Si el juez lo solicita, el atleta debe demostrar que el perno no se puede\napretar más en la arandela espaciadora. Mediante el uso de esta solución para bloquear la pala, se\naprovechan los arcos y funciona como una pala sólida, no ajustable.\nNota: Los espaciadores o arandelas deben estar hechos de un material duro que no se pueda\ncomprimir al apretar el perno de ajuste de potencia. Los jueces pueden comprobar los\nespaciadores o arandelas con una punta rígida para asegurarse de que no son de goma u otro\nmaterial que se pueda comprimir.\nLa alternativa anterior es sólo un método posible y se permiten otros métodos que sean\nsatisfactorios para los jueces para bloquear la pala en una solución de cajetín ajustable de pala.\nComité Técnico WA, 22 de agosto de 2019\nAprobado por el Comité WA  C&R, 26 de agosto de 2019",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-926",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.4.1",
+        "Book 4, 22.4.1"
+      ],
+      "section_id": "rfeta-926#0000",
+      "status": "active",
+      "title": "19 AUG 05 — ARCO INSTINTIVO. SISTEMA DE FIJACION DE PALAS ILF"
+    }
+  ],
+  "sha256": "427fdfc92b230d0c7f321ed39f2efecc55c6d415fe7bcc83b9291247836f4605",
+  "source_dir_id": "rfeta-ano-2019",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2019",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2019/926-19-aug-05/file",
+  "status": "active",
+  "title": "19 AUG 05 — ARCO INSTINTIVO. SISTEMA DE FIJACION DE PALAS ILF",
+  "uploaded_at": "2019-12-17",
+  "version_date": "2019-12-17"
+}

@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-458",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2014",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: JC | Fechas: Concepto: Original: 16/03/14 MARCADO DE FLECHAS Actual: 01/04/16 | Número: 14 MAR 01 |\n| --- | --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos 11.1.7.1 11.1.7.1 | actuales |\nTexto de la Interpretación.\nLa Asociación de tiro con arco de Barbados ha pedido una interpretación sobre\nsi las flechas deben estar numeradas y, en la competición internacional, tienen\nque tener las tres letras código de país, es decir, BAR por Barbados, en el astil.\nRespuesta del Comité de jueces:\nLos astiles de las flechas se marcarán con el nombre o iniciales del atleta. No\nson necesarias otras marcas adicionales.\nComité WA de Jueces, 24 de febrero de 2014 aprobado por el Comité C&R, 16\nde marzo de 2014\nBook 3, Chapter 11, Article 11.1.7.1\nThe Barbados Archery Association has requested an interpretation as to whether arrows\nmust be numbered and, in international competition, have the three letter country code,\ni.e. BAR for Barbados, on the shaft.\nResponse from the Judges Committee:\nThe arrow shafts shall be marked with the athlete’s name or initials. No additional\nmarkings are required.\nWorld Archery Judges Committee, 24 February 2014\nApproved by the World Archery C&R Committee, 16 March 2014",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-458",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.7.1",
+        "Book 3, 11.1.7.1"
+      ],
+      "section_id": "rfeta-458#0000",
+      "status": "active",
+      "title": "14 MAR 01 - Marcado de flechas"
+    }
+  ],
+  "sha256": "baf8df89290663bf773d9dcf18706bada67c7b9e9a03d76796f2738011b8fd58",
+  "source_dir_id": "rfeta-ano-2014",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2014",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2014/458-marcado-de-flechas/file",
+  "status": "active",
+  "title": "14 MAR 01 - Marcado de flechas",
+  "uploaded_at": "2014-03-14",
+  "version_date": "2014-03-14"
+}

@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-390",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: MC TC | Fechas: Concepto: Original: 28/08/05 VENDAJES EN Actual: 01/04/16 ARTICULACIONES | Número: 05 AUG01 |\n| --- | --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos 7.3, 8.3, 9.3 Capítulo 11 Capítulo 22 | actuales: |\nTexto de la Interpretación.\nSe ha planteado una pregunta sobre soportes y vendajes de articulaciones,\nespecialmente refiriéndose a áreas de la muñeca, codo y hombro.\nRespuesta del Comité C&R, previa consulta con el Comité médico y el Comité\nTécnico:\nEl vendaje de las articulaciones humanas, es decir, dedos, muñecas, codos,\nhombros, rodillas etc. es legal dentro de las normas de la FITA. Aunque no hay\nninguna regla que admite esta pregunta, en el mismo sentido no hay ninguna regla\nque lo impide. Además, el vendaje de las articulaciones ha sido una práctica de\nmucho tiempo por muchas décadas y por lo tanto se inscribe en un marco de\nequipamiento ampliamente aceptado y permitido. En los últimos 50 años, que\nsepamos, ningún juez ha propuesto que el vendaje no sea legal. Por lo tanto,\ntenemos que asumir que en estas condiciones, es legal.\nSin embargo, se debe prever que dicho vendaje no puede contener un soporte o\nsimilar que de alguna manera ayude a soportar el brazo o ayude a los dedos a\ntensar o soltar la cuerda.\nComité C&R, 28 de agosto de 2005",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-390",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3",
+        "8.3",
+        "9.3"
+      ],
+      "section_id": "rfeta-390#0000",
+      "status": "active",
+      "title": "05 AUG 01 - Vendajes en articulaciones"
+    }
+  ],
+  "sha256": "b411b1600256ef217bd8973b762349e0a9a799be7711406c5f78275ff4f7c3ce",
+  "source_dir_id": "rfeta-ano-2005",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2005",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2005/390-vendajes-en-articulaciones/file",
+  "status": "active",
+  "title": "05 AUG 01 - Vendajes en articulaciones",
+  "uploaded_at": "2005-08-05",
+  "version_date": "2005-08-05"
+}

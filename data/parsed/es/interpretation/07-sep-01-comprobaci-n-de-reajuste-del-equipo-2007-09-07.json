@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-401",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: | Número: |\n| --- | --- | --- |\n| relacionados: | Original: COMPROBACION DE | 07 SEP 01 |\n| C&R | 19/09/07 REAJUSTE DEL EQUIPO Actual: 01/04/16 |  |\n|  | Artículos concernidos en el original Artículos concernidos 3.19 Capitulo 16 | actuales |\nTexto de la Interpretación.\nSe preguntó por una Asociación Miembro que si un arquero que ha tenido una\navería del equipo puede ir al campo de entrenamiento y disparar algunas\nflechas para comprobar el ajuste del equipo después de la reparación, durante\nla competición.\nRespuesta del Comité C&R:\nEl Comité C&R es unánime en que no hay permitidas flechas de práctica\ndurante la competición\nComité C&R, 19 de septiembre de 2007",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-401",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "3.19"
+      ],
+      "section_id": "rfeta-401#0000",
+      "status": "active",
+      "title": "07 SEP 01 - Comprobación de reajuste del equipo"
+    }
+  ],
+  "sha256": "e5b4d30cf3677e76d4e21c65fab2002eeb730ad57bc11d0ccac872afddcdccfd",
+  "source_dir_id": "rfeta-ano-2007",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2007",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2007/401-comprobacion-de-reajuste-del-equipo/file",
+  "status": "active",
+  "title": "07 SEP 01 - Comprobación de reajuste del equipo",
+  "uploaded_at": "2007-09-07",
+  "version_date": "2007-09-07"
+}

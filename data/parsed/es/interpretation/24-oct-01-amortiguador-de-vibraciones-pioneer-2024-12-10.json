@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1935",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2024",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: Número: |\n| --- | --- | --- |\n| relacionados: | Original: 15-10-24 | AMORTIGUADOR DE 24 OCT 01 |\n| C&R | Actual: 21-11-24 | VIBRACIONES PIONEER |\n| CT | Artículos concernidos en el original Artículos concernidos actuales 11.4.6.1 Y 22.3.6.1 11.4.6.1 Y 22.3.6.1 |  |\nTexto de la Interpretación.\nLibro 3, Artículo 11.4.6.1 y Libro 4, Artículo 22.3.6.1\nPioneer Archery Designs LLC (DBA RamRods Archery) ha solicitado una\ninterpretación con respecto a la siguiente redacción: \"Solicitamos la confirmación\nde que este producto es un amortiguador de vibraciones con método de polvos y,\ncomo tal, puede tener pesos incorporados y ser legal su uso en la división de Arco\nDesnudo para Tiro sobre Diana, Tiro de Campo y Tiro 3D\".\nA                                                             B\nEl Comité de Constitución y Reglas (\"C&R\") considera que la pregunta presentada\nestá dentro de los términos de referencia del Comité Técnico.\nC&R ha determinado que la siguiente interpretación no es contraria a las reglas\nexistentes o a las decisiones del Congreso.\nLa decisión del Comité Técnico es la siguiente:\nLa decisión mayoritaria del Comité Técnico es que el accesorio que se muestra en\nlas imágenes A y B es legal para su uso en la división de Arco Desnudo.\nEl artículo 11.4.6.1 del Libro 3 y el artículo 22.3.6.1 del Libro 4 establecen que los\namortiguadores pueden fijarse directamente al cuerpo del arco. El método de\namortiguación de la vibración no está especificado ni restringido. Los métodos\ntípicos para amortiguar la vibración implican el uso de caucho o caucho sintético,\nsin embargo, también se pueden usar otros materiales como plásticos, fluidos o\npolvos.\nDebe tenerse en cuenta que, de acuerdo con los artículos enumerados\nanteriormente, el amortiguador de vibraciones con cualquier peso adjunto debe\npoder pasar a través del anillo de 12,2 cm (+/- 0,5 mm) sin mover, girar o flexionar\nel amortiguador de vibraciones, y no debe ayudar al atleta a apuntar o definir la\ndistancia al blanco de ninguna manera.\nAprobado por el Comité Técnico WA: 15 octubre 2024\nAprobado por el Comité WA C&R:\nPublicado y efectivo:",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1935",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.4.6.1",
+        "22.3.6.1",
+        "Book 3, 11.4.6.1",
+        "Book 4, 22.3.6.1"
+      ],
+      "section_id": "rfeta-1935#0000",
+      "status": "active",
+      "title": "24 OCT 01 — AMORTIGUADOR DE VIBRACIONES PIONEER"
+    }
+  ],
+  "sha256": "ce71d94fc17d6832ce47ae59d70e2d42e31adec37e136a8d81ab9e7f902d07f3",
+  "source_dir_id": "rfeta-ano-2024",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2024",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2024/1935-24-oct-01/file",
+  "status": "active",
+  "title": "24 OCT 01 — AMORTIGUADOR DE VIBRACIONES PIONEER",
+  "uploaded_at": "2024-12-10",
+  "version_date": "2024-12-10"
+}

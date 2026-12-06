@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-925",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 3,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: 15/08/19 Actual: 18/09/19 | Ventanas en arcos sin visor | 19 AUG 04 |\n| C&R | Artículos concernidos en el original Artículos concernidos actuales |  |  |\n| TC | 22.4.1 | 22.4.1 |  |\nTexto de la Interpretación.\nLibro 4, Capítulo 22, Artículo 22.4.1\nLa Federación Suiza de Tiro con Arco ha solicitado una interpretación sobre las\nventanas de arco indicadas abajo, si la transición de la parte superior de la\nventana con el cuerpo del arco debe ser suave o bien se permite que esta\ntransición pueda ser en ángulo recto. ¿Debe haber una longitud mínima?...\nEl Comité de Constitución y Reglas (\"C&R\") considera que la cuestión que se\npresenta está dentro de los términos de referencia del Comité Técnico.\nC&R ha determinado que la siguiente interpretación no es contraria a las normas\nexistentes o a las decisiones del Congreso.\nRespuesta del Comité Técnico:\nLos diseños de las ventanas de arco que se muestran en los diagramas a\ncontinuación son legales, excepto el arco que se muestra en la foto con el ángulo\nde 90 grados en la parte superior de la ventana, y el ejemplo número 2 en el\ndiagrama, que no son  no son legales en ninguna división donde los visores de\narco no están permitidos. La sección plana en la parte superior de la ventana se\nutiliza demasiado fácilmente para apuntar y para medir distancias. Para las\ndivisiones que no permiten visores de arco, la parte superior de la ventana debe\nincorporar un radio para no proporcionar ninguna sección horizontal \"plana\" que\npodría ser una ventaja en apuntar y/o estimar distancias. El Comité Técnico no\nve ninguna necesidad en este momento de restringir la longitud de la ventana de\nvisión o la necesidad de tener sólo ventanas de visión en ángulo (nº 4). Las\nventanas de visión de lado recto vertical son legales.  .\nComité Técnico WA, 15 de agosto de 2019\nAprobado por el Comité WA C&R, 15 de agosto de 2019\nMáx.?\nMín. ?\n¿Qué ventanas son legales para arcos Instintivo y Longbow ?",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-925",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.4.1",
+        "Book 4, 22.4.1"
+      ],
+      "section_id": "rfeta-925#0000",
+      "status": "active",
+      "title": "19 AUG 04 — Ventanas en arcos sin visor"
+    }
+  ],
+  "sha256": "b9b19d7ea983a7c4433617871ffc7510c9dd85661489d36f16a75debe571b391",
+  "source_dir_id": "rfeta-ano-2019",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2019",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2019/925-19-aug-04/file",
+  "status": "active",
+  "title": "19 AUG 04 — Ventanas en arcos sin visor",
+  "uploaded_at": "2019-12-17",
+  "version_date": "2019-12-17"
+}

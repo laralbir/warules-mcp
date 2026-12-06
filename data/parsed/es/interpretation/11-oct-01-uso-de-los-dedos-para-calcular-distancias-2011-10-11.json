@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-431",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: |  | Número: |\n| --- | --- | --- | --- |\n| relacionados: AC JC | Original: 13/10/11 Uso de los dedos para calcular Actual: 01/04/16 distancias |  | 11 OCT 01 |\n| FC C&R | Artículos concernidos en el original 9.3.11 11.10.3.6 | Artículos concernidos 22.7 | actuales |\nTexto de la Interpretación.\nLa Asociación Sueca de tiro con arco ha solicitado una interpretación sobre si es\nlegal usar el dedo para estimar distancias durante los recorridos de distancias\ndesconocidas en tiro de Campo y recorridos 3D. Ver la foto.\nRespuesta del Comité de Tiro de Campo: El Comité de Tiro de Campo acuerda\npor unanimidad que el uso de una parte de la mano (dedo, pulgar, etc.) no\ncontraviene los artículos 9.3.11 o 11.10.3.6.2 ni 11.10.3.6.2 o 11.10.3.6.3, pues\nse refieren a la utilización de equipos.\nSi estuviera prohibido el uso de dedos, u otras partes de la mano para la\nestimación de distancia, los atletas tendrían que vigilar esta regla ellos mismos,\nya que sería imposible para los jueces el ocuparse de ello. Las reglas no pueden\ninterpretarse de manera que no sea posible ejecutar por los jueces.\nComisión de tiro de Campo, 13 de octubre de 2011,  aprobado el Comité C&R,\n13 de octubre de 2011",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-431",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.3.11",
+        "11.10.3.6",
+        "22.7",
+        "11.10.3.6.2",
+        "11.10.3.6.3"
+      ],
+      "section_id": "rfeta-431#0000",
+      "status": "active",
+      "title": "11 OCT 01 - Uso de los dedos para calcular distancias"
+    }
+  ],
+  "sha256": "a7b978232dad9af408b1a834136f32a303f662b172e68ef273b7d4edbf1311d2",
+  "source_dir_id": "rfeta-ano-2011",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2011",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2011/431-uso-de-los-dedos-para-calcular-distancias/file",
+  "status": "active",
+  "title": "11 OCT 01 - Uso de los dedos para calcular distancias",
+  "uploaded_at": "2011-10-11",
+  "version_date": "2011-10-11"
+}

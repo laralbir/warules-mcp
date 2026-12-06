@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-487",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2016",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: MC | Fechas: Concepto: Número: Original: 22/02/16 TRANSEXUALIDAD 16 FEB 01 Actual: 01/04/16 |\n| --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos actuales 2.3.1.1 2.3.1.1 |\nTexto de la Interpretación.\nLa Asociación Suiza de tiro con arco ha solicitado una interpretación en cuanto\na las clases en las que un atleta transexual puede competir.\nRespuesta del Comité Médico y de Ciencias de deporte:\nLa opinión oficial del Comité Médico y de Ciencias de deporte WA es que la\npolítica WA con respecto a la participación en pruebas de tiro con arco de los\nindividuos que han experimentado la reasignación de sexo, es cumplir con el\n\"consenso del COI sobre reasignación de sexo en el deporte\" convenido por la\nComisión médica del COI en noviembre de 2015. Este documento, incluyendo\nla nota explicativa, está disponible en el sitio web del COI\n(http://www.olympic.org/Documents/Commissions_PDFfiles/Medical_commissio\nn/201511_ioc_consensus_meeting_on_sex_reassignment_and_hyperandrogen\nism-en.pdf).\nComité Médico, 25 de enero de 2016 aprobado por el Comité C&R, 22 de\nfebrero de 2016",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-487",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "2.3.1.1"
+      ],
+      "section_id": "rfeta-487#0000",
+      "status": "active",
+      "title": "16 FEB 01 - Transexualidad"
+    }
+  ],
+  "sha256": "d1b27f3aac51b912147eb195e171735b0b8f7d75596d1111960b496f85063062",
+  "source_dir_id": "rfeta-ano-2016",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2016",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2016/487-transexualidad/file",
+  "status": "active",
+  "title": "16 FEB 01 - Transexualidad",
+  "uploaded_at": "2016-02-16",
+  "version_date": "2016-02-16"
+}

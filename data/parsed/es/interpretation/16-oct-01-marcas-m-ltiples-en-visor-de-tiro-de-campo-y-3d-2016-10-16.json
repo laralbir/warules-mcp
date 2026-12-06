@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-496",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2016",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: | Original: 17/10/2016 | MARCAS MULTIPLES EN VISOR |  | 16 OCT 01 |\n| C&R | Actual: 01/01/2017 | DE TIRO DE CAMPO Y 3D |  |  |\n| F&3D C | Artículos concernidos en el original 22.1.5.3 (punto 2), 22.7.5 |  | Artículos concernidos actuales 22.1.5.3 (punto 2), 22.7.5 |  |\nTexto de la Interpretación.\nLa Federación Alemana de Tiro con Arco ha pedido una interpretación sobre si\nse permiten marcas múltiples en el visor, con el fin de adaptar el apuntar  dentro\nde una misma distancia, según el ángulo de un tiro, en divisiones de arco\nrecurvo o compuesto, y para la competición 3D (ver foto) (Nota: La\ninterpretación original no incluye ninguna foto).\nEl Comité C&R encuentra la pregunta presentada dentro de los términos de\nreferencia del Comité de Tiro de Campo y 3D.\nEl Comité C&R ha determinado que la siguiente interpretación no es contraria\na las normas vigentes o las decisiones del Congreso.\nRespuesta del Comité de tiro de Campo y 3D:\nEl Comité F&3D ha solicitado información sobre el propósito de las marcas\nmúltiples. El Comité dijo que el propósito de las marcas es tener tres diferentes\nconfiguraciones del visor para una misma distancia, según el ángulo de tiro. Es\nla opinión del Comité F&3D que el uso de varias marcas para ello no se permite,\nya que las marcas adicionales en el visor se consideran memorandos\nadicionales, que no están permitidos. Las reglas permiten a los atletas tener un\nregistro de sus marcas del visor. Una marca de visor es una sola línea, marca o\nposición para cada distancia no un rango. Las marcas indicadas no son una\n\"marca\" sino una gama de marcas en lugar de la marca normal de visor\nAprobado por el Comité C&R WA, 17 de octubre de 2016",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-496",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.1.5.3",
+        "22.7.5"
+      ],
+      "section_id": "rfeta-496#0000",
+      "status": "active",
+      "title": "16 OCT 01 - Marcas múltiples en visor de tiro de campo y 3D"
+    }
+  ],
+  "sha256": "40cddb8fc7bb1dac3b229b39a0292844e0c6a9c28d1825d9df9aff281bf386eb",
+  "source_dir_id": "rfeta-ano-2016",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2016",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2016/496-marcas-multiples-en-visor-de-tiro-de-campo-y-3d/file",
+  "status": "active",
+  "title": "16 OCT 01 - Marcas múltiples en visor de tiro de campo y 3D",
+  "uploaded_at": "2016-10-16",
+  "version_date": "2016-10-16"
+}

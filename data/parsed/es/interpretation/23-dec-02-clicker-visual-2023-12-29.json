@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1797",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: | Original: 15/12/2023 | CLICKER VISUAL |  | 23 DEC 02 |\n|  | Actual: 19/12/2023 |  |  |  |\n| C&R TC | Artículos concernidos en el original 11.1.4 y 22.1.4 |  | Artículos concernidos actuales 11.1.4 y 22.1.4 |  |\nTexto de la Interpretación.\nLibro 3, Capítulo 11 Art. 11.1.4 y Libro 4 Capítulo 22 Art.22.1.4\nLa Asociación Miembro de Brasil ha solicitado una interpretación con respecto a la\nsiguiente redacción:\n“11.1.4. Puede utilizarse un indicador de tensión audible, táctil y/o visual, siempre que\nno sea eléctrico o electrónico.”\nEn particular, el indicador visual de tensión (clicker), como se muestra en las fotos a\ncontinuación, ¿está autorizado en la división de arco recurvo?. Es para ayudar a los\narqueros sordos, o con discapacidad auditiva que no escuchan el sonido. No es eléctrico\nni electrónico.\nEl Comité de Constitución y Reglas (\"C&R\") considera que la pregunta presentada está\ndentro de los términos de referencia del Comité Técnico.\nC&R ha determinado que la siguiente interpretación no es contraria a las reglas\nexistentes o a las decisiones del Congreso.\nLa decisión mayoritaria del Comité Técnico es:\nEl indicador de tensión visual, tal como se presenta, es legal en la división de arco\nrecurvo.\nLas fotos presentadas del indicador de tensión en uso muestran una bandera visual que\naparece en la línea de visión del atleta simultáneamente a cuando se libera la cuchilla\ndel “clicker', al tensar la flecha por debajo del mismo. La señal principal es una bandera\nvisual y es probable que también haya algún sonido audible emitido por el indicador de\ntensión. Esto está permitido en virtud de los artículos 11.1.4 y 22.1.4 – \"podrán utilizarse\nlas acústicas y/o las visuales\", ya que las señales se producen simultáneamente y se\nconsideran una indicación de la tensión. Para evitar dudas, sería más de un indicador\nde tensión si hubiera múltiples señales, ya sean audibles, táctiles y/o visuales, que no\nse recibieran simultáneamente. Se adjuntan fotos del indicador de tensión visual a\ncontinuación.\nComité Técnico: 30 de noviembre de 2023\nAprobado por el Comité C&R: 6 de diciembre de 2023\nPublicado y en vigor: 15 de diciembre de 2023",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1797",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.4",
+        "22.1.4",
+        "Book 3, 11.1.4",
+        "Book 4, 22.1.4"
+      ],
+      "section_id": "rfeta-1797#0000",
+      "status": "active",
+      "title": "23 DEC 02 — CLICKER VISUAL"
+    }
+  ],
+  "sha256": "4d64f49c3d2648751654e6adcf5ce535573f6104587021aa8bc371051d371463",
+  "source_dir_id": "rfeta-ano-2023",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2023",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2023/1797-23-dec-02/file",
+  "status": "active",
+  "title": "23 DEC 02 — CLICKER VISUAL",
+  "uploaded_at": "2023-12-29",
+  "version_date": "2023-12-29"
+}

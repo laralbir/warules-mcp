@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-931",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: Número: |\n| --- | --- |\n| relacionados: | Original: 30/03/19 FORROS DE FLECHA 19 MAR 02 |\n| C&R | Actual: 20/05/19 (“ARROW WRAPS”) |\n| TC | Artículos concernidos en el original Artículos concernidos actuales 11.1.7.1 11.1.7.1, 22.1.7.1, 22.3.7.1, 22.4.6.1 , 22.5.6.1 |\nTexto de la Interpretación.\nEl Comité de Jueces WA ha solicitado aclaración del uso de forros para flechas,\npermitidos en el libro 3, capítulo 11, artículo 11.1.7.1:  (1) ¿Cuál es el verdadero\ncambio en el significado entre las dos expresiones establecidas a continuación? y\n(2) ¿Quiere decir la actual redacción que la longitud de la funda no puede exceder\nde 22cm sin importar el tamaño real del astil de flecha?\nEn la versión de 2016 del reglamento, la referencia al forro de la flecha fue: “los\nforros de flecha (“wraps”) no se considerarán parte de esta limitación siempre y\ncuando no se extiendan más allá de 22cm medidos desde el fondo de la ranura\ndel culatín donde se asienta la cuerda, hacia la punta de la flecha – desde el culatín\nhasta el final del forro”.\nEn la versión de abril de 2018 , el texto ha sido cambiado a: \"(los forros de flecha\n(“wraps”) no se considerarán parte de esta limitación pero no se pueden extender\nmás allá de 22cm medidos desde el fondo de la ranura del culatín donde se\nasienta la cuerda, hacia la punta de la flecha – desde el culatín hasta el final del\nforro)\nEl Comité C&R encuentra la pregunta presentada dentro de los términos de\nreferencia del Comité Técnico. C & R ha determinado que la siguiente\ninterpretación no es contraria a las normas vigentes o las decisiones del Congreso.\nRespuesta del Comité Técnico WA:\nBásicamente, las dos versiones de la regla vienen a decir la misma cosa. Es decir,\nun forro de flecha no puede ser más largo que 22 cm, medidos desde el fondo de\nla ranura del culatín de la flecha, donde el culatín entra en contacto con la cuerda\nhacia la punta de la flecha, independientemente del diámetro de la flecha. El\ndiámetro de las flechas no tiene nada que ver con la restricción de longitud de 22\ncm en la longitud del forro.\nEn cuanto al forro en relación con el diámetro máximo permisible de 9,3 mm para\nel astil de la flecha, un atleta no puede agregar el grosor de un forro de flecha a\nun astil de flecha que ya mide 9,3 mm de diámetro. Ejemplo: un atleta tiene un\nforro en sus flechas, que cumplen con la regla de 22 cm. En una competición, el\natleta tira una flecha cerca de la línea del diez, que puede, o no puede, estar\ntocando la línea. Sin embargo, la flecha ha penetrado en la diana hasta el forro,\ndonde el diámetro de la flecha es mayor que el máximo permisible de 9,3 mm\n(debido al espesor adicional del forro), y se convierte en una flecha dudosa al\ntomar contacto con la línea del anillo del diez. El atleta no puede incluir el espesor\ndel forro cuando tantea una flecha, si la combinación del diámetro del astil y el\nespesor añadido del forro exceden de 9,3 mm.\nRespecto al forro con respecto a un diámetro de flecha menor de 9,3 mm, el forro\npuede considerarse como parte del diámetro de la flecha porque el diámetro total\nestá por debajo de la limitación de 9,3 mm. Ejemplo: un atleta tiene un forro en\nsus flechas, que cumplen con la regla de 22 cm. En una competición, el atleta tira\nuna flecha cerca de la línea del diez, que puede, o no puede, estar tocando la\nlínea. Como la flecha no excede del máximo admisible de 9,3 mm, el forro puede\nser considerado para el tanteo como parte del diámetro de la flecha.\nComité Técnico WA, 21 de marzo de 2019, aprobado por Comité C&R de WA, 30\nde marzo de 2019",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-931",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.7.1",
+        "22.1.7.1",
+        "22.3.7.1",
+        "22.4.6.1",
+        "22.5.6.1",
+        "Book 3, 11.1.7.1"
+      ],
+      "section_id": "rfeta-931#0000",
+      "status": "active",
+      "title": "19 MAR 02 — FORROS DE FLECHA (“ARROW WRAPS”)"
+    }
+  ],
+  "sha256": "0f26ac9bbc89ad873d6aab1b6ffc9acbf837b6dd9b06cad2c71b06b6a3d62cb3",
+  "source_dir_id": "rfeta-ano-2019",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2019",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2019/931-19-mar-02/file",
+  "status": "active",
+  "title": "19 MAR 02 — FORROS DE FLECHA (“ARROW WRAPS”)",
+  "uploaded_at": "2019-12-17",
+  "version_date": "2019-12-17"
+}

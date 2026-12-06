@@ -12,7 +12,7 @@
   "sections": [
     {
       "article_ref": null,
-      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 14\nDecember 2014\nEffective as of 1 April 2015\nBook 2, Chapter 4, Article 4.5.7.1.4.3\nThe Finals Rounds in which the top four athletes per category qualifying\nfrom the second Elimination Round shall shoot two matches (the semi-\nfinals and the medal finals) consisting of four targets each:\n\nIn the first match (semi-finals), the athlete ranked first shall shoot\nagainst the athlete ranked fourth and the second shall shoot against\nthe third. The winners shall move to the Gold Medal match and the\nothers move to the Bronze Medal match;\n\nIn the semi-finals, the pair consisting of athletes #2 and #3 shall\nshoot first and the pair consisting of athletes #1 and #4 shoot shall\nshoot second at all semi-final targets;\n\nIn the second match (medal finals) the athletes shooting in the\nBronze Medal match shall shoot first at all targets, followed by the\nGold Medal match;\n\nIn the Finals Round, the highest ranked athletes numbers one and\ntwo shall shoot from the left shooting position;\n\nThe two athletes competing in a match will shoot simutaneously;\n\nThe athletes of the different categories shall start their Finals\nRounds in the following order:\no Longbow women – Longbow men\no Instinctive bow women – Instinctive bow men\no Barebow women – Barebow men\no Compound women – Compound men\nOr, all women shall shoot first followed by all men.\n14 December 2014\nBYLAW",
+      "body": "BOOKS 1-5\nWORLD ARCHERY CONSTITUTION AND RULES\nBYLAW\nApproved by World Archery Executive Board on 14\nDecember 2014\nEffective as of 1 April 2015\nBook 2, Chapter 4, Article 4.5.7.1.4.3\nThe Finals Rounds in which the top four athletes per category qualifying\nfrom the second Elimination Round shall shoot two matches (the semi-\nfinals and the medal finals) consisting of four targets each:\nIn the first match (semi-finals), the athlete ranked first shall shoot\nagainst the athlete ranked fourth and the second shall shoot against\nthe third. The winners shall move to the Gold Medal match and the\nothers move to the Bronze Medal match;\nIn the semi-finals, the pair consisting of athletes #2 and #3 shall\nshoot first and the pair consisting of athletes #1 and #4 shoot shall\nshoot second at all semi-final targets;\nIn the second match (medal finals) the athletes shooting in the\nBronze Medal match shall shoot first at all targets, followed by the\nGold Medal match;\nIn the Finals Round, the highest ranked athletes numbers one and\ntwo shall shoot from the left shooting position;\nThe two athletes competing in a match will shoot simutaneously;\nThe athletes of the different categories shall start their Finals\nRounds in the following order:\no Longbow women – Longbow men\no Instinctive bow women – Instinctive bow men\no Barebow women – Barebow men\no Compound women – Compound men\nOr, all women shall shoot first followed by all men.\n14 December 2014\nBYLAW",
       "book": null,
       "category": "bylaw",
       "chapter": null,
@@ -21,7 +21,9 @@
       "order_index": 0,
       "page_end": 1,
       "page_start": 1,
-      "referenced_articles": [],
+      "referenced_articles": [
+        "Book 2, 4.5.7.1.4"
+      ],
       "section_id": "extranet-1234#0000",
       "status": "active",
       "title": "Field 3D Positioning during Finals"

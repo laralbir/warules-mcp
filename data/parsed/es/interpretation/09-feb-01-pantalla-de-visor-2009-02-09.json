@@ -1,0 +1,49 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-410",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Concepto: Número: Original: 27/02/09 PANTALLA DE VISOR 09 FEB 01 Actual: 01/04/16 |\n| --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos actuales 7.3, 8.3, 9.3, 11.6.7. 11.1.5.3, 11.2.3, 11.10.3 22.1.5.3, 22.2.3, 34.8.2.1.3 |\nRespuesta del Comité técnico:\nSe mostró al Comité Técnico la foto adjunta, que muestra una pantalla de\nmaterial que rodea el visor o el scope.\nEl Comité técnico tiene las siguientes observaciones. Aunque actualmente\nnada en el Reglamento impide el uso de este tipo de accesorio, es la opinión\nmayoritaria del Comité técnico que tal accesorio del equipo del atleta es ilegal.\nCualquier dispositivo que elimina una gran parte del campo visual del atleta o lo\nque es más importante presenta una obstrucción significativa a la línea visual\ndel atleta crea una posibilidad de falta de seguridad innecesaria. Por ejemplo,\nno permitimos que los atletas a usar tapones para los oídos o similares equipos\nde reducción de ruido por razones de seguridad. Esta categoría de dispositivos\ntampoco estaba indicada en las reglas, pero debido al peligro planteado por\nlimitar la capacidad del deportista de oír señales de emergencia o las\ninstrucciones del DOS y jueces, estos dispositivos fueron considerados\nilegales.\nLa opinión del Comité Técnico es que una cubierta de la vista que bloquea el\ncampo de visión de los atletas es ilegal en todas las divisiones de equipos de\nFITA.\nComité Técnico de FITA, 08 de febrero de 2009 aprobado por el Comité C&R,\n27 de febrero de 2009",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-410",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3",
+        "8.3",
+        "9.3",
+        "11.6.7",
+        "11.1.5.3",
+        "11.2.3",
+        "11.10.3",
+        "22.1.5.3",
+        "22.2.3",
+        "34.8.2.1.3"
+      ],
+      "section_id": "rfeta-410#0000",
+      "status": "active",
+      "title": "09 FEB 01 - Pantalla de visor"
+    }
+  ],
+  "sha256": "6825766c0b9c7e0c73b71e14eb964df1b7a8fe23409c96b0b8966c75a48325c6",
+  "source_dir_id": "rfeta-ano-2009",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2009",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2009/410-pantalla-de-visor/file",
+  "status": "active",
+  "title": "09 FEB 01 - Pantalla de visor",
+  "uploaded_at": "2009-02-09",
+  "version_date": "2009-02-09"
+}

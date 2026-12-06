@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-434",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2012",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: TC | Original: 09/05/12 Actual: 01/04/16 | APOYAFLECHAS “WHISKER” |  | 12 MAY 01 |\n| C&R | Artículos concernidos en el original 11.1.3, 22.1.3 |  | Artículos concernidos actuales 11.1.3, 22.1.3 |  |\nTexto de la Interpretación.\nSe planteó por la Federación de Canadá la cuestión sobre si el reposaflechas\n\"Whisker Biscuit\" está permitido en la división de arco Recurvo (ver foto adjunta).\nRespuesta del Comité Técnico: La opinión de la mayoría del Comité Técnico es\nque el uso del reposaflechas \"Whisker Biscuit\" es legal en la división de arco\nrecurvo. El Comité no ve ninguna ventaja en usar este tipo de reposaflechas en\nlugar del convencional se basa o piensa que puede ser utilizado como un\ndispositivo adicional de puntería. El reposaflechas debe colocarse en la\nubicación del reposaflechas estándar, es decir, no más atrás que 4 cm desde el\npunto de pivote de la empuñadura del cuerpo del arco.\nComité Técnico WA, 08 de mayo de 2012 aprobado por el Comité C&R, 09 de\nmayo de 2012",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-434",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.3",
+        "22.1.3"
+      ],
+      "section_id": "rfeta-434#0000",
+      "status": "active",
+      "title": "12 MAY 01 - Reposaflechas \"whisker\""
+    }
+  ],
+  "sha256": "45cfa4c4affa4226a4cb72012e3510324a018ca61537b5e5a3a4d33b021dd193",
+  "source_dir_id": "rfeta-ano-2012",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2012",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2012/434-apoyaflechas-whisker/file",
+  "status": "active",
+  "title": "12 MAY 01 - Reposaflechas \"whisker\"",
+  "uploaded_at": "2012-05-12",
+  "version_date": "2012-05-12"
+}

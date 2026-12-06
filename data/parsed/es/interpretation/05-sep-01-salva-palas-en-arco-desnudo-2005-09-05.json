@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-391",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC C&R | Fechas: Original: 25/09/05 Actual: 01/04/16 | Concepto: SALVA PALAS EN ARCO DESNUDO | Número: 05 SEP 01 |\n| --- | --- | --- | --- |\n|  | Artículos concernidos en el original Artículos concernidos |  | actuales |\n|  | 9.3.10.1.1 | 22.3.10.1 |  |\nTexto de la Interpretación.\nSe planteó una cuestión por el Comité de Campo de que  si el dispositivo\nantivibración llamado «Tunerz» estaba permitido para Arco Desnudo.\nRespuesta del Comité Técnico:\nEs la opinión oficial del Comité Técnico que el dispositivo presentado para el\nexamen llamado \"Turnerz\" para el uso en la división de Arco Desnudo es legal.\nEste dispositivo se considerará como “salva palas” y por lo tanto está permitido\npara todas las divisiones bajo artículo 9.3.10, libro 4, específicamente artículo\n9.3.10.1.1\nComité Técnico, 23 de septiembre de 2005 aprobado por Comité C&R, 25 de\nseptiembre de 2005",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-391",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.3.10.1.1",
+        "22.3.10.1",
+        "9.3.10"
+      ],
+      "section_id": "rfeta-391#0000",
+      "status": "active",
+      "title": "05 SEP 01 - Salva palas en arco desnudo"
+    }
+  ],
+  "sha256": "5ff996be0e2d5f836592ce1a6463df00b565bed3a932c5bf7f264e5da85ff87d",
+  "source_dir_id": "rfeta-ano-2005",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2005",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2005/391-salva-palas-en-arco-desnudo/file",
+  "status": "active",
+  "title": "05 SEP 01 - Salva palas en arco desnudo",
+  "uploaded_at": "2005-09-05",
+  "version_date": "2005-09-05"
+}

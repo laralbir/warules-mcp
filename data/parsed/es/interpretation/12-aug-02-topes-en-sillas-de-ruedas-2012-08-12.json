@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-441",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2012",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC C&R | Fechas: Concepto: Original: 07/08/12 TOPES EN SILLAS DE Actual: 01/04/16 RUEDAS |  | Número: 12 AUG 02 |\n| --- | --- | --- | --- |\n|  | Artículos concernidos en el original 21.6.2 | Artículos concernidos 21.6.2 | actuales |\nTexto de la Interpretación.\nSe planteó una pregunta por uno de los miembros del Comité Ejecutivo WA sobre\nsi los bloques o cuñas son legales para ser utilizados por los atletas para evitar\nque las sillas de ruedas rueden solas.\nRespuesta del Comité Técnico:\nLa opinión mayoritaria del Comité técnico es que para los atletas en sillas de\nruedas, está permitido utilizar cuñas/bloques sujetando las ruedas como\ndispositivos anti-rodadura.\nComité Técnico WA, 27 de julio de 2012, aprobado por el Comité C&R, 07 de\nagosto de 2012",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-441",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "21.6.2"
+      ],
+      "section_id": "rfeta-441#0000",
+      "status": "active",
+      "title": "12 AUG 02 - Topes en sillas de ruedas"
+    }
+  ],
+  "sha256": "d04ee6db2cf2349322d8b03783634ff1acb678dcfaec3f271d6475ce571012c0",
+  "source_dir_id": "rfeta-ano-2012",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2012",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2012/441-topes-en-sillas-de-ruedas/file",
+  "status": "active",
+  "title": "12 AUG 02 - Topes en sillas de ruedas",
+  "uploaded_at": "2012-08-12",
+  "version_date": "2012-08-12"
+}

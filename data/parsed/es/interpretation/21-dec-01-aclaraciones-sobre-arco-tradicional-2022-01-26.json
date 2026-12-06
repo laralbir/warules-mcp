@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1409",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: Número: |\n| --- | --- | --- |\n| relacionados: | Original: 31/12/21 | ACLARACIONES SOBRE ARCO 21 DEC 01 |\n| C&R | Actual: 23/01/22 | TRADICIONAL |\n| TC | Artículos concernidos en el original Artículos concernidos actuales |  |\n| F&3D | 22.4, 22.4.1, 22.4.7.1 | 22.4, 22.4.1, 22.4.7.1 |\nTexto de la Interpretación.\nEn el Congreso 2021 de WA, se votó para aprobar la Moción 15 creando la División\nTradicional que entra en vigencia el 15 de enero de 2022. Desde la aprobación de esta\nmoción, se han planteado varias preguntas comunes sobre la nueva Regla. Por lo\ntanto, el Comité Técnico y el Comité de Tiro con Arco de Campo y 3D emiten una\ninterpretación para aclarar la nueva Regla con respecto a la División Tradicional.\nEl Comité de Constitución y Reglas (\"C&R\") considera que la pregunta presentada está\ndentro de los términos de referencia del Comité Técnico y el Comité de Tiro de Campo\ny 3D.  C&R ha determinado que la siguiente interpretación no es contraria a las reglas\nexistentes o a las decisiones del Congreso.\nRespuesta conjunta de los Comités Técnico y de Tiro de Campo&3D:\nLibro 4, Capítulo 22, Artículo 22.4.1 – “El cuerpo del arco es de construcción laminada\ne incluye laminados de madera o estará fabricado de una sola pieza de madera”. Si el\ncuerpo incluye laminados de madera, debe contener al menos dos laminados de\nmadera dentro de su construcción original. Los laminados de madera deben estar\npresentes a todo lo largo del cuerpo, para ser legales. Cualquier laminado de madera\ndebe ser visible y fácilmente verificable como madera por un juez. Pintar o revestir el\ncuerpo de forma que los laminados de madera no sean visibles, puede llevar a la\ndescalificación del arco. No hay restricción en la longitud del cuerpo del arco.\nLibro 4, Capítulo 22, Artículo 22.4.1 – \" Los arcos pueden tener palas ajustables para\nla regulación de potencia y alineamiento (“tiller”)\". Los alojamientos de las palas en\ncada extremo del cuerpo pueden permitir el ajuste de la potencia (carga de tensado),\nlas distancias de la cuerda al arco (“tiller”) y la alineación lateral de las palas.\nLibro 4, Capítulo 22, Artículo 22.4.7.1 – \" Al disparar, el dedo índice o el dedo medio\ndeben estar a menos de 3 mm del culatín de la fecha, o tocar el culatín (anclaje con\ndedos abiertos –estilo Mediterráneo, el índice por encima de la cuerda-, o con tres\ndedos por debajo de la flecha). Al tirar con los dedos abiertos, se puede usar un\nseparador de dedos, para evitar el pinzamiento de la flecha. Se permite un solo\nanclaje o cambiarlo de posición en la cara (“face walking”). No se permite el\ndesplazamiento del anclaje en la cuerda (“string walking”)\nEl atleta puede optar por disparar con tres dedos por debajo del culatín, o con un dedo\npor encima del culatín y el(los) dedo(s) restante(s) por debajo. El atleta no puede\ncambiar la posición de los dedos en la cuerda durante la competición, pues esto sería\nun desplazamiento del anclaje en la cuerda, y no está permitido.\nComités WA Técnico y de Campo&3D; 22 noviembre 2021. Aprobado por el Comité\nC&R WA: 31 diciembre 2021",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1409",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.4",
+        "22.4.1",
+        "22.4.7.1",
+        "Book 4, 22.4.1",
+        "Book 4, 22.4.7.1"
+      ],
+      "section_id": "rfeta-1409#0000",
+      "status": "active",
+      "title": "21 DEC 01 — ACLARACIONES SOBRE ARCO TRADICIONAL"
+    }
+  ],
+  "sha256": "4106aab2ca4434b33555559694568cfa693ddf5b0be889b0e595ba544a5ef5a8",
+  "source_dir_id": "rfeta-ano-2021",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2021",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2021/1409-21-dec-01/file",
+  "status": "active",
+  "title": "21 DEC 01 — ACLARACIONES SOBRE ARCO TRADICIONAL",
+  "uploaded_at": "2022-01-26",
+  "version_date": "2022-01-26"
+}

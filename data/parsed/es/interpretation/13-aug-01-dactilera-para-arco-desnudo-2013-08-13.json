@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-450",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC FC | Fechas: Concepto: Número: Original: 18/08/13 DACTILERA PARA ARCO 13 AUG 01 Actual: 01/04/16 DESNUDO |\n| --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos actuales 22.3.4 22.3.8 22.3.4, 22.3.8 |\nTexto de la Interpretación.\nLa Federación Italiana de tiro con arco ha solicitado una interpretación sobre si\nse permite la dactilera que se muestra a continuación en la división de arco\nDesnudo.\nRespuesta del Comité Técnico:\nEn base a la información proporcionada en la solicitud de interpretación y tras\nrevisar las fotos de abajo, el dispositivo conectado a la dactilera parece ser un\ntipo de dispositivo de control de tensión. Teniendo en cuenta que la palanca\nadjunta tiene un mecanismo de bisagra para permitir que la palanca se mueva,\nindica que no tiene otra finalidad que ayudar al arquero en sostener y soltar la\ncuerda.\nEs la decisión mayoritaria del Comité técnico que la dactilera para la División\nde Arco Desnudo que se muestra a continuación no es legal para su uso en\ncualquier competición WA, donde esté prohibido el uso de un dispositivo de\ncontrol de la tensión. En el caso de la división de arco Desnudo artículo 22.3.4\ndice “No se permite indicador de tensión”. La dactilera también contraviene el\nartículo 22.3.8 incorporando un dispositivo que ayudará al atleta a mantener,\ntensar y soltar la cuerda.\nComité Técnico WA, 16 de agosto de 2013 aprobado por el Comité C&R, 18 de\nagosto de 2013",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-450",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.3.4",
+        "22.3.8"
+      ],
+      "section_id": "rfeta-450#0000",
+      "status": "active",
+      "title": "13 AUG 01 - Dactilera para arco desnudo"
+    }
+  ],
+  "sha256": "2b748d587f5f3367e991477781d3fa78c3765c2341398d565e2a87c2489266da",
+  "source_dir_id": "rfeta-ano-2013",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2013",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2013/450-dactilera-para-arco-desnudo/file",
+  "status": "active",
+  "title": "13 AUG 01 - Dactilera para arco desnudo",
+  "uploaded_at": "2013-08-13",
+  "version_date": "2013-08-13"
+}

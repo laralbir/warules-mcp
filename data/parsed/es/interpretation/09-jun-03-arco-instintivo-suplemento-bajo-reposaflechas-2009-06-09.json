@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-415",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC C&R | Fechas: Concepto: Original: 15/06/09 ARCO INSTINTIVO. SUPLE- Actual: 01/04/16 MENTO BAJO APOYAFLECHAS | Número: 09 JUN 03 |\n| --- | --- | --- |\n|  | Artículos concernidos en el original Artículos concernidos 11.10.3.2.1 22.4.3 | actuales |\nTexto de la Interpretación.\nSe preguntó por un miembro del Consejo si sería admisible en la división de arco\nInstintivo bajo las reglas 3D, el colocar un pedazo de material (plástico, fieltro u\notro material, como se muestra a continuación) entre el apoyaflechas y el cuerpo\ndel arco, que haría desplazar el apoyaflechas hacia fuera del cuerpo del arco,\npara ajustar el centrado del apoyo:\nRespuesta del Comité Técnico:\nEs la opinión de la mayoría del Comité Técnico que desplazar el apoyaflechas\nhacia fuera del cuerpo del arco para ajustar el apoyo es legal dentro de la división\nde arco Instintivo (artículo 11.10.3.2.1) con la siguiente estipulación:\nEl material (plástico, cinta adhesiva de doble cara, etc.) no debe sobrepasar los\nbordes del apoyaflechas. Es decir, el apoyaflechas y el suplemento deben de ser\nla misma forma y dimensiones. La acumulación de material que pudiera\nsobrepasar los bordes del apoyaflechas, tendría que considerarse como una\nprotrusión, proporcionando un medio adicional de apuntar. Por lo tanto, es legal\nsiempre que el suplemento no sobresalga del borde del apoyaflechas. Un buen\nejemplo es que Hoyt ofrece dos espesores de cinta adhesiva de doble cara para\nsujetar su Hoyt Super descanso. Una cinta es de alrededor de 1,5 mm de espesor\ny la otra de unos 4 mm de espesor y ambas tienen la misma dimensión externa\nque el reposaflechas de plástico.\nComité técnico de FITA, 14 de mayo de 2009 aprobado por el Comité C&R, 15\nde junio de 2009.",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-415",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.10.3.2.1",
+        "22.4.3"
+      ],
+      "section_id": "rfeta-415#0000",
+      "status": "active",
+      "title": "09 JUN 03 - Arco instintivo: Suplemento bajo reposaflechas"
+    }
+  ],
+  "sha256": "e9ccebade6e7f4bc41d6df2eb759d5307df47d3ed1e3e445c940635d4c7791a5",
+  "source_dir_id": "rfeta-ano-2009",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2009",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2009/415-arco-instintivo-suplemento-bajo-apoyaflechas/file",
+  "status": "active",
+  "title": "09 JUN 03 - Arco instintivo: Suplemento bajo reposaflechas",
+  "uploaded_at": "2009-06-09",
+  "version_date": "2009-06-09"
+}

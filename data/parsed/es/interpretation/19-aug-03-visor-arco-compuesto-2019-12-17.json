@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-924",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: |  | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: 14/08/19 VISOR ARCO COMPUESTO Actual: 18/09/19 |  | 19 AUG 03 |\n| C&R TC F&3D | Artículos concernidos en el original 11.2.3 | Artículos concernidos 11.2.3 | actuales |\nTexto de la Interpretación.\nLibro 3, Capítulo 11, Artículo 11.2.3\nLa Comisión de Jueces ha solicitado aclaraciones sobre si el visor que se muestra a\ncontinuación está permitido en la División de Arco Compuesto.\nEl visor tiene un punto verde brillante y un círculo a su alrededor que se encuentran\nambos en 2 planos verticales diferentes - el círculo está en la parte delantera del túnel,\nmientras que el punto verde brillante está en el extremo posterior del túnel. Esto se hace\nde manera que formarán un único punto de mira cuando se alinean correctamente.\nLa razón de esta petición de  aclaración es que el reglamento no dice nada sobre el\nnúmero de planos en los que las marcas de apuntar pueden estar presentes.\nEl Comité de Constitución y Reglas (\"C&R\") considera que la cuestión presentada está\ndentro del término de referencia del Comité Técnico, en consulta con el Comité de\nCampo y 3D.\nC&R ha determinado que la siguiente interpretación no es contraria a las normas\nexistentes o a las decisiones del Congreso.\nRespuesta del Comité Técnico:\nEl visor de arco que se muestra en la foto de abajo es legal en la División de arco\nCompuesto WA. La División de arco Compuesto es básicamente una división ilimitada\ncon pocas excepciones.\nComité Técnico WA, 15 de julio de 2019\nAprobado por el Comité WA C&R, 14 de agosto de 2019",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-924",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.2.3",
+        "Book 3, 11.2.3"
+      ],
+      "section_id": "rfeta-924#0000",
+      "status": "active",
+      "title": "19 AUG 03 — VISOR ARCO COMPUESTO"
+    }
+  ],
+  "sha256": "72bc8c283f8c8baf173757d02bcb992da5cc5d3d553f154da4f2e4553932132f",
+  "source_dir_id": "rfeta-ano-2019",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2019",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2019/924-19-aug-03/file",
+  "status": "active",
+  "title": "19 AUG 03 — VISOR ARCO COMPUESTO",
+  "uploaded_at": "2019-12-17",
+  "version_date": "2019-12-17"
+}

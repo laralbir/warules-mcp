@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-438",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2012",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC FC | Fechas: Concepto: Original: 23/07/12 CUERPO DE ARCO GALAXY Actual: 01/04/16 EN ARCO INSTINTIVO | Número: 12 JUL 02 |\n| --- | --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos 22.4 22.4 | actuales |\nTexto de la Interpretación.\nLa Asociación de tiro con arco de Eslovaquia presentó una cuestión sobre si es\nlegal el cuerpo de arco Galaxy en la división de arco Instintivo campo y 3D.\nRespuesta del Comité Técnico:\nLa opinión unánime del Comité técnico es, previa consulta con el Comité de\nCampo, que el cuerpo de arco presentado para la interpretación no es legal para\nuso en la división de arco Instintivo WA. El cuerpo de arco permite el ajuste de\npotencia y presenta una clara violación de las normas.\nComité Técnico WA, 22 de julio de 2012, aprobado por el Comité C&R, 23 de\njulio de 2012\nTradTech Galaxy 17\" ILF Riser",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-438",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.4"
+      ],
+      "section_id": "rfeta-438#0000",
+      "status": "active",
+      "title": "12 JUL 02 - Cuerpo de arco galaxy en arco instintivo"
+    }
+  ],
+  "sha256": "d342bdde1bd45b2dc0bb2367ee73e584c38a97f97c75b6415eb9fd714415df3e",
+  "source_dir_id": "rfeta-ano-2012",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2012",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2012/438-cuerpo-de-arco-galaxy-en-arco-instintivo/file",
+  "status": "active",
+  "title": "12 JUL 02 - Cuerpo de arco galaxy en arco instintivo",
+  "uploaded_at": "2012-07-12",
+  "version_date": "2012-07-12"
+}

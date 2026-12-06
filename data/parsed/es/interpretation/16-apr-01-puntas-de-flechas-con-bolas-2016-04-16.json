@@ -1,0 +1,38 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-492",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2016",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC C&R | Fechas: Concepto: Número: Original: 16/04/16 PUNTAS DE FLECHA CON 16 APR 01 Actual: 21/05/16 BOLAS |\n| --- | --- |\n|  | Artículos concernidos en el original Artículos concernidos actuales Cap 11 cap 22 Cap 11 cap 22 |\nTexto de la Interpretación.\nLa Federación francesa de tiro con arco ha solicitado una interpretación sobre si\nla punta que se muestra a la derecha de cada fotografía (denominada aquí “la\npunta\") se permite en competiciones de tiro sobre Diana, Campo y 3D. El\ndiámetro máximo de esta punta es menos de 9,4 mm\nRespuesta del Comité técnico:\nLa decisión de la mayoría del Comité Técnico es que lo que no contravenga las\nnormas de equipo actual, es legal en todas las divisiones WA. Como se indica\nen las reglas, la punta no puede medir más de 9,4 mm de diámetro en su zona\nmás ancha (medida en la parte exterior de dos bolas opuestas (*)).\nEn la división de arco Recurvo, existe la posibilidad de una respuesta táctil pues\nla punta de la flecha queda más allá del controlador de tensión (“clicker”) y las\nbolas pueden proporcionar un indicador preliminar de la tensión al entrar en\ncontacto con el clicker. Sin embargo, debido a que la separación entre las bolas\nde rodamiento y el extremo delantero de la punta es una distancia considerable,\nse considera demasiado lejos del extremo de la punta de la flecha como para ser\npráctico.\nAdemás, una situación similar existe cuando se usan puntas de flecha\nligeramente más grandes en diámetro que el astil; eso proporciona una cresta\nen la parte trasera de la punta. Cuando se tensa la flecha y el clicker entra en\ncontacto con la parte posterior de la punta, se puede notar una pequeña\n\"protuberancia\" táctil. Una vez más, la distancia entre la parte posterior y el\nextremo delantero de la punta se considera demasiado grande como para dar un\ndato práctico de doble indicación de tensado.\nComité Técnico WA, 04 de abril de 2016 aprobado por el Comité C&R, 16 de\nabril de 2016\n(*) NOTA: en el caso de que sea par el número de bolas. En cualquier caso se\npuede controlar con la galga de agujero de 9,4 mm.",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-492",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [],
+      "section_id": "rfeta-492#0000",
+      "status": "active",
+      "title": "16 APR 01 - Puntas de flechas con bolas"
+    }
+  ],
+  "sha256": "861568c9469f26969bafe282805b42e4ba12e3f140095fcc5d19f64136d0f9c8",
+  "source_dir_id": "rfeta-ano-2016",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2016",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2016/492-puntas-de-flechas-con-bolas/file",
+  "status": "active",
+  "title": "16 APR 01 - Puntas de flechas con bolas",
+  "uploaded_at": "2016-04-16",
+  "version_date": "2016-04-16"
+}

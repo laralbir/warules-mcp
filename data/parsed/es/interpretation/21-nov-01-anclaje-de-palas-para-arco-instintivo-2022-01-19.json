@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1408",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: 11/11/2020 | ANCLAJE DE PALAS PARA | 20 NOV 01 |\n| CT C&R | Actual: 30/04/2021 | ARCO INSTINTIVO |  |\n|  | Artículos concernidos en el original Artículos concernidos actuales 22.4.1 22.4.1 |  |  |\nTexto de la Interpretación.\nWA Noruega indicó que se está produciendo un arco con dos pernos ajustables\ndel “tiller” en los anclajes para las palas. Alrededor de ambos pernos hay una\npieza de goma que parece funcionar como un amortiguador para las vibraciones\nde las palas. Esto puede ser reemplazado por un perno de latón y una arandela\nde nylon para evitar la función de amortiguación. Si uno de los dos espaciadores\nde goma es reemplazado por un perno de latón como se describe, ¿se puede\ndejar el otro perno de unión con el espaciador de goma para la división de Arco\nInstintivo? ¿O hay que cambiar ambos espaciadores de goma por material fijo\npara evitar cualquier amortiguación de las palas?\nEl Comité de Constitución y Reglas (C&R) considera que la pregunta presentada\nestá comprendida en el ámbito del Comité Técnico (CT). C&R ha determinado\nque la siguiente interpretación no es contraria a las normas existentes o a las\ndecisiones del Congreso.\nRespuesta del CT: Es la decisión unánime del CT que el cuerpo de arco como\nse muestra en la foto de abajo no puede incorporar un amortiguador de goma en\nla unión de la pala, que debe ser bloqueada. La intención de la división Arco\nInstintivo era tener un arco simple, donde una pala se podía ajustar para afinar\nel “tiller” del arco, pero sin la capacidad de ajustar la potencia de las palas durante\nuna competición. Se permiten amortiguadores de las palas, pero no en la unión\nde las palas al cuerpo del arco, que debe ser inamovible para cada competición\nen la que participa el atleta.\nEl Comité Técnico no considera que los componentes de caucho sean\nsimplemente \"espaciadores\", ya que proporcionarían algunas capacidades de\namortiguación para las palas, que requieren no ser ajustables. Para ser legal, el\nespaciador/amortiguador de goma requerirá reemplazarse por un componente\nsólido en la unión, que debe estar bloqueada.\nLa otra unión de las palas no requiere modificación y puede incorporar un\namortiguador de goma en la unión de esa pala.\nComité Técnico WA, 8 de agosto de 2020.\nAprobado por el Comité WA C&R, 15 de agosto de 2020\nPublicado y efectivo: 11 de noviembre de 2020",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1408",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.4.1"
+      ],
+      "section_id": "rfeta-1408#0000",
+      "status": "active",
+      "title": "21 NOV 01 — ANCLAJE DE PALAS PARA ARCO INSTINTIVO"
+    }
+  ],
+  "sha256": "114ee0b723f68320761e2904c0272eb5be489e43f8e5fc3ab613c78cb2d14345",
+  "source_dir_id": "rfeta-ano-2021",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2021",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2021/1408-21-nov-01/file",
+  "status": "active",
+  "title": "21 NOV 01 — ANCLAJE DE PALAS PARA ARCO INSTINTIVO",
+  "uploaded_at": "2022-01-19",
+  "version_date": "2022-01-19"
+}

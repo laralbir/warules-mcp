@@ -1,0 +1,38 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-472",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2014",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TAC C&R | Fechas: Concepto: Original: 23/12/14 COMPETICIONES DE AIRE Actual: 01/04/16 LIBRE Y CAMPOS DE TIRO |  | Número: 14 DEC 01 |\n| --- | --- | --- | --- |\n|  | Artículos concernidos en el original Libro 2 | Artículos concernidos Libro 2 | actuales |\nTexto de la Interpretación.\nLa Asociación Noruega de tiro con arco ha pedido una interpretación sobre lo\nsiguiente con respecto a lugares y competiciones al aire libre:\n1) ¿Es posible estar en un interior y disparar al Aire Libre a través de ventanas?\n2) ¿Es posible cubrir la línea de tiro con un techo (protección de lluvia/sol). Si no,\nqué distancia es requerida respecto a la línea de tiro (en sentido horizontal).\n3) ¿Es posible proteger a los arqueros del viento (mediante velas, paredes u\notros medios). Si no, ¿qué distancia podría constituir un límite?\n4) Si se utiliza un estadio, ¿Puede estar cerrado el techo?  (es posible en las\nnuevas construcciones)\nRespuesta de la Comisión de tiro sobre Diana:\nLa opinión de la Comisión de tiro sobre Diana es que para considerarse\ncompetición al \"aire libre\", el atleta necesita estar expuesto a dos de los tres\nfactores siguientes: (i) lluvia, (ii) viento y (iii) sol. Esto permite una definición de\n\"aire libre\", que podría ser utilizada al analizar un estadio u otra estructura para\nuna prueba de tiro en aire libre:\n- Tiro por la ventana no sería un evento al aire libre ya que no habría ninguna\nlluvia, sol o viento (0 elementos)\n- Tiro bajo un techo en la línea de tiro no sería un evento al aire libre pues se\naplica solo el viento (no hay lluvia o sol) (1 elemento)\n- Tiro en un estadio con techo cerrado no sería un evento al aire libre puesto\nque no hay viento, lluvia o sol (0 elementos)\n- En un estadio vallado con el techo abierto sería una prueba al aire libre (sin\nviento), con lluvia y sol (2 elementos) a menos que los atletas tiren debajo de\nun alero (0 elementos)\n- Tiro con atletas protegidos del viento (velas, paredes) es una prueba al aire\nlibre (no hay viento pero si lluvia y sol) (2 elementos)\n- Tiro en un estadio sería un evento al aire libre pues el atleta podría estar\nsometido a lluvia y sol (y, posiblemente, de viento) (2 elementos)\n- Tiro en un estadio abierto sin embargo los atletas (o algunos de ellos) están\nbajo un alero, entonces la prueba no es al aire libre (sin, lluvia, sin viento, sin\nsol).\nEn cada caso, han de considerarse los hechos y circunstancias porque el atleta\ndebe estar sujeto a por lo menos 2 de los 3 elementos.\nLo anterior no es sugerir que las paredes o velas para bloquear los vientos están\npermitidas en el campo de tiro.\nComité WA de tiro sobre Diana, 29 de noviembre de 2014 aprobado por el\nComité C&R, 23 de diciembre de 2014",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-472",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [],
+      "section_id": "rfeta-472#0000",
+      "status": "active",
+      "title": "14 DEC 01 - Competiciones de aire libre y campo de tiro"
+    }
+  ],
+  "sha256": "37973fa7c38fe4ed1dc9a2d7d0fadc9a9f3fc6086dc4cd9d2622707ee94b026d",
+  "source_dir_id": "rfeta-ano-2014",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2014",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2014/472-competiciones-de-aire-libre-y-campo-de-tiro/file",
+  "status": "active",
+  "title": "14 DEC 01 - Competiciones de aire libre y campo de tiro",
+  "uploaded_at": "2014-12-14",
+  "version_date": "2014-12-14"
+}

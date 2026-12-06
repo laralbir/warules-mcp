@@ -1,0 +1,48 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-416",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA Fechas: Concepto: |  | Número: |\n| --- | --- | --- |\n| relacionados: Original: 18/07/09 CORRECCIÓN DE TANTEOS |  | 09 JUL 01 |\n| Actual: 01/04/16 POR LOS JUECES C&R |  |  |\n| Artículos concernidos en el original 7.6.1.4, 7.6.1.5, 7.9.1, 7.9.1.6, 7.9.1.12, 7.10.1 | Artículos concernidos actuales 3.12.1, 3.12.1.4 |  |\n| Texto de la Interpretación. |  |  |\nTexto de la Interpretación.\nEl Comité de Jueces solicitó una interpretación sobre si un juez puede o no,\ncorregir un error flagrante de puntuación de dos o más atletas o de sus agentes\nen pruebas de tiro con arco sobre diana al aire libre. Específicamente, la\ncuestión es la autoridad de un juez para requerir que un valor de la flecha sea\ncambiado en la hoja de puntuación porque el juez cree que los atletas o sus\nagentes han determinado incorrectamente un valor de flecha,  a pesar de que no\nhaya disputa entre los atletas o sus agentes y nadie ha solicitado la participación\ndel juez.\nRespuesta del Comité C&R: El Comité C&R es unánime en concluir que,\nmientras que los atletas o sus agentes normalmente determinan el valor de las\nflechas y un juez normalmente determina el valor de una flecha sólo cuando hay\nun desacuerdo entre los atletas o sus agentes (Apéndice 14.3, 7.6.1.4 y 7.6.1.5),\nun juez tiene la autoridad para requerir a los atletas o sus agentes cambiar el\nvalor de una flecha en una hoja de puntuaciones donde el Juez ha observado\nque se ha producido un error flagrante.\nEn opinión del Comité C&R, los jueces tienen esta autoridad basada en (I) su\ndeber de garantizar equidad para todos los atletas y que los torneos se llevan a\ncabo según las reglas y Constitución de la FITA (las \"reglas de la FITA\") (7.9.1) y\n(II) su autoridad para controlar la conducta del tanteo (7.9.1.6).\nPuesto que las reglas FITA asignan generalmente el tanteo a los\natletas/agentes, el Comité C&R cree que un juez debe intervenir sin ser\nsolicitado y puede requerir a los atletas o sus representantes para cambiar un\nvalor de la flecha sólo cuando el juez ha observado un error flagrante, lo que\nsignifica que el juez ha observado un claro error usando sólo su vista (a\ndiferencia de una flecha cuyo valor no puede determinarse sin una observación\nde cerca).\nBajo las reglas de la FITA, la decisión del juez asignado sobre el valor de una\nflecha es definitiva (7.6.1.5) y no puede ser apelada (7.10.1). FITA\nComité C&R, 18 de julio de 2009",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-416",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.6.1.4",
+        "7.6.1.5",
+        "7.9.1",
+        "7.9.1.6",
+        "7.9.1.12",
+        "7.10.1",
+        "3.12.1",
+        "3.12.1.4",
+        "14.3"
+      ],
+      "section_id": "rfeta-416#0000",
+      "status": "active",
+      "title": "09 JUL 01 - Corrección de tanteos por los jueces"
+    }
+  ],
+  "sha256": "c70b66dcca7aa43e0337552aab01119cf8324bf5b32e42a84cdb86828bac6b3e",
+  "source_dir_id": "rfeta-ano-2009",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2009",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2009/416-correccion-de-tanteos-por-los-jueces/file",
+  "status": "active",
+  "title": "09 JUL 01 - Corrección de tanteos por los jueces",
+  "uploaded_at": "2009-07-09",
+  "version_date": "2009-07-09"
+}

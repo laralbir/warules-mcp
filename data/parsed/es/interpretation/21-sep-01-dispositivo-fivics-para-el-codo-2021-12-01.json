@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1377",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2021",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: | Original: 15/09/21 Actual: 30/11/21 | Dispositivo FIVICS para el codo |  | 21 SEP 01 |\n| C&R TC | Artículos concernidos en el original 11.1.10, 11.3, 11.4.10 |  | Artículos concernidos actuales 11.1.10, 11.3, 11.4.10 |  |\nTexto de la Interpretación.\nEl Secretario General WA ha solicitado una interpretación sobre si el dispositivo\nque se muestra a continuación puede usarse en competición por las divisiones\nde Recurvo, Compuesto o de Desnudo. El dispositivo se coloca en la parte\ninterior del codo, para controlar la expansión durante el tiro.\nEl Comité de Constitución y Reglas (\"C&R\") considera que la pregunta\npresentada está dentro de los términos de referencia del Comité Técnico, y ha\ndeterminado que la siguiente interpretación no es contraria a las reglas\nexistentes o a las decisiones del Congreso.\nRespuesta del Comité Técnico: La decisión mayoritaria del Comité Técnico es\nque el dispositivo FIVICS para la articulación del codo, y los productos similares\nde otras compañías no son legales en ninguna división de competición WA,\nexcepto en la División de Compuesto.\nComité Técnico WA, 18 de agosto de 2021\nAprobado por el Comité C&R WA, 15 de septiembre de 2021\nPublicado y efectivo: 15 de noviembre de 2021",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1377",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.10",
+        "11.3",
+        "11.4.10"
+      ],
+      "section_id": "rfeta-1377#0000",
+      "status": "active",
+      "title": "21 SEP 01 — Dispositivo FIVICS para el codo"
+    }
+  ],
+  "sha256": "c8c2416cd09a384858260ab9a5006812375fa957640332efa3f73e15d4b4cba1",
+  "source_dir_id": "rfeta-ano-2021",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2021",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2021/1377-21-sep-01/file",
+  "status": "active",
+  "title": "21 SEP 01 — Dispositivo FIVICS para el codo",
+  "uploaded_at": "2021-12-01",
+  "version_date": "2021-12-01"
+}

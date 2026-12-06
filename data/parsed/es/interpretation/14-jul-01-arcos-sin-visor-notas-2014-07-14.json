@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-464",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2014",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: FC | Fechas: Concepto: Original: 22/07/14 ARCOS SIN VISOR - NOTAS Actual: 01/04/16 | Número: 14 JUL 01 |\n| --- | --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos 22.7.5 22.7.5 | actuales |\nTexto de la Interpretación.\nLa Federación de tiro con arco de Noruega ha pedido una interpretación sobre\nsi los atletas que compiten en las divisiones de arco Longbow, Desnudo e\nInstintivo pueden utilizar recordatorios escritos que contengan información para\nayudar a apuntar, como la posición de anclaje en la cuerda para diferentes\ndistancias, o instrucciones para apuntar según distancias a los blancos, etc..\n¿Hace la excepción en el libro 4, artículo 22.7.5 permitiendo \"Notas de marcas\nnormales de visor del deportista\" para ser utilizado por un atleta mientras que\ncompite si se aplican a estos tipos de recordatorio escrito en estas divisiones?\nRespuesta del Comité de Campo y 3D:\nEn la opinión del Comité de Campo y 3D, la excepción en el artículo 22.7.5 que\npermite a los atletas llevar recordatorios escritos sobre marcas de visor sólo se\naplica en las divisiones donde está permitido el visor (Recurvo y Compuesto).\nPuesto que no están permitidos los visores en las divisiones de arcos Desnudo,\nInstintivo y Longbow, los atletas que compiten en estas divisiones no pueden\nusar recordatorios escritos que contengan información para ayudar a apuntar\ncomo la posición de agarre en la cuerda para diferentes distancias o\ninstrucciones para apuntar según distancias a los blancos, etc..\nComité WA de Campo y 3D, 16 de julio de 2014 aprobado por el Comité de C&R,\n22 de julio de 2014",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-464",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.7.5",
+        "Book 4, 22.7.5"
+      ],
+      "section_id": "rfeta-464#0000",
+      "status": "active",
+      "title": "14 JUL 01 - Arcos sin visor - Notas"
+    }
+  ],
+  "sha256": "962bb92ffc6e77b399e853f3fdf36b08ba76fec0cee5cc360d99b1f7d25d1f00",
+  "source_dir_id": "rfeta-ano-2014",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2014",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2014/464-arcos-sin-visor-notas/file",
+  "status": "active",
+  "title": "14 JUL 01 - Arcos sin visor - Notas",
+  "uploaded_at": "2014-07-14",
+  "version_date": "2014-07-14"
+}

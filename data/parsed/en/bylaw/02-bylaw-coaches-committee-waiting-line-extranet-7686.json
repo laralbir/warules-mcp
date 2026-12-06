@@ -22,12 +22,13 @@
       "page_end": 2,
       "page_start": 1,
       "referenced_articles": [
-        "2.1",
-        "7.1.1.2",
+        "Book 1, 2.1",
+        "Book 2, 7.1.1.2",
         "7.1.1.9",
         "7.1.1.13",
         "7.1.1.14",
-        "6.6"
+        "7.1.1.2",
+        "Book 1, 6.6"
       ],
       "section_id": "extranet-7686#0000",
       "status": "active",

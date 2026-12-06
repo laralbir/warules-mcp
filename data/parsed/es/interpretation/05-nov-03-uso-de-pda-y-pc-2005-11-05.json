@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-395",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: Actual: 01/04/16 | USO DE PDA Y PC 05 NOV 03 |  |\n| C&R | Artículos concernidos en el original 7.3.4.1 8.3.3.1 9.3.11.1 |  | Artículos concernidos actuales 11.3.2 22.7.2 |\nTexto de la Interpretación.\nUso de Asistente Digital (PDA), PC de bolsillo, o equipos similares.\nRespuesta del Comité Técnico:\nEs la opinión mayoritaria del Comité técnico de FITA que el uso de cualquier\ndispositivo de ordenador personal portátil es legal, (con las siguientes\nrestricciones), para las competiciones de Aire Libre y Sala FITA, pero no es\nlegal para tiro de campo FITA.\nSe aplican las siguientes restricciones:\nEl dispositivo no puede utilizarse para recibir comunicación de información \"en\ntiempo real\" con o sin auriculares. De conformidad con los artículos 7.3.4.1,\n8.3.3.1 y 9.3.11.1, 8.3.3.1 cualquier dispositivo de comunicación electrónico y\nauriculares delante de la línea de espera no es legal.\nSi el dispositivo se utiliza para calcular puntuaciones, registrar impactos de\nflecha, reloj de cuenta atrás u otras operaciones similares, es legal. Pero no es\nlegal como un dispositivo de comunicación directa.\nComité Técnico, 28 de octubre de 2005 aprobado por el Comité C&R, 02 de\nnoviembre de 2005",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-395",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3.4.1",
+        "8.3.3.1",
+        "9.3.11.1",
+        "11.3.2",
+        "22.7.2"
+      ],
+      "section_id": "rfeta-395#0000",
+      "status": "active",
+      "title": "05 NOV 03 - Uso de PDA y PC"
+    }
+  ],
+  "sha256": "a253f15ca2ebc22ecc47f5d0c653ef89162972d3176088700545e6fdefd46892",
+  "source_dir_id": "rfeta-ano-2005",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2005",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2005/395-uso-de-pda-y-pc/file",
+  "status": "active",
+  "title": "05 NOV 03 - Uso de PDA y PC",
+  "uploaded_at": "2005-11-05",
+  "version_date": "2005-11-05"
+}

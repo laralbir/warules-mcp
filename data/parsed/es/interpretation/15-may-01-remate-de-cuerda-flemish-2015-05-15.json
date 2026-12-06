@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-479",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC C&R | Fechas: Original: 03/05/15 Actual: 01/04/16 | Concepto: REMATE DE CUERDA “FLEMISH” |  | Número: 15 MAY 01 |\n| --- | --- | --- | --- | --- |\n|  | Artículos concernidos en el original 22.3.2.1 |  | Artículos concernidos 22.3.2.1 | actuales |\nTexto de la Interpretación.\nWA Noruega ha pedido una interpretación sobre si se permite la cuerda “flemish”\ncon los cabos sueltos, como se muestra abajo para la división de arco Desnudo.\nRespuesta de la Comisión técnica:\nLa decisión del Comité Técnico es que la cuerda “flemish” que se muestra a\ncontinuación es legal en la división de arco Desnudo. Los cabos sueltos en el\nentorchado final de la cuerda son parte de la cuerda, y no una adición a la cuerda.\nEn esta aplicación, los cabos largos pueden actuar como un amortiguador de la\ncuerda, pero en realidad son simplemente los extremos sueltos de la misma\ncuerda. Puesto que los hilos son piezas reales de la cuerda, no pueden ser\nconsiderados un “silenciador de cuerda” separado, que sería una adición a la\ncuerda.\nComité Técnico WA, 29 de abril de 2015 aprobado por el Comité C&R, 03 de\nmayo de 2015",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-479",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.3.2.1"
+      ],
+      "section_id": "rfeta-479#0000",
+      "status": "active",
+      "title": "15 MAY 01 - Remate de cuerda \"flemish\""
+    }
+  ],
+  "sha256": "147cf3898f8e55ccc48c8c69767fc3d97dd9c1050357f5a07cfddfa5d1f7e1a5",
+  "source_dir_id": "rfeta-ano-2015",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2015",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2015/479-remate-de-cuerda-flemish/file",
+  "status": "active",
+  "title": "15 MAY 01 - Remate de cuerda \"flemish\"",
+  "uploaded_at": "2015-05-15",
+  "version_date": "2015-05-15"
+}

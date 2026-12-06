@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-466",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2014",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: MC C&R | Fechas: Original: 10/08/14 Actual: 01/04/16 | Concepto: CIGARRILLOS ELECTRONICOS |  | Número: 14 AUG 02 |\n| --- | --- | --- | --- | --- |\n|  | Artículos concernidos en el original 12.8 28.4 |  | Artículos concernidos 12.8 28.4 | actuales |\nTexto de la Interpretación.\nTiro con arco Austria ha pedido una interpretación sobre si los cigarrillos\nelectrónicos están prohibidos.\nRespuesta del Comité C&R:\nLa opinión unánime del Comité C&R es que los cigarrillos electrónicos están\nprohibidos en todos los lugares donde se prohíbe fumar de otra manera conforme\na las normas (véase libro 3, artículo 12.8: «No está permitido fumar dentro ni\ndelante del área de atletas » ver libro 4, artículo 28.4: \"No está permitido fumar\ndentro ni delante del área de atletas \"). Después de consultar con el Comité\nMédico y de Ciencias del Deporte, las razones de la interpretación anterior son\nque:\n(i)\nlas consecuencias para la salud de los cigarrillos electrónicos no son aún\nconocidas,\n(ii)\nWA no quiere alentar a los fumadores de cualquier tipo, y\n(iii)\nsi se permite, el uso de cigarrillos electrónicos podría causar confusión\nsobre si fumar cigarrillos de tabaco está permitido o no.\nComité C&R, 10 de agosto de 2014",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-466",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "12.8",
+        "28.4",
+        "Book 3, 12.8",
+        "Book 4, 28.4"
+      ],
+      "section_id": "rfeta-466#0000",
+      "status": "active",
+      "title": "14 AUG 02 - Cigarrillos electrónicos"
+    }
+  ],
+  "sha256": "9b85908c83717c195c60cccbc7d22278a79163593e3ba00fabd3d705db4deeb1",
+  "source_dir_id": "rfeta-ano-2014",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2014",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2014/466-cigarrillos-electronicos/file",
+  "status": "active",
+  "title": "14 AUG 02 - Cigarrillos electrónicos",
+  "uploaded_at": "2014-08-14",
+  "version_date": "2014-08-14"
+}

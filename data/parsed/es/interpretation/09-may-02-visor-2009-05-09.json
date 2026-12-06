@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-412",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Concepto: Original: 20/05/09 Visor Actual: 01/04/16 |  | Número: 09 MAY 02 |\n| --- | --- | --- | --- |\n| C&R | Artículos concernidos en el original 9.3.5.3.1, 11.10.3.3.5.1 | Artículos concernidos 22.2.3 | actuales |\nTexto de la Interpretación.\nSe planteó la cuestión por una Asociación Miembro sobre la legalidad del visor\nindicado en la foto bajo las reglas FITA para Tiro de Campo y 3D.\nRespuesta del Comité técnico: este visor es legal en todas las disciplinas FITA\nincluyendo tiro de Campo y 3D\nComité Técnico, 20 de mayo de 2009 aprobado por el Comité C&R, 20 de\nmayo de 2009",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-412",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.3.5.3.1",
+        "22.2.3"
+      ],
+      "section_id": "rfeta-412#0000",
+      "status": "active",
+      "title": "09 MAY 02 - Visor"
+    }
+  ],
+  "sha256": "1ba96986aa4a46c4b903d6cfb6f0aaa63b2da732bfc8f79ca0b25e8eadb51818",
+  "source_dir_id": "rfeta-ano-2009",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2009",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2009/412-visor/file",
+  "status": "active",
+  "title": "09 MAY 02 - Visor",
+  "uploaded_at": "2009-05-09",
+  "version_date": "2009-05-09"
+}

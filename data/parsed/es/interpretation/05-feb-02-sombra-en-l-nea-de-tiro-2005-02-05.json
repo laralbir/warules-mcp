@@ -1,0 +1,38 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-388",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: | Número: |\n| --- | --- | --- |\n| relacionados: | Original: 02/2005 SOMBRA EN LINEA DE TIRO Actual: 01/04/16 | 05 FEB 02 |\n| C&R | Artículos concernidos en el original Artículos concernidos LIBRO2, APP 1 Capítulo 7 | actuales |\nTexto de la Interpretación.\n¿Pueden tirar arqueros bajo sombra en eventos de tiro con arco FITA al aire libre?\nNo. La razón es que cualquiera que realiza este deporte, lo hace porque quiere.\nSabe los riesgos presentes al practicar este deporte y tiene que tomar las precauciones\nadecuadas individualmente, o elegir un deporte diferente. Los organizadores no se hace\nresponsables de la elección de los arqueros.",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-388",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [],
+      "section_id": "rfeta-388#0000",
+      "status": "active",
+      "title": "05 FEB 02 - Sombra en línea de tiro"
+    }
+  ],
+  "sha256": "ffea5063346bdca05fe84fffb7fffea12b809a37fe404ad6f61b5de7b2720ff8",
+  "source_dir_id": "rfeta-ano-2005",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2005",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2005/388-sombra-en-linea-de-tiro/file",
+  "status": "active",
+  "title": "05 FEB 02 - Sombra en línea de tiro",
+  "uploaded_at": "2005-02-05",
+  "version_date": "2005-02-05"
+}

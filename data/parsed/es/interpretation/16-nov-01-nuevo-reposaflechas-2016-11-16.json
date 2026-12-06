@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-497",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2016",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: Número: |\n| --- | --- |\n| relacionados: TC | Original: Nuevo reposaflechas 16 NOV 01 Actual: 01/04/16 |\n| C&R | Artículos concernidos en el original Artículos concernidos actuales 11.1.3 1.1.3, 22.1.3, 22.3.3 22..3.3 |\nTexto de la Interpretación.\nSe planteó una cuestión por la Federación de tiro con arco Islandesa sobre si el\nreposaflechas de la foto abajo es legal en la división de arco Recurvo\nEl Comité C&R ha determinado que la pregunta presentada está dentro de los\ntérminos de referencia del Comité técnico. El Comité C&R ha determinado que\nla interpretación que sigue no es contraria a las actuales reglas o decisiones del\nCongreso.\nRespuesta del Comité Técnico:\nLa decisión unánime del Comité Técnico es que el reposaflechas presentado por\nla Federación de Tiro con Arco Islandesa es legal en las divisiones de arco\nDesnudo y arco Recurvo.\nLa regla 11.1.3 (22.3.3 para arco desnudo) especifica un reposaflechas que\npuede ser ajustable. Bajo esta regla, cualquier reposaflechas es legal en las\ndivisiones de arco Recurvo y arco Desnudo, siempre y cuando estén dentro de\n4 cm (2 cm para arco desnudo) de distancias respecto al punto de pivote de la\nempuñadura, no ofrezcan una ayuda adicional en apuntar y no sean eléctrico o\nelectrónico.\nComité Técnico WA, 10-11-2016\nAprobado por el Comité C&R: 13-11-2016",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-497",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.3",
+        "1.1.3",
+        "22.1.3",
+        "22.3.3"
+      ],
+      "section_id": "rfeta-497#0000",
+      "status": "active",
+      "title": "16 NOV 01 - Nuevo reposaflechas"
+    }
+  ],
+  "sha256": "6848900af03373292cb2ba9b0d3bb0713b8629c6f56565009bae2b05fef53db0",
+  "source_dir_id": "rfeta-ano-2016",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2016",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2016/497-nuevo-reposaflechas/file",
+  "status": "active",
+  "title": "16 NOV 01 - Nuevo reposaflechas",
+  "uploaded_at": "2016-11-16",
+  "version_date": "2016-11-16"
+}

@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-929",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: | Número: |\n| --- | --- | --- |\n| relacionados: | Original: 11/06/19 Apelaciones de un Juez WA | 19 JUN 01 |\n| C&R JC | Actual: 18/09/19 contra decisiones del Comité de Jueces WA |  |\n|  | Artículos concernidos en el original Artículos concernidos 11.1 11.1 | actuales |\nTexto de la Interpretación.\nNota previa de la traducción: Esta Interpretación WA es sobre el funcionamiento interno del\nComité de Jueces WA, no aplicable al Comité de Jueces RFETA, que tiene sus propios\nReglamentos dentro de los Estatutos RFETA. Se indica aquí la traducción solo a efectos\ninformativos.\nLibro 1, Apéndice 4, Artículo 11.1.\nEl Secretario General ha solicitado aclaración sobre las decisiones del Comité de\nJueces en virtud del Libro 1, Apéndice 4, Artículo 11.1, que dispone que el Comité de\nJueces podrá, en cualquier momento, retirar o suspender por un período la\nacreditación de un juez si se establece, en la opinión del comité, que no está\nmanejando los temas de su función como Juez al estándar requerido. Se le\nnotificarán las razones por las que su acreditación ha sido retirada o suspendida.\nCopias de esta carta se enviarán a su Asociación Miembro y a la Asociación\nContinental.\nLa pregunta planteada es a quién puede apelar un Juez una decisión del Comité de\nJueces en virtud del Libro 1, Apéndice 4, Artículo 11.1.\nEl Comité de Constitución y Reglas (\"C&R\") considera que la pregunta presentada\nestá dentro de los términos de referencia del C&R y que la siguiente respuesta no es\ncontraria a las normas o decisiones existentes del Congreso.\nRespuesta del Comité de Constitución y Reglas:\nEs la opinión mayoritaria de C&R que el órgano apropiado para remitir una apelación\ncon respecto a una suspensión de conformidad con el Libro 1, Apéndice 4, Artículo\n11.1 es el Comité de Justicia y Ética (\"BOJ&E\").\nSobre la base de la información proporcionada a C&R, parece que la apelación\nimplicará una supuesta violación de la Constitución y las Reglas de WA, que está bajo\nla jurisdicción del BOJ&E de conformidad con el Libro 1, Artículo 1.14.1. De\nconformidad con el Libro 1, Artículo 1.14.4, los casos pueden ser presentados a través\ndel Secretario General al BOJ&E por un Juez, para los casos que surjan en torneos\nbajo su supervisión, lo que parece ser el caso aquí.\nComité WA  C&R, 11 de junio de 2019",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-929",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1",
+        "Book 1, 11.1",
+        "Book 1, 1.14.1",
+        "Book 1, 1.14.4"
+      ],
+      "section_id": "rfeta-929#0000",
+      "status": "active",
+      "title": "19 JUN 01 — Apelaciones de un Juez WA contra decisiones del Comité de Jueces WA"
+    }
+  ],
+  "sha256": "75f362390225605b97b04e3cc465d2cf834a4257488491e9a44a55fe197f8e48",
+  "source_dir_id": "rfeta-ano-2019",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2019",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2019/929-19-jun-01/file",
+  "status": "active",
+  "title": "19 JUN 01 — Apelaciones de un Juez WA contra decisiones del Comité de Jueces WA",
+  "uploaded_at": "2019-12-17",
+  "version_date": "2019-12-17"
+}

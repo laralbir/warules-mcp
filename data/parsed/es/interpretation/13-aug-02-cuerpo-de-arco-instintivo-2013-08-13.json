@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-451",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: |  | Número: |\n| --- | --- | --- | --- |\n| relacionados: TC FC | Original: 26/08/13 CUERPO DE ARCO Actual: 01/04/16 INSTINTIVO |  | 13 AUG 02 |\n| C&R | Artículos concernidos en el original | Artículos concernidos | actuales |\n|  | 22.4.1 | 22.4.1 |  |\nTexto de la Interpretación.\nLa Federación Italiana de tiro con arco ha pedido una interpretación sobre si se\npermite el arco de la foto para las divisiones de arco Instintivo en tiro de Campo\ny 3D.\nRespuesta del Comité técnico:\nLa decisión de la mayoría del Comité Técnico WA es que el arco Instintivo que\nse muestra en la foto de abajo es legal para la división de arco Instintivo en tiro\nde Campo y 3D. El cuerpo de arco en cuestión cumple con el artículo 22.4.1. El\ncuerpo de arco tiene un cajetín para la pala ajustable solamente para el “tiller”, y\nse ajusta a todos los demás aspectos de la regla. Aunque ha habido algún debate\nsobre el ajuste lateral de los cajetines de las palas, la regla no impide esa\ncaracterística.\nComité Técnico WA, 23 de agosto de 2013 aprobado por el Comité C&R, 26 de\nagosto de 2013\nLateral izquierdo",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-451",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.4.1"
+      ],
+      "section_id": "rfeta-451#0000",
+      "status": "active",
+      "title": "13 AUG 02 - Cuerpo de arco instintivo"
+    }
+  ],
+  "sha256": "be5836283453324a1ff4f1e23bdd55f119f3934ae89aa8c38db71c74eb5d77ab",
+  "source_dir_id": "rfeta-ano-2013",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2013",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2013/451-cuerpo-de-arco-instintivo/file",
+  "status": "active",
+  "title": "13 AUG 02 - Cuerpo de arco instintivo",
+  "uploaded_at": "2013-08-13",
+  "version_date": "2013-08-13"
+}

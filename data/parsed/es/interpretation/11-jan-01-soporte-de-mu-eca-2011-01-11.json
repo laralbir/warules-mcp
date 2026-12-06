@@ -1,0 +1,52 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-427",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Original: 10/01/11 Actual: 01/04/16 | Concepto: Número: SOPORTE DE MUÑECA 11 JAN 01 |\n| --- | --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos actuales 7.3.1.10, 7.3.3.10, 8.3.1.10, 11.1.10, 22.1.10, 22.3.10, 8.3.2.10. 9.3.10.1 22.4.9, 22.5.9, 34.8.2.1.8 |  |\n11.1.10,     22.1.10,   22.3.10,\n22.4.9,   22.5.9,   34.8.2.1.8\nTexto de la Interpretación.\nTiro con Arco Australia Inc. ha solicitado una interpretación sobre si se permite\nel apoyo de muñeca de la foto. El apoyo está siendo utilizado como resultado\nde una lesión en la muñeca. El apoyo es una medida temporal mientras que la\nlesión persiste. Los soportes se hacen de termoplástico y Velcro (no se utiliza\nmetal) y la consistencia del termoplástico es bastante dura, lo mismo que un\nprotector de brazo.\nRespuesta de la Comisión técnica: es la opinión de la mayoría de la Comisión\ntécnica que el soporte de la muñeca como se muestra en las fotos es de\ncarácter rígido y por lo tanto no es legal en cualquier división de FITA con\nrespecto a la competición oficial.\nUna interpretación anterior de fecha 28 de agosto de 2005 en el libro 2, arte.\n7.3.1, relativas al vendaje de las articulaciones humanas, es decir, dedos,\ncodos, muñecas, etc. establece claramente que un soporte rígido que de\nalguna manera ayudaría a apoyar el brazo de arco no es legal.\nApoyamos plenamente la mencionada interpretación original entre el Comité\nC&R, MSSC y Comité Técnico.\nAclaración sobre la interpretación en ayudas de muñeca: esta interpretación\nsólo es válida para arqueros que no tienen una clasificación de Arco Adaptado.\nLos arqueros de Arco Adaptado tienen permitido un soporte de muñeca según\nel Apéndice 8, art. 6.9.\nComité técnico de FITA, 07 de enero de 2011 aprobado por la FITA C & R\nComisión, 10 de enero de 2011",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-427",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3.1.10",
+        "7.3.3.10",
+        "8.3.1.10",
+        "11.1.10",
+        "22.1.10",
+        "22.3.10",
+        "8.3.2.10",
+        "9.3.10.1",
+        "22.4.9",
+        "22.5.9",
+        "34.8.2.1.8",
+        "7.3.1",
+        "6.9"
+      ],
+      "section_id": "rfeta-427#0000",
+      "status": "active",
+      "title": "11 JAN 01 - Soporte de muñeca"
+    }
+  ],
+  "sha256": "8ebcd62bb5567737ec7337accb24ea12284e762ecff7bc6071512569316a0c80",
+  "source_dir_id": "rfeta-ano-2011",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2011",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2011/427-soporte-de-muneca/file",
+  "status": "active",
+  "title": "11 JAN 01 - Soporte de muñeca",
+  "uploaded_at": "2011-01-11",
+  "version_date": "2011-01-11"
+}

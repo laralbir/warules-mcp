@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-449",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: FC C&R | Fechas: Concepto: Número: Original: 26/05/13 CANTIDAD Y POSICION DE 13 MAY 03 Actual: 01/04/16 ARQUEROS TIRANDO EN 3D |\n| --- | --- |\n|  | Artículos concernidos en el original Artículos concernidos actuales 23.1.2 23.1.3 23.1.2 23.1.3 |\nTexto de la Interpretación.\nLa Federación Sueca de tiro con arco ha pedido una interpretación sobre la\ncantidad de atletas que disparan en cada piqueta de tiro en pruebas 3D y, si son\nmás de uno, la posición de tiro de los atletas en la piqueta de tiro en pruebas 3D.\nRespuesta de la Comisión de tiro con arco de Campo:\nLa decisión de la Comisión de tiro con arco de Campo es que el artículo 23.1.3\ndispone que en las pruebas 3D, de los dos primeros deportistas de la patrulla\nque avanzan a la piqueta para tirar, el atleta con el menor número de competidor\nse sitúa en la izquierda de la piqueta (o en la piqueta izquierda si hay dos), y el\ndeportista con el mayor número en la derecha de la piqueta (o en la piqueta\nderecha). La seguridad requiere que un atleta puede sólo estar detrás de la\npiqueta, según lo permitido en el libro 4, artículo 23.1.2, cuando el atleta está\ntirando solo en una piqueta y estando detrás de la piqueta no causa un problema\nde seguridad con respecto a cualquier persona.\nComité tiro con arco de Campo WA, 03 de mayo de 2013 aprobado por el Comité\nC&R, 26 de mayo de 2013",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-449",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "23.1.2",
+        "23.1.3",
+        "Book 4, 23.1.2"
+      ],
+      "section_id": "rfeta-449#0000",
+      "status": "active",
+      "title": "13 MAY 03 - Cantidad y posición de arqueros tirando en 3D"
+    }
+  ],
+  "sha256": "272e2817993010f9cb52dfad83c14df1f3b992f20aa30089e988478480c0d342",
+  "source_dir_id": "rfeta-ano-2013",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2013",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2013/449-cantidad-y-posicion-de-arqueros-tirando-en-3d/file",
+  "status": "active",
+  "title": "13 MAY 03 - Cantidad y posición de arqueros tirando en 3D",
+  "uploaded_at": "2013-05-13",
+  "version_date": "2013-05-13"
+}

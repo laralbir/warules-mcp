@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-933",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: | Original: 01/05/19 | CONSUMO Y PRUEBA DE |  | 19 MAY 01 |\n| C&R | Actual: 19/05/19 | ALCOHOL |  |  |\n|  | Artículos concernidos en el original Art. 2.3.4 (Libro 1) |  | Artículos concernidos 2.3.4 | actuales |\nTexto de la Interpretación.\nSe preguntó por un miembro del Comité Ejecutivo por una aclaración de la regla\ny procedimiento de la prueba de alcohol. El Comité de Constitución y\nReglamentos (\"C & R\") encuentra la pregunta presentada dentro de los términos\nde referencia. La siguiente interpretación no es contraria a las normas vigentes\no las decisiones del Congreso.\nRespuesta del Comité de Constitución y Reglamentos:\nSe ha pedido una aclaración sobre el consumo de alcohol durante la\ncompetición, cuando los atletas pueden o no pueden consumir alcohol, y cuando\npueden realizarse las comprobaciones.\nEl abuso de alcohol es perjudicial para la salud de cualquier atleta. Nos referimos\na otras organizaciones, como la Organización Mundial de la Salud que están\nmucho mejor equipadas para dar un punto de vista profesional sobre asuntos\nrelacionados con la salud.\nPor otra parte, esta aclaración es aplicable únicamente a los períodos de\ncompeticiones. También, existen legislaciones nacionales que regulan el\nconsumo de alcohol, que siempre sustituirán a esta aclaración.\nSe debe distinguir entre la regla para los atletas que están compitiendo, cuando\nla presencia de alcohol es una violación de las reglas, y el abuso de alcohol que\nes aplicable para todas las personas acreditadas (entrenadores, jueces, personal\nde organización, etc.) que está prohibido por el Código de Ética y Conducta.\nLa prohibición de alcohol se basa en los mismos principios que otras sustancias\nprohibidas en el Código Mundial Antidopaje y se basa en el principio de\nresponsabilidad objetiva, que significa que cuando a un atleta se le ha\ncomprobado y se encuentra la presencia de una sustancia prohibida, ha violado\nlas reglas de WA y estará sujeto a sanciones. La responsabilidad de la prueba\nestá en el atleta, no en WA ni en la organización que exige la prueba.\nPor lo tanto, la decisión final de consumir alcohol cerca de una competición (por\nejemplo la noche anterior) es elección del/la atleta, y él/ella asume el riesgo\nasociado con esto.\nEn cuanto el momento y el lugar de una prueba, se aplicarán los siguientes\nprincipios:\n- La prueba sólo tendrá lugar cuando los atletas deban estar presentes en el\ncampo de tiro durante la competencia. Esto significa que la prueba puede\nllevarse a cabo desde el momento en que el campo de tiro está abierto (la\nllegada del primer autobús) hasta que el campo de tiro está cerrado, durante\nlos días de la competición. La prueba para detectar presencia no se llevará a\ncabo en la práctica oficial.\n- Cuando un atleta ha terminado de competir y no compite en otra sesión de\nese día, el plazo para la notificación para la prueba termina con el final de esa\nsesión más 30 minutos.\n- La prueba sólo tendrá lugar con una notificación en el campo de tiro o áreas\nde los atletas dentro del plazo mencionado y el atleta ha de pasar a hacer la\nprueba tan pronto como sea posible, dentro de un plazo de una (1) hora desde\nla notificación. Cualquier extensión sería tratada de manera similar en cuanto\na control antidopaje y se observará al deportista durante este período.\n- Sólo los atletas que compitan en una sesión de ese día pueden comprobarse\nese día. Si un deportista actúa como entrenador, aún está sujeto al Código de\nÉtica y Conducta que también prohíbe el abuso de alcohol para cualquier\npersona acreditada pero no es la presencia, sino el abuso, lo que se\ncomprueba.\nInformación adicional:\n- La prueba no se realizará en hoteles.\n- El hecho de que una persona haya consumido alcohol solamente el día de\nantes no es excusa válida para la presencia al día siguiente.\n- Es una buena práctica para todos los atletas suspender el último consumo\nde alcohol desde antes de la llegada a la ciudad donde tiene lugar la\ncompetición hasta que hayan sido eliminados, y en un espíritu de juego\nlimpio y espíritu de equipo hacer esto mientras cualquiera de sus\ncompañeros de equipo está compitiendo. Lo mismo se aplica a entrenadores\ny oficiales, para dar ejemplo.\nAprobado por el Comité C&R de WA, 01 de mayo de 2019",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-933",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "2.3.4"
+      ],
+      "section_id": "rfeta-933#0000",
+      "status": "active",
+      "title": "19 MAY 01 — CONSUMO Y PRUEBA DE ALCOHOL"
+    }
+  ],
+  "sha256": "52731b223b81eb834cf6e7f342cfe5b1df0c56f14330649dd6a7095efe95c7c9",
+  "source_dir_id": "rfeta-ano-2019",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2019",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2019/933-19-may-01/file",
+  "status": "active",
+  "title": "19 MAY 01 — CONSUMO Y PRUEBA DE ALCOHOL",
+  "uploaded_at": "2019-12-17",
+  "version_date": "2019-12-17"
+}

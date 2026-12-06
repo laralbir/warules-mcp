@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-493",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2016",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: Número: |\n| --- | --- |\n| relacionados: | Original: 02/04/2016 MARCAS MULTIPLES EN LA 16 APR 02 |\n| C&R | Actual: 01/01/2017 CUERDA PARA W1 |\n| PAC TC | Artículos concernidos en el original Artículos concernidos actuales 11.2.1.4 , 21.4.4 11.2.1.4 21.4.4 |\nTexto de la Interpretación.\nLa Federación de Gran Bretaña de Tiro con Arco ha solicitado una interpretación\nsobre si un atleta que compite en la división Open W1 con arco compuesto puede\ntener una marca para la nariz y otra para el labio (véase las fotografías siguientes\nque muestran el uso de la marca de la nariz y el labio juntos).\nEl Comité C&R encuentra la pregunta presentada dentro de los términos de\nreferencia del Comité de Arco Adaptado (PAC), previa consulta con el Comité\nTécnico (TC).  El Comité C&R ha determinado que la siguiente interpretación no\nes contraria a las normas vigentes o las decisiones del Congreso.\nRespuesta del Comité de Arco Adaptado:\nLa opinión unánime del Comité de Arco Adaptado (PAC) es que el artículo\n11.2.1.4 permite una marca para la nariz o el labio pero no marcas para nariz y\nlabio.\nEl art. 11.2.1.4 establece: “Una cuerda de cualquier tipo, que puede incluir múltiples\nenorchados para acomodar puntos de enfleche y otros accesorios tales como una\nmarca para la nariz o los labios, una mirilla, una mirilla de tipo “hold-in-line”\n(“peep”), insertada en la cuerda, un lazo de cuerda (“lop”), etc.”\n(Añadido énfasis a la “o” y al resto del texto relativo a la marca)\nComité de Arco Adaptado WA, 02-04-2016\nAprobado por el Comité C&R, 02-04-2016",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-493",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.2.1.4",
+        "21.4.4"
+      ],
+      "section_id": "rfeta-493#0000",
+      "status": "active",
+      "title": "16 APR 02 - Marcas múltiples en la cuerda para W1"
+    }
+  ],
+  "sha256": "350a87aba61b534d3904df0c73e3b9218f225346ab235dea8ce809beab6983b8",
+  "source_dir_id": "rfeta-ano-2016",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2016",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2016/493-marcas-multiples-en-la-cuerda-para-w1/file",
+  "status": "active",
+  "title": "16 APR 02 - Marcas múltiples en la cuerda para W1",
+  "uploaded_at": "2016-04-16",
+  "version_date": "2016-04-16"
+}

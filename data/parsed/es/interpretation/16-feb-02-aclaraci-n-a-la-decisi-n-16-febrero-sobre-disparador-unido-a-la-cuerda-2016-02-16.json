@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-489",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2016",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: | Número: |\n| --- | --- | --- |\n| relacionados: TC C&R | Original: ACLARACION A LA DECISIÓN 13/08/2016 16 FEB 02 SOBRE DISPARADOR Actual: 01/01/17 UNIDO A LA CUERDA | 16 FEB 02a |\n|  | Artículos concernidos en el original Artículos concernidos 11.2.4 11.2.4 | actuales |\nTexto de la Interpretación.\nAclaración a la interpretación de fecha 13 de febrero de 2016 en 13 de febrero\nde 2016.\nLa interpretación que se establece a continuación fue aprobada por el Comité\nC&R. Con posterioridad a la edición de esta interpretación, surgió una pregunta\nen cuanto a si la interpretación prohíbe que el disparador se coloque en la cuerda\nantes de que se coloque la flecha en la cuerda al estar el atleta en la Línea de\nTiro después de haber dado la señal de inicio del tiro, o no. El Comité de Tiro\nsobre Diana ha emitido la siguiente aclaración.\nEl Comité C&R ha determinado que la siguiente aclaración no es contrario a las\nnormas vigentes o las decisiones del Congreso.\nRespuesta del Comité de tiro sobre Diana de 13-02-2016:\n“La decisión del Comité de tiro sobre Diana es que no puede dejarse un\ndisparador sujeto a la cuerda antes de cargar la flecha. El Comité de tiro sobre\nDiana no cree que sea necesario dejar el disparador unido a la cuerda del arco\nhasta que la flecha está lista para ser tirada. Los atletas no pueden colocar sus\nflechas en la cuerda, por lo que no necesitan 'colocar' el disparador. Además,\npuesto que solamente algunos disparadores pueden ser unidos a la cuerda de\nla manera descrita arriba, el permitir esta actividad proporcionaría una ventaja\ninnecesaria a los atletas con versiones de disparadores que se pueden unir.\nLo anterior no se aplica a tiro con arco Adaptado donde hay una interpretación\nexistente para permitir el uso de una versión de disparador de boca para los\natletas que tienen una clasificación que permite este disparador. Esto requiere\nque el disparador esté unido a la cuerda.”\nAclaración: Después de que el atleta está en la línea de tiro y se le ha dado la\nseñal para disparar, se puede colocar el disparador antes de situar la flecha en\nla cuerda. La interpretación de 13 de febrero de 2016 fue en respuesta a la\nsituación donde los atletas colocaban el disparador durante las series de\nequipo y encuentros de finales de tiro alternado antes de estar en la línea de\ntiro o antes de dar la señal de inicio del tiro. Para evitar dudas, esta\ninterpretación se centra sólo en cuando se puede colocar el disparador a la\ncuerda, y no cuando se monta la flecha en la cuerda. En la contingencia  de\nque la interpretación de 13 de febrero de 2016 estuviera en conflicto con esta\naclaración, esta aclaración es preferente.\nComité C&R WA, 13 de agosto de 2016",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-489",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.2.4"
+      ],
+      "section_id": "rfeta-489#0000",
+      "status": "active",
+      "title": "16 FEB 02 - Aclaración a la decisión 16 febrero sobre disparador unido a la cuerda"
+    }
+  ],
+  "sha256": "c31d1d5cfaee0477ad3e4d3557c7b44a975764ab5d72baa5a6385b5837be6c53",
+  "source_dir_id": "rfeta-ano-2016",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2016",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2016/489-aclaracion-a-la-decision-16-febrero-sobre-disparador-unido-a-la-cuerda/file",
+  "status": "active",
+  "title": "16 FEB 02 - Aclaración a la decisión 16 febrero sobre disparador unido a la cuerda",
+  "uploaded_at": "2016-02-16",
+  "version_date": "2016-02-16"
+}

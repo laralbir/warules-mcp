@@ -1,0 +1,45 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-404",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA Fechas: relacionados: Original:18/12/07 TAC Actual: 01/04/16 C&R | Concepto: FLECHAS TIRADAS DESPUES DE PRACTICAS |  | Número: 07 DEC 01 |\n| --- | --- | --- | --- |\n| Artículos concernidos en el original 7.4.2.3, 7.8.2.4 8.4.2.3, 8.8.2.4 |  | Artículos concernidos actuales 12.2.3, 15.2.4 |  |\n| Texto de la Interpretación. |  |  |  |\nTexto de la Interpretación.\nSe preguntó en el Consejo de FITA sobre el número de flechas que un atleta debe\ndisparar en la primera tanda siguiente si el atleta tiró una o más flechas en el campo de\nprácticas después de que el Director de Tiro había cerrado oficialmente la sesión de\nprácticas, o durante el descanso entre distancias en violación de uno de los artículos\nmencionados arriba.\nRespuesta del Comité de Tiro sobre Diana: Si un atleta viola esa norma por disparar una\nflecha en el campo de la competición después de que el Director de Tiro ha cerrado la\nsesión de prácticas, o entre distancias, en la próxima siguiente tanda tanteable, debe de\ntirar la tanda completa (3 o 6 flechas)l y perderá la flecha más alta puntuación de ello. Si\nel atleta tiró una segunda flecha (o más) en violación de dicha regla, perderá la segunda\nflecha de puntuación más alta (y así sucesivamente para cada flecha tirada en el campo\nde la competición después de ser cerrado).\nComité de Tiro sobre Diana, 17 de diciembre de 2007 aprobado por el Comité C&R, 18 de\ndiciembre de 2007",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-404",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.4.2.3",
+        "7.8.2.4",
+        "8.4.2.3",
+        "8.8.2.4",
+        "12.2.3",
+        "15.2.4"
+      ],
+      "section_id": "rfeta-404#0000",
+      "status": "active",
+      "title": "07 DEC 01 - Flechas tiradas después de prácticas"
+    }
+  ],
+  "sha256": "0eff5da59af03c1338791dcd7dbe6ac84db85cd1447bdbb72997ea3efbc8db64",
+  "source_dir_id": "rfeta-ano-2007",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2007",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2007/404-flechas-tiradas-despues-de-practicas/file",
+  "status": "active",
+  "title": "07 DEC 01 - Flechas tiradas después de prácticas",
+  "uploaded_at": "2007-12-07",
+  "version_date": "2007-12-07"
+}

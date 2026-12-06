@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-444",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC FC | Fechas: Original: 22/01/13 Actual: 01/04/16 | Concepto: DIFERENTES TIPOS DE ARCOS |  | Número: 13 JAN 01 |\n| --- | --- | --- | --- | --- |\n| C&R | Artículos concernidos en el original Cap 22 |  | Artículos concernidos Cap 22 | actuales |\nTexto de la Interpretación.\nEl Comité Español de Jueces ha solicitado una interpretación en cuanto a si:\n1) Un arco Longbow puede ser utilizado en las divisiones de arco Instintivo o\narco Desnudo,\n2) Un arco instintivo puede ser utilizado en la división de arco Desnudo,\n3) Un arco Desnudo puede ser utilizado en la división de arco Recurvo y\n4) Los arcos permitidos en las divisiones de arco Longbow, arco Instintivo, arco\nDesnudo, o arco Recurvo pueden competir en la división de arco Compuesto.\nRespuesta del Comité técnico:\n1)  Un arco Longbow puede utilizarse en la división de arco Instintivo, así como\nen la división de arco Desnudo. No hay restricciones en estas clases que\npuedan impedir dicho equipo.\n2)   Un arco Instintivo puede utilizarse en la división de arco Desnudo.\n3)  Un arco Longbow, o un arco Instintivo, o un arco Desnudo pueden utilizarse\nen la división de arco Recurvo.\n4)  Ninguno de los arcos permitidos en las divisiones de Longbow, Instintivo\nDesnudo o Recurvo se pueden utilizar en la división de arco Compuesto.\nDentro de todas estas divisiones, hay una consistencia de cómo se utiliza\ncada arco y tiro, y es distinto con respecto a los arcos compuestos. Ninguno\nde estos arcos son ayudado mecánicamente y todos se disparan con los\ndedos, no como los arcos compuestos. El arco compuesto, como se describe\nen el libro 4, artículo 22.2.1, es un tipo completamente diferente de arco de\nlos otros arcos mencionados y no se utiliza de una manera parecida a los\narcos no mecánicos contemplados aquí.\nComité Técnico WA, 22 de enero de 2013 aprobado por el Comité C&R, 22 de\nenero de 2013",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-444",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "Book 4, 22.2.1"
+      ],
+      "section_id": "rfeta-444#0000",
+      "status": "active",
+      "title": "13 JAN 01 - Diferentes tipos de arcos"
+    }
+  ],
+  "sha256": "bb60bccfb072508f615184174191d6ea1452937b4f3740fc5b7cd3ff7474ba4c",
+  "source_dir_id": "rfeta-ano-2013",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2013",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2013/444-diferentes-tipos-de-arcos/file",
+  "status": "active",
+  "title": "13 JAN 01 - Diferentes tipos de arcos",
+  "uploaded_at": "2013-01-13",
+  "version_date": "2013-01-13"
+}

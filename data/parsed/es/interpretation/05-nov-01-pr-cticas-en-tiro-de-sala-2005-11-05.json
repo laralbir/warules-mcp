@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-393",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: |  | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: PRACTICAS EN TIRO DE |  | 05 NOV 01 |\n| C&R | Actual: 01/04/16 SALA |  |  |\n|  | Artículos concernidos en el original 3.19 | Artículos concernidos Capitulo 16 | actuales |\nTexto de la Interpretación.\nPrácticas de Serie de Sala: en Canadá, a veces se tira una doble Serie FITA de 18 m.   en dos\nturnos: el 1 y el 2.\nHay dos formatos:\nFormato 1: El turno 1 tira 30 flechas, de toma un breve descanso, y a continuación tira otras 30\nflechas. Luego el turno 2 hace lo mismo.\nFormato 2: El tuno 1 tira 30 flechas, A continuación el turno 2 tira otras 30 flechas. A\ncontinuación el turno 1 tira 30 flechas, y por último, el turno 2 tira 30 flechas.\nHay actualmente rutinas diferentes para las prácticas en uso en todo el país para estos\nformatos y estamos interesados en estandarizarlas dentro de las reglas de la FITA.\n(1) ¿Cuál es la rutina de la práctica apropiada para cada uno de los formatos mencionados?\n(2) ¿existe cualquier requisito de que los arqueros deban practicar en sus propios parapetos?\n(3) ¿Sería correcto tener una norma canadiense que requiera a los organizadores permitir a los\narqueros la práctica en sus parapetos durante al menos dos tandas?\n(4) en el caso del formato 2, ¿es permisible para los arqueros que vuelven para tirar su segundo\nlote de 30 flechas, practicar antes de hacerlo?\nRespuesta del C & R:\nEn cuanto a las preguntas planteadas, somos unánimes en que solo el formato 1 se practica\nnormalmente en FITA puesto que la serie se compone de 60 flechas.\nEl formato 2 plantea la cuestión de si es válido para récord. El formato 2 son dos series de 30\nflechas, y la serie de 30 flechas no existe en FITA (art.4.5.2 y 5.3.1).\nCuestión 1: el capítulo 16 se refiere a campeonatos FITA: para fines nacionales, pueden ajustar\nlas prácticas a los organizadores y competidores. Los arqueros tienen derecho a las flechas de\npráctica, sin embargo el formato 2 no está previsto en absoluto. Sólo hay una práctica prevista\npara 60 flechas.\nCuestión 2: la práctica justo antes de la competición debe tener lugar en la diana asignada al\ncompetidor (no hay ninguna regla explícita, pero esto es sentido común y práctica común).\nCuestión 3: Sí, la respuesta se desprende de la observación introductoria.\nCuestión 4: El formato 2 no es el que se practica en FITA y no sería un evento FITA. Las\nflechas de práctica antes de la segunda ronda de 30 flechas, rompería las reglas FITA pero\npodría aceptarse si se define el evento como un evento nacional canadiense. Sin\nembargo….¿Por qué romper con prácticas FITA?\nLos arqueros pueden calentar entre las series, si los organizadores tienen un campo de\ncalentamiento en una ubicación diferente (sala o sección de la sala). Este servicio puede\nproporcionarse a discreción del Comité Organizador.",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-393",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "3.19",
+        "5.3.1"
+      ],
+      "section_id": "rfeta-393#0000",
+      "status": "active",
+      "title": "05 NOV 01 - Prácticas en tiro de sala"
+    }
+  ],
+  "sha256": "598c7b888aaa2684e09618f92f0637d851c4c0c44aecdd9e923b0ead523532d2",
+  "source_dir_id": "rfeta-ano-2005",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2005",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2005/393-practicas-en-tiro-de-sala/file",
+  "status": "active",
+  "title": "05 NOV 01 - Prácticas en tiro de sala",
+  "uploaded_at": "2005-11-05",
+  "version_date": "2005-11-05"
+}

@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-491",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2016",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Concepto: Original: 25/02/16 PESOS EN ARCO DESNUDO Actual: 01/04/16 | Número: 16 FEB 04 |\n| --- | --- | --- |\n| FC C&R | Artículos concernidos en el original Artículos concernidos 22.3.6.2 22.3.6.2 | actuales |\nTexto de la Interpretación.\nWA Argentina ha pedido una interpretación sobre si el peso que se muestra a\ncontinuación se permite en la división de arco Desnudo.\nRespuesta del Comité Técnico:\nLa decisión de la mayoría del Comité Técnico es que el dispositivo de conexión\nde peso que se muestra en la foto de abajo no es legal en la división de arco\nDesnudo bajo la regla 22.3.6.2, que indica, \"se pueden agregarse pesos a la\nparte inferior del cuerpo del arco. Todos los pesos, independientemente de su\nforma, se montan directamente al cuerpo del arco sin barras, extensiones,\nconexiones montaje angular o dispositivos de amortiguación\".\nEl Comité técnico ha determinado que los pesos están montados en una\nextensión y conexión de montaje angular y no están montados directamente en\nel cuerpo del arco, como requiere la regla.\nComité Técnico, 24 de febrero de 2016 aprobado por el Comité C&R, 25 de\nfebrero de 2016",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-491",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.3.6.2"
+      ],
+      "section_id": "rfeta-491#0000",
+      "status": "active",
+      "title": "16 FEB 04 - Pesos en arco desnudo"
+    }
+  ],
+  "sha256": "42d945c10b1a52b5e767d4682c58d0fa078a943abf103484cfa654f1eb13eedb",
+  "source_dir_id": "rfeta-ano-2016",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2016",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2016/491-pesos-en-arco-desnudo-2/file",
+  "status": "active",
+  "title": "16 FEB 04 - Pesos en arco desnudo",
+  "uploaded_at": "2016-02-16",
+  "version_date": "2016-02-16"
+}

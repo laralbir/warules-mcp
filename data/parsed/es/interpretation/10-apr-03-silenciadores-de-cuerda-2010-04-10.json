@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-422",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2010",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Concepto: Número: Original: 01/04/10 SILENCIADORES DE CUERDA 10 APR 03 Actual: 01/04/16 |\n| --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos actuales 11.10.3.2.8 22.4.2.2, 22.5.2.2 |\nTexto de la Interpretación.\nLa Federación Austríaca  de tiro con arco ha solicitado una interpretación sobre\nsi sería admisible usar silenciadores de cuerda en la división de arco Instintivo\nbajo las reglas 3D.\nRespuesta del Comité Técnico:\nLa opinión de la mayoría del Comité Técnico es que los silenciadores de cuerda\n(dispositivos de amortiguación de sonido o vibración que se colocan en la\ncuerda) son legales en las siguientes divisiones y con las siguientes\nrestricciones. Cualquier silenciador de cuerda atado a la cuerda de las divisiones\nde arco Instintivo y arco Longbow debe colocarse a una distancia mínima de 12\npulgadas (30,5 cm) (*) por encima o por debajo del punto de anclaje de la flecha.\nNo existen restricciones para el arco compuesto.\nLos silenciadores cuerda son legales en las siguientes divisiones:\n- División de arco Longbow\n- División de Arco Instintivo\n- División de Arco Compuesto\nLos silenciadores de cuerda no son legales en otras divisiones.\nComentario: Debido al interés sobre el bienestar físico de los arqueros cuando\nse utiliza un arco Longbow, el Comité Técnico estimó el cambio necesario para\nevitar lesiones de muñeca, codo y hombro. La división Compuesto es\nbásicamente una división ilimitada que permite el uso de silenciadores de cuerda.\nComité técnico de FITA, 01 de abril de 2010 aprobado por el Comité C&R, 01 de\nabril de 2010",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-422",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.10.3.2.8",
+        "22.4.2.2",
+        "22.5.2.2"
+      ],
+      "section_id": "rfeta-422#0000",
+      "status": "active",
+      "title": "10 APR 03 - Silenciadores de cuerda"
+    }
+  ],
+  "sha256": "14e52b48e2553aa0e27f2642284d7765d5e648e24b648beb66a25e922ba5366b",
+  "source_dir_id": "rfeta-ano-2010",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2010",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2010/422-silenciadores-de-cuerda/file",
+  "status": "active",
+  "title": "10 APR 03 - Silenciadores de cuerda",
+  "uploaded_at": "2010-04-10",
+  "version_date": "2010-04-10"
+}

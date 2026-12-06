@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-419",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Concepto: Número: Original: 03/12/09 ARCO DESNUDO. PINTADO 09 DEC 01 Actual: 01/04/16 |\n| --- | --- |\n| FC JC C&R | Artículos concernidos en el original Artículos concernidos actuales 9.3.1.2 22.3.1.1, 22.4.1.1 22.5.1 |\nTexto de la Interpretación.\nLa Federación Austriaca de tiro con arco solicitó una interpretación de si son\nlegales o no las ventanas de cuerpo de arco, como se muestra en las fotos, en\nla división de Arco Desnudo para tiro de Campo.\nRespuesta del Comité Técnico: La opinión mayoritaria del Comité Técnico de\nFITA es que las opciones planteadas por Austria con respecto a los diversos\narcos con piel de serpiente u otros interesantes trabajos de pintura, son legales\nbajo las siguientes pautas:\nEn la revisión de las normas relacionadas con cuerpos de arco multicolores\ndebemos primero mirar en la regla 9.3.1.1.1 que cuerpos multicolores son\nlegales. En nuestra opinión, esto simplemente significa que el arco no debe\ntener un color sólido. También creemos que 9.3.1.1.1 no es realmente\ncontradictoria con la regla principal en 9.3.1.2 como algunos han sugerido. En\nnuestra interpretación esta regla 9.3.1.2 es una regla independiente sobre las\nayudas a apuntar de la división de arco desnudo y es muy clara en su\nintención. Es decir, no puede haber marcas, laminaciones o manchas, etc. en\nel área de la ventana del visor (del arco). Entendemos que la intención de la\nregla es eliminar las posibles marcas de “puntos de mira” de la zona de visión\ndel arquero.\nEn Resumen: tener cuerpos de arco especialmente pintados o anodizados es\nlegal, pero el arquero no puede tener marcas de cualquier tipo en el área de la\nventana del arco. Si es así, esa zona necesita simplemente taparse para fines\nde competición.\nPor lo tanto, los arcos que hemos examinado son todos legales, salvo que el\nárea de la ventana del arco debe ser tapada en la división de arco desnudo,\ndonde el diseño de pintura, marcas, tornillos, remaches, accesorios, líneas o\nmanchas pudiera ofrecer cualquier ayuda adicional en apu8ntar.\nComité Técnico de FITA, 20 de noviembre de 2009 aprobado por el Comité\nC&R, 03 de diciembre de 2009",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-419",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.3.1.2",
+        "22.3.1.1",
+        "22.4.1.1",
+        "22.5.1",
+        "9.3.1.1.1"
+      ],
+      "section_id": "rfeta-419#0000",
+      "status": "active",
+      "title": "09 DEC 01 - Arco desnudo: cuerpos multicolor"
+    }
+  ],
+  "sha256": "297a5662f810b5ad87caee891680aaaadd484faf120bcdb691ec97568a8c3890",
+  "source_dir_id": "rfeta-ano-2009",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2009",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2009/419-arco-desnudo-pintado/file",
+  "status": "active",
+  "title": "09 DEC 01 - Arco desnudo: cuerpos multicolor",
+  "uploaded_at": "2009-12-09",
+  "version_date": "2009-12-09"
+}

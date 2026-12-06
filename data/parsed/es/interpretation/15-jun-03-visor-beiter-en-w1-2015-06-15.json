@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-482",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Original: 27/06/15 Actual: 01/04/16 | Concepto: VISOR BEITER | EN W1 | Número: 15 JUN 03 |\n| --- | --- | --- | --- | --- |\n| P-A C C&R | Artículos concernidos en el original 21.4.4 |  | Artículos concernidos 21.4.4 | actuales |\nArtículos concernidos actuales\n21.4.4\nTexto de la Interpretación.\nWA Gran Bretaña ha solicitado una interpretación sobre si el visor que se\nmuestra a continuación se permite para el uso con un arco compuesto en la\ndivisión de W1. El visor no tiene ningún nivel, ni una lente, sólo un cristal plano.\nRespuesta del Comité técnico:\nDespués de consultar y de acuerdo con el Comité de Arco Adaptado, la decisión\ndel Comité Técnico es que el visor de arco que se muestra a continuación no es\nlegal en la división W1. Creemos que el propósito de las normas del equipo de\nla división W1 es proporcionar equidad dentro de una división muy competitiva\ncon múltiples y diferentes niveles de capacidad física. Esta división permite los\nequipos de arco Recurvo y Compuesto, incluido el uso de disparadores, pero con\nciertas limitaciones (límite de potencia de 45 libras y sin mirilla de cuerda, visor\nde lente o nivel). El propósito de permitir que este equipo es tratar ciertos\ndesafíos físicos de los atletas en esta división. Sin embargo, esta división no\npretende tratar habilidades visuales diferentes. El visor previsto para esta división\nes el permitido en la división de arco Recurvo (ver artículo 21.4.4 que prohíbe el\nuso de una mirilla de cuerda, visor de lente (ampliación), y nivel).\nPor consiguiente, las reglas para visores de arco en esta división son las que\nrigen en la división de arco Recurvo. La cubierta del visor mostrada en la foto\nexcede el límite de longitud establecido en el artículo 11.1.5.2, siendo más larga\nque el límite de longitud de 2 cm y por lo tanto no es legal en la división de W1.\nComité Técnico WA, 27 de junio de 2015 aprobado por el Comité C&R, 27 de\njunio de 2015",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-482",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "21.4.4",
+        "11.1.5.2"
+      ],
+      "section_id": "rfeta-482#0000",
+      "status": "active",
+      "title": "15 JUN 03 - Visor beiter en W1"
+    }
+  ],
+  "sha256": "13315efb3115637a4b935b8006468124d2d92299f5ca7a634706aee97f253486",
+  "source_dir_id": "rfeta-ano-2015",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2015",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2015/482-visor-beiter-en-w1/file",
+  "status": "active",
+  "title": "15 JUN 03 - Visor beiter en W1",
+  "uploaded_at": "2015-06-15",
+  "version_date": "2015-06-15"
+}

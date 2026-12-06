@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-428",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2011",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA |  | Fechas: | Concepto: Número: |\n| --- | --- | --- | --- |\n| relacionados: |  | Original: 10/01/11 | APOYAFLECHAS EN ARCO 11 JAN 02 |\n| TC C&R |  | Actual: 01/04/16 | INSTINTIVO |\n|  |  | Artículos concernidos en el original Artículos concernidos actuales 11.10.3.2.3 22.4.3.1 |  |\n| Texto de la Interpretación. |  |  |  |\n| La Federación de arqueros Canadienses ha solicitado una interpretación sobre |  |  |  |\n| si | se permitiría el apoyaflechas de la imagen y su mecanismo en la división de |  |  |\n| arco Instintivo. |  |  |  |\n|  |  |  | Tornillo |\n|  |  |  | Tuerca exagonal |\n|  | Apoyaflechas |  |  |\n|  |  |  | Placa de montaje |\n|  |  |  | del apoyaflechas |\nRespuesta del Comité Técnico: La opinión mayoritaria del Comité Técnico que\nse está realmente solicitando una respuesta de dos partes sobre la legalidad de\nun reposaflechas y un dispositivo mecánico. El Comité Técnico está de acuerdo\nen que el reposaflechas, tal y como se muestra en el diagrama, es legal en la\ndivisión de arco Instintivo; sin embargo el mecanismo al que está conectado no\nes legal para la división de arco Instintivo. Si el reposaflechas solo estuviera\nmontado directamente en la ventana del arco sin ningún ajuste lateral, sería\nlegal. Montado sobre el dispositivo de ajuste lateral que se muestra en el mismo\ndiagrama, no es legal para su uso en la división de arco Instintivo de FITA.\nLa regla según el artículo 11.10.3.2.3 establece que un reposaflechas estándar\nsimple industrial de plástico que se pega (pegamento o cinta adhesiva de doble\ncara, etc.) es legal, con la intención de que está montado directamente al cuerpo\ndel arco. Sin embargo, el dispositivo de ajuste lateral en el que está montado en\nel diagrama está fuera de lo permitido en la regla y por lo tanto, contraviene el\nespíritu y la intención de la regla.\nComité Técnico de FITA, 07 de enero de 2011 aprobado por el Comité C&R, 10\nde enero de 2011",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-428",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.10.3.2.3",
+        "22.4.3.1"
+      ],
+      "section_id": "rfeta-428#0000",
+      "status": "active",
+      "title": "11 JAN 02 - Reposaflechas en arco instintivo"
+    }
+  ],
+  "sha256": "b8e9e1e4446673b573a7e5ae4d8a2a67e8df59bb3cf0b29b128004fb64e2fb6b",
+  "source_dir_id": "rfeta-ano-2011",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2011",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2011/428-apoyaflechas-en-arco-instintivo/file",
+  "status": "active",
+  "title": "11 JAN 02 - Reposaflechas en arco instintivo",
+  "uploaded_at": "2011-01-11",
+  "version_date": "2011-01-11"
+}

@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-488",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2016",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: |  | Número: |\n| --- | --- | --- | --- |\n| relacionados: TAC C&R | Original: 13/02/16 DISPARADOR Actual: 01/04/16 CUERDA | UNIDO A LA | 16 FEB 02 |\n|  | Artículos concernidos en el original 11.2.4 | Artículos concernidos 11.2.4 | actuales |\nTexto de la Interpretación.\nLa Asociación de tiro con arco de Sudáfrica ha solicitado una interpretación sobre\nsi un disparador se puede unir a una cuerda antes de que el atleta tire su flecha\ny lo deje colgando para que cuando le toca de ese atleta a disparar otra vez,\npuede colocar la flecha y simplemente coger el disparador y tensar el arco. Esta\npregunta cobra relevancia en las Series Finales de Equipos, con tiro alterno.\nRespuesta del Comité de tiro sobre Diana:\nLa decisión del Comité de tiro sobre Diana es que no puede dejarse un\ndisparador sujeto a la cuerda antes de cargar la flecha. El Comité de tiro sobre\nDiana no cree que sea necesario dejar el disparador unido a la cuerda del arco\nhasta que la flecha está lista para ser tirada. Los atletas no pueden colocar sus\nflechas en la cuerda, por lo que no necesitan 'colocar' el disparador.\nAdemás, puesto que solamente algunos disparadores pueden ser unidos  a la\ncuerda de la manera descrita arriba, el permitir esta actividad proporcionaría una\nventaja innecesaria a los atletas con versiones de disparadores que se pueden\nunir.\nLo anterior no se aplica a tiro con arco Adaptado donde hay una interpretación\nexistente para permitir el uso de una versión de disparador de boca para los\natletas que tienen una clasificación que permite este disparador. Esto requiere\nque el disparador esté unido a la cuerda.\nComité C&R, 13 de febrero de 2016",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-488",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.2.4"
+      ],
+      "section_id": "rfeta-488#0000",
+      "status": "active",
+      "title": "16 FEB 02 - Disparador unido a la cuerda"
+    }
+  ],
+  "sha256": "e5bdcce90355d20cfccab1b474b2456b2de59aac103a2c7aaeea19eae87a5dc3",
+  "source_dir_id": "rfeta-ano-2016",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2016",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2016/488-disparador-unido-a-la-cuerda/file",
+  "status": "active",
+  "title": "16 FEB 02 - Disparador unido a la cuerda",
+  "uploaded_at": "2016-02-16",
+  "version_date": "2016-02-16"
+}

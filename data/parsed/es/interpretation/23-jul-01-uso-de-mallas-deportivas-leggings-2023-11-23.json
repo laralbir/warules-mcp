@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1767",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: | Original: 15/07/23 | USO DE MALLAS DEPORTIVAS |  | 23 JUL 01 |\n| TA | Actual: 19/11/23 | (“LEGGINGS”) |  |  |\n| F&3D CA C&R | Artículos concernidos en el original 20.1.1 y 31.1 |  | Artículos concernidos 20.1.1 y 31.1 | actuales |\nTexto de la Interpretación.\nLa Federación de Guayana ha solicitado una interpretación sobre si está\npermitido el uso de la vestimenta inferior de malla, comúnmente conocida como\n“leggings”, bajo las normas de vestimenta establecidas en la Constitución y\nReglas. El Comité de Constitución y Reglas (\"C&R\") considera que la pregunta\npresentada está dentro de los términos de referencia del Comité de Tiro con\nArco sobre Diana y el Comité de Tiro con Arco de Campo y 3D, después de\nconsultar con el Comité de Atletas. C&R ha determinado que la siguiente\ninterpretación no es contraria a las normas vigentes ni a las decisiones del\nCongreso.\nReglas relacionadas:\nLibro 3, Capítulo 20, Artículo 20.1.1 (2º y 3º puntos) establecen:\n- Los atletas usarán pantalones, pantalones cortos, vestidos, faldas o\nfaldas divididas a su elección; sin embargo, la ropa de piernas no\npuede ser más corta que la altura de la punta de los dedos del atleta,\nestando los brazos y las manos extendidos a lo largo del cuerpo del\natleta. Deben usar camisas, blusas o camisetas de manga larga o\ncorta, que cubrirán la parte delantera y trasera del cuerpo y se fijarán\nsobre cada hombro, al tiempo que deberán cubrir el abdomen cuando\nel atleta se encuentre en apertura total de tiro.\n- No pueden ser usadas ropas de tela de algodón tipo vaquero ni ropa\nde estilo vaquero independientemente del color, ni ropa o equipo de\ncamuflaje, ni pantalones largos o cortos de tipo “baggy” (de tiro bajo)\no sobremedida.\nLibro 4, Capítulo 31, Artículo 31.1, establece:\nLos atletas llevarán camisetas con el nombre y el país en todo momento.\nSe deberán llevar zapatos deportivos o botas de caminar por parte de los\natletas y oficiales. El calzado puede ser de diferente estilo, pero debe\ncubrir enteramente el pie.\nLos atletas pueden llevar pantalones de su elección, para las series de\nCalificación.\nLos atletas llevarán el uniforme completo del Equipo, el cual no incluirá\ntela vaquera, para las Series de Equipos y Encuentros de Medallas.\nLa ropa y el equipamiento no deben ser de camuflaje. No se permiten\npantalones sobre medida y/o de tipo “baggy” (de tiro bajo).\nInterpretación:\nLas mallas deportivas (“leggings”), comúnmente utilizadas en actividades\natléticas, están permitidas en virtud de los Artículos 20.1 y 31.1 siempre que no\ntengan aberturas o zonas transparentes por encima de la altura de la \"punta de\nlos dedos\". Las mallas deportivas se pueden usar como prenda exterior, o\ndebajo de otra prenda. Las mallas deportivas se consideran \"pantalones\" según\nlos artículos enumerados, ya que los \"pantalones\" se definen en el diccionario\ncomo \"una prenda de vestir que cubre el cuerpo de cintura hacia abajo y que\ncubre cada pierna por separado. (Diccionario en línea de Collins, consultado el\n19 de junio de 2023).\nComité WA C&R: 15 Julio 2023\nPublicado y efectivo: 15 Noviembre 2023",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1767",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "20.1.1",
+        "31.1",
+        "Book 3, 20.1.1",
+        "Book 4, 31.1",
+        "20.1"
+      ],
+      "section_id": "rfeta-1767#0000",
+      "status": "active",
+      "title": "23 JUL 01 — USO DE MALLAS DEPORTIVAS (“LEGGINGS”)"
+    }
+  ],
+  "sha256": "8be27b049259377f58c366604878185a175064c9761460827938176b7f2b9903",
+  "source_dir_id": "rfeta-ano-2023",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2023",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2023/1767-23-jul-01/file",
+  "status": "active",
+  "title": "23 JUL 01 — USO DE MALLAS DEPORTIVAS (“LEGGINGS”)",
+  "uploaded_at": "2023-11-23",
+  "version_date": "2023-11-23"
+}

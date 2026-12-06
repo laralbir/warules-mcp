@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-389",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: | Número: |\n| --- | --- | --- |\n| relacionados: | Original: 07/2005 RECOMPENSAS REGATON | 05 JUL 01 |\n| C&R | Actual: 01/04/16 DE RENDIMIENTO |  |\n|  | Artículos concernidos en el original Artículos concernidos 6.3 6.3.4 | actuales |\nTexto de la Interpretación.\nA continuación una petición oficial para la interpretación del Secretario General,\ncomo miembro ex officio del Consejo, relativa a recompensas de rendimiento\nFITA:\n1. Cuando un arquero consigue la puntuación de una recompensa de\nrendimiento más alta que la recompensa más baja que estaría disponible\npara él, ¿La Asociación Miembro tiene la obligación de dar también las\nrecompensas menores?.... ¿Si la Federación Nacional está obligada a\nhacerlo, son libres de pedir un reembolso de los gastos?.... ¿Si es así, esta\ncantidad puede más alta que el precio de costo de los premios (incluyendo\ncualquier aduana y gastos)?\n2. ¿Puede pedir una Asociación Miembro el pago de tasas por recompensas de\nrendimiento obtenidas por un arquero?\n3. ¿en un evento de Regatón de dos días, para que un arquero pueda obtener\nuna recompensa Regatón en un día, es el único factor determinante el hecho\nde que la asociación miembro haya registrado la prueba como un Regatón\nsimple o doble, o hay otras restricciones?\nEl Comité R&C acuerda por unanimidad lo siguiente:\n1) si el arquero solicita el premio inferior (que él no ha conseguido todavía) la\nAsociación Miembro no puede rechazar la solicitud. El precio que la\nAsociación Miembro exija es un tema interno (Ver respuesta a pregunta 2).\n2) Una Asociación Miembro puede pedir tasas para las recompensas de\nrendimiento. Los costos administrativos son un asunto interno de la\nAsociación Miembro, así como deben de ser razonables para no estar\ndestruyendo la idea de un premio.\n3) Si la prueba consta de dos series Regatón separadas, es posible una\nrecompensa por cada serie (ver art. 6.3.5.4) La prueba debe estar registrada\ncomo una Serie Regatón doble y las puntuaciones deben guardarse por\nseparado para cada serie Regatón.\nKlaus Schulz, Presidente de la C & R Comité C & R Comité, julio de 2005",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-389",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "6.3",
+        "6.3.4",
+        "6.3.5.4"
+      ],
+      "section_id": "rfeta-389#0000",
+      "status": "active",
+      "title": "05 JUL 01 - Recompensas regaton de rendimiento"
+    }
+  ],
+  "sha256": "26e1ad7b508f0986e30077e1f60a9a705ca711b438446525bbb3353a71c5088d",
+  "source_dir_id": "rfeta-ano-2005",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2005",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2005/389-recompensas-regaton-de-rendimiento/file",
+  "status": "active",
+  "title": "05 JUL 01 - Recompensas regaton de rendimiento",
+  "uploaded_at": "2005-07-05",
+  "version_date": "2005-07-05"
+}

@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-928",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: |  | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: 22/02/19 GAFAS DE TIRO Actual: 20/05/19 |  | 19 FEB 01 |\n| C&R TC | Artículos concernidos en el original 11.1.9.3 | Artículos concernidos 11.1.9.3 | actuales |\nTexto de la Interpretación.\nLa Federación Alemana de Tiro con Arco (OSD) ha pedido una interpretación en\ncuanto a si las gafas de tiro que se muestran en las dos imágenes son legales\nen la división de Arco Compuesto y Recurvo (en cada caso: el ojo derecho es el\nojo director).\nEl Comité de Constitución y Reglamentos WA (\"C & R\") encuentra la pregunta\npresentada dentro de los términos de referencia del Comité técnico.\nC & R ha determinado que la siguiente interpretación no es contraria a las normas\nvigentes o las decisiones del Congreso.\nRespuesta del Comité Técnico:\nLa decisión mayoritaria del Comité Técnico es que las gafas presentadas por la\nFederación Alemana de Tiro con Arco no son legales en cualquier División WA\nde tiro, excepto en la división de arco Compuesto. La división Compuesto, siendo\nprácticamente una división ilimitada no tendría ninguna ventaja por el uso de\ntales dispositivos.\nHistóricamente, se han presentado en el pasado al Comité técnico solicitudes de\ninterpretación casi idénticas respecto a que estos tipos de gafas especiales.\nEn cada uno de esos casos, las gafas no se han permitido, otras que no sean de\nuna sola lente en un marco personalizado donde la lente puede estar ajustada a\nderecha o izquierda, y longitudinalmente. Los dos ejemplos en las fotos de abajo\nmuestran un conjunto de lentes que tienen dos lentes para el mismo ojo, y las\notras lentes con un marco dentro de una lente, proporcionando una línea clara\nde referencia. El Comité no ha permitido a este tipo de sistema de lentes de\nduelo, lente y marco dentro de otra lente y marco, u otros posibles medios de\nalineación de la cuerda, o puntos de referencia de posición de la cabeza.\nOfreciendo alineación consistente de posición de la cabeza y alineación de la\ncuerda, estos dispositivos proporcionan una ventaja/ayuda en apuntar.\nComité Técnico WA, 19 de diciembre de 2018\nAprobado por el Comité C&R WA, 22 de febrero de 2019",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-928",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.9.3"
+      ],
+      "section_id": "rfeta-928#0000",
+      "status": "active",
+      "title": "19 FEB 01 — GAFAS DE TIRO"
+    }
+  ],
+  "sha256": "645cbdac346cee3a9bbf31123f4e55f90fb3efeb0eedac29ff82535df8ede82d",
+  "source_dir_id": "rfeta-ano-2019",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2019",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2019/928-19-feb-01/file",
+  "status": "active",
+  "title": "19 FEB 01 — GAFAS DE TIRO",
+  "uploaded_at": "2019-12-17",
+  "version_date": "2019-12-17"
+}

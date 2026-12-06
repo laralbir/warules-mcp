@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1793",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: | Original: 15/12/2003 | PARALIMPICOS- |  | 23 DEC 05 |\n| C&R | Actual: 19/12/2003 | DISTANCIA DE SILLA A AXILA |  |  |\n| PAC | Artículos concernidos en el original Ap. 2, art.1.1.3 |  | Artículos concernidos actuales Ap. 2, art.1.1.3 |  |\nTexto de la Interpretación.\nLIBRO 3 – Apéndice 2, Artículo 1.1.3\nEl Comité de Jueces ha solicitado una interpretación con respecto a la siguiente\nredacción:\n\"Todas las partes del respaldo de la silla y el soporte lateral deben estar al menos 110\nmm por debajo de la axila del atleta durante el tiro a cualquier distancia\"\nEspecíficamente, ¿qué pretende lograr este lenguaje en términos de evitar el apoyo y\ncómo pueden los jueces verificar esto durante la competencia real\nEl Comité de Constitución y Reglas (\"C&R\") considera que la pregunta presentada está\ndentro de los términos de referencia del Comité Paralímpico de Tiro con Arco.\nC&R ha determinado que la siguiente interpretación no es contraria a las reglas\nexistentes o a las decisiones del Congreso.\nLa decisión del Comité Paralímpico de Tiro con Arco es::\nLa intención de la regla es que las personas no usen su escápula como apoyo adicional\n(para encorvarse sobre el respaldo o el mango \"enganchando a la espalda\").\nNo debe haber soporte adicional para el brazo de arco y las escápulas se considerarían\nparte de él.\nEl comité Paralímpico de Tiro con Arco está de acuerdo en que es bueno entender la\nregla de la siguiente manera:\nTodas las partes del respaldo de la silla y el soporte lateral deben estar al menos 110\nmm por debajo de la axila del atleta mientras se dispara a cualquier distancia y, por lo\ntanto, los atletas no pueden utilizar las escápulas sobre ninguna parte de la silla para\nganar estabilidad adicional.\nEn el caso de una altura de hombros desigual/rotada (por ejemplo, escoliosis), la\ndistancia se mide desde la parte inferior del hombro.\nComité Paralímpico de Tiro con Arco: 15 diciembre 2023\nAprobado por el Comité C&R: 15 diciembre 2023\nPublicado y efectivo: 15 diciembre 2023",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1793",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "1.1.3"
+      ],
+      "section_id": "rfeta-1793#0000",
+      "status": "active",
+      "title": "23 DEC 05 — PARALIMPICOS- DISTANCIA DE SILLA A AXILA"
+    }
+  ],
+  "sha256": "fb726e069f625ee2fcd2203e6392eb86a22d2ffbbe322a65a712c087c477a253",
+  "source_dir_id": "rfeta-ano-2023",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2023",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2023/1793-23-dec-05/file",
+  "status": "active",
+  "title": "23 DEC 05 — PARALIMPICOS- DISTANCIA DE SILLA A AXILA",
+  "uploaded_at": "2023-12-29",
+  "version_date": "2023-12-29"
+}

@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-475",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: |  | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: 26/03/15 Tela “denim” Actual: 01/04/16 |  | 15 MAR 02 |\n| C&R | Artículos concernidos en el original 20.1.1 | Artículos concernidos 20.1.1 | actuales |\nTexto de la Interpretación.\nLa Federación Alemana ha pedido una interpretación sobre la prohibición de\n\"denim\" (*) y \"vaqueros\", si sólo prohíbe el color azul o si prohíbe denim o\nvaqueros de cualquier color (como blanco o negro).\nRespuesta de la Comisión de tiro sobre Diana:\nLa regla especifica que no puede usarse ropa de dril de algodón (“denim”),\npantalones vaqueros o ropas de camuflaje ni cualquier tipo de pantalones de\ngran tamaño o anchos, largos o cortos.\nLa opinión del Comité de tiro sobre Diana es que los términos \"denim\" y\n\"vaqueros\" se refiere al tipo de material y que está prohibido cualquier color de\ndenim o vaqueros. El Comité C & R señala que esta interpretación se aplica a\npruebas de tiro con arco internacionales (ver \"Definiciones\" en la introducción al\nprincipio del libro 1 del libro de reglas)\nComité WA de tiro sobre Diana, 06 de marzo de 2015 aprobado por el Comité\nC&R, 26 de marzo de 2015\nNOTA: Extracto de la información de Wikipedia sobre el término “denim”:\nLa mezclilla o denim es un tejido de algodón empleado en la confección de ropa\nde trabajo. Aunque no hay unanimidad sobre el origen, diversos estudios señalan\nque surgió en Europa, en la Edad Media. Nimes fue un centro industrial textil\nbasado en el algodón, que dio nombre al denim (o tejido ‘de Nimes’). Esta tela de\nlona se hizo popular debido a su resistencia y durabilidad, y en sus comienzos era\nempleada para velas para barcos, tiendas de campaña, toldos y lonas.",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-475",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "20.1.1"
+      ],
+      "section_id": "rfeta-475#0000",
+      "status": "active",
+      "title": "15 MAR 02 - Tela \"denim\""
+    }
+  ],
+  "sha256": "cbf066026b134ea7f53f05db66c2f2f66cddb353289baca2494c29b7e59f657a",
+  "source_dir_id": "rfeta-ano-2015",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2015",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2015/475-tela-denim/file",
+  "status": "active",
+  "title": "15 MAR 02 - Tela \"denim\"",
+  "uploaded_at": "2015-03-15",
+  "version_date": "2015-03-15"
+}

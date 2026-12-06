@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-402",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: | Número: |\n| --- | --- | --- |\n| relacionados: | Original: 17/10/07 NUMERO DE FLECHAS EN | 07 OCT 01 |\n| C&R | Actual: 01/04/16 SERIE DE CALIFICACION |  |\n|  | Artículos concernidos en el original Artículos concernidos actuales 4.5.1.4 4.5.1.4 4.5.2.5 4.5.2.4 4.5.3.6 4.5.3.4.2 |  |\nTexto de la Interpretación.\nSe preguntó por una Asociación Miembro sobre si un atleta que participa en\nalgunas pero no en todas las tandas  de la serie de Calificación puede competir\nen la serie de Eliminación o si sus puntuaciones le permiten entrar en el cuadro\nde Eliminatorias, entre los que tienen derecho a competir en la serie de\nEliminación.\nRespuesta del Comité C&R:\nEl Comité C&R acuerda por unanimidad que si un atleta tira una o más flechas\nen la serie de Calificación, tiene derecho a competir en la serie de Eliminación,\nsi sus puntuaciones le dan derecho a entrar dentro de los elegibles para\nparticipar en la Serie de Eliminación.\nEl Comité C&R cree que la razón para que el atleta no llegue a tirar una serie\ncompleta, es irrelevante. El Comité C&R señaló que algunos miembros de los\ndemás Comités consultados creen que un deportista solo se le debería permitir\navanzar a la ronda de Eliminación cuando la causa de no completar la serie de\nCalificación ha sido debida a razones médicas de buena fe.\nEl Comité C&R , sin embargo, cree que no es recomendable exigir al\nPresidente de Jueces realizar una evaluación de si fue o no una omisión por\nrazones médicas de buena fe. Hacer esto provocar las protestas de otros\natletas y podría requerir que el Presidente tuviera que hacer determinaciones\nsobre condiciones médicas que posiblemente no estuviera cualificado para\nhacer.\nComité R&C, 17 de octubre de 2007, después de consultar con los Comités de\nAtletas, de Tiro de Campo y de Tiro sobre Diana  de la FITA",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-402",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "4.5.1.4",
+        "4.5.2.5",
+        "4.5.2.4",
+        "4.5.3.6",
+        "4.5.3.4.2"
+      ],
+      "section_id": "rfeta-402#0000",
+      "status": "active",
+      "title": "07 OCT 01 - Número de flechas en serie de calificación"
+    }
+  ],
+  "sha256": "76de4108f3715032e7babdd1b71fcdceade88b09a04a422edd992d9be131c04b",
+  "source_dir_id": "rfeta-ano-2007",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2007",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2007/402-numero-de-flechas-en-serie-de-calificacion/file",
+  "status": "active",
+  "title": "07 OCT 01 - Número de flechas en serie de calificación",
+  "uploaded_at": "2007-10-07",
+  "version_date": "2007-10-07"
+}

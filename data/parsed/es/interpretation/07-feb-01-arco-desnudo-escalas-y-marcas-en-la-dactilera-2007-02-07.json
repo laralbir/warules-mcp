@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-400",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: |  | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: 02/07 ARCO DESNUDO. ESCALAS Y |  | 07 FEB 01 |\n| C&R | Actual: 01/04/16 MARCAS EN DACTILERA |  |  |\n| T.C. F.C. J.C. | Artículos concernidos en el original 9.3.8 9.3.11.4 | Artículos concernidos 22.3.8.1 22.7.5 | actuales |\nTexto de la Interpretación.\nSe plantearon dos preguntas por una Asociación Miembro de la FITA en lo referente a\nnotas y dactileras de Arco Desnudo\n1) ¿Pueden haber escalas u otras marcas en una dactilera de Arco Desnudo?\n2) ¿Los arqueros de Arco Desnudo arqueros pueden llevar notas escritas en el\nrecorrido de campo sobre las marcas en sus dactileras?\nRespuestas de la Comisión de C & R:\n1) 1. Se permiten marcas en la dactilera,\n2. Se permiten escalas,\n3. No se permiten números en la dactilera que puedan dar información sobre las\ndistancias.\n2)  La Comisión C&R es unánime que dichas notas son no son sólo contra el espíritu\ndel tiro con Arco Desnudo,  sino que están rompiendo la regla 9.3.11.4.\nAdemás del equipo de Arco Desnudo como se describe en el artículo 9.3 un\ncompetidor de Arco Desnudo puede llevar solamente notas que expresamente\nse permiten en el artículo 9.3.11.4.\nComité C&R, previa consulta con los Comités Técnico, de Jueces y de Campo\nFebrero de 2007\nNOTA: Estos conceptos han quedado recogidos en el Reglamento actual, pero se\nmantiene esta interpretación para entender mejor el espíritu de la División.",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-400",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.3.8",
+        "9.3.11.4",
+        "22.3.8.1",
+        "22.7.5",
+        "9.3"
+      ],
+      "section_id": "rfeta-400#0000",
+      "status": "active",
+      "title": "07 FEB 01 - Arco desnudo: Escalas y marcas en la dactilera"
+    }
+  ],
+  "sha256": "3b38799a7e63f954f4969bb81759481043dc152b6f7a24ebcfa1a5c0410b2209",
+  "source_dir_id": "rfeta-ano-2007",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2007",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2007/400-arco-desnudo-escalas-y-marcas-en-dactilera/file",
+  "status": "active",
+  "title": "07 FEB 01 - Arco desnudo: Escalas y marcas en la dactilera",
+  "uploaded_at": "2007-02-07",
+  "version_date": "2007-02-07"
+}

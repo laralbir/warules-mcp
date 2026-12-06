@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-923",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2019",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: |  | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: 15/08/19 Empuñadura con alojamiento de |  | 19 AUG 02 |\n| C&R | Actual: 18/09/19 pulgar |  |  |\n|  | Artículos concernidos en el original 11.1.1 | Artículos concernidos 11.1.1 | actuales |\nTexto de la Interpretación.\nLibro 3, Capítulo 11, Artículo 11.1.1\nLa Federación Alemana de Tiro con Arco (DSB) ha solicitado una interpretación\nsobre si la empuñadura que se muestra a continuación está permitida en las\ndivisiones de arcos Compuesto, Recurvo  y  Desnudo WA.\nEl Comité de Constitución y Reglas (\"C&R\") considera que la cuestión que se\npresenta está dentro de los términos de referencia del Comité Técnico.\nC&R ha determinado que la siguiente interpretación no es contraria a las normas\nexistentes o a las decisiones del Congreso.\nRespuesta del Comité Técnico:\nLa empuñadura que se muestra en las fotos a continuación es legal en las\ndivisiones de arcos Compuesto  Recurvo y Desnudo WA. El Comité Técnico no\npuede ver ninguna ventaja en el uso de una empuñadura de este diseño en\nparticular. Además, las empuñaduras de este tipo no son nuevas en el mundo\ndel tiro con arco. Varios fabricantes de arcos ofrecieron empuñaduras con orificio\npara el pulgar a finales de los años 1950 y 1960.\nComité Técnico WA, 8 de agosto de 2019\nAprobado por el Comité WA  C&R, 15 de agosto de 2019",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-923",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.1",
+        "Book 3, 11.1.1"
+      ],
+      "section_id": "rfeta-923#0000",
+      "status": "active",
+      "title": "19 AUG 02 — Empuñadura con alojamiento de pulgar"
+    }
+  ],
+  "sha256": "b8d5eabee049515ef1d932b95cb5a14591e2c286985caa76380ad51b9d0a0f2d",
+  "source_dir_id": "rfeta-ano-2019",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2019",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2019/923-19-aug-02/file",
+  "status": "active",
+  "title": "19 AUG 02 — Empuñadura con alojamiento de pulgar",
+  "uploaded_at": "2019-12-17",
+  "version_date": "2019-12-17"
+}

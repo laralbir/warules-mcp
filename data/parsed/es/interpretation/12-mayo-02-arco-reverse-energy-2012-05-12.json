@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-435",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2012",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Concepto: Original: 09/05/12 ARCO “REVERSE ENERGY” Actual: 01/04/16 | Número: 12 MAY 02 |\n| --- | --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos 11.2 22.2 11.2, 22.2 | actuales |\nTexto de la Interpretación.\nSe planteó la cuestión por la Fed.  Australiana de tiro con arco sobre si el arco\ncompuesto representado abajo (ver fotos) se permite en competiciones WA de\ntiro sobre Diana, tiro de Campo o 3D.\nRespuesta del Comité Técnico:\nLa opinión unánime del Comité técnico es que el  \"arco compuesto\" representado\nen las fotos en realidad es una ballesta vertical. Sin importar el diseño único de\neste dispositivo, es una ballesta y puede ser operado completamente con una\nmano por una cuerda sostenida estáticamente y disparado con un gatillo.\nAdemás, el arco puede permanecer cargado y listo para disparar sin estar sujeto.\nEl diseño y el hecho de que el arco puede permanecer \"cargado\" y listo para la\nactivación sin necesidad de un ser humano para mantenerlo en la carga\ncompleta, sitúa a este tipo de mecanismo en la categoría de ballesta.\nEste dispositivo no es legal en cualquier división WA.\nComité Técnico WA, 08 de mayo de 2012, aprobados por el Comité C&R, 09 de\nmayo de 2012.",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-435",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.2",
+        "22.2"
+      ],
+      "section_id": "rfeta-435#0000",
+      "status": "active",
+      "title": "12 MAYO 02 - Arco \"reverse energy\""
+    }
+  ],
+  "sha256": "74ac674b8150ae4e682062a8ebf3e62b888d3d8b778d507a8def31b2f3bbbc9e",
+  "source_dir_id": "rfeta-ano-2012",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2012",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2012/435-arco-reverse-energy/file",
+  "status": "active",
+  "title": "12 MAYO 02 - Arco \"reverse energy\"",
+  "uploaded_at": "2012-05-12",
+  "version_date": "2012-05-12"
+}

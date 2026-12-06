@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-394",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2005",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: CM | Original: Actual: 01/04/16 | REASIGNACION DE SEXO |  | 05 NOV 02 |\n| C&R | Artículos concernidos en el original 2.3 |  | Artículos concernidos 4.2.1 | actuales |\n| Texto de la Interpretación. |  |  |  |  |\nTexto de la Interpretación.\nSe planteó la cuestión por una asociación miembro en cuanto a la posición de\nFITA respecto a atletas transexuales en tiro con arco.\nRespuesta del Comité Médico:\nEs la opinión oficial del Comité médico de FITA, que la política FITA con respecto\na la participación en pruebas de tiro con arco de los individuos que han\nexperimentado la reasignación de sexo es cumplir con el \"consenso de\nEstocolmo de reasignación de sexo en el deporte\" aprobado por la Junta\nEjecutiva del COI el 17 de mayo de 2004 de acuerdo con la recomendación del\nComité Ad-Hoc, convocada por la Comisión médica del COI en octubre de 2003.\nEste documento, incluida la nota explicativa, está disponible en el sitio web IOC\nwww.olympic.org en organización/COI las comisiones médica, sección de\narchivos permanentes.\nComité Médico, 30 de octubre de 2005, aprobado por el Comité C&R, 01 de\nnoviembre de 2005",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-394",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "2.3",
+        "4.2.1"
+      ],
+      "section_id": "rfeta-394#0000",
+      "status": "active",
+      "title": "05 NOV 02 - Reasignación de sexo"
+    }
+  ],
+  "sha256": "07cf28194597eb21f56ab94466618c8e2e2b5c4cd60ce2c47f8388bfe05e0ac7",
+  "source_dir_id": "rfeta-ano-2005",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2005",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2005/394-reasignacion-de-sexo/file",
+  "status": "active",
+  "title": "05 NOV 02 - Reasignación de sexo",
+  "uploaded_at": "2005-11-05",
+  "version_date": "2005-11-05"
+}

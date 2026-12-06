@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1551",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 4,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2022",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: | Original: 30/05/22 | ARCO TRADICIONAL. |  | 22 MAY 01 |\n| C&R | Actual: 05/08/22 | LAMINADOS DE MADERA EN CUERPOS DE ARCO |  |  |\n| TC F&3DC | Artículos concernidos en el original 22.4.1 |  | Artículos concernidos actuales 22.4.1 |  |\nTexto de la Interpretación.\nLibro 4, Capítulo 22, Artículo 22.4.1 complementado por la Interpretación de fecha 21\nde enero de 2022.  La Federación Noruega ha solicitado una interpretación sobre lo que\nse requiere si un cuerpo de arco en la División Tradicional tiene laminados de madera y\ncómo se aplican las reglas a ciertos cuerpos de arco.\nEl Comité de Constitución y Reglas (\"C&R\") considera que la pregunta presentada está\ndentro de los términos de referencia del Comité Técnico, con consulta con el Comité de\nTiro de Campo y 3D.\nC&R ha determinado que la siguiente interpretación no es contraria a las reglas\nexistentes, o a las decisiones del Congreso.\nSigue la decisión mayoritaria del Comité Técnico: Si el cuerpo de arco no está fabricado\ncompletamente de madera, debe contener laminados de madera que recorran toda la\nlongitud del cuerpo. Para que los laminados de madera se consideren como que ocupan\ntoda la longitud del cuerpo, los laminados de madera deben comenzar y terminar donde\nse montan las palas del arco. Los laminados de madera pueden ser interrumpidos por\nel perfil y el corte de la empuñadura. Los laminados de madera deben ser una parte\nintegral de la construcción original del cuerpo de arco y no pueden ser una adición\ncosmética.\nComo una ayuda para juzgar los cuerpos de arco para la División Tradicional, las\nfotografías a continuación (en las páginas siguientes), proporcionan una guía gráfica de\nlos tipos de cuerpos que deben permitirse o no permitirse.\nLa fotografía #1 muestra cuatro cuerpos diferentes. Todos los cuerpos mostrados tienen\nmadera laminada verticalmente, a longitud completa, dentro de la estructura. Todos\nestos cuerpos se ajustan a las normas y son legales en lo que respecta al laminado de\nmadera.\nLa fotografía # 2 muestra un cuerpo de arco Tradicional con laminados de madera; sin\nembargo, los laminados no recorren toda la longitud del cuerpo, con la excepción de la\nempuñadura. No es posible saber a partir de la fotografía, qué es el material negro. Si\nel material negro no es madera, entonces este elevador no se ajusta a las reglas y no\nes legal. Si el material negro es madera, entonces este cuerpo de arco sería legal en lo\nque respecta al laminado de madera.\nLa fotografía # 3 muestra tres cuerpos de arco con laminados de madera; sin embargo,\nlos laminados no recorren toda la longitud del cuerpo con la excepción dela\nempuñadura. No es posible saber a partir de la fotografía, qué es el material negro. Si\nel material negro no es madera, entonces estos cuerpos no se ajustan a las reglas y no\ncon legales. Si el material negro es madera, entonces estos cuerpos de arco serían\nlegales en lo que respecta al laminado de madera.\nLa fotografía # 4 muestra un cuerpo de arco simple, que tiene múltiples laminados\nverticales que recorren toda la longitud del cuerpo. Este cuerpo se ajusta a las normas\ny es legal en lo que respecta al laminado de madera.\nLa fotografía # 5 muestra un cuerpo de arco simple, donde el núcleo del cuerpo es\nprobablemente un plástico fenólico, y lamnado con madera en toda la longitud del\ncuerpo, con la excepción de la empuñadura. Este cuerpo se ajusta a las normas y es\nlegal en lo que respecta al laminado de madera\nLas interpretaciones anteriores sólo se refieren a los laminados de madera en los\ncuerpos de arco y no abordan si los cuerpos cumplen (o no) con otros requisitos, como\nlos contenidos en los artículos 22.4.1, y 22.4.1.1.\nComité Técnico WA, 22 de Abril de 2022.\nAprobado por el Comité WA C&R, 5 de Mayo de 2022\nPublicado y efectivo: 30 de mayo de 2022",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1551",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 4,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.4.1",
+        "Book 4, 22.4.1",
+        "22.4.1.1"
+      ],
+      "section_id": "rfeta-1551#0000",
+      "status": "active",
+      "title": "22 MAY 01 — ARCO TRADICIONAL. LAMINADOS DE MADERA EN CUERPOS DE ARCO"
+    }
+  ],
+  "sha256": "5acf268e5546ccc13a80f67815673c77b35bcffa85e4d4b25ad7dc1f983971e3",
+  "source_dir_id": "rfeta-ano-2022",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2022",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2022/1551-22-may-01/file",
+  "status": "active",
+  "title": "22 MAY 01 — ARCO TRADICIONAL. LAMINADOS DE MADERA EN CUERPOS DE ARCO",
+  "uploaded_at": "2022-09-23",
+  "version_date": "2022-09-23"
+}

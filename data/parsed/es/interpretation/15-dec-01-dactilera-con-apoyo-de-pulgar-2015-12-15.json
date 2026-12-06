@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-485",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC C&R | Fechas: Concepto: Original: 25/12/15 DACTILERA CON APOYO DE Actual: 01/04/16 PULGAR | Número: 15 DEC 01 |\n| --- | --- | --- |\n|  | Artículos concernidos en el original Artículos concernidos actuales 11.1.8, 22.1.8, 22.3.8. 22.4.7, 11.1.8, 22.1.8, 22.3.8. 22.4.7, 22.5.7 22.5.7 |  |\n11.1.8,    22.1.8,   22.3.8.   22.4.7,\n22.5.7\nTexto de la Interpretación.\nLa Federación Noruega ha pedido una interpretación sobre si se permite una\ndactilera con un pequeño resalte de metal para apoyo del pulgar, como se\nmuestra a continuación.\nRespuesta del Comité Técnico:\nLa decisión unánime del Comité Técnico WA es que la dactilera con el apoyo\nmetálico para el pulgar (como se muestra en las fotos adjuntas) es totalmente\nlegal en todas las divisiones.\nComité Técnico WA, 21 de diciembre de 2015, aprobado por el Comité C&R, 25\nde diciembre de 2015",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-485",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.8",
+        "22.1.8",
+        "22.3.8",
+        "22.4.7",
+        "22.5.7"
+      ],
+      "section_id": "rfeta-485#0000",
+      "status": "active",
+      "title": "15 DEC 01 - Dactilera con apoyo de pulgar"
+    }
+  ],
+  "sha256": "836e5546a5e455d8b5ba7f29d2afde78021ea86bcd6d741977f2301b929f47f1",
+  "source_dir_id": "rfeta-ano-2015",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2015",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2015/485-dactilera-con-apoyo-de-pulgar/file",
+  "status": "active",
+  "title": "15 DEC 01 - Dactilera con apoyo de pulgar",
+  "uploaded_at": "2015-12-15",
+  "version_date": "2015-12-15"
+}

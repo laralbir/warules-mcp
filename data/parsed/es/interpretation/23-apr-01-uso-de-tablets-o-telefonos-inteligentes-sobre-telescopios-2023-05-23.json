@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1676",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2023",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: Número: |\n| --- | --- |\n| relacionados: | Original: 15/04/23 USO DE “TABLETS” O 23 APR 01 |\n| C&R TC | Actual: 06/05/23 TELEFONOS INTELIGENTES SOBRE TELESCOPIOS |\n| PAC | Artículos concernidos en el original Artículos concernidos actuales 11.3.1 y 11.3.2 11.3.1 y 11.3.2 |\nTexto de la Interpretación.\nArchery GB ha solicitado una interpretación sobre si los atletas, y los atletas de\nTiro con Arco Paralímpico en particular, pueden usar una “tablet” o un teléfono\ninteligente montado en el telescopio para permitir una mejor visualización de las\nflechas en la diana.\nEl Comité de Constitución y Reglas (\"C&R\") considera que la pregunta\npresentada está dentro de los términos de referencia del Comité Técnico, en\nconsulta con el Comité de Tiro con Arco Paralímpico. C&R ha determinado que\nla siguiente interpretación no es contraria a las reglas existentes o a las\ndecisiones del Congreso.\nRespuesta de los Comités Técnico y de Tiro con Arco Paralímpico:\nEs decisión mayoritaria del Comité Técnico que el uso de “tablets”, teléfonos\ninteligentes o cualquier otro dispositivo de medios electrónicos con el fin de\nmejorar las imágenes del telescopio no es legal. Tal dispositivo contravendría\ndirectamente el artículo 11.3.1. El Artículo 11.3.2 no contiene ninguna\ndisposición para permitir tales dispositivos, que mejoren las imágenes del\ntelescopio. Las reglas paralímpicas no tienen ninguna disposición que permitan\neste tipo de dispositivo de asistencia. Por lo tanto, tales dispositivos no están\npermitidos en ninguna división WA.\nEl Comité de Tiro con Arco Paralímpico añade que el Artículo 11.3.1 prohíbe\ncualquier dispositivo electrónico o eléctrico que esté incorporado al equipo del\natleta y el Artículo 11.3.2 establece, en parte, que los dispositivos móviles como\nlos teléfonos móviles están permitidos delante de la línea de espera para ejecutar\nsoftware que permita al atleta registrar impactos de flecha en el blanco, como lo\nharía en papel impreso utilizado para la misma finalidad. No se permite software\nque ayude en el ajuste del visor del arco en cualquier lugar del campo de tiro\n(que incluye cualquier espacio delante o detrás de la línea de tiro hasta la zona\nde espectadores). El capítulo 21, sobre el Tiro con Arco Paralímpico, no contiene\nexcepciones a lo anterior.\nEl Comité ha determinado que, si bien algunos arqueros Paralímpicos pueden\npreferir utilizar equipos electrónicos en conexión con sus telescopios, existen\nalternativas (binoculares, montaje alternativo para visores, asistente permitido,\netc.).\nAprobado por el Comité C&R de WA, 18 de noviembre de 2019.\nPublicado y en vigor: 15 de abril de 2023",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1676",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.3.1",
+        "11.3.2"
+      ],
+      "section_id": "rfeta-1676#0000",
+      "status": "active",
+      "title": "23 APR 01 — USO DE “TABLETS” O TELEFONOS INTELIGENTES SOBRE TELESCOPIOS"
+    }
+  ],
+  "sha256": "71daca6d4e1082a4c00c83f11e61e47ed285826bad880f57b7aae6e894b58d41",
+  "source_dir_id": "rfeta-ano-2023",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2023",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2023/1676-interpretacion-23-apr-01/file",
+  "status": "active",
+  "title": "23 APR 01 — USO DE “TABLETS” O TELEFONOS INTELIGENTES SOBRE TELESCOPIOS",
+  "uploaded_at": "2023-05-23",
+  "version_date": "2023-05-23"
+}

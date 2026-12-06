@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-459",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2014",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: | Número: |\n| --- | --- | --- |\n| relacionados: JC C&R | Original: 16/03/14 ARQUEROS CON FLECHAS Actual: 01/04/16 DE MENOS | 14 MAR 02 |\n|  | Artículos concernidos en el original Artículos concernidos 13.4 13.4 | actuales |\nTexto de la Interpretación.\nLa Asociación de tiro con arco de Barbados ha solicitado una interpretación en\ncuanto a la secuencia de tiro cuando un atleta tiene menos flechas de las que se\nrequieren para una tanda de tres o seis flechas.\nLa interpretación se solicita con respecto a los siguientes hechos: dos deportistas\nen un torneo tenían un problema con plumas y, en consecuencia, sólo tenían\ncuatro y cinco flechas, respectivamente, al final de la primera ronda de\nclasificación.\nA mitad de la serie de Calificación, los jueces y el Director de Tiro decidieron que\na estos dos atletas debían permitírseles sólo cuarenta segundos por flecha para\nel número de flechas que tenían disponible y que debían entonces abandonar la\nlínea, es decir, no les fueron permitidos permanecer en la línea durante los cuatro\nminutos completos de la tanda. A ambos arqueros les fue permitido recuperar\nlas flechas no tiradas después del tiro regular. Ambos atletas fueron dejando la\nlínea dentro de los cuatro minutos, incluso cuando tenían un conjunto completo\nde seis flechas al inicio de la competición. Fue esta decisión correcta, ¿cuál debe\nser el procedimiento en tal situación?\nRespuesta del Comité de jueces:\nAquí nos encontramos con que se inventó un procedimiento que no está previsto\nen la normativa. Si los atletas tienen fallos en los equipos durante una tanda\n(como con flechas) el atleta parará de tirar y llamará a un juez. En esa tanda, se\ndará el tiempo completo. El juez reconoce el problema y le pide al atleta que\nsolucione el problema. El atleta podrá recuperar las flechas no tiradas durante\nesa tanda (tan pronto como sea posible), y si la solución necesita más tiempo –\nrecuperará el número de flechas no disparadas, hasta un máximo equivalente a\n15 minutos (con procedimiento de tiro normal). A un atleta que tiene menos de\nla cantidad necesaria de flechas para tirar (no es fallo o avería de material) se le\ndará el tiempo completo para disparar el número de flechas que tiene como si\ntuviera un número suficiente de flechas.\nComité de Jueces WA, 24 de febrero de 2014 aprobado por el Comité C&R, 16\nde marzo de 2014",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-459",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "13.4"
+      ],
+      "section_id": "rfeta-459#0000",
+      "status": "active",
+      "title": "14 MAR 02 - Arqueros con flechas de menos"
+    }
+  ],
+  "sha256": "71ca86a01bc9618dda961e01c173671ee01f3555d56e4cd8f8be8be563d8c6c0",
+  "source_dir_id": "rfeta-ano-2014",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2014",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2014/459-arqueros-con-flechas-de-menos/file",
+  "status": "active",
+  "title": "14 MAR 02 - Arqueros con flechas de menos",
+  "uploaded_at": "2014-03-14",
+  "version_date": "2014-03-14"
+}

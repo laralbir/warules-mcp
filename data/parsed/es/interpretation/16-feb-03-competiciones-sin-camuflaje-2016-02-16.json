@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-490",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2016",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC TAC | Fechas: Concepto: Original: 13/02/16 COMPETICIONES SIN Actual: 01/04/16 CAMUFLAJE | Número: 16 FEB 03 |\n| --- | --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos 11.3.3 11.3.3 | actuales |\nTexto de la Interpretación.\nTiro con arco Canadá ha solicitado una interpretación con un listado de las\npruebas donde no se permite equipo con camuflaje.\nRespuesta de C & R:\nLa decisión del Comité C&R es que la prohibición de equipos con \"colores de\ncamuflaje\" según está previsto en el libro 3, artículo 11.3.3 se aplica en los\nsiguientes eventos:\n- Competiciones para títulos Continentales y del Mundo\n- Competiciones para títulos Olímpico y Paralímpico;\n- Competiciones para Ranking mundial;\n- Competiciones para calificación Olímpica y Paralímpica (torneos Continen-\ntales de calificación);\n- Pruebas de tiro con arco de Organización de Grandes Eventos; “Organización\nde Grandes Eventos” significa cualquier organización internacional\nmultideportiva que actúa como el órgano de gobierno para cualquier evento\ncontinental, regional o internacional;\n- Copas de mundo al aire libre y de sala;\n- Y cualquier otra prueba en la que WA es el órgano de gobierno o designa a\noficiales o técnicos.\nComité C&R, 13 de febrero de 2016",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-490",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.3.3",
+        "Book 3, 11.3.3"
+      ],
+      "section_id": "rfeta-490#0000",
+      "status": "active",
+      "title": "16 FEB 03 - Competiciones sin camuflaje"
+    }
+  ],
+  "sha256": "ee8edafd0ff3575cae9ac7d4323430ae2f5212f3f19648b0c475e7394d648940",
+  "source_dir_id": "rfeta-ano-2016",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2016",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2016/490-competiciones-sin-camuflaje/file",
+  "status": "active",
+  "title": "16 FEB 03 - Competiciones sin camuflaje",
+  "uploaded_at": "2016-02-16",
+  "version_date": "2016-02-16"
+}

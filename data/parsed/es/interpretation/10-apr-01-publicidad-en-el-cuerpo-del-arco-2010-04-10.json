@@ -1,0 +1,49 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-420",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2010",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC C&R | Fechas: Original: 12/04/10 Actual: 01/04/16 | Concepto: PUBLICIDAD EN EL CUERPO DEL ARCO |  | Número: 10 APR 01 |\n| --- | --- | --- | --- | --- |\n|  | Artículos concernidos en el original |  | Artículos concernidos actuales |  |\n|  | 7.3.1.1.1 | 8.3.1.1.1 | 11.1.1.1 , 11.2, 22.1.1.1, 22.2, 22.3.1, 22.4.1, 22.5.1, 34.8.2 |  |\nTexto de la Interpretación.\nLa Federación Noruega  de tiro con arco ha pedido una interpretación sobre si\nsería admisible tener publicidad en los cuerpos de los arcos.\nRespuesta del Comité Técnico: El Comité Técnico no ve ninguna ventaja para\nla división Recurvo por tener algo escrito en la el cuerpo, y piensan que no\nconstituiría una ayuda adicional al apuntar. El Comité Técnico considera que la\npublicidad en el cuerpo del arco puede ser legal en la división Recurvo y\nCompuesto, pero no es legal en arco Desnudo, arco Longbow, o arco Instintivo\nsi la parte delantera del cuerpo (parte hacia el arquero) no se tapa, como se\nhace actualmente para las marcas, manchas, laminaciones, etc., que se\npodrían utilizar como referencias para apuntar.\nComité Técnico de FITA, 02 de abril de 2010 aprobado por el Comité C&R, 12\nde abril de 2010",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-420",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3.1.1.1",
+        "8.3.1.1.1",
+        "11.1.1.1",
+        "11.2",
+        "22.1.1.1",
+        "22.2",
+        "22.3.1",
+        "22.4.1",
+        "22.5.1",
+        "34.8.2"
+      ],
+      "section_id": "rfeta-420#0000",
+      "status": "active",
+      "title": "10 APR 01 - Publicidad en el cuerpo del arco"
+    }
+  ],
+  "sha256": "6f4336d9608ddaad78e0d3ec81b0ffa5d8a0ec14cd796beba5729ec2299525bb",
+  "source_dir_id": "rfeta-ano-2010",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2010",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2010/420-publicidad-en-el-cuerpo-del-arco/file",
+  "status": "active",
+  "title": "10 APR 01 - Publicidad en el cuerpo del arco",
+  "uploaded_at": "2010-04-10",
+  "version_date": "2010-04-10"
+}

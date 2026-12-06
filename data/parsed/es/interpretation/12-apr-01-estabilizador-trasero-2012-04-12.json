@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-433",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 5,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2012",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Concepto: Original: 23/04/12 ESTABILIZADOR Actual: 01/04/16 | Número: TRASERO 12 APR 01 |\n| --- | --- | --- |\n| C&R | Artículos concernidos en el original 11.1.6.1 | Artículos concernidos actuales 11.1.6.1 |\nTexto de la Interpretación.\nSe planteó la cuestión por el Secretario General WA sobre si un estabilizador\ncolocado en la parte superior trasera del cuerpo del arco  según se muestra en\nlas fotos adjuntas es legal.\nRespuesta del Comité Técnico:\nLa opinión unánime del Comité Técnico es que el sistema estabilizador y el\nmontaje que se muestra en las fotos es legal para la división Recurvo. Aunque\nel sistema esté instalado en la parte superior dentro de la sección de la ventana\ndel cuerpo del arco, el estabilizador no entra dentro de la zona del visor y se\nproyecta hacia fuera de la línea de centro del arco. En este lugar, no puede\nutilizarse como una guía de cuerda o ni representa ayuda adicional en apuntar.\nAdemás, no hay ninguna regla que excluya el uso de un estabilizador en este\nlugar. El soporte superior de doble estabilizador (“V-bar”) no supone una ventaja\nen la alineación de la cuerda mayor que el propio agujero del estabilizador del\narco. También se ha considerado que, debido a la ubicación del accesorio fuera\nde la ventana del visor del arco, se requiere del atleta mirar primero arriba para\nver la alineación de la cuerda, y después mirar hacia abajo hacia abajo para\napuntar con el visor. El Comité técnico considera esta operación ser menos\neficiente que usar el borde interior de la ventana del arco (que crea una línea\nrecta) o alinear la cuerda cerca de la abertura del visor. El único elemento que\nse discutió como cualquier posible ayuda en la alineación de la cuerda es el\nperno elegido como perno de fijación del estabilizador, debido a la ranura de ese\nparticular estilo de perno. En su opinión, el hecho de que el sistema está fuera\nde la ventana del visor hace que no sea una buena opción como guía de\nalineación de la cuerda. Como recomendación, el atleta podría cambiar el perno\na otro tipo de fijación más convencional, para ayudar a eliminar cualquier posible\ncontroversia.\nComite Técnico WA, 23 de abril de 2012 aprobado por el Comité C&R, 23 de\nabril de 2012",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-433",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.6.1"
+      ],
+      "section_id": "rfeta-433#0000",
+      "status": "active",
+      "title": "12 APR 01 - Estabilizador trasero"
+    }
+  ],
+  "sha256": "a075b5b51b12435953195eda9c6bc85655b7ca36e8d30b07dec54a502d4c8207",
+  "source_dir_id": "rfeta-ano-2012",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2012",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2012/433-estabilizador-trasero/file",
+  "status": "active",
+  "title": "12 APR 01 - Estabilizador trasero",
+  "uploaded_at": "2012-04-12",
+  "version_date": "2012-04-12"
+}

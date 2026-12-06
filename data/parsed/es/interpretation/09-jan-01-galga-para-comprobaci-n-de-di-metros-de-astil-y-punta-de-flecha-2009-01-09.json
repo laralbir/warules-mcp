@@ -1,0 +1,47 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-409",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: Número: |\n| --- | --- |\n| relacionados: TC C&R | Original: GALGA PARA Actual: 01/04/16 COMPROBACIÓN DE 09 JAN 01 DIAMETROS DE ASTIL Y PUNTA DE FLECHA |\n|  | Artículos concernidos en el original Artículos concernidos actuales 7.3.1.7.1, 8.3.1.7.1, 9.3.7.1.1 11.1.7.1, 22.1.7.1, 22.3.7.1, 11.10.3.1.7.1, 11.10.3.2.6.1 22.4.6.1, 22.5.6.1 11.10.3.3.7.1, 11.10.3.4.7.1 |\nTexto de la Interpretación.\nSe planteó una pregunta por un miembro del Consejo con respecto al uso de\nuna galga en forma de \"U\"  para la comprobación de los diámetros del astil y de\nla punta de la flecha.\nRespuesta del Comité Técnico:\nLa cuestión se planteó respecto a la fabricación de galgas para verificar los\ndiámetros del astil y la punta de la flecha.\nLa especificación de las reglas para el diámetro del astil de la flecha es 9,3 mm\nmáximo, y para el diámetro de la punta es 9,4 mm máximo.\nDebido a la necesidad de holgura de las dimensiones de cualquier galga  en\nforma de \"U\" o de agujero, por el principio “pasa”, el Comité Técnico ha\ndeterminado que se debe admitir  una holgura para la galga.\nPara un calibre de medición es necesario contar con alguna  pequeña holgura\npara permitir la entrada del astil en la galga. Por ejemplo, un astil de 9,3 mm\njustos no entra en una galga de 9,3 mm  también justos.\nEl Comité técnico ha determinado que se puede aplicar una holgura media\nestándar de.0,05 mm al anillo y/o a la galga en forma de \"U\" para medir los\ndiámetros de la punta o el astil de la flecha, con el concepto de “pasa”. Para los\nque trabajan en pulgadas,  0.00197\".\nLa holgura debe ser lo suficientemente grande como para compensar la\ncontracción y la expansión de los diferentes metales (calibre, y/o flechas en\naluminio) a diferentes temperaturas.\nPor otra parte, es necesaria una tolerancia de fabricación de la galga, pues\nespecificaciones como de 9.35 mm o 9,45 mm exactos, son difíciles y a menudo\ncostosas con una tolerancia “0”, por lo que se admite una tolerancia total de 0,04\nmm para facilitar la fabricación. Esta tolerancia nominalmente será de - 0,01 mm\na + 0,03 mm, proporcionando unos límites de 9,34 a 9,38 mm de la \"U\" para\nmedir el diámetro del astil, y de 9,44 a 9,48 para el agujero de medir el diámetro\nde la punta de la flecha.\nNota: Si un juez está utilizando un micrómetro y no una galga de agujero/\"U\", los\ndos anteriores conceptos de holgura y tolerancias no se aplicarán.\nComité Técnico de FITA, 17 de enero de 2009 aprobado por el Comité C&R, 17\nde enero de 2009.",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-409",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3.1.7.1",
+        "8.3.1.7.1",
+        "9.3.7.1.1",
+        "11.1.7.1",
+        "22.1.7.1",
+        "22.3.7.1",
+        "22.4.6.1",
+        "22.5.6.1"
+      ],
+      "section_id": "rfeta-409#0000",
+      "status": "active",
+      "title": "09 JAN 01 - Galga para comprobación de diámetros de astil y punta de flecha"
+    }
+  ],
+  "sha256": "ab86b8cfe49ee632226269def526092f174c0e111cf9698742eac8ac6e486c4b",
+  "source_dir_id": "rfeta-ano-2009",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2009",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2009/409-galga-para-comprobacion-de-diametros-de-astil-y-punta-de-flecha/file",
+  "status": "active",
+  "title": "09 JAN 01 - Galga para comprobación de diámetros de astil y punta de flecha",
+  "uploaded_at": "2009-01-09",
+  "version_date": "2009-01-09"
+}

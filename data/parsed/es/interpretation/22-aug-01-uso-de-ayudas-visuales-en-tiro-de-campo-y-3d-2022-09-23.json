@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1550",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2022",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: C&R F&3D | Fechas: Concepto: Número: Original: USO DE AYUDAS VISUALES 22AUG01 15/08/2022 EN TIRO DE CAMPO Y 3D Actual: 23-08-2022 |\n| --- | --- |\n|  | Artículos concernidos en el original Artículos concernidos actuales 22.1.9, 22.3.9, 22.4.8 Y 22.5.8 22.1.9, 22.3.9, 22.4.8 Y 22.5.8 |\nArtículos concernidos actuales\n22.1.9, 22.3.9, 22.4.8 Y 22.5.8\nTexto de la Interpretación.\nEl Comité de Constitución y Reglas (\"C&R\") ha solicitado una interpretación\nrespecto a la siguiente redacción: “Pueden utilizarse binoculares, catalejos y\notras ayudas visuales para localizar las flechas”. Específicamente: ¿esta\nredacción impide que un/a atleta mire la diana antes de disparar una flecha?\nEl Comité de Constitución y Reglas (\"C&R\") considera que la pregunta\npresentada está dentro de los términos de referencia del Comité de Tiro de\nCampo y 3D. C&R ha determinado que la siguiente interpretación no es contraria\na las reglas existentes o a las decisiones del Congreso.\nLa siguiente es la decisión del Comité de Tiro con Arco y 3D: El Comité de Tiro\nde Campo y 3D ha concluido en que la redacción: “Pueden utilizarse binoculares,\ncatalejos y otras ayudas visuales para localizar las flechas”, no tiene la intención\nde evitar que un/a atleta mire la diana antes de disparar una flecha.\nLocalizar las flechas es un uso permisible de binoculares, catalejos y otras\nayudas visuales, pero no necesariamente exclusivo de dichos elementos. En\nconsecuencia, un/a atleta puede usar binoculares, catalejos y otras ayudas\nvisuales para mirar su diana antes de disparar cualquier flecha y después de su\nflecha final si así lo desea.\nComité WA de Tiro de Campo y 3D: 2 de agosto de 2022.\nAprobado por el Comité WA C&R: 9 de agosto 2022\nPublicado y efectivo: 15 de agosto 2022",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1550",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.1.9",
+        "22.3.9",
+        "22.4.8",
+        "22.5.8"
+      ],
+      "section_id": "rfeta-1550#0000",
+      "status": "active",
+      "title": "22 AUG 01 — USO DE AYUDAS VISUALES EN TIRO DE CAMPO Y 3D"
+    }
+  ],
+  "sha256": "e43a31e0f5eee04e22a35dcae2f90693474b7cd233b5daa075bcd024f3d3950c",
+  "source_dir_id": "rfeta-ano-2022",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2022",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2022/1550-22-aug-01/file",
+  "status": "active",
+  "title": "22 AUG 01 — USO DE AYUDAS VISUALES EN TIRO DE CAMPO Y 3D",
+  "uploaded_at": "2022-09-23",
+  "version_date": "2022-09-23"
+}

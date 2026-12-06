@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-440",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2012",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Concepto: Número: Original: 22/08/12 VISOR CON MASCARA 12 AUG 01 Actual: 01/04/16 |\n| --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos actuales 11.1.5, 22.15.4 11.1.5 22.15.4 |\nTexto de la Interpretación.\nTiro con arco Australia Inc. ha solicitado una interpretación sobre si se permite el\nvisor parcialmente tapado que se muestra a continuación en la división de arco\nrecurvo.\nRespuesta del Comité Técnico:\nLa opinión unánime del Comité Técnico es que el visor enviado por tiro con arco\nAustralia Inc. y que se muestra en el dibujo no es legal para la competición en la\ndivisión de arco Recurvo WA. Nuestra opinión es que la línea vertical de la\nabertura podría ser utilizada como medio de nivelación y contravendría el libro 3,\nartículo 11.1.5.1. En tiro de Campo, nuestra opinión es que el visor también\npodría ser utilizado como un medio para estimar la distancia y por lo tanto estaría\nen violación del libro 4, artículo 22.1.5.4.\nComité Técnico WA, 20 de agosto de 2012, aprobado por el Comité C&R, 22 de\nagosto de 2012",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-440",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.5",
+        "22.15.4",
+        "Book 3, 11.1.5.1",
+        "Book 4, 22.1.5.4"
+      ],
+      "section_id": "rfeta-440#0000",
+      "status": "active",
+      "title": "12 AUG 01 - Visor con máscara"
+    }
+  ],
+  "sha256": "c306351ded71730bd59ec02252ec75370f4c7195e46a5c2ac5604a5ddf84f6e4",
+  "source_dir_id": "rfeta-ano-2012",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2012",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2012/440-visor-con-mascara/file",
+  "status": "active",
+  "title": "12 AUG 01 - Visor con máscara",
+  "uploaded_at": "2012-08-12",
+  "version_date": "2012-08-12"
+}

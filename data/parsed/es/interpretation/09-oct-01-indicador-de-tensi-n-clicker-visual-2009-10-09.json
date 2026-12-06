@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-417",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 3,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC C&R | Fechas: Concepto: Original: 30/10/09 INDICADOR DE TENSION Actual: 01/04/16 (“CLICKER”) VISUAL | Número: 09 OCT 01 |\n| --- | --- | --- |\n|  | Artículos concernidos en el original Artículos concernidos 7.3.1.4 11.1.4, 22.1.4, | actuales 11.2.2, 22.2.2 |\nTexto de la Interpretación.\nTiro con arco Australia solicitó una interpretación de si el clicker visual como se\nmuestra en las fotos es o no es legal.\nRespuesta del Comité técnico: Es la opinión mayoritaria del Comité Técnico\nque el indicador de tensión (“clicker”) visual representado en las fotos de Tiro\ncon Arco Australia es legal en FITA para todas las disciplinas de tiro donde se\npermiten indicadores de tensión.\nComité Técnico de FITA, 23 de octubre de 2009 aprobado por el Comité C&R,\n30 de octubre de 2009\nVista lateral, antes de la suelta.\nVista trasera, antes de la suelta\nVista trasera, durante la suelta\nVista lateral, Después de la suelta\nVista trasera. Después de la suelta",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-417",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 3,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3.1.4",
+        "11.1.4",
+        "22.1.4",
+        "11.2.2",
+        "22.2.2"
+      ],
+      "section_id": "rfeta-417#0000",
+      "status": "active",
+      "title": "09 OCT 01 - Indicador de tensión (\"clicker\") visual"
+    }
+  ],
+  "sha256": "967f3ac80ee273bfbe9e097966c8d6659418459c05e2990bd84178d4cef82683",
+  "source_dir_id": "rfeta-ano-2009",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2009",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2009/417-indicador-de-tension-clicker-visual/file",
+  "status": "active",
+  "title": "09 OCT 01 - Indicador de tensión (\"clicker\") visual",
+  "uploaded_at": "2009-10-09",
+  "version_date": "2009-10-09"
+}

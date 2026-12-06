@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1595",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2022",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: |  | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: 31-07-22 CUERPO DE ARCO |  | 22 AUG 02 |\n| C&R TC | Actual: 16-12-22 TRADICIONAL ACLARACION A LA DEFINICIÓN |  |  |\n| F&3DC | Artículos concernidos en el original 22.4.1 | Artículos concernidos 22.4.1 | actuales |\nTexto de la Interpretación.\nLibro 4, capítulo 22, artículo 22.4.1, complementado a las interpretaciones de 21 de\nenero de 2022 y 30 de mayo de 2022\nEl Comité Técnico y el Comité de Campo y 3D han solicitado una clarificación sobre qué\ncuerpos están permitidos en la División de Arco Tradicional.\nEl Comité de Constitución y Reglas (\"C&R\") considera que la pregunta presentada está\ndentro de los términos de referencia del Comité Técnico, en consulta con el Comité de\nTiro de Campo y 3D.\nC&R ha determinado que la siguiente interpretación no es contraria a las reglas existentes\no a las decisiones del Congreso.\nLa siguiente es la decisión del Comité Técnico tras consultar con el Comité de Tiro\nde Campo y 3D:\nEl Comité Técnico y el Comité de Tiro de Campo y 3D son conscientes de que las reglas\nde la división de Arco Tradicional están causando confusión en cuanto a qué cuerpos se\najustan a la normativa y son legales.\nEl Libro 4, Capítulo 22, Artículo 22.4.1 contiene esta disposición: \"El cuerpo es de\nconstrucción laminada e incluye laminados de madera o estará fabricado de una sola\npieza de madera\". Esto significa claramente que, si el cuerpo no está fabricado de\nmadera, debe contener algún laminado de madera durante el proceso de fabricación.\nSe plantearon preguntas sobre la definición de los laminados de madera. Por lo tanto, los\nComités Técnico y de Tiro de Campo y 3D, emitieron una aclaración aprobada por C&R\nque se publicó el 21 de enero de 2022.\nEl Artículo 22.4.1 menciona laminados de madera en plural, es decir, más de uno.\nEn la aclaración se escribió esta indicación: \"Si el cuerpo incluye laminados de madera,\nel cuerpo debe contener al menos dos laminados de madera dentro de la construcción\noriginal del cuerpo\". Sin embargo, ahora se entiende que exigir dos laminados de madera\ndentro de la construcción del cuerpo no es lo mejor para la división de Arco Tradicional.\nEsta disposición podría limitar involuntariamente el número de cuerpos que podrían ser\nlegales. Por ejemplo, sería posible tener dos cuerpos casi idénticos, uno con una pieza\nde madera contrachapada y el otro con una sola pieza de madera y ambos laminados\ncon otros materiales. Dado que el contrachapado es una madera laminada, sería legal,\npero el cuerpo casi idéntico con una sola pieza de madera no sería legal. Esto no es\nlógico y es una situación que los comités desean evitar.\nLos comités desean retractarse de la especificación relativa a la exigencia de que\nhaya dos laminados de madera en el cuerpo.\nPara evitar cualquier duda:\nSi el cuerpo no está fabricado completamente de madera, debe contener un mínimo de\nun laminado de madera que recorra toda la longitud del cuerpo. Para que se considere\nque el laminado de madera recorre toda la longitud del cuerpo, el laminado de madera\ndebe comenzar y terminar donde se montan las palas. El laminado de madera puede\ninterrumpirse por el perfil y vaciado de la empuñadura. El laminado de madera debe ser\nuna parte integral de la construcción original del cuerpo y no puede ser una adición\ncosmética.\nComité Técnico WA, 31 de julio de 2022\nAprobado por el Comité WA C&R, 31 de julio de 2022\nPublicado y efectivo: 9 de agosto de 2022",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1595",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.4.1",
+        "Book 4, 22.4.1"
+      ],
+      "section_id": "rfeta-1595#0000",
+      "status": "active",
+      "title": "22 AUG 02 — CUERPO DE ARCO TRADICIONAL ACLARACION A LA DEFINICIÓN"
+    }
+  ],
+  "sha256": "031efba9cd2301db46d0d913a03ddddd6e0fc11b930d7c92b125185cc49c3ed4",
+  "source_dir_id": "rfeta-ano-2022",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2022",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2022/1595-22-aug-02/file",
+  "status": "active",
+  "title": "22 AUG 02 — CUERPO DE ARCO TRADICIONAL ACLARACION A LA DEFINICIÓN",
+  "uploaded_at": "2022-12-17",
+  "version_date": "2022-12-17"
+}

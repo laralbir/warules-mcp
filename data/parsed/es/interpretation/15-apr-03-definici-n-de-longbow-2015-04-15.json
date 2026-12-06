@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-478",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 3,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Concepto: Original: 09/04/15 DEFINICION DE LONGBOW Actual: 01/04/16 | Número: 15 APR 03 |\n| --- | --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos 22.5.1 22.5.1 | actuales |\nTexto de la Interpretación.\nLa Asociación de tiro con arco Noruega ha pedido una interpretación que\ndescriba la forma tradicional (perfil) de un arco Longbow y la del \"Arco Plano\nAmericano\".\nRespuesta del Comité Técnico:\nLas fotos proporcionan la mejor descripción. La primera foto es de un típico arco\nPlano Americano, o Longbow americano, teniendo la forma de un arco tradicional\nLongbow, pero consiguiendo su nombre común de las palas laminadas planas\nen oposición con el arco Longbow tradicional, que utiliza el perfil tradicional \"D\"\npara la sección de las palas, como se muestra en las siguientes dos fotos.\nLas fotos representan lo que la regla actual se refiere a la forma tradicional (perfil)\nde un arco Longbow. Para más aclaraciones, uno simplemente puede escribir\nlas palabras arco Longbow Americano, o arco Longbow Tradicional en Google y\nobtener muchas fotos de esos tipos de arco y una buena cantidad de\ninformación, incluyendo las siguientes de Wikipedia:\nLo siguiente es básicamente la misma información de arriba, pero proporcionada\npor Wikipedia:\nUn longbow es un tipo de arco que es alto, aproximadamente igual a la altura del\nusuario; permitiendo que al arquero un tensado bastante largo, por lo menos\nhasta la mandíbula. Un longbow no es significativamente recurvado en las puntas\nde las palas. Sus palas son relativamente estrechas y su sección transversal es\ncircular o en “D”.\nEl arco Plano Americano puede ser igual de largo; la diferencia es que, en\nsección transversal, un arco plano tiene las palas aproximadamente\nrectangulares.\nMientras el objeto de la interpretación era describir la forma tradicional (perfil) de\nun arco Longbow y del \"Arco Plano Americano\" (American Flat Bow), para evitar\nconfusiones, por favor tenga en cuenta que el libro 4, artículo 22.5.1 especifica\nen parte que el arco puede ser desmontable en dos secciones de longitud similar\n(separado dentro del área de la empuñadura/reposaflechas) y pueden hacerse\nde cualquier material o combinación de materiales. La forma de la empuñadura\n(sólo la zona de agarre) no está restringida y el tiro a través del centro está\npermitido.\nComité Técnico WA, 08 de abril de 2015 aprobado Comité C&R, 09 de abril de\n2015\nArco Plano Americano\nLongbow\nModelos diferentes de Longbow",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-478",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 3,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.5.1",
+        "Book 4, 22.5.1"
+      ],
+      "section_id": "rfeta-478#0000",
+      "status": "active",
+      "title": "15 APR 03 - Definición de longbow"
+    }
+  ],
+  "sha256": "5bc483f19884af363f869de4a6a02196ea4efc024780f9f7fd37d8c9edd72d4e",
+  "source_dir_id": "rfeta-ano-2015",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2015",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2015/478-definicion-de-longbow/file",
+  "status": "active",
+  "title": "15 APR 03 - Definición de longbow",
+  "uploaded_at": "2015-04-15",
+  "version_date": "2015-04-15"
+}

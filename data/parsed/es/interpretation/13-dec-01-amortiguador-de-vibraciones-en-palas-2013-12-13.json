@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-456",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 3,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC C&R | Fechas: Concepto Número: Original: AMORTIGUADOR DE 13 DEC 01 11/12/13 VIBRACIONES EN PALAS Actual: 01/04/16 |\n| --- | --- |\n|  | Artículos concernidos en el original Artículos concernidos actuales 11.1, 22.1 11.1, 22.1 |\nTexto de la Interpretación.\nEstados Unidos tiro con arco ha solicitado una interpretación en si se permite el\ndispositivo de amortiguación de la vibración de la pala que se muestra a\ncontinuación en la división de arco Recurvo.\nRespuesta del Comité Técnico:\nLa decisión unánime del Comité Técnico es que el dispositivo de amortiguación\nde vibración de las palas en cuestión es legal para la división Recurvo.\nAdemás, si la pregunta se presentara, el Comité Técnico cree que el dispositivo\nno proporciona ninguna ayuda adicional en la alineación de la cuerda. Esta\ndecisión sigue la línea de la interpretación del Comité técnico de fecha 23 de\nabril de 2012 acerca de la ubicación de un estabilizador en la parte superior\ninterior del cuerpo del arco (ref. 12 APR 01). La única estipulación es que la\ncuerda del arco no puede tocar el dispositivo o dispositivos de amortiguación\ncuando el arco está en reposo estático. Es decir, cuando al arco se le coloca la\ncuerda en el arco, pero no se dispara, la cuerda no debe estar en contacto con\nel dispositivo de amortiguador.\nComité Técnico WA, 27 de noviembre de 2013 aprobado por el Comité C&R,\n11 de diciembre de 2013",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-456",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1",
+        "22.1"
+      ],
+      "section_id": "rfeta-456#0000",
+      "status": "active",
+      "title": "13 DEC 01 - Amortiguador de vibraciones en palas"
+    }
+  ],
+  "sha256": "1973db3cef06ae057a2beb2d414d600f6604427f4ccc13ed75c0cbcec4086370",
+  "source_dir_id": "rfeta-ano-2013",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2013",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2013/456-amortiguador-de-vibraciones-en-palas/file",
+  "status": "active",
+  "title": "13 DEC 01 - Amortiguador de vibraciones en palas",
+  "uploaded_at": "2013-12-13",
+  "version_date": "2013-12-13"
+}

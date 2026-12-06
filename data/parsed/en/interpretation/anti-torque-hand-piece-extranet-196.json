@@ -22,8 +22,9 @@
       "page_end": 2,
       "page_start": 1,
       "referenced_articles": [
-        "11.2",
-        "22.2"
+        "Book 3, 11.2",
+        "Book 4, 22.2",
+        "11.2"
       ],
       "section_id": "extranet-196#0000",
       "status": "active",

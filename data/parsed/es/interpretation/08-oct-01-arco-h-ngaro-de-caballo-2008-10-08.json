@@ -1,0 +1,52 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-407",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 5,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2008",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: | Número: |\n| --- | --- | --- |\n| relacionados: TC C&R | Original: ARCO HUNGARO DE 08 OCT 01 Actual: 01/04/16 CABALLO |  |\n|  | Artículos concernidos en el original 7.3, 8.3, 9.3, Anexo A art.2.1.4, 11.3.3.1.1, 11.4.6.1, 11.5.5, 11.6.7, 11.10.2.1 | Artículos concernidos actuales 11.1, 22.1, 22.3, 22.4, 34.8.2 |\nTexto de la Interpretación.\nSe planteó la cuestión por una Asociación Miembro sobre la legalidad del arco\ncomúnmente conocido como \"Arco Húngaro de caballo\" (ver anexo de\nfotografías).\nRespuesta del Comité técnico:\nHay que tener en cuenta que hay diferentes estilos del arco Húngaro de caballo\nen el mercado actual. Por esta razón, todos arcos Húngaros  de caballo no\npueden considerarse iguales en la división donde se podrían encuadrar.\nLa opinión oficial del Comité técnico de FITA es que el arco Húngaro de caballo\nes legal en la división de arco Recurvo y en algunos casos en la división de arco\nInstintivo (en la disciplina 3D) y en la división de arco Desnudo.\nCon respecto a la división de arco Desnudo y arco Instintivo, algunos de los arcos\nHúngaros de caballo tienen en el lado del vientre del arco, costuras, cosidos de\ncruces y forros de cubierta de las palas del arco. Los arcos así fabricados no\nserían legales en las divisiones FITA de arco Desnudo o arco Instintivo, debido a\nlas costuras y o tejidos que podrían constituir un medio para apuntar. Sin\nembargo, otros fabricantes o modelos de tipo de arcos Húngaros de caballo no\nposeen dichas marcas o salientes y por tanto se podrían considerar legales en las\ndivisiones FITA de arco Desnudo o arco Instintivo, pues si cumplen las normas\nque rigen el arco Recurvado en esta disciplina específica.\nAdemás, hay muchos tipos de arcos del caballo que no son el estilo tradicional del\narco Magiar (Húngaro). Por ejemplo hay arcos Mongoles, Coreanos, Asirios,\nEscitas, Turcos y otros de diseño similar. Prácticamente todos cumplen con las\nespecificaciones del arco Húngaro de caballo y por lo tanto sería legales dentro\nde los parámetros anteriores.\nComité Técnico de FITA, 26 de octubre de 2007 aprobado por el Comité C&R, 28\nde octubre de 2008",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-407",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3",
+        "8.3",
+        "9.3",
+        "11.3.3.1.1",
+        "11.4.6.1",
+        "11.5.5",
+        "11.6.7",
+        "11.10.2.1",
+        "11.1",
+        "22.1",
+        "22.3",
+        "22.4",
+        "34.8.2"
+      ],
+      "section_id": "rfeta-407#0000",
+      "status": "active",
+      "title": "08 OCT 01 - Arco húngaro de caballo"
+    }
+  ],
+  "sha256": "34d5b278c63890642199fa3d26ffd773dfb1659542dc4b0ae48659b6dd192ca2",
+  "source_dir_id": "rfeta-ano-2008",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2008",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2008/407-arco-hungaro-de-caballo/file",
+  "status": "active",
+  "title": "08 OCT 01 - Arco húngaro de caballo",
+  "uploaded_at": "2008-10-08",
+  "version_date": "2008-10-08"
+}

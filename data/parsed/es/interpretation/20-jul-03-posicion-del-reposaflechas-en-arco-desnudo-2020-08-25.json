@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1081",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2020",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: 15/07/20 | POSICION DEL | 20 JUL 03 |\n| C&R CT | Actual: 18/08/20 | REPOSAFLECHAS EN ARCO DESNUDO |  |\n|  | Artículos concernidos en el original Artículos concernidos actuales 11.4.3 y 22.3.3 11.4.3 y 22.3.3 |  |  |\nTexto de la Interpretación.\nLa Asociación de Tiro con Arco de Indonesia ha preguntado si la colocación de\nun reposaflechas en el cuerpo del arco, como se muestra a continuación está\npermitida en la División de Arco Desnudo.\nEl Comité de Constitución y Reglamento (\"C&R\") considera que la cuestión se\npresenta dentro del ámbito del Comité Técnico. El comité C&R ha determinado\nque la siguiente interpretación no es contraria a las normas existentes o a las\ndecisiones del Congreso.\nRespuesta del Comité Técnico: La decisión unánime del Comité Técnico es\nque un reposaflechas puede colocarse sobre el cuerpo del arco a cualquier altura\nque el atleta desee, dentro de la ventana del arco (foto abajo). No hay reglas que\nrestrinjan las variaciones en la altura del apoyaflechas. La única restricción en la\ncolocación del apoyaflechas es la distancia hacia el punto de pivote de la\nempuñadura (es decir, la creación de una sobre-extensión - “overdraw”), y\nestablece que:\" El punto de presión puede estar situado no más retrasado de 2\ncm (dentro) desde el punto de pivote de la empuñadura”\nComité Técnico WA, 13 de julio de 2020\nAprobado por el Comité C&R  WA,  el 15 de julio de 2020",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1081",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.4.3",
+        "22.3.3"
+      ],
+      "section_id": "rfeta-1081#0000",
+      "status": "active",
+      "title": "20 JUL 03 — POSICION DEL REPOSAFLECHAS EN ARCO DESNUDO"
+    }
+  ],
+  "sha256": "587b5387dafcbf23b9793a31db23c630464c50ceb7e7dc04ed255b51e07939b8",
+  "source_dir_id": "rfeta-ano-2020",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2020",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2020/1081-20-jul-03/file",
+  "status": "active",
+  "title": "20 JUL 03 — POSICION DEL REPOSAFLECHAS EN ARCO DESNUDO",
+  "uploaded_at": "2020-08-25",
+  "version_date": "2020-08-25"
+}

@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-386",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2004",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\nComités WA\nrelacionados:\nC&R\nFechas:\nOriginal:  07/11/04\nActual: 01/04/16\nNúmero:\n04 NOV 01\nArtículos concernidos en el original\n5.3.1.2\nConcepto:\nDIANAS PARA RECORD DEL\nMUNDO DE SALA\nArtículos concernidos actuales\n5.3.1.2\nTexto de la Interpretación.\nRecord del Mundo de Sala\nSe planteó la cuestión por una asociación miembro sobre el establecimiento de un\nRécord del Mundo de Tiro en Sala: Los Récords del Mundo ¿se pueden tirar en dianas\nde 40 cm completas o en triples triangulares, o deben ser tiradas sobre dianas triples\nverticales?\nRespuesta del Comité de Constitución y Reglamentos:\nPara la Serie de Encuentros de Sala, se deben usar dianas triples de 40 cm. Las dianas\ntriples verticales son obligatorias para los Campeonatos del Mundo de Sala (ver libro 3,\nart. 8.2.1.1)\nPara cualquier otra serie, incluidos las series 25m o 18m, se puede utilizar cualquier\ndiana para Récords del Mundo\nComité de Constitución y Reglamentos, 07 de noviembre de 2004",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-386",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "5.3.1.2",
+        "Book 3, 8.2.1.1"
+      ],
+      "section_id": "rfeta-386#0000",
+      "status": "active",
+      "title": "04 NOV 01 - Dianas para record del mundo de sala"
+    }
+  ],
+  "sha256": "b33dee025f2e24af75bd4a7def5a3b52c36c11bfb820ebbba608759e4ef8cb52",
+  "source_dir_id": "rfeta-ano-2004",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2004",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2004/386-dianas-para-record-del-mundo-de-sala/file",
+  "status": "active",
+  "title": "04 NOV 01 - Dianas para record del mundo de sala",
+  "uploaded_at": "2004-11-01",
+  "version_date": "2004-11-01"
+}

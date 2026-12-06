@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-474",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TAC C&R | Fechas: Concepto: Original: 26/03/15 FLECHAS DE MAS EN TIRO Actual: 01/04/16 ALTERNO DE EQUIPOS | Número: 15 MAR 01 |\n| --- | --- | --- |\n|  | Artículos concernidos en el original Artículos concernidos 15.2.8 15.2.8 | actuales |\nTexto de la Interpretación.\nWA Américas (\"WAA\") ha solicitado una interpretación sobre si hay un\nprocedimiento permitido si un miembro del equipo dispara más flechas que las\npermitidas durante la primera mitad de una tanda en tiro alterno.\nEl libro 3, artículo 15.2.8 establece: “Si en tiro alterno, un miembro de un equipo\ntira más flechas de las requeridas antes de volver detrás de la línea de 1 metro,\nel equipo perderá la flecha de más alto valor de esa tanda”.\nWAA cita la siguiente situación, publicada en el Manual  de Jueces (noviembre\nde 2012): Si la situación se produce durante el tiro alterno y un arquero del equipo\ndispara más de una flecha en la primera fase de la rotación, el equipo recibirá\nuna tarjeta roja y perderá el tanteo más alto de esa tanda. Además se detendrá\nel encuentro después de la primera fase de esta tanda y la situación se definirá\nantes de reanudar el tiro. Si un arquero dispara más de una flecha en la segunda\nfase, la situación se definirá antes del tanteo. Se le enseñará una tarjeta roja y el\nequipo perderá el tanteo más alto de la tanda. En esta situación además el Juez\ndeberá resolver una cuestión de \"siete flechas\".\nWAA afirma que la regla no requiere que el equipo dispare tres flechas en la\nsegunda fase.\nWAA cree que una resolución más equitativa para el equipo es disparar solo dos\nflechas en la segunda mitad (el arquero que disparó dos en la primera mitad no\nva a tirar en la segunda mitad). Según WAA, el equipo tendrá 6 flechas tiradas\ncon un una flecha tirada fuera de secuencia y perderá solo el tanteo más alto.\nWAA advierte que si se sigue el procedimiento establecido en el Manual de\nJueces, el equipo tendrá dos errores: 7 flechas y una fuera de secuencia.\nWAA pide una interpretación acerca de su enfoque sugerido como apropiado.\nRespuesta del Comité de tiro sobre Diana:\nLa opinión de la Comisión de tiro sobre Diana es que se permite la solución\npropuesta de WAA.  En este caso, el atleta que disparó dos flechas en la primera\nfase puede decidir no tirar una flecha en la segunda fase de la tanda. En este\ncaso, el equipo perderá la flecha más alta puntuación de la tanda debido a un\ntiro fuera de secuencia (es decir, se descontará la flecha de más alta puntuación\nde seis flechas tiradas). Si el atleta que disparó una flecha extra en la primera\nmitad de la tanda final no tira en la segunda mitad de la tanda, habrá sólo seis\nflechas disparadas y no habrá deducción por siete flechas tiradas.\nComité WA de tiro sobre Diana, 09 de marzo de 2015 aprobado por el Comité\nC&R, 26 de marzo de 2015.",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-474",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "15.2.8",
+        "Book 3, 15.2.8"
+      ],
+      "section_id": "rfeta-474#0000",
+      "status": "active",
+      "title": "15 MAR 01 - Flechas de mas en tiro alterno de equipos"
+    }
+  ],
+  "sha256": "5305f33fd73945ee4b697e4d392be0ff9e637c0a8f45236d91678674c3ddbb94",
+  "source_dir_id": "rfeta-ano-2015",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2015",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2015/474-flechas-de-mas-en-tiro-alterno-de-equipos/file",
+  "status": "active",
+  "title": "15 MAR 01 - Flechas de mas en tiro alterno de equipos",
+  "uploaded_at": "2015-03-15",
+  "version_date": "2015-03-15"
+}

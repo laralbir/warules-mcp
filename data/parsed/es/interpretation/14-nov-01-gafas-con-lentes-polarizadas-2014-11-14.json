@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-471",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2014",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: TC C&R | Original: 20/11/14 Actual: 01/04/16 | GAFAS CON LENTES POLARIZADAS |  | 14 NOV 01 |\n|  | Artículos concernidos en el original 11.1.9.3, 22.1.9.2, 22.3.9.2, 22.4.8.2, 22.5.8.2, |  | Artículos concernidos actuales 11.1.9.3, 22.1.9.2, 22.3.9.2, 22.4.8.2, 22.5.8.2, |  |\nLa Federación francesa de tiro con arco ha solicitado una interpretación sobre si\nse permite el uso de gafas de sol que contienen lentes polarizadas para todo tipo\nde tiro con arco.\nRespuesta del Comité Técnico:\nLa decisión unánime del Comité Técnico es que el uso de gafas de sol  con lentes\npolarizadas es legal para todo tipo de tiro con arco.\nLas normas prohíben un sistema de referencias traseras para apuntar (por\nejemplo, algo que podría ser similar a un alza, como un micro agujero/s en la\nlente, líneas verticales o marcas para ayudar en la alineación de la cuerda, etc.).\nLos atletas que tienen mala vista pueden usar lentes correctivas y otros, que\ntienen los ojos sensibles, necesitan protección del sol. Hay lentes polarizadas,\ntratamientos antirreflejo, lentes de transición y más. Todas estas aplicaciones\nestán diseñadas para corregir o ayudar a la visión, pero no producen puntos de\nreferencia que actuarían como un alza para el arco, por lo tanto, están permitidas\nbajo las reglas.\nComité Técnico WA, 19 de noviembre de 2014 aprobado por el Comité C&R, 20\nde noviembre de 2014",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-471",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.9.3",
+        "22.1.9.2",
+        "22.3.9.2",
+        "22.4.8.2",
+        "22.5.8.2"
+      ],
+      "section_id": "rfeta-471#0000",
+      "status": "active",
+      "title": "14 NOV 01 - Gafas con lentes polarizadas"
+    }
+  ],
+  "sha256": "4b65d10fbb40c4741c43c4dc1f116f07b3a7830ddd29548af7191841a72ecfa6",
+  "source_dir_id": "rfeta-ano-2014",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2014",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2014/471-gafas-con-lentes-polarizadas/file",
+  "status": "active",
+  "title": "14 NOV 01 - Gafas con lentes polarizadas",
+  "uploaded_at": "2014-11-14",
+  "version_date": "2014-11-14"
+}

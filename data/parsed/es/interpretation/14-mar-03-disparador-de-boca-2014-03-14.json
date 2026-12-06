@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-460",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2014",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: | Número: |\n| --- | --- | --- |\n| relacionados: TC | Original: 29/03/14 DISPARADOR DE BOCA Actual: 01/04/16 | 14 MAR 03 |\n| PAC C&R | Artículos concernidos en el original Artículos concernidos 21.6.7 21.6.7 | actuales |\nTexto de la Interpretación.\nEl Comité de Arco Adaptado ha solicitado una interpretación sobre un disparador\nde boca, que está permanentemente atado a la cuerda y fabricado de cualquier\nmaterial, diseño y longitud sin desbloqueo electrónico, eléctrico o mecánico.\nDebajo está un diagrama de un tipo de disparador de boca.\nRespuesta del Comité técnico:\nLa decisión del Comité Técnico es que el uso de un disparador de boca, que se\ndescribe anteriormente y no tiene ninguna pieza mecánica rugosa, es similar a\nuna dactilera para un atleta no Adaptado y, por consiguiente, no es una \"ayuda\nde la suelta\" cuando lo utiliza un atleta Adaptado.\nComité Técnico WA, 29 de marzo de 2014 aprobado por el Comité C&R, 29 de\nmarzo de 2014\nLocalización del dispositivo\nAprox. 1.5”\n(38 mm)\nPunto de enfleche\nen la cuerda",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-460",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "21.6.7",
+        "1.5"
+      ],
+      "section_id": "rfeta-460#0000",
+      "status": "active",
+      "title": "14 MAR 03 - Disparador de boca"
+    }
+  ],
+  "sha256": "53d3ac62f5ad1f8eeeb1bf6cb77292289c5688a0f1ca18f9c0f4cb174e60bad5",
+  "source_dir_id": "rfeta-ano-2014",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2014",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2014/460-disparador-de-boca/file",
+  "status": "active",
+  "title": "14 MAR 03 - Disparador de boca",
+  "uploaded_at": "2014-03-14",
+  "version_date": "2014-03-14"
+}

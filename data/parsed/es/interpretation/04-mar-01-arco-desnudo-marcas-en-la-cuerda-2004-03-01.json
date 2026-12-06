@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-383",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2004",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también\nrelacionado.\n| Comités WA | Fechas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: | Original: 01/03/04 | ARCO DESNUDO. MARCAS EN LA |  |  |\n| Comité Técnico | Actual: 01/04/16 | CUERDA |  | 04 MAR 01 |\n| Comité C&R | Artículos relacionados | en el original | Artículos relacionados actuales |  |\n|  | 9.3.2.3 |  | 22.3.2.1 |  |\nTexto de la Interpretación.\nSe formuló una pregunta técnica, refiriéndose al libro 4, Art.9.3.2.3, con respecto al entorchado\nde la cuerda de un arco desnudo, que dice en este artículo \"... debe de ningún modo ayudar a\napuntar a través de una mirilla, marca o cualquier otro medio.\" Sin embargo, hay un material en\nel mercado que proporciona unas manchas blancas, que girando la cuerda, podría dar un\nrelativo patrón simétrico. Dicho material fue mencionado por ejemplo, como BCY #62:\nRespuesta del Comité técnico\n(comprobado por el Comité C & R como no contrario a las normas vigentes o las decisiones del\nCongreso)\n“Es la opinión mayoritaria del Comité técnico de FITA que el entorchado en cuestión es legal\npara la división de arco desnudo de FITA. No podemos ver que este tipo de entorchado presente\nalguna ventaja para arqueros en esta división respecto a la capacidad de determinar marcas de\ndistancia o cualquier ayuda en con el hecho de apuntar.",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-383",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.3.2.3",
+        "22.3.2.1",
+        "Book 4, 9.3.2.3"
+      ],
+      "section_id": "rfeta-383#0000",
+      "status": "active",
+      "title": "04 MAR 01 - Arco desnudo: marcas en la cuerda"
+    }
+  ],
+  "sha256": "267c2dc09a888de697ca2c1803e4eacf64643a5ca5e60c1704cec2a65c3b044b",
+  "source_dir_id": "rfeta-ano-2004",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2004",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2004/383-arco-desnudo-marcas-en-la-cuerda/file",
+  "status": "active",
+  "title": "04 MAR 01 - Arco desnudo: marcas en la cuerda",
+  "uploaded_at": "2004-03-01",
+  "version_date": "2004-03-01"
+}

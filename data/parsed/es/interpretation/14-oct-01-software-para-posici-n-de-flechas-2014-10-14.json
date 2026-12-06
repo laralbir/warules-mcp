@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-469",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2014",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC C&R | Fechas: Concepto: Original: 26/10/14 SOFTWARE PARA POSICION Actual: 01/04/16 DE FLECHAS | Número: 14 OCT 01 |\n| --- | --- | --- |\n|  | Artículos concernidos en el original Artículos concernidos 3.1 3.2 3.1 3.2 | actuales |\nTexto de la Interpretación.\nLa Asociación de tiro con arco de los Países Bajos ha pedido una interpretación\nsobre si se permite el uso de dispositivos portátiles como smartphones y tablets\ncon el software para ayudar a identificar las tendencias de agrupación de flechas\ny calcular los cambios de ajustes del visor durante competiciones de tiro con arco\nsobre Diana en los siguientes escenarios:\n1) El atleta utiliza software que se ejecuta en un dispositivo móvil (smartphone\no tablet), llevado por el atleta a las dianas cuando va para tantear y retirar las\nflechas. Al retirar las flechas de la diana, se introducen las posiciones de las\nflechas en el dispositivo. El software es capaz de calcular el ajuste de la mira\nque el atleta puede aplicar al regresar tras la línea de espera.\n2) El atleta utiliza software que se ejecuta en un dispositivo móvil (smartphone\no tablet), que está conectado al telescopio en la línea de tiro. Durante el tiro,\nel atleta identifica la posición de la flecha en la diana a través del telescopio\ny la introduce en el dispositivo. El software es capaz de calcular el ajuste de\nla mira que el atleta puede aplicarse en la línea de tiro.\nRespuesta del Comité Técnico:\nLa decisión mayoritaria del Comité técnico es que se introduzcan las siguientes\nrestricciones en el uso de software específico de tiro con arco para el procesado\nde los impactos de flechas y para calcular el ajuste del visor del arco basado en\nla posición de los impactos de las flechas en la diana.\nEs legal el uso de software que permite al atleta simplemente determinar\nimpactos de flecha en la diana como uno haría en dianas de papel impreso\nutilizadas para el mismo propósito. Sin embargo, no puede utilizarse ningún\nsoftware que ayude en el ajuste del visor del arco en cualquier lugar del campo\nde tiro con arco (que incluye cualquier espacio delante o detrás de la línea de\ntiro hasta la zona de espectadores). Este tipo de software se considera una\nextensión del equipo de tiro y representa el uso de dispositivos eléctricos o\nelectrónicos. Por lo tanto, no está permitido como actualmente se observa en las\nreglas.\nComité Técnico WA, 21 de octubre de 2014 aprobado por el Comité C&R, 26 de\noctubre de 2014",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-469",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "3.1",
+        "3.2"
+      ],
+      "section_id": "rfeta-469#0000",
+      "status": "active",
+      "title": "14 OCT 01 - Software para posición de flechas"
+    }
+  ],
+  "sha256": "5581ae5a925bc3d812da90f5852906031908adc077bfe02b131faea38793b2b8",
+  "source_dir_id": "rfeta-ano-2014",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2014",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2014/469-software-para-posicion-de-flechas/file",
+  "status": "active",
+  "title": "14 OCT 01 - Software para posición de flechas",
+  "uploaded_at": "2014-10-14",
+  "version_date": "2014-10-14"
+}

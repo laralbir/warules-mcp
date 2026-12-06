@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1080",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2020",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original:29/07/20 Actual: 18/08/20 | JUECES Y TARJETA AMARILLA | 20 JUL 02 |\n| C&R CT | Artículos concernidos en el original Artículos concernidos actuales 15.2.3 y 15.3.2 15.2.3 y 15.3.2 |  |  |\nTexto de la Interpretación.\nEl Comité de Jueces WA ha hecho la siguiente pregunta: Supongamos que un\natleta en la competición de equipos cruza la línea de 1 metro prematuramente y\nel Juez levanta una tarjeta amarilla; sin embargo, el atleta no retrocede tras la\nlínea de 1 metro. El atleta entonces dispara su flecha después de la expiración\ndel tiempo. ¿Se aplica una penalización por cada infracción?\nEl Comité de Constitución y Reglamento (\"C&R\") considera que la cuestión se\npresenta dentro del ámbito del Comité de Tiro sobre Diana. El Comité C&R ha\ndeterminado que la siguiente interpretación no es contraria a las normas\nexistentes o a las decisiones del Congreso.\nRespuesta del Comité de Tiro sobre Diana: Es la decisión del Comité de Tiro\nsobre Diana que se evalúen dos sanciones porque son dos violaciones muy\ndistintas.\nComité WA de Tiro sobre Diana, 17 de julio de 2020\nAprobado por el Comité C&R  WA, el 29 de julio de 2020",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1080",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "15.2.3",
+        "15.3.2"
+      ],
+      "section_id": "rfeta-1080#0000",
+      "status": "active",
+      "title": "20 JUL 02 — JUECES Y TARJETA AMARILLA"
+    }
+  ],
+  "sha256": "2dd100a55f911a3f1b3d46557e854a1c6ae8aa3ec1b5d2720cad8380a93f4f2f",
+  "source_dir_id": "rfeta-ano-2020",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2020",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2020/1080-20-jul-02/file",
+  "status": "active",
+  "title": "20 JUL 02 — JUECES Y TARJETA AMARILLA",
+  "uploaded_at": "2020-08-25",
+  "version_date": "2020-08-25"
+}

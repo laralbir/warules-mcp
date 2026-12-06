@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1083",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2020",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: |  | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original:27/07/20 ARQUERO W1 EN EQUIPOS |  | 20 JUL 05 |\n| C&R | Actual: 18/08/20 DE ARCO COMPUESTO |  |  |\n| CPA CT | Artículos concernidos en el original 21.7.4 | Artículos concernidos 21.7.4 | actuales |\nTexto de la Interpretación.\nEl Comité de Jueces WA ha hecho la siguiente pregunta: ¿Puede un atleta que\nha tirado su serie de Calificación en la categoría W1 competir en la prueba open\nde equipos de Arco Compuesto en el mismo torneo? Si es así, ¿contarían los\nvalores de puntuación de las flechas de 1 a 4 obtenidos en la serie de calificación\npara clasificar al equipo al final de la misma?\nEl Comité de Constitución y Reglamento (\"C&R\") considera que la pregunta\npresentada está comprendida en el ámbito del Comité de tiro Adaptado, en\nconsulta con el comité de tiro sobre Diana. El comité C&R ha determinado que\nla siguiente interpretación no es contraria a las normas existentes o a las\ndecisiones del Congreso.\nRespuesta del Comité de tiro Adaptado:\n. A un atleta que ha tirado su serie de Calificación en la categoría W1 se le puede\npermitir competir en la prueba open de equipos de Arco Compuesto en el mismo\ntorneo, si su serie de Calificación fue al mismo tiempo y en el mismo campo\n(para las mismas condiciones) que la ronda de Calificación de Arco Compuesto.\n- El atleta debe usar el mismo equipo utilizado en la categoría W1 (sin\nactualización a Arco Compuesto)\n- Las flechas de valores de 1 a 4 en la ronda de clasificación contarán para la\nclasificación del equipo al final de la serie de Calificación.\nDespués de analizar los resultados en el Campeonato Mundial de 2019, la\ndiferencia con o sin la zona 1-4 no es significativa. No es necesario eliminar\nestas puntuaciones para establecer los enfrentamientos de los equipos. El nivel\nde rendimiento muestra que no hay ninguna ventaja en tener un W1 que tenga\nflechas puntuadas en la zona 1-4 en los equipos en lugar de un arquero de Arco\nCompuesto, tanto para equipos masculinos como femeninos.\nComité WA de Tiro con Arco Adaptado, 23 de julio de 2020\nAprobado por el Comité C&R  WA, el 27 de julio de 2020",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1083",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "21.7.4"
+      ],
+      "section_id": "rfeta-1083#0000",
+      "status": "active",
+      "title": "20 JUL 05 — ARQUERO W1 EN EQUIPOS DE ARCO COMPUESTO"
+    }
+  ],
+  "sha256": "6229c814a52a3bd3d077acd722534d9f2c6567974d732e1f3643ad6e07150a09",
+  "source_dir_id": "rfeta-ano-2020",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2020",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2020/1083-20-jul-05/file",
+  "status": "active",
+  "title": "20 JUL 05 — ARQUERO W1 EN EQUIPOS DE ARCO COMPUESTO",
+  "uploaded_at": "2020-08-25",
+  "version_date": "2020-08-25"
+}

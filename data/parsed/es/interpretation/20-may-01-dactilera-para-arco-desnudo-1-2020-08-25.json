@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1077",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2020",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: Número: |\n| --- | --- | --- |\n| relacionados: | Original: 23/205/20 | DACTILERA PARA ARCO 20 MAY 01 |\n| C&R | Actual: 18/08/20 | DESNUDO -1 |\n| CT | Artículos concernidos en el original Artículos concernidos actuales |  |\n|  | 11.4.8.1 y 22.3.8.1 | 11.4.8.1 y 22.3.8.1 |\nTexto de la Interpretación.\nLa Federación Alemana de Tiro con Arco ha solicitado una interpretación sobre si\nla dactilera que se muestra a continuación es legal para la División de Arco\nDesnudo.\nEl Comité de Constitución y Reglamento (\"C&R\") considera que la cuestión se\npresenta dentro del ámbito del Comité Técnico. C&R ha determinado que la\nsiguiente interpretación no es contraria a las normas existentes o a las decisiones\ndel Congreso.\nRespuesta del Comité Técnico: La decisión mayoritaria del Comité Técnico es\nque la dactilera que se muestra a continuación es legal en la división de Arco\nDesnudo de WA. No hay nada en la regla actual (artículo 11.4.8.1 y artículo\n22.3.8.1) que indique que las marcas deben tener un espaciado uniforme.\n11.4.8.1 y 22.3.8.1:\nSe puede utilizar un separador de dedos para evitar el pinzado de la flecha. Se puede utilizar\nuna plataforma de anclaje o dispositivo similar sujeto a la protección de dedos con el\npropósito de anclar. El cosido o pespunte de la dactilera debe ser uniforme en tamaño y\ncolor. Se pueden añadir directamente marcas y líneas a la dactilera, o en una tira situada\nen la cara de la dactilera. Estas marcas deben ser uniformes en tamaño, forma y color. No\nse permiten anotaciones adicionales. En la mano del arco se puede utilizar un guante\nordinario, mitón o similar, pero no puede estar fijado a la empuñadura.\nComentario del Comité C&R: La Federación Alemana de Tiro con Arco señaló\nque el Comité Técnico hizo una declaración en una interpretación de fecha 5 de\njulio de 2017 que podía entenderse en el sentido de que exigía que el espaciado\nentre las líneas/marcas fuera uniforme. Sin embargo, esta no era la intención del\nComité Técnico. En esa interpretación, el Comité Técnico sólo determinó que una\ndactilera que tenía varias líneas de dos longitudes diferentes es legal.\nComité Técnico WA, 26 de marzo de 2020.\nAprobado por el Comité C&R  WA, 23 de mayo de 2020",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1077",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.4.8.1",
+        "22.3.8.1"
+      ],
+      "section_id": "rfeta-1077#0000",
+      "status": "active",
+      "title": "20 MAY 01 — DACTILERA PARA ARCO DESNUDO -1"
+    }
+  ],
+  "sha256": "f0886eab50eb41c118544b0d14dc9340a8a431a76e2a4a68efd5f7594ac36476",
+  "source_dir_id": "rfeta-ano-2020",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2020",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2020/1077-20-may-01/file",
+  "status": "active",
+  "title": "20 MAY 01 — DACTILERA PARA ARCO DESNUDO -1",
+  "uploaded_at": "2020-08-25",
+  "version_date": "2020-08-25"
+}

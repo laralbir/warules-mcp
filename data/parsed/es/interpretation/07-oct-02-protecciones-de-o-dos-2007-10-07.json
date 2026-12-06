@@ -1,0 +1,44 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-403",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2007",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Original: 22/10/07 Actual: 01/04/16 | Concepto: Número: PROTECCIONES DE OIDOS 07 OCT 02 |  |\n| --- | --- | --- | --- |\n| C&R | Artículos concernidos en el original 7.3, 8.3, 9.3 |  | Artículos concernidos actuales 11.3.2, 22.7.2 |\nTexto de la Interpretación.\nSe preguntó por una Asociación Miembro si los atletas pueden usar\ndispositivos de reducción de ruido en la línea de tiro para minimizar los sonidos\nexternos (dispositivos no electrónicos, como auriculares de reducción de ruido\ntapones u orejeras).\nRespuesta del Comité técnico de FITA:\n1) Aclarar declaración sobre protección de los oídos y dispositivos de\nreducción de decibelios:\nEl Comité técnico ha determinado que los dispositivos de protección\nauditiva respecto a reducción y/o eliminación del sonido no son legales para\ncualquier competición FITA (ver interpretación oficial más abajo).\nSin embargo, hay casos concretos donde la protección de oídos es\nnecesaria en casos de extremo frío o de requerimientos médicos. Prendas\ncomo gorros con orejeras, bandas anchas para la cabeza y ropa de abrigo\nsimilar utilizada en climas fríos y/o algodón en el oído para seguir\nmedicación son legales. Elementos como una bufanda, gorro, bandas\nanchas para la cabeza o algodón no constituyen un dispositivo para reducir\no eliminar el sonido. La regla fue hecha específicamente contra cualquier\ndispositivo utilizado para la reducción de sonido, tales como los utilizados\nen los deportes de armas de fuego o en uso industrial. Cualquier dispositivo\nfabricado especialmente para reducir los niveles de decibelios para\nprotección auditiva o reducir el sonido no es legal debido al peligro de no\nescuchar posibles señales de emergencia en el campo de tiro, así como\notras razones señaladas en la interpretación oficial.\n2) Tema tapones de oídos, orejeras, protección auditiva, dispositivos de\nreducción de decibelios, etc…\nEs la opinión mayoritaria del Comité Técnico de FITA que cualquier tipo de\nprotectores auditivos o dispositivos que reduzcan los niveles de decibelios\naudibles para arqueros durante la competición no son legales en cualquier\ndisciplina FITA.\nNuestra preocupación principal es por el tema de seguridad. Los\ndispositivos modernos de protección auditiva o dispositivos de para los\noídos y dispositivos de reducción de decibelios son en muchos casos tan\neficientes que señales audibles del director de tiro podrían pasar\ncompletamente inadvertidas. En este caso, se crea un riesgo si surgiera\ncualquier situación de emergencia en el campo de competición.\nEn segundo lugar, los dispositivos para reducir/eliminar  sonidos externos\npueden albergar fácilmente micro-transmisores que serían prácticamente\nindetectables para los jueces y por lo tanto proporcionarían una ventaja\ninjusta al competidor que los utilizara.\nEn tercer lugar, estas restricciones de equipo existen para todas las\ndivisiones y así están previstas con el fin de limitar las ayudas al arquero.\nPermitir cualquier dispositivo que puede reducir un estímulo específico que\npermita un mayor nivel de concentración por medios artificiales es, en\nnuestra opinión fuera del espíritu de las reglas de nuestra organización.\nAdemás, y como se señaló anteriormente, la reducción o eliminación de\nsonido es un riesgo de seguridad y por lo tanto un peligro para el bienestar\nde los atletas que compiten en una prueba.\nComité Técnico de FITA, 22 de octubre de 2007, aprobado por el Comité\nC&R, 22 de octubre de 2007",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-403",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 2,
+      "page_start": 1,
+      "referenced_articles": [
+        "7.3",
+        "8.3",
+        "9.3",
+        "11.3.2",
+        "22.7.2"
+      ],
+      "section_id": "rfeta-403#0000",
+      "status": "active",
+      "title": "07 OCT 02 - Protecciones de oídos"
+    }
+  ],
+  "sha256": "333b5cca7632d84b74ea2130fb791a91885813fc82f350bfe42a26882fbcf583",
+  "source_dir_id": "rfeta-ano-2007",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2007",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2007/403-protecciones-de-oidos/file",
+  "status": "active",
+  "title": "07 OCT 02 - Protecciones de oídos",
+  "uploaded_at": "2007-10-07",
+  "version_date": "2007-10-07"
+}

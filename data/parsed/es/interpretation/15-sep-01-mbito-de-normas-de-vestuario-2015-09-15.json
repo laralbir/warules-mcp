@@ -1,0 +1,38 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-484",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: |  | Número: |\n| --- | --- | --- | --- |\n| relacionados: | Original: 10/09/15 AMBITO DE NORMAS DE |  | 15 SEP 01 |\n| C&R | Actual: 01/04/16 VESTURIO |  |  |\n|  | Artículos concernidos en el original 20 | Artículos concernidos 20 | actuales |\nTexto de la Interpretación.\nWA Noruega ha pedido una interpretación en cuanto al ámbito de aplicación de\nlas reglas de vestuario establecidas en el libro 3, artículo 20.\nRespuesta del Comité C&R:\nLa opinión del Comité C&R es que las reglas de vestuario que figuran en ido\nfiguran en el libro 3, artículo 20, se aplican en los siguientes eventos:\n- Competición para títulos Mundiales y Continentales;\n- Competiciones para títulos Olímpicos y Paralímpicos (que pueden ser más\nrestrictivas que las normas de vestuario de WA)\n- Competiciones de Copas del Mundo de Aire Libre\n- Competiciones para Ranking del Mundo de Aire Libre; y\n- Pruebas de tiro con arco de Organización de Grandes Eventos;\n“Organización de Grandes Eventos” significa cualquier organización\ninternacional multideportiva que actúa como el órgano de gobierno para\ncualquier evento continental, regional o internacional;\nA remarcar que tales normas de vestuario no se aplican en (i) pruebas que se\norganizan en las Asociaciones Miembro o en nivel inferior, en cuyo caso se\naplicarán las reglas de la Asociación Miembro, o (ii) pruebas de la Copa del\nMundo de Sala, salvo lo que el Comité Ejecutivo de WA determine en su caso.\nComité C&R, 10 de septiembre de 2015",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-484",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [],
+      "section_id": "rfeta-484#0000",
+      "status": "active",
+      "title": "15 SEP 01 - Ámbito de normas de vestuario"
+    }
+  ],
+  "sha256": "e08236669fc13ac560ef71f908d64ede85979baba66a5748bca0c77db0b9187f",
+  "source_dir_id": "rfeta-ano-2015",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2015",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2015/484-ambito-de-normas-de-vestuario/file",
+  "status": "active",
+  "title": "15 SEP 01 - Ámbito de normas de vestuario",
+  "uploaded_at": "2015-09-15",
+  "version_date": "2015-09-15"
+}

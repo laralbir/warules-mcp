@@ -1,0 +1,43 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-473",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2015",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: | Número: |\n| --- | --- | --- | --- |\n| relacionados: TC | Original: 10/01/15 Actual: 01/04/16 | PESOS EN ARCO DESNUDO | 15 JAN 01 |\n| FC C&R | Artículos concernidos en el original Artículos concernidos actuales 22.3.6 22.3.6 |  |  |\nTexto de la Interpretación.\nLa Federación Italiana de tiro con arco ha solicitado una interpretación sobre si\nse permite el cuerpo de arco que se muestra a continuación en la división de\narco Desnudo para tiro de Campo y 3D.\nRespuesta del Comité Técnico:\nLa decisión mayoritaria del Comité Técnico es que el cuerpo de arco de la foto\nno es legal bajo las normas actuales para la división de arco Desnudo. Este\nsistema permite absorción de impactos y peso instalado por encima de la\nempuñadura, contraviniendo el artículo 22.3.6.2. Por definición, el inserto es un\npeso. Un peso puede ser sólido o líquido y este sistema proporciona acceso a\nese material. El diseño del cuerpo del arco también contraviene el artículo 22.3.1\n“libre de protuberancias, marcas, defectos o partes laminadas que puedan ser\nutilizadas para apuntar (dentro de la zona de la ventana del arco). Tenga en\ncuenta el inserto de carbono laminado y sistema de fijación de tornillos dentro de\nla ventana de del visor. Además, según el artículo 22.3.6.1, este sistema no es\nun \"torque compensador de vuelo\". Un torque compensador de vuelo es un\nmecanismo específicamente diseñado para ser utilizado conjuntamente con un\nestabilizador, no un sistema de absorción de impactos deliberada o\nexclusivamente diseñado para ese propósito solamente.\nComité Técnico WA, 09 de enero de 2015 aprobado por el Comité C&R, 10 de\nenero de 2015",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-473",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.3.6",
+        "22.3.6.2",
+        "22.3.1",
+        "22.3.6.1"
+      ],
+      "section_id": "rfeta-473#0000",
+      "status": "active",
+      "title": "15 JAN 01 - Pesos en arco desnudo"
+    }
+  ],
+  "sha256": "6e4c50821076c0c49347c8614ba141e142bbac98783a248d1942f011a975d1c6",
+  "source_dir_id": "rfeta-ano-2015",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2015",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2015/473-pesos-en-arco-desnudo-1/file",
+  "status": "active",
+  "title": "15 JAN 01 - Pesos en arco desnudo",
+  "uploaded_at": "2015-01-15",
+  "version_date": "2015-01-15"
+}

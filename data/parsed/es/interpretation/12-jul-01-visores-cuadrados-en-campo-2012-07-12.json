@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-437",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 2,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2012",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "INTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC FC | Fechas: Concepto: Número: Original: 15/07/12 VISORES CUADRADOS EN 12 JUL 01 Actual: 01/04/16 CAMPO |\n| --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos actuales 22.1.5.4 22.2.3.4 22.1.5.4 22.2.3.4 |\nTexto de la Interpretación.\nPor la Asociación de tiro con Arco de los Países Bajos fue planteada un\ncuestión sobre si es legal que se utilice en la competición de tiro de\nCampo, en recorridos de distancias desconocidas los visores\ncuadrados indicados en las fotos.\nRespuesta de la Comisión técnica:\nLa opinión mayoritaria del Comité técnico es que los visores cuadrados\nson legales para las divisiones de Compuesto y Recurvo en\ncompeticiones de tiro con arco de Campo, en recorridos de distancias\nconocidas y desconocidas. Ha habido amplia precedencia de tipos de\nvisores similares en anteriores concursos de campo. No vemos ninguna\nrazón para que los ejemplos mostrados no puedan ser legales.\nComité Técnico WA, 13 de julio de 2012 aprobado por el Comité C&R,\n15 de julio de 2012",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-437",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.1.5.4",
+        "22.2.3.4"
+      ],
+      "section_id": "rfeta-437#0000",
+      "status": "active",
+      "title": "12 JUL 01 - Visores cuadrados en campo"
+    }
+  ],
+  "sha256": "d6bf548ab9f14febace19e71412e9f7773e1af6a08105475cd739fc1ea3e730f",
+  "source_dir_id": "rfeta-ano-2012",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2012",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2012/437-visores-cudrados-en-campo/file",
+  "status": "active",
+  "title": "12 JUL 01 - Visores cuadrados en campo",
+  "uploaded_at": "2012-07-12",
+  "version_date": "2012-07-12"
+}

@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-418",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2009",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: TC | Fechas: Concepto: Original: 12/10/09 PESO EN ARCO DESNUDO Actual: 01/04/16 | Número: 09 OCT 02 |\n| --- | --- | --- |\n| C&R | Artículos concernidos en el original Artículos concernidos 9.3.6.2.2 22.3.6.2 | actuales |\nTexto de la Interpretación.\nTiro con arco Australia Inc. solicitó una interpretación sobre si el peso adicional,\ncomo se muestra en la siguiente imagen es legal o no.\nRespuesta del Comité técnico: el Comité técnico es unánime en concluir que se\nconsidera legal el sistema del accesorio de peso que se muestra en la foto\nadjunta. Sin embargo, debido a la naturaleza de cómo los pesos se unen a los\narcos en la división de arco Desnudo, cada nuevo sistema debe ser revisado\ncaso por caso.\nMotivo: El sistema queda en el límite entre lo legal y lo ilegal, debido al sistema\nde fijación. El peso no es conectado directamente a la columna como especifica\nel artículo 9.3.6.2.2, sino más bien a través de dos cáncamos unidos al arco en\nlos insertos existentes para estabilizador. Sin embargo, debido al método de\nfijación y a la poca longitud de los cáncamos de conexión, el diseño se considera\nun peso en lugar de un estabilizador y no viola la intención de la regla.\nComité Técnico de FITA, 06 de octubre de 2009 aprobado por el Comité C&R,\n12 de octubre de 2009",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-418",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "9.3.6.2.2",
+        "22.3.6.2"
+      ],
+      "section_id": "rfeta-418#0000",
+      "status": "active",
+      "title": "09 OCT 02: Arco desnudo: pesos en el arco — PESO EN ARCO DESNUDO"
+    }
+  ],
+  "sha256": "e95992da7149617eab5557e1aad9a3ad628ffc01977eb47478797a249ebe2ee7",
+  "source_dir_id": "rfeta-ano-2009",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2009",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2009/418-peso-en-arco-desnudo/file",
+  "status": "active",
+  "title": "09 OCT 02: Arco desnudo: pesos en el arco — PESO EN ARCO DESNUDO",
+  "uploaded_at": "2009-10-09",
+  "version_date": "2009-10-09"
+}

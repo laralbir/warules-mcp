@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-917",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2018",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: Número: |\n| --- | --- | --- |\n| relacionados: | Original: 08/12/18 Actual: 20/05/19 | PUNTO DE ENFLECHE 18 DEC 01 |\n| C&R TC | Artículos concernidos en el original Artículos concernidos actuales 11.1.2.1, 22.1.2.1 11.1.2.1 22.1.2.1 |  |\nTexto de la Interpretación.\nLa Federación de Tiro con Arco de Gran Bretaña ha pedido una interpretación\nen cuanto a si el punto de enfleche y el localizador de enfleche como se muestra\nen la fotografía abajo son permitidos en la división de arco Recurvo.\nEl Comité de Constitución y Reglas WA (\"C & R\") encuentra la pregunta\npresentada dentro de los términos de referencia del Comité Técnico. C & R ha\ndeterminado que la siguiente interpretación no es contraria a las normas vigentes\no las decisiones del Congreso.\nRespuesta del Comité Técnico: La decisión de la mayoría del Comité Técnico\nes que el punto de enfleche en forma de disco que se muestra a continuación es\nlegal para el uso en todas las divisiones WA. No existen restricciones en cuanto\nal diámetro de un punto de enfleche o de que puede ser hecho de múltiples\ncomponentes o capas.\nComité Técnico WA, 11 de noviembre de 2018. Aprobado por el Comité C&R\nWA, 08 de diciembre de 2018",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-917",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.1.2.1",
+        "22.1.2.1"
+      ],
+      "section_id": "rfeta-917#0000",
+      "status": "active",
+      "title": "18 DEC 01 — PUNTO DE ENFLECHE"
+    }
+  ],
+  "sha256": "d30203e21a44f95b2a3ec98e822f4fbb88aeb250e4fa494d8ed926e881cfa887",
+  "source_dir_id": "rfeta-ano-2018",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2018",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2018/917-18-dec-01/file",
+  "status": "active",
+  "title": "18 DEC 01 — PUNTO DE ENFLECHE",
+  "uploaded_at": "2019-12-17",
+  "version_date": "2019-12-17"
+}

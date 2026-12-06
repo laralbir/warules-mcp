@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-452",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2013",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: |  | Número: |\n| --- | --- | --- | --- |\n| relacionados: TC FC | Original: 18/08/13 APOYAFLECHAS PARA ARCO Actual: 01/04/16 INSTINTIVO |  | 13 AUG 03 |\n| C&R | Artículos concernidos en el original 22.4.3.1 | Artículos concernidos 22.4.3.1 | actuales |\nTexto de la Interpretación.\nTiro con arco Austria solicitó una interpretación sobre si se permite el\napoyaflechas que se muestra a continuación en la división de arco instintivo.\nRespuesta del Comité técnico:\nLa decisión mayoritaria del Comité Técnico WA es que el apoyaflechas que se\nmuestra a continuación no es legal en la división de arco Instintivo. El\napoyaflechas en cuestión contraviene el artículo 22.4.3.1. El apoyaflechas no es\nun apoyaflechas simple de plástico \"estándar industrial\" pegado y no cumple con\nel material colocado en la plataforma del arco. El apoyaflechas constituye un\napoyo de dos partes que también puede ayudar en apuntar y en la holgura para\nla flecha a través del espacio entre los dos componentes del apoyo.\nComité Técnico WA, 16 de agosto de 2013 aprobado por el Comité C&R, 18 de\nagosto de 2013",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-452",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.4.3.1"
+      ],
+      "section_id": "rfeta-452#0000",
+      "status": "active",
+      "title": "13 AUG 03 - Reposaflechas para arco instintivo"
+    }
+  ],
+  "sha256": "3c6a3c27853cc05a041e4816a446eddff51c41f33279d1fe4ed2ea0b6c5cda18",
+  "source_dir_id": "rfeta-ano-2013",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2013",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2013/452-apoyaflechas-para-arco-instintivo/file",
+  "status": "active",
+  "title": "13 AUG 03 - Reposaflechas para arco instintivo",
+  "uploaded_at": "2013-08-13",
+  "version_date": "2013-08-13"
+}

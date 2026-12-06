@@ -1,0 +1,40 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-915",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2017",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: | Concepto: |  | Número: |\n| --- | --- | --- | --- | --- |\n| relacionados: | Original: 22/07/2017 | DACTILERA CON ESCALA |  | 17JUL01 |\n|  | Actual: 19/09/2017 |  |  |  |\n| C&R TC F&3D | Artículos concernidos en el original 22.3.8.1 |  | Artículos concernidos 22.3.8.1 | actuales |\nTexto de la Interpretación.\nLa Federación de Tiro con Arco USA planteó la cuestión sobre si es legal el uso,\nen la división Barebow, de la dactilera que se muestra abajo.\nEl Comité C&R encuentra la pregunta presentada dentro de los términos de\nreferencia del Comité Técnico, previa consulta con el Comité de tiro de Campo y\n3D.\nEl Comité C&R ha determinado que la siguiente interpretación del Comité\nTécnico no es contraria a las normas vigentes o las decisiones del Congreso.\nRespuesta del Comité Técnico:\nLa decisión mayoritaria del Comité Técnico es que la dactilera que se muestra a\ncontinuación es legal para su uso en la división Barebow de WA. La dactilera\ntiene líneas de forma, color y espaciado uniformes, producidas por el fabricante\ndel producto. Aunque hay dos líneas de diferente longitud, ambas son uniformes\nen su longitud y en todos los demás aspectos. Para las dactileras producidas con\nmás de dos diferentes longitudes de línea, para la división Barebow, sería\nnecesaria una revisión adicional por los Comités  WA, Técnico, y de Campo&3D.\nComité Técnico WA , 05 de julio de 2107\nAprobado por el Comité C&R WA, 22 de julio de 2017",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-915",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "22.3.8.1"
+      ],
+      "section_id": "rfeta-915#0000",
+      "status": "active",
+      "title": "17 JUL 01 - Arco Desnudo: dactilera con escala"
+    }
+  ],
+  "sha256": "a13a3cafa5aa765905832d86cc458949b38e64da6529de2aa469d7ec4166447c",
+  "source_dir_id": "rfeta-ano-2017",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2017",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2017/915-17-jul-01/file",
+  "status": "active",
+  "title": "17 JUL 01 - Arco Desnudo: dactilera con escala",
+  "uploaded_at": "2019-12-17",
+  "version_date": "2019-12-17"
+}

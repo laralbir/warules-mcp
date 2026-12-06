@@ -1,0 +1,41 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-1079",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2020",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA | Fechas: Concepto: | Número: |\n| --- | --- | --- |\n| relacionados: | Original: 08/07/20 DACTILERA PARA ARCO 20 JUL 01 |  |\n| C&R | Actual: 18/08/20 DESNUDO - 2 |  |\n| CT | Artículos concernidos en el original 11.4.8.1 y 22.3.8.1 | Artículos concernidos actuales 11.4.8.1 y 22.3.8.1 |\nTexto de la Interpretación.\nLa Federación Alemana de Tiro con Arco ha formulado la siguiente pregunta:\nSegún una interpretación del Comité Técnico del 20 de agosto de 2012, la\ncostura es legal cuando muestra un patrón (largo-corto-largo-corto). Por\nconsiguiente, ¿es también legal tener un patrón en diferentes colores (por\nejemplo, amarillo-rojo-amarillo-rojo)?\nEl Comité WA de Constitución y Reglamento (\"C&R\") considera que la cuestión\nse presenta dentro del ámbito del Comité Técnico. El Comité C&R ha\ndeterminado que la siguiente interpretación no es contraria a las normas\nexistentes o a las decisiones del Congreso.\nRespuesta del Comité Técnico: Es la decisión mayoritaria del Comité Técnico\nque la costura (hilo) debe ser de un color. En consecuencia, una dactilera con\ncosturas de múltiples colores no es legal en la División de Arco Desnudo.\nComité Técnico WA, 8 de julio de 2020\nAprobado por el Comité C&R  WA, 8 de julio de 2020",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-1079",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "11.4.8.1",
+        "22.3.8.1"
+      ],
+      "section_id": "rfeta-1079#0000",
+      "status": "active",
+      "title": "20 JUL 01 — DACTILERA PARA ARCO DESNUDO - 2"
+    }
+  ],
+  "sha256": "db9effd01dec523c27c9b9d207c594c45a74b214c3b9a71b8e76357c5cc70f05",
+  "source_dir_id": "rfeta-ano-2020",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2020",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2020/1079-20-jul-01/file",
+  "status": "active",
+  "title": "20 JUL 01 — DACTILERA PARA ARCO DESNUDO - 2",
+  "uploaded_at": "2020-08-25",
+  "version_date": "2020-08-25"
+}

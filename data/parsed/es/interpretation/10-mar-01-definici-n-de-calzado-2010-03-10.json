@@ -1,0 +1,42 @@
+{
+  "book": null,
+  "category": "interpretation",
+  "doc_id": "rfeta-424",
+  "file_ext": "pdf",
+  "language": "es",
+  "page_count": 1,
+  "parse_error": null,
+  "parse_status": "parsed",
+  "period": "2010",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "article_ref": null,
+      "body": "R.F.E.T.A – Comisión de Reglamentos\n_______________________________________________________________________________________________\nINTERPRETACION OFICIAL WA\nTraducción al  español de la Interpretación oficial de los Comités WA relacionados, sobre el tema también relacionado.\n| Comités WA relacionados: AC | Fechas: Concepto: Número: Original: 02/03/10 DEFINICION DE CALZADO 10 MAR 01 Actual: 01/04/16 |\n| --- | --- |\n| TC C&R | Artículos concernidos en el original Artículos concernidos actuales 3.22.1.2 20.1.2, 33.1 |\nTexto de la Interpretación.\nLa Federación Noruega de tiro con arco ha pedido una interpretación sobre la\ndefinición de una zapatilla de deporte.\nRespuesta del Comité técnico, respaldada por el Comité de Atletas:\nZapatos de deporte/ zapatos atléticos - definición del diccionario:\nUn zapato atlético es un nombre genérico para un zapato diseñado para\nactividades deportivas. Originalmente fueron prendas de vestir deportivas, pero\nhoy en día se usan más ampliamente como calzado informal. También puede\nllevar el nombre de zapato de deporte, zapatilla de carrera, zapatilla de\ngimnasia, zapatilla de tenis, “sneakers” (inglés americano) o “trainers” (inglés\nbritánico).\nEl Comité técnico piensa que esta definición ofrece una pauta adecuada\npermitiendo cualquier calzado adecuado para el propósito, pero no\nnecesariamente limitado por esta definición. La definición excluye calzado\nabierto por los talones o los dedos, como sandalias, chanclas, etc.. Si el zapato\ncubre completamente los dedos y el talón del pie, y cubre hasta una altura\nmínima del arco del pie, creemos que debe considerarse legal.\nComentarios adicionales - cualquier calzado usado por un deportista que\ndetermina que el calzado seleccionado es el más adecuado para facilitar su\ncomodidad y proporcionar el máximo rendimiento es aceptable con las pocas\nrestricciones señaladas. Esta interpretación tiene en cuenta la comodidad y las\npreferencias personales del deportista independientemente de la actividad\ndeportiva. Estos pueden ser zapatos de andar, de correr, zapatos de escalar,\nbotas de trabajo o cualquier otro calzado adecuado según lo determinado por el\natleta bajo las condiciones señaladas.\nComité Técnico de FITA, 08 de febrero de 2010 aprobado por el Comité C&R,\n02 de marzo de 2010",
+      "book": null,
+      "category": "interpretation",
+      "chapter": null,
+      "doc_id": "rfeta-424",
+      "language": "es",
+      "order_index": 0,
+      "page_end": 1,
+      "page_start": 1,
+      "referenced_articles": [
+        "3.22.1.2",
+        "20.1.2",
+        "33.1"
+      ],
+      "section_id": "rfeta-424#0000",
+      "status": "active",
+      "title": "10 MAR 01 - Definición de calzado"
+    }
+  ],
+  "sha256": "c71b276b93cf33fa96fcec98fe8b274c00e576e603cea6c3dc858f77994e82b8",
+  "source_dir_id": "rfeta-ano-2010",
+  "source_path": "RFETA/Reglas_de_Tiro/Interpretaciones/ano-2010",
+  "source_url": "https://www.federarco.es/normativas-reglamentos/reglas-de-tiro/interpretaciones/ano-2010/424-definicion-de-calzado/file",
+  "status": "active",
+  "title": "10 MAR 01 - Definición de calzado",
+  "uploaded_at": "2010-03-10",
+  "version_date": "2010-03-10"
+}
