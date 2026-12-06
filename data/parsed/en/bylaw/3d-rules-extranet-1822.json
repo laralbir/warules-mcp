@@ -40,7 +40,7 @@
         "11.10.1.10"
       ],
       "section_id": "extranet-1822#0000",
-      "status": "active",
+      "status": "historical",
       "title": "3D Rules"
     },
     {
@@ -64,7 +64,7 @@
         "11.10.5.1.5"
       ],
       "section_id": "extranet-1822#0001",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -93,7 +93,7 @@
         "11.10.2.2"
       ],
       "section_id": "extranet-1822#0002",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -115,7 +115,7 @@
         "11.10.2.4"
       ],
       "section_id": "extranet-1822#0003",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -138,7 +138,7 @@
         "11.10.3.1.1"
       ],
       "section_id": "extranet-1822#0004",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -161,7 +161,7 @@
         "11.10.3.1.7"
       ],
       "section_id": "extranet-1822#0005",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -183,7 +183,7 @@
         "11.10.3.2.2"
       ],
       "section_id": "extranet-1822#0006",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -207,7 +207,7 @@
         "11.10.3.3.1"
       ],
       "section_id": "extranet-1822#0007",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -230,7 +230,7 @@
         "11.10.3.3.7"
       ],
       "section_id": "extranet-1822#0008",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -252,7 +252,7 @@
         "11.10.3.4.3"
       ],
       "section_id": "extranet-1822#0009",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -276,7 +276,7 @@
         "11.10.3.5.1"
       ],
       "section_id": "extranet-1822#0010",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -311,7 +311,7 @@
         "11.10.4.4.2"
       ],
       "section_id": "extranet-1822#0011",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -338,7 +338,7 @@
         "11.10.5.1.6"
       ],
       "section_id": "extranet-1822#0012",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -362,7 +362,7 @@
         "11.10.5.1.13"
       ],
       "section_id": "extranet-1822#0013",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -393,7 +393,7 @@
         "11.10.6.2.5"
       ],
       "section_id": "extranet-1822#0014",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -413,7 +413,7 @@
         "11.10.6.3.2"
       ],
       "section_id": "extranet-1822#0015",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -436,7 +436,7 @@
         "11.10.7.2.2"
       ],
       "section_id": "extranet-1822#0016",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -469,7 +469,7 @@
         "11.10.8.1.5"
       ],
       "section_id": "extranet-1822#0017",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -499,7 +499,7 @@
         "11.10.8.3"
       ],
       "section_id": "extranet-1822#0018",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -530,7 +530,7 @@
         "11.10.9.1.1"
       ],
       "section_id": "extranet-1822#0019",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -552,7 +552,7 @@
         "11.10.10.1.3"
       ],
       "section_id": "extranet-1822#0020",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -583,7 +583,7 @@
         "11.10.12.2"
       ],
       "section_id": "extranet-1822#0021",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -607,7 +607,7 @@
         "11.10.12.4.1"
       ],
       "section_id": "extranet-1822#0022",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -636,7 +636,7 @@
         "11.10.5.1.11"
       ],
       "section_id": "extranet-1822#0023",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -662,7 +662,7 @@
         "11.10.14.3.3"
       ],
       "section_id": "extranet-1822#0024",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -682,7 +682,7 @@
         "11.10.14.4.2"
       ],
       "section_id": "extranet-1822#0025",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     },
     {
@@ -698,7 +698,7 @@
       "page_start": 26,
       "referenced_articles": [],
       "section_id": "extranet-1822#0026",
-      "status": "active",
+      "status": "historical",
       "title": "CHAPTER 11 - MISCELLANEOUS ROUNDS"
     }
   ],
@@ -706,7 +706,7 @@
   "source_dir_id": "168",
   "source_path": "Bylaws/English/2007-2009",
   "source_url": "https://documents.worldarchery.sport/Rules/Bylaws/English/2007-2009/Bk5_Art11.10_3D_Rules.pdf",
-  "status": "active",
+  "status": "historical",
   "title": "3D Rules",
   "uploaded_at": "2016-01-25 15:41",
   "version_date": null

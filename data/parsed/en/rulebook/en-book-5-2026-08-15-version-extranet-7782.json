@@ -12,787 +12,19 @@
   "sections": [
     {
       "article_ref": null,
-      "body": "Para Archery\nVersion 2026-08-15\nEffective from August 15, 2026\nTable of Contents\nINTRODUCTION............................................................................................................................................ 1",
+      "body": "Para Archery\nVersion 2026-08-15\nEffective from August 15, 2026\nTable of Contents\nVersion 2026-08-15\ni\nVersion 2026-08-15\nii\nINTRODUCTION\nThis Book explains the rules that apply to classified Para athletes at all World Archery Para\nevents. In Para World Ranking Events, World Para Championships and Continental Para\nChampionships, each athlete must compete in the sport class determined by the\nclassification for individual rounds, doubles, and mixed teams.\nThis Book also has appendices describing:\n- Appendix 1: Archery Equipment Illustration\n- Appendix 2: Adaptive Equipment list and description\n- World Archery Para Archery Classification Rules and Regulations",
       "book": "5",
       "category": "rulebook",
       "chapter": null,
       "doc_id": "extranet-7782",
       "language": "en",
       "order_index": 0,
-      "page_end": 2,
+      "page_end": 4,
       "page_start": 1,
       "referenced_articles": [],
       "section_id": "extranet-7782#0000",
       "status": "active",
       "title": "Front Matter"
-    },
-    {
-      "article_ref": "28.1",
-      "body": "28.1. PARA RECURVE (FOR PARA ARCHERY SPORT CLASS P.I.2 ONLY) .............................................................................. 1",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 28. DIVISIONS AND CLASSES .......................................................................................................... 1",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 1,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "28.1"
-      ],
-      "section_id": "extranet-7782#28.1",
-      "status": "active",
-      "title": "PARA RECURVE (FOR PARA ARCHERY SPORT CLASS P.I.2 ONLY) .............................................................................. 1"
-    },
-    {
-      "article_ref": "28.2",
-      "body": "28.2. PARA COMPOUND (FOR PARA ARCHERY SPORT CLASS P.I.2 ONLY) .......................................................................... 2",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 28. DIVISIONS AND CLASSES .......................................................................................................... 1",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 2,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "28.2"
-      ],
-      "section_id": "extranet-7782#28.2",
-      "status": "active",
-      "title": "PARA COMPOUND (FOR PARA ARCHERY SPORT CLASS P.I.2 ONLY) .......................................................................... 2"
-    },
-    {
-      "article_ref": "28.3",
-      "body": "28.3. W1 (FOR PARA ARCHERY SPORT CLASS P.I.1 ONLY) ............................................................................................. 2",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 28. DIVISIONS AND CLASSES .......................................................................................................... 1",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 3,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "28.3"
-      ],
-      "section_id": "extranet-7782#28.3",
-      "status": "active",
-      "title": "W1 (FOR PARA ARCHERY SPORT CLASS P.I.1 ONLY) ............................................................................................. 2"
-    },
-    {
-      "article_ref": "28.4",
-      "body": "28.4. VISUALLY IMPAIRED – VI (FOR PARA ARCHERY SPORT CLASSES: V.I.1 AND V.I.2) ...................................................... 3",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 28. DIVISIONS AND CLASSES .......................................................................................................... 1",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 4,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "28.4"
-      ],
-      "section_id": "extranet-7782#28.4",
-      "status": "active",
-      "title": "VISUALLY IMPAIRED – VI (FOR PARA ARCHERY SPORT CLASSES: V.I.1 AND V.I.2) ...................................................... 3"
-    },
-    {
-      "article_ref": "28.5",
-      "body": "28.5. AGE CLASSES ................................................................................................................................................. 3",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 28. DIVISIONS AND CLASSES .......................................................................................................... 1",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 5,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "28.5"
-      ],
-      "section_id": "extranet-7782#28.5",
-      "status": "active",
-      "title": "AGE CLASSES ................................................................................................................................................. 3"
-    },
-    {
-      "article_ref": "31.1",
-      "body": "31.1. WORLD PARA CHAMPIONSHIP TITLES ................................................................................................................ 7",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 31. TITLES AND RECORDS .............................................................................................................. 7",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 6,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "31.1"
-      ],
-      "section_id": "extranet-7782#31.1",
-      "status": "active",
-      "title": "WORLD PARA CHAMPIONSHIP TITLES ................................................................................................................ 7"
-    },
-    {
-      "article_ref": "31.2",
-      "body": "31.2. PARA WORLD RECORDS .................................................................................................................................. 7",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 31. TITLES AND RECORDS .............................................................................................................. 7",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 7,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "31.2"
-      ],
-      "section_id": "extranet-7782#31.2",
-      "status": "active",
-      "title": "PARA WORLD RECORDS .................................................................................................................................. 7"
-    },
-    {
-      "article_ref": "31.3",
-      "body": "31.3. PROCEDURES ................................................................................................................................................. 8",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 31. TITLES AND RECORDS .............................................................................................................. 7",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 8,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "31.3"
-      ],
-      "section_id": "extranet-7782#31.3",
-      "status": "active",
-      "title": "PROCEDURES ................................................................................................................................................. 8"
-    },
-    {
-      "article_ref": "34.1",
-      "body": "34.1. PARA RECURVE DIVISION ............................................................................................................................... 10",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT ......................................................................................................... 10",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 9,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "34.1"
-      ],
-      "section_id": "extranet-7782#34.1",
-      "status": "active",
-      "title": "PARA RECURVE DIVISION ............................................................................................................................... 10"
-    },
-    {
-      "article_ref": "34.2",
-      "body": "34.2. PARA COMPOUND DIVISION ........................................................................................................................... 13",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT ......................................................................................................... 10",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 10,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "34.2"
-      ],
-      "section_id": "extranet-7782#34.2",
-      "status": "active",
-      "title": "PARA COMPOUND DIVISION ........................................................................................................................... 13"
-    },
-    {
-      "article_ref": "34.3",
-      "body": "34.3. W1 DIVISION .............................................................................................................................................. 14",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT ......................................................................................................... 10",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 11,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "34.3"
-      ],
-      "section_id": "extranet-7782#34.3",
-      "status": "active",
-      "title": "W1 DIVISION .............................................................................................................................................. 14"
-    },
-    {
-      "article_ref": "34.4",
-      "body": "34.4. VI DIVISION ................................................................................................................................................ 15",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT ......................................................................................................... 10",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 12,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "34.4"
-      ],
-      "section_id": "extranet-7782#34.4",
-      "status": "active",
-      "title": "VI DIVISION ................................................................................................................................................ 15"
-    },
-    {
-      "article_ref": "34.5",
-      "body": "34.5. ACCESSORIES FOR ALL DIVISIONS ..................................................................................................................... 16",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT ......................................................................................................... 10",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 13,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "34.5"
-      ],
-      "section_id": "extranet-7782#34.5",
-      "status": "active",
-      "title": "ACCESSORIES FOR ALL DIVISIONS ..................................................................................................................... 16"
-    },
-    {
-      "article_ref": "34.6",
-      "body": "34.6. VISUAL AIDS ............................................................................................................................................... 17",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT ......................................................................................................... 10",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 14,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "34.6"
-      ],
-      "section_id": "extranet-7782#34.6",
-      "status": "active",
-      "title": "VISUAL AIDS ............................................................................................................................................... 17"
-    },
-    {
-      "article_ref": "34.7",
-      "body": "34.7. ELECTRONIC COMMUNICATION ....................................................................................................................... 17",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT ......................................................................................................... 10",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 15,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "34.7"
-      ],
-      "section_id": "extranet-7782#34.7",
-      "status": "active",
-      "title": "ELECTRONIC COMMUNICATION ....................................................................................................................... 17"
-    },
-    {
-      "article_ref": "34.8",
-      "body": "34.8. ADAPTIVE EQUIPMENT .................................................................................................................................. 17",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT ......................................................................................................... 10",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 16,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "34.8"
-      ],
-      "section_id": "extranet-7782#34.8",
-      "status": "active",
-      "title": "ADAPTIVE EQUIPMENT .................................................................................................................................. 17"
-    },
-    {
-      "article_ref": "34.9",
-      "body": "34.9. EQUIPMENT INSPECTION ............................................................................................................................... 17",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT ......................................................................................................... 10",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 17,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "34.9"
-      ],
-      "section_id": "extranet-7782#34.9",
-      "status": "active",
-      "title": "EQUIPMENT INSPECTION ............................................................................................................................... 17"
-    },
-    {
-      "article_ref": "34.10",
-      "body": "34.10. EQUIPMENT ON THE FINAL FIELD OF PLAY ....................................................................................................... 18",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT ......................................................................................................... 10",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 18,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "34.10"
-      ],
-      "section_id": "extranet-7782#34.10",
-      "status": "active",
-      "title": "EQUIPMENT ON THE FINAL FIELD OF PLAY ....................................................................................................... 18"
-    },
-    {
-      "article_ref": "35.1",
-      "body": "35.1. SPORT CLASSES ............................................................................................................................................ 19",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 35. VISUALLY IMPAIRED – SPORT CLASSES AND SPOTTERS .......................................................... 19",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 19,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "35.1"
-      ],
-      "section_id": "extranet-7782#35.1",
-      "status": "active",
-      "title": "SPORT CLASSES ............................................................................................................................................ 19"
-    },
-    {
-      "article_ref": "35.2",
-      "body": "35.2. SPOTTERS ................................................................................................................................................... 19",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 35. VISUALLY IMPAIRED – SPORT CLASSES AND SPOTTERS .......................................................... 19",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 20,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "35.2"
-      ],
-      "section_id": "extranet-7782#35.2",
-      "status": "active",
-      "title": "SPOTTERS ................................................................................................................................................... 19"
-    },
-    {
-      "article_ref": "37.1",
-      "body": "37.1. ORDER OF SHOOTING .................................................................................................................................... 23",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING CONTROL........................................................................ 23",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 21,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "37.1"
-      ],
-      "section_id": "extranet-7782#37.1",
-      "status": "active",
-      "title": "ORDER OF SHOOTING .................................................................................................................................... 23"
-    },
-    {
-      "article_ref": "37.2",
-      "body": "37.2. TIMING ...................................................................................................................................................... 25",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING CONTROL........................................................................ 23",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 22,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "37.2"
-      ],
-      "section_id": "extranet-7782#37.2",
-      "status": "active",
-      "title": "TIMING ...................................................................................................................................................... 25"
-    },
-    {
-      "article_ref": "37.3",
-      "body": "37.3. VISUAL AND ACOUSTIC TIME CONTROL ............................................................................................................ 26",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING CONTROL........................................................................ 23",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 23,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "37.3"
-      ],
-      "section_id": "extranet-7782#37.3",
-      "status": "active",
-      "title": "VISUAL AND ACOUSTIC TIME CONTROL ............................................................................................................ 26"
-    },
-    {
-      "article_ref": "37.4",
-      "body": "37.4. PROCEDURES ............................................................................................................................................... 27",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING CONTROL........................................................................ 23",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 24,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [
-        "37.4"
-      ],
-      "section_id": "extranet-7782#37.4",
-      "status": "active",
-      "title": "PROCEDURES ............................................................................................................................................... 27"
-    },
-    {
-      "article_ref": null,
-      "body": "Version 2026-08-15\ni",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 38. SCORING ............................................................................................................................... 29",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 25,
-      "page_end": 2,
-      "page_start": 2,
-      "referenced_articles": [],
-      "section_id": "extranet-7782#0025",
-      "status": "active",
-      "title": "CHAPTER 38. SCORING ............................................................................................................................... 29"
-    },
-    {
-      "article_ref": "38.1",
-      "body": "38.1. GENERAL SCORING ....................................................................................................................................... 29",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 38. SCORING ............................................................................................................................... 29",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 26,
-      "page_end": 3,
-      "page_start": 3,
-      "referenced_articles": [
-        "38.1"
-      ],
-      "section_id": "extranet-7782#38.1",
-      "status": "active",
-      "title": "GENERAL SCORING ....................................................................................................................................... 29"
-    },
-    {
-      "article_ref": "38.2",
-      "body": "38.2. SCORING ARROWS ....................................................................................................................................... 30",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 38. SCORING ............................................................................................................................... 29",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 27,
-      "page_end": 3,
-      "page_start": 3,
-      "referenced_articles": [
-        "38.2"
-      ],
-      "section_id": "extranet-7782#38.2",
-      "status": "active",
-      "title": "SCORING ARROWS ....................................................................................................................................... 30"
-    },
-    {
-      "article_ref": "38.3",
-      "body": "38.3. ARROWS LEFT BEHIND .................................................................................................................................. 33",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 38. SCORING ............................................................................................................................... 29",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 28,
-      "page_end": 3,
-      "page_start": 3,
-      "referenced_articles": [
-        "38.3"
-      ],
-      "section_id": "extranet-7782#38.3",
-      "status": "active",
-      "title": "ARROWS LEFT BEHIND .................................................................................................................................. 33"
-    },
-    {
-      "article_ref": "38.4",
-      "body": "38.4. SCORECARDS ............................................................................................................................................... 33",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 38. SCORING ............................................................................................................................... 29",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 29,
-      "page_end": 3,
-      "page_start": 3,
-      "referenced_articles": [
-        "38.4"
-      ],
-      "section_id": "extranet-7782#38.4",
-      "status": "active",
-      "title": "SCORECARDS ............................................................................................................................................... 33"
-    },
-    {
-      "article_ref": "38.5",
-      "body": "38.5. TIES ........................................................................................................................................................... 34",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 38. SCORING ............................................................................................................................... 29",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 30,
-      "page_end": 3,
-      "page_start": 3,
-      "referenced_articles": [
-        "38.5"
-      ],
-      "section_id": "extranet-7782#38.5",
-      "status": "active",
-      "title": "TIES ........................................................................................................................................................... 34"
-    },
-    {
-      "article_ref": "38.6",
-      "body": "38.6. RANKING .................................................................................................................................................... 36",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 38. SCORING ............................................................................................................................... 29",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 31,
-      "page_end": 3,
-      "page_start": 3,
-      "referenced_articles": [
-        "38.6"
-      ],
-      "section_id": "extranet-7782#38.6",
-      "status": "active",
-      "title": "RANKING .................................................................................................................................................... 36"
-    },
-    {
-      "article_ref": "39.1",
-      "body": "39.1. ELIGIBILITY .................................................................................................................................................. 38",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 39. CONSEQUENCES OF BREAKING RULES .................................................................................... 38",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 32,
-      "page_end": 3,
-      "page_start": 3,
-      "referenced_articles": [
-        "39.1"
-      ],
-      "section_id": "extranet-7782#39.1",
-      "status": "active",
-      "title": "ELIGIBILITY .................................................................................................................................................. 38"
-    },
-    {
-      "article_ref": "39.2",
-      "body": "39.2. DOPING AND ALCOHOL ................................................................................................................................. 38",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 39. CONSEQUENCES OF BREAKING RULES .................................................................................... 38",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 33,
-      "page_end": 3,
-      "page_start": 3,
-      "referenced_articles": [
-        "39.2"
-      ],
-      "section_id": "extranet-7782#39.2",
-      "status": "active",
-      "title": "DOPING AND ALCOHOL ................................................................................................................................. 38"
-    },
-    {
-      "article_ref": "39.3",
-      "body": "39.3. LOSING THE SCORE OF AN ARROW ................................................................................................................... 38",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 39. CONSEQUENCES OF BREAKING RULES .................................................................................... 38",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 34,
-      "page_end": 3,
-      "page_start": 3,
-      "referenced_articles": [
-        "39.3"
-      ],
-      "section_id": "extranet-7782#39.3",
-      "status": "active",
-      "title": "LOSING THE SCORE OF AN ARROW ................................................................................................................... 38"
-    },
-    {
-      "article_ref": "39.4",
-      "body": "39.4. WARNINGS ................................................................................................................................................. 39",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 39. CONSEQUENCES OF BREAKING RULES .................................................................................... 38",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 35,
-      "page_end": 3,
-      "page_start": 3,
-      "referenced_articles": [
-        "39.4"
-      ],
-      "section_id": "extranet-7782#39.4",
-      "status": "active",
-      "title": "WARNINGS ................................................................................................................................................. 39"
-    },
-    {
-      "article_ref": "39.5",
-      "body": "39.5. DISQUALIFICATION ....................................................................................................................................... 39",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 39. CONSEQUENCES OF BREAKING RULES .................................................................................... 38",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 36,
-      "page_end": 3,
-      "page_start": 3,
-      "referenced_articles": [
-        "39.5"
-      ],
-      "section_id": "extranet-7782#39.5",
-      "status": "active",
-      "title": "DISQUALIFICATION ....................................................................................................................................... 39"
-    },
-    {
-      "article_ref": "39.6",
-      "body": "39.6. TEAM ROUND TIME PENALTIES ....................................................................................................................... 40",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 39. CONSEQUENCES OF BREAKING RULES .................................................................................... 38",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 37,
-      "page_end": 3,
-      "page_start": 3,
-      "referenced_articles": [
-        "39.6"
-      ],
-      "section_id": "extranet-7782#39.6",
-      "status": "active",
-      "title": "TEAM ROUND TIME PENALTIES ....................................................................................................................... 40"
-    },
-    {
-      "article_ref": "44.1",
-      "body": "44.1. DEFINITIONS ............................................................................................................................................... 46",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 44. DRESS REGULATIONS ............................................................................................................. 46",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 38,
-      "page_end": 3,
-      "page_start": 3,
-      "referenced_articles": [
-        "44.1"
-      ],
-      "section_id": "extranet-7782#44.1",
-      "status": "active",
-      "title": "DEFINITIONS ............................................................................................................................................... 46"
-    },
-    {
-      "article_ref": "44.2",
-      "body": "44.2. ADVERTISING .............................................................................................................................................. 48",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 44. DRESS REGULATIONS ............................................................................................................. 46",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 39,
-      "page_end": 3,
-      "page_start": 3,
-      "referenced_articles": [
-        "44.2"
-      ],
-      "section_id": "extranet-7782#44.2",
-      "status": "active",
-      "title": "ADVERTISING .............................................................................................................................................. 48"
-    },
-    {
-      "article_ref": "45.1",
-      "body": "45.1. CLASSIFICATION PROCESS .............................................................................................................................. 49",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION ............................................................................................ 49",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 40,
-      "page_end": 3,
-      "page_start": 3,
-      "referenced_articles": [
-        "45.1"
-      ],
-      "section_id": "extranet-7782#45.1",
-      "status": "active",
-      "title": "CLASSIFICATION PROCESS .............................................................................................................................. 49"
-    },
-    {
-      "article_ref": "45.2",
-      "body": "45.2. CLASSIFICATION CARDS .................................................................................................................................. 49",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION ............................................................................................ 49",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 41,
-      "page_end": 3,
-      "page_start": 3,
-      "referenced_articles": [
-        "45.2"
-      ],
-      "section_id": "extranet-7782#45.2",
-      "status": "active",
-      "title": "CLASSIFICATION CARDS .................................................................................................................................. 49"
-    },
-    {
-      "article_ref": "Appendix 1",
-      "body": "APPENDIX 1 – AHTLETES’ EQUIPMENT ........................................................................................................ 50",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION ............................................................................................ 49",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 42,
-      "page_end": 3,
-      "page_start": 3,
-      "referenced_articles": [],
-      "section_id": "extranet-7782#Appendix 1",
-      "status": "active",
-      "title": "AHTLETES’ EQUIPMENT ........................................................................................................ 50"
-    },
-    {
-      "article_ref": "Appendix 2",
-      "body": "APPENDIX 2 - ADAPTIVE EQUIPMENT ......................................................................................................... 52\n1. WHEELCHAIR ................................................................................................................................................... 52\n2. STRAPPING ...................................................................................................................................................... 54\n3. STOOL ............................................................................................................................................................. 55\n4. ADAPTIVE RELEASE ............................................................................................................................................ 55\n5. BOW BANDAGE ................................................................................................................................................ 56\n6. BOW ARM AID ................................................................................................................................................. 56\n7. ASSISTANT ....................................................................................................................................................... 57\nVersion 2026-08-15\nii\nINTRODUCTION\nThis Book explains the rules that apply to classified Para athletes at all World Archery Para\nevents. In Para World Ranking Events, World Para Championships and Continental Para\nChampionships, each athlete must compete in the sport class determined by the\nclassification for individual rounds, doubles, and mixed teams.\nThis Book also has appendices describing:\n- Appendix 1: Archery Equipment Illustration\n- Appendix 2: Adaptive Equipment list and description\n- World Archery Para Archery Classification Rules and Regulations",
-      "book": "5",
-      "category": "rulebook",
-      "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION ............................................................................................ 49",
-      "doc_id": "extranet-7782",
-      "language": "en",
-      "order_index": 43,
-      "page_end": 4,
-      "page_start": 3,
-      "referenced_articles": [],
-      "section_id": "extranet-7782#Appendix 2",
-      "status": "active",
-      "title": "ADAPTIVE EQUIPMENT ......................................................................................................... 52"
     },
     {
       "article_ref": null,
@@ -802,11 +34,11 @@
       "chapter": "CHAPTER 28. DIVISIONS AND CLASSES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 44,
+      "order_index": 1,
       "page_end": 4,
       "page_start": 4,
       "referenced_articles": [],
-      "section_id": "extranet-7782#0044",
+      "section_id": "extranet-7782#0001",
       "status": "active",
       "title": "CHAPTER 28. DIVISIONS AND CLASSES"
     },
@@ -818,13 +50,13 @@
       "chapter": "CHAPTER 28. DIVISIONS AND CLASSES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 45,
+      "order_index": 2,
       "page_end": 4,
       "page_start": 4,
       "referenced_articles": [
         "28.1"
       ],
-      "section_id": "extranet-7782#0045",
+      "section_id": "extranet-7782#28.1",
       "status": "active",
       "title": "Para Recurve (for Para Archery Sport Class P.I.2 only)"
     },
@@ -836,13 +68,13 @@
       "chapter": "CHAPTER 28. DIVISIONS AND CLASSES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 46,
+      "order_index": 3,
       "page_end": 5,
       "page_start": 5,
       "referenced_articles": [
         "28.2"
       ],
-      "section_id": "extranet-7782#0046",
+      "section_id": "extranet-7782#28.2",
       "status": "active",
       "title": "Para Compound (for Para Archery Sport Class P.I.2 only)"
     },
@@ -854,13 +86,13 @@
       "chapter": "CHAPTER 28. DIVISIONS AND CLASSES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 47,
+      "order_index": 4,
       "page_end": 5,
       "page_start": 5,
       "referenced_articles": [
         "28.3"
       ],
-      "section_id": "extranet-7782#0047",
+      "section_id": "extranet-7782#28.3",
       "status": "active",
       "title": "W1 (for Para Archery Sport Class P.I.1 only)"
     },
@@ -872,13 +104,13 @@
       "chapter": "CHAPTER 28. DIVISIONS AND CLASSES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 48,
+      "order_index": 5,
       "page_end": 6,
       "page_start": 6,
       "referenced_articles": [
         "28.4"
       ],
-      "section_id": "extranet-7782#0048",
+      "section_id": "extranet-7782#28.4",
       "status": "active",
       "title": "Visually Impaired – VI (for Para Archery Sport Classes: V.I.1 and V.I.2)"
     },
@@ -890,13 +122,13 @@
       "chapter": "CHAPTER 28. DIVISIONS AND CLASSES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 49,
+      "order_index": 6,
       "page_end": 6,
       "page_start": 6,
       "referenced_articles": [
         "28.5"
       ],
-      "section_id": "extranet-7782#0049",
+      "section_id": "extranet-7782#28.5",
       "status": "active",
       "title": "Age Classes"
     },
@@ -908,7 +140,7 @@
       "chapter": "CHAPTER 29. ROUNDS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 50,
+      "order_index": 7,
       "page_end": 7,
       "page_start": 7,
       "referenced_articles": [
@@ -926,7 +158,7 @@
       "chapter": "CHAPTER 29. ROUNDS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 51,
+      "order_index": 8,
       "page_end": 8,
       "page_start": 7,
       "referenced_articles": [
@@ -944,7 +176,7 @@
       "chapter": "CHAPTER 30. COMPETITIONS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 52,
+      "order_index": 9,
       "page_end": 9,
       "page_start": 9,
       "referenced_articles": [
@@ -962,13 +194,13 @@
       "chapter": "CHAPTER 31. TITLES AND RECORDS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 53,
+      "order_index": 10,
       "page_end": 10,
       "page_start": 10,
       "referenced_articles": [
         "31.1"
       ],
-      "section_id": "extranet-7782#0053",
+      "section_id": "extranet-7782#31.1",
       "status": "active",
       "title": "World Para Championship Titles"
     },
@@ -980,7 +212,7 @@
       "chapter": "CHAPTER 31. TITLES AND RECORDS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 54,
+      "order_index": 11,
       "page_end": 10,
       "page_start": 10,
       "referenced_articles": [
@@ -998,7 +230,7 @@
       "chapter": "CHAPTER 31. TITLES AND RECORDS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 55,
+      "order_index": 12,
       "page_end": 10,
       "page_start": 10,
       "referenced_articles": [
@@ -1016,13 +248,13 @@
       "chapter": "CHAPTER 31. TITLES AND RECORDS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 56,
+      "order_index": 13,
       "page_end": 10,
       "page_start": 10,
       "referenced_articles": [
         "31.2"
       ],
-      "section_id": "extranet-7782#0056",
+      "section_id": "extranet-7782#31.2",
       "status": "active",
       "title": "Para World Records"
     },
@@ -1034,7 +266,7 @@
       "chapter": "CHAPTER 31. TITLES AND RECORDS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 57,
+      "order_index": 14,
       "page_end": 10,
       "page_start": 10,
       "referenced_articles": [
@@ -1052,7 +284,7 @@
       "chapter": "CHAPTER 31. TITLES AND RECORDS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 58,
+      "order_index": 15,
       "page_end": 11,
       "page_start": 10,
       "referenced_articles": [
@@ -1070,7 +302,7 @@
       "chapter": "CHAPTER 31. TITLES AND RECORDS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 59,
+      "order_index": 16,
       "page_end": 11,
       "page_start": 11,
       "referenced_articles": [
@@ -1089,13 +321,13 @@
       "chapter": "CHAPTER 31. TITLES AND RECORDS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 60,
+      "order_index": 17,
       "page_end": 11,
       "page_start": 11,
       "referenced_articles": [
         "31.3"
       ],
-      "section_id": "extranet-7782#0060",
+      "section_id": "extranet-7782#31.3",
       "status": "active",
       "title": "Procedures"
     },
@@ -1107,11 +339,11 @@
       "chapter": "Chapter 32. World Ranking List",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 61,
+      "order_index": 18,
       "page_end": 11,
       "page_start": 11,
       "referenced_articles": [],
-      "section_id": "extranet-7782#0061",
+      "section_id": "extranet-7782#0018",
       "status": "active",
       "title": "Chapter 32. World Ranking List"
     },
@@ -1123,7 +355,7 @@
       "chapter": "CHAPTER 33. VENUE",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 62,
+      "order_index": 19,
       "page_end": 12,
       "page_start": 12,
       "referenced_articles": [
@@ -1141,7 +373,7 @@
       "chapter": "CHAPTER 33. VENUE",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 63,
+      "order_index": 20,
       "page_end": 12,
       "page_start": 12,
       "referenced_articles": [
@@ -1159,7 +391,7 @@
       "chapter": "CHAPTER 33. VENUE",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 64,
+      "order_index": 21,
       "page_end": 12,
       "page_start": 12,
       "referenced_articles": [
@@ -1177,7 +409,7 @@
       "chapter": "CHAPTER 33. VENUE",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 65,
+      "order_index": 22,
       "page_end": 12,
       "page_start": 12,
       "referenced_articles": [
@@ -1195,11 +427,11 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 66,
+      "order_index": 23,
       "page_end": 13,
       "page_start": 13,
       "referenced_articles": [],
-      "section_id": "extranet-7782#0066",
+      "section_id": "extranet-7782#0023",
       "status": "active",
       "title": "CHAPTER 34. ATHLETES’ EQUIPMENT"
     },
@@ -1211,13 +443,13 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 67,
+      "order_index": 24,
       "page_end": 13,
       "page_start": 13,
       "referenced_articles": [
         "34.1"
       ],
-      "section_id": "extranet-7782#0067",
+      "section_id": "extranet-7782#34.1",
       "status": "active",
       "title": "PARA RECURVE DIVISION"
     },
@@ -1229,7 +461,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 68,
+      "order_index": 25,
       "page_end": 13,
       "page_start": 13,
       "referenced_articles": [
@@ -1247,7 +479,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 69,
+      "order_index": 26,
       "page_end": 14,
       "page_start": 13,
       "referenced_articles": [
@@ -1265,7 +497,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 70,
+      "order_index": 27,
       "page_end": 14,
       "page_start": 14,
       "referenced_articles": [
@@ -1283,7 +515,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 71,
+      "order_index": 28,
       "page_end": 14,
       "page_start": 14,
       "referenced_articles": [
@@ -1301,7 +533,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 72,
+      "order_index": 29,
       "page_end": 14,
       "page_start": 14,
       "referenced_articles": [
@@ -1319,7 +551,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 73,
+      "order_index": 30,
       "page_end": 15,
       "page_start": 14,
       "referenced_articles": [
@@ -1337,7 +569,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 74,
+      "order_index": 31,
       "page_end": 15,
       "page_start": 15,
       "referenced_articles": [
@@ -1355,7 +587,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 75,
+      "order_index": 32,
       "page_end": 15,
       "page_start": 15,
       "referenced_articles": [
@@ -1373,13 +605,13 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 76,
+      "order_index": 33,
       "page_end": 16,
       "page_start": 16,
       "referenced_articles": [
         "34.2"
       ],
-      "section_id": "extranet-7782#0076",
+      "section_id": "extranet-7782#34.2",
       "status": "active",
       "title": "PARA COMPOUND DIVISION"
     },
@@ -1391,7 +623,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 77,
+      "order_index": 34,
       "page_end": 16,
       "page_start": 16,
       "referenced_articles": [
@@ -1409,7 +641,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 78,
+      "order_index": 35,
       "page_end": 16,
       "page_start": 16,
       "referenced_articles": [
@@ -1427,7 +659,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 79,
+      "order_index": 36,
       "page_end": 16,
       "page_start": 16,
       "referenced_articles": [
@@ -1445,7 +677,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 80,
+      "order_index": 37,
       "page_end": 17,
       "page_start": 16,
       "referenced_articles": [
@@ -1463,7 +695,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 81,
+      "order_index": 38,
       "page_end": 17,
       "page_start": 17,
       "referenced_articles": [
@@ -1481,7 +713,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 82,
+      "order_index": 39,
       "page_end": 17,
       "page_start": 17,
       "referenced_articles": [
@@ -1499,7 +731,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 83,
+      "order_index": 40,
       "page_end": 17,
       "page_start": 17,
       "referenced_articles": [
@@ -1517,7 +749,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 84,
+      "order_index": 41,
       "page_end": 17,
       "page_start": 17,
       "referenced_articles": [
@@ -1536,13 +768,13 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 85,
+      "order_index": 42,
       "page_end": 17,
       "page_start": 17,
       "referenced_articles": [
         "34.3"
       ],
-      "section_id": "extranet-7782#0085",
+      "section_id": "extranet-7782#34.3",
       "status": "active",
       "title": "W1 Division"
     },
@@ -1554,13 +786,13 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 86,
+      "order_index": 43,
       "page_end": 18,
       "page_start": 18,
       "referenced_articles": [
         "34.4"
       ],
-      "section_id": "extranet-7782#0086",
+      "section_id": "extranet-7782#34.4",
       "status": "active",
       "title": "VI DIVISION"
     },
@@ -1572,7 +804,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 87,
+      "order_index": 44,
       "page_end": 18,
       "page_start": 18,
       "referenced_articles": [
@@ -1590,7 +822,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 88,
+      "order_index": 45,
       "page_end": 18,
       "page_start": 18,
       "referenced_articles": [
@@ -1608,7 +840,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 89,
+      "order_index": 46,
       "page_end": 18,
       "page_start": 18,
       "referenced_articles": [
@@ -1626,13 +858,13 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 90,
+      "order_index": 47,
       "page_end": 19,
       "page_start": 19,
       "referenced_articles": [
         "34.5"
       ],
-      "section_id": "extranet-7782#0090",
+      "section_id": "extranet-7782#34.5",
       "status": "active",
       "title": "ACCESSORIES FOR ALL DIVISIONS"
     },
@@ -1644,7 +876,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 91,
+      "order_index": 48,
       "page_end": 19,
       "page_start": 19,
       "referenced_articles": [
@@ -1662,7 +894,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 92,
+      "order_index": 49,
       "page_end": 20,
       "page_start": 19,
       "referenced_articles": [
@@ -1680,7 +912,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 93,
+      "order_index": 50,
       "page_end": 20,
       "page_start": 20,
       "referenced_articles": [
@@ -1698,13 +930,13 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 94,
+      "order_index": 51,
       "page_end": 20,
       "page_start": 20,
       "referenced_articles": [
         "34.6"
       ],
-      "section_id": "extranet-7782#0094",
+      "section_id": "extranet-7782#34.6",
       "status": "active",
       "title": "VISUAL AIDS"
     },
@@ -1716,13 +948,13 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 95,
+      "order_index": 52,
       "page_end": 20,
       "page_start": 20,
       "referenced_articles": [
         "34.7"
       ],
-      "section_id": "extranet-7782#0095",
+      "section_id": "extranet-7782#34.7",
       "status": "active",
       "title": "ELECTRONIC COMMUNICATION"
     },
@@ -1734,13 +966,13 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 96,
+      "order_index": 53,
       "page_end": 20,
       "page_start": 20,
       "referenced_articles": [
         "34.8"
       ],
-      "section_id": "extranet-7782#0096",
+      "section_id": "extranet-7782#34.8",
       "status": "active",
       "title": "ADAPTIVE EQUIPMENT"
     },
@@ -1752,13 +984,13 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 97,
+      "order_index": 54,
       "page_end": 21,
       "page_start": 20,
       "referenced_articles": [
         "34.9"
       ],
-      "section_id": "extranet-7782#0097",
+      "section_id": "extranet-7782#34.9",
       "status": "active",
       "title": "EQUIPMENT INSPECTION"
     },
@@ -1770,7 +1002,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 98,
+      "order_index": 55,
       "page_end": 21,
       "page_start": 21,
       "referenced_articles": [
@@ -1788,7 +1020,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 99,
+      "order_index": 56,
       "page_end": 21,
       "page_start": 21,
       "referenced_articles": [
@@ -1806,7 +1038,7 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 100,
+      "order_index": 57,
       "page_end": 21,
       "page_start": 21,
       "referenced_articles": [
@@ -1824,13 +1056,13 @@
       "chapter": "CHAPTER 34. ATHLETES’ EQUIPMENT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 101,
+      "order_index": 58,
       "page_end": 21,
       "page_start": 21,
       "referenced_articles": [
         "34.10"
       ],
-      "section_id": "extranet-7782#0101",
+      "section_id": "extranet-7782#34.10",
       "status": "active",
       "title": "EQUIPMENT ON THE FINAL FIELD OF PLAY"
     },
@@ -1842,11 +1074,11 @@
       "chapter": "CHAPTER 35. VISUALLY IMPAIRED – SPORT CLASSES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 102,
+      "order_index": 59,
       "page_end": 22,
       "page_start": 22,
       "referenced_articles": [],
-      "section_id": "extranet-7782#0102",
+      "section_id": "extranet-7782#0059",
       "status": "active",
       "title": "CHAPTER 35. VISUALLY IMPAIRED – SPORT CLASSES"
     },
@@ -1858,13 +1090,13 @@
       "chapter": "CHAPTER 35. VISUALLY IMPAIRED – SPORT CLASSES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 103,
+      "order_index": 60,
       "page_end": 22,
       "page_start": 22,
       "referenced_articles": [
         "35.1"
       ],
-      "section_id": "extranet-7782#0103",
+      "section_id": "extranet-7782#35.1",
       "status": "active",
       "title": "Sport Classes"
     },
@@ -1876,13 +1108,13 @@
       "chapter": "CHAPTER 35. VISUALLY IMPAIRED – SPORT CLASSES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 104,
+      "order_index": 61,
       "page_end": 22,
       "page_start": 22,
       "referenced_articles": [
         "35.2"
       ],
-      "section_id": "extranet-7782#0104",
+      "section_id": "extranet-7782#35.2",
       "status": "active",
       "title": "Spotters"
     },
@@ -1894,7 +1126,7 @@
       "chapter": "CHAPTER 35. VISUALLY IMPAIRED – SPORT CLASSES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 105,
+      "order_index": 62,
       "page_end": 22,
       "page_start": 22,
       "referenced_articles": [
@@ -1912,7 +1144,7 @@
       "chapter": "CHAPTER 35. VISUALLY IMPAIRED – SPORT CLASSES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 106,
+      "order_index": 63,
       "page_end": 22,
       "page_start": 22,
       "referenced_articles": [
@@ -1930,7 +1162,7 @@
       "chapter": "CHAPTER 35. VISUALLY IMPAIRED – SPORT CLASSES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 107,
+      "order_index": 64,
       "page_end": 22,
       "page_start": 22,
       "referenced_articles": [
@@ -1948,7 +1180,7 @@
       "chapter": "CHAPTER 35. VISUALLY IMPAIRED – SPORT CLASSES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 108,
+      "order_index": 65,
       "page_end": 22,
       "page_start": 22,
       "referenced_articles": [
@@ -1966,7 +1198,7 @@
       "chapter": "CHAPTER 35. VISUALLY IMPAIRED – SPORT CLASSES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 109,
+      "order_index": 66,
       "page_end": 22,
       "page_start": 22,
       "referenced_articles": [
@@ -1984,7 +1216,7 @@
       "chapter": "CHAPTER 35. VISUALLY IMPAIRED – SPORT CLASSES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 110,
+      "order_index": 67,
       "page_end": 22,
       "page_start": 22,
       "referenced_articles": [
@@ -2002,7 +1234,7 @@
       "chapter": "CHAPTER 35. VISUALLY IMPAIRED – SPORT CLASSES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 111,
+      "order_index": 68,
       "page_end": 23,
       "page_start": 23,
       "referenced_articles": [
@@ -2020,7 +1252,7 @@
       "chapter": "CHAPTER 35. VISUALLY IMPAIRED – SPORT CLASSES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 112,
+      "order_index": 69,
       "page_end": 23,
       "page_start": 23,
       "referenced_articles": [
@@ -2038,7 +1270,7 @@
       "chapter": "CHAPTER 36. SHOOTING AND CONDUCT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 113,
+      "order_index": 70,
       "page_end": 24,
       "page_start": 24,
       "referenced_articles": [
@@ -2056,7 +1288,7 @@
       "chapter": "CHAPTER 36. SHOOTING AND CONDUCT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 114,
+      "order_index": 71,
       "page_end": 24,
       "page_start": 24,
       "referenced_articles": [
@@ -2074,7 +1306,7 @@
       "chapter": "CHAPTER 36. SHOOTING AND CONDUCT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 115,
+      "order_index": 72,
       "page_end": 24,
       "page_start": 24,
       "referenced_articles": [
@@ -2092,7 +1324,7 @@
       "chapter": "CHAPTER 36. SHOOTING AND CONDUCT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 116,
+      "order_index": 73,
       "page_end": 24,
       "page_start": 24,
       "referenced_articles": [
@@ -2110,7 +1342,7 @@
       "chapter": "CHAPTER 36. SHOOTING AND CONDUCT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 117,
+      "order_index": 74,
       "page_end": 24,
       "page_start": 24,
       "referenced_articles": [
@@ -2128,7 +1360,7 @@
       "chapter": "CHAPTER 36. SHOOTING AND CONDUCT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 118,
+      "order_index": 75,
       "page_end": 24,
       "page_start": 24,
       "referenced_articles": [
@@ -2146,7 +1378,7 @@
       "chapter": "CHAPTER 36. SHOOTING AND CONDUCT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 119,
+      "order_index": 76,
       "page_end": 25,
       "page_start": 24,
       "referenced_articles": [
@@ -2164,7 +1396,7 @@
       "chapter": "CHAPTER 36. SHOOTING AND CONDUCT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 120,
+      "order_index": 77,
       "page_end": 25,
       "page_start": 25,
       "referenced_articles": [
@@ -2182,7 +1414,7 @@
       "chapter": "CHAPTER 36. SHOOTING AND CONDUCT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 121,
+      "order_index": 78,
       "page_end": 25,
       "page_start": 25,
       "referenced_articles": [
@@ -2200,7 +1432,7 @@
       "chapter": "CHAPTER 36. SHOOTING AND CONDUCT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 122,
+      "order_index": 79,
       "page_end": 25,
       "page_start": 25,
       "referenced_articles": [
@@ -2218,7 +1450,7 @@
       "chapter": "CHAPTER 36. SHOOTING AND CONDUCT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 123,
+      "order_index": 80,
       "page_end": 25,
       "page_start": 25,
       "referenced_articles": [
@@ -2236,7 +1468,7 @@
       "chapter": "CHAPTER 36. SHOOTING AND CONDUCT",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 124,
+      "order_index": 81,
       "page_end": 25,
       "page_start": 25,
       "referenced_articles": [
@@ -2254,11 +1486,11 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 125,
+      "order_index": 82,
       "page_end": 26,
       "page_start": 26,
       "referenced_articles": [],
-      "section_id": "extranet-7782#0125",
+      "section_id": "extranet-7782#0082",
       "status": "active",
       "title": "CHAPTER 37. ORDER OF SHOOTING AND TIMING"
     },
@@ -2270,13 +1502,13 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 126,
+      "order_index": 83,
       "page_end": 26,
       "page_start": 26,
       "referenced_articles": [
         "37.1"
       ],
-      "section_id": "extranet-7782#0126",
+      "section_id": "extranet-7782#37.1",
       "status": "active",
       "title": "Order of shooting"
     },
@@ -2288,7 +1520,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 127,
+      "order_index": 84,
       "page_end": 26,
       "page_start": 26,
       "referenced_articles": [
@@ -2306,7 +1538,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 128,
+      "order_index": 85,
       "page_end": 26,
       "page_start": 26,
       "referenced_articles": [
@@ -2324,7 +1556,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 129,
+      "order_index": 86,
       "page_end": 26,
       "page_start": 26,
       "referenced_articles": [
@@ -2342,7 +1574,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 130,
+      "order_index": 87,
       "page_end": 26,
       "page_start": 26,
       "referenced_articles": [
@@ -2360,7 +1592,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 131,
+      "order_index": 88,
       "page_end": 26,
       "page_start": 26,
       "referenced_articles": [
@@ -2378,7 +1610,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 132,
+      "order_index": 89,
       "page_end": 27,
       "page_start": 27,
       "referenced_articles": [
@@ -2396,7 +1628,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 133,
+      "order_index": 90,
       "page_end": 28,
       "page_start": 27,
       "referenced_articles": [
@@ -2414,13 +1646,13 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 134,
+      "order_index": 91,
       "page_end": 28,
       "page_start": 28,
       "referenced_articles": [
         "37.2"
       ],
-      "section_id": "extranet-7782#0134",
+      "section_id": "extranet-7782#37.2",
       "status": "active",
       "title": "Timing"
     },
@@ -2432,7 +1664,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 135,
+      "order_index": 92,
       "page_end": 28,
       "page_start": 28,
       "referenced_articles": [
@@ -2450,7 +1682,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 136,
+      "order_index": 93,
       "page_end": 28,
       "page_start": 28,
       "referenced_articles": [
@@ -2468,7 +1700,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 137,
+      "order_index": 94,
       "page_end": 28,
       "page_start": 28,
       "referenced_articles": [
@@ -2486,7 +1718,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 138,
+      "order_index": 95,
       "page_end": 28,
       "page_start": 28,
       "referenced_articles": [
@@ -2504,7 +1736,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 139,
+      "order_index": 96,
       "page_end": 29,
       "page_start": 28,
       "referenced_articles": [
@@ -2522,7 +1754,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 140,
+      "order_index": 97,
       "page_end": 29,
       "page_start": 29,
       "referenced_articles": [
@@ -2540,7 +1772,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 141,
+      "order_index": 98,
       "page_end": 29,
       "page_start": 29,
       "referenced_articles": [
@@ -2558,7 +1790,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 142,
+      "order_index": 99,
       "page_end": 29,
       "page_start": 29,
       "referenced_articles": [
@@ -2576,13 +1808,13 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 143,
+      "order_index": 100,
       "page_end": 29,
       "page_start": 29,
       "referenced_articles": [
         "37.3"
       ],
-      "section_id": "extranet-7782#0143",
+      "section_id": "extranet-7782#37.3",
       "status": "active",
       "title": "Visual and Acoustic Time Control"
     },
@@ -2594,7 +1826,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 144,
+      "order_index": 101,
       "page_end": 29,
       "page_start": 29,
       "referenced_articles": [
@@ -2612,7 +1844,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 145,
+      "order_index": 102,
       "page_end": 30,
       "page_start": 29,
       "referenced_articles": [
@@ -2630,7 +1862,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 146,
+      "order_index": 103,
       "page_end": 30,
       "page_start": 30,
       "referenced_articles": [
@@ -2648,7 +1880,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 147,
+      "order_index": 104,
       "page_end": 30,
       "page_start": 30,
       "referenced_articles": [
@@ -2666,13 +1898,13 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 148,
+      "order_index": 105,
       "page_end": 30,
       "page_start": 30,
       "referenced_articles": [
         "37.4"
       ],
-      "section_id": "extranet-7782#0148",
+      "section_id": "extranet-7782#37.4",
       "status": "active",
       "title": "Procedures"
     },
@@ -2684,7 +1916,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 149,
+      "order_index": 106,
       "page_end": 30,
       "page_start": 30,
       "referenced_articles": [
@@ -2702,7 +1934,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 150,
+      "order_index": 107,
       "page_end": 31,
       "page_start": 30,
       "referenced_articles": [
@@ -2721,7 +1953,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 151,
+      "order_index": 108,
       "page_end": 31,
       "page_start": 31,
       "referenced_articles": [
@@ -2739,7 +1971,7 @@
       "chapter": "CHAPTER 37. ORDER OF SHOOTING AND TIMING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 152,
+      "order_index": 109,
       "page_end": 31,
       "page_start": 31,
       "referenced_articles": [
@@ -2757,13 +1989,13 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 153,
+      "order_index": 110,
       "page_end": 32,
       "page_start": 32,
       "referenced_articles": [
         "38.1"
       ],
-      "section_id": "extranet-7782#0153",
+      "section_id": "extranet-7782#38.1",
       "status": "active",
       "title": "General Scoring"
     },
@@ -2775,7 +2007,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 154,
+      "order_index": 111,
       "page_end": 32,
       "page_start": 32,
       "referenced_articles": [
@@ -2793,7 +2025,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 155,
+      "order_index": 112,
       "page_end": 32,
       "page_start": 32,
       "referenced_articles": [
@@ -2811,7 +2043,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 156,
+      "order_index": 113,
       "page_end": 32,
       "page_start": 32,
       "referenced_articles": [
@@ -2829,7 +2061,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 157,
+      "order_index": 114,
       "page_end": 32,
       "page_start": 32,
       "referenced_articles": [
@@ -2847,7 +2079,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 158,
+      "order_index": 115,
       "page_end": 32,
       "page_start": 32,
       "referenced_articles": [
@@ -2865,7 +2097,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 159,
+      "order_index": 116,
       "page_end": 32,
       "page_start": 32,
       "referenced_articles": [
@@ -2883,7 +2115,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 160,
+      "order_index": 117,
       "page_end": 33,
       "page_start": 33,
       "referenced_articles": [
@@ -2901,7 +2133,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 161,
+      "order_index": 118,
       "page_end": 33,
       "page_start": 33,
       "referenced_articles": [
@@ -2919,7 +2151,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 162,
+      "order_index": 119,
       "page_end": 33,
       "page_start": 33,
       "referenced_articles": [
@@ -2937,7 +2169,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 163,
+      "order_index": 120,
       "page_end": 33,
       "page_start": 33,
       "referenced_articles": [
@@ -2955,13 +2187,13 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 164,
+      "order_index": 121,
       "page_end": 33,
       "page_start": 33,
       "referenced_articles": [
         "38.2"
       ],
-      "section_id": "extranet-7782#0164",
+      "section_id": "extranet-7782#38.2",
       "status": "active",
       "title": "Scoring Arrows"
     },
@@ -2973,7 +2205,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 165,
+      "order_index": 122,
       "page_end": 33,
       "page_start": 33,
       "referenced_articles": [
@@ -2991,7 +2223,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 166,
+      "order_index": 123,
       "page_end": 33,
       "page_start": 33,
       "referenced_articles": [
@@ -3009,7 +2241,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 167,
+      "order_index": 124,
       "page_end": 34,
       "page_start": 33,
       "referenced_articles": [
@@ -3027,7 +2259,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 168,
+      "order_index": 125,
       "page_end": 34,
       "page_start": 34,
       "referenced_articles": [
@@ -3045,7 +2277,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 169,
+      "order_index": 126,
       "page_end": 34,
       "page_start": 34,
       "referenced_articles": [
@@ -3064,7 +2296,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 170,
+      "order_index": 127,
       "page_end": 34,
       "page_start": 34,
       "referenced_articles": [
@@ -3082,7 +2314,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 171,
+      "order_index": 128,
       "page_end": 34,
       "page_start": 34,
       "referenced_articles": [
@@ -3100,7 +2332,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 172,
+      "order_index": 129,
       "page_end": 34,
       "page_start": 34,
       "referenced_articles": [
@@ -3118,7 +2350,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 173,
+      "order_index": 130,
       "page_end": 35,
       "page_start": 35,
       "referenced_articles": [
@@ -3136,7 +2368,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 174,
+      "order_index": 131,
       "page_end": 35,
       "page_start": 35,
       "referenced_articles": [
@@ -3154,7 +2386,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 175,
+      "order_index": 132,
       "page_end": 36,
       "page_start": 35,
       "referenced_articles": [
@@ -3172,7 +2404,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 176,
+      "order_index": 133,
       "page_end": 36,
       "page_start": 36,
       "referenced_articles": [
@@ -3190,7 +2422,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 177,
+      "order_index": 134,
       "page_end": 36,
       "page_start": 36,
       "referenced_articles": [
@@ -3208,7 +2440,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 178,
+      "order_index": 135,
       "page_end": 36,
       "page_start": 36,
       "referenced_articles": [
@@ -3226,13 +2458,13 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 179,
+      "order_index": 136,
       "page_end": 36,
       "page_start": 36,
       "referenced_articles": [
         "38.3"
       ],
-      "section_id": "extranet-7782#0179",
+      "section_id": "extranet-7782#38.3",
       "status": "active",
       "title": "Arrows Left Behind"
     },
@@ -3244,7 +2476,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 180,
+      "order_index": 137,
       "page_end": 36,
       "page_start": 36,
       "referenced_articles": [
@@ -3262,13 +2494,13 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 181,
+      "order_index": 138,
       "page_end": 36,
       "page_start": 36,
       "referenced_articles": [
         "38.4"
       ],
-      "section_id": "extranet-7782#0181",
+      "section_id": "extranet-7782#38.4",
       "status": "active",
       "title": "Scorecards"
     },
@@ -3280,7 +2512,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 182,
+      "order_index": 139,
       "page_end": 37,
       "page_start": 36,
       "referenced_articles": [
@@ -3298,13 +2530,13 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 183,
+      "order_index": 140,
       "page_end": 37,
       "page_start": 37,
       "referenced_articles": [
         "38.5"
       ],
-      "section_id": "extranet-7782#0183",
+      "section_id": "extranet-7782#38.5",
       "status": "active",
       "title": "Ties"
     },
@@ -3316,7 +2548,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 184,
+      "order_index": 141,
       "page_end": 38,
       "page_start": 37,
       "referenced_articles": [
@@ -3335,7 +2567,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 185,
+      "order_index": 142,
       "page_end": 38,
       "page_start": 38,
       "referenced_articles": [
@@ -3353,7 +2585,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 186,
+      "order_index": 143,
       "page_end": 38,
       "page_start": 38,
       "referenced_articles": [
@@ -3371,7 +2603,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 187,
+      "order_index": 144,
       "page_end": 38,
       "page_start": 38,
       "referenced_articles": [
@@ -3389,7 +2621,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 188,
+      "order_index": 145,
       "page_end": 39,
       "page_start": 38,
       "referenced_articles": [
@@ -3407,7 +2639,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 189,
+      "order_index": 146,
       "page_end": 39,
       "page_start": 39,
       "referenced_articles": [
@@ -3425,7 +2657,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 190,
+      "order_index": 147,
       "page_end": 39,
       "page_start": 39,
       "referenced_articles": [
@@ -3443,7 +2675,7 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 191,
+      "order_index": 148,
       "page_end": 39,
       "page_start": 39,
       "referenced_articles": [
@@ -3461,13 +2693,13 @@
       "chapter": "CHAPTER 38. SCORING",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 192,
+      "order_index": 149,
       "page_end": 40,
       "page_start": 39,
       "referenced_articles": [
         "38.6"
       ],
-      "section_id": "extranet-7782#0192",
+      "section_id": "extranet-7782#38.6",
       "status": "active",
       "title": "Ranking"
     },
@@ -3479,11 +2711,11 @@
       "chapter": "CHAPTER 39. CONSEQUENCES OF BREAKING RULES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 193,
+      "order_index": 150,
       "page_end": 41,
       "page_start": 41,
       "referenced_articles": [],
-      "section_id": "extranet-7782#0193",
+      "section_id": "extranet-7782#0150",
       "status": "active",
       "title": "CHAPTER 39. CONSEQUENCES OF BREAKING RULES"
     },
@@ -3495,14 +2727,14 @@
       "chapter": "CHAPTER 39. CONSEQUENCES OF BREAKING RULES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 194,
+      "order_index": 151,
       "page_end": 41,
       "page_start": 41,
       "referenced_articles": [
         "39.1",
         "Book 2, 3.6"
       ],
-      "section_id": "extranet-7782#0194",
+      "section_id": "extranet-7782#39.1",
       "status": "active",
       "title": "Eligibility"
     },
@@ -3514,13 +2746,13 @@
       "chapter": "CHAPTER 39. CONSEQUENCES OF BREAKING RULES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 195,
+      "order_index": 152,
       "page_end": 41,
       "page_start": 41,
       "referenced_articles": [
         "39.2"
       ],
-      "section_id": "extranet-7782#0195",
+      "section_id": "extranet-7782#39.2",
       "status": "active",
       "title": "Doping and Alcohol"
     },
@@ -3532,13 +2764,13 @@
       "chapter": "CHAPTER 39. CONSEQUENCES OF BREAKING RULES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 196,
+      "order_index": 153,
       "page_end": 42,
       "page_start": 41,
       "referenced_articles": [
         "39.3"
       ],
-      "section_id": "extranet-7782#0196",
+      "section_id": "extranet-7782#39.3",
       "status": "active",
       "title": "Losing the Score of an Arrow"
     },
@@ -3550,13 +2782,13 @@
       "chapter": "CHAPTER 39. CONSEQUENCES OF BREAKING RULES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 197,
+      "order_index": 154,
       "page_end": 42,
       "page_start": 42,
       "referenced_articles": [
         "39.4"
       ],
-      "section_id": "extranet-7782#0197",
+      "section_id": "extranet-7782#39.4",
       "status": "active",
       "title": "Warnings"
     },
@@ -3568,13 +2800,13 @@
       "chapter": "CHAPTER 39. CONSEQUENCES OF BREAKING RULES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 198,
+      "order_index": 155,
       "page_end": 43,
       "page_start": 42,
       "referenced_articles": [
         "39.5"
       ],
-      "section_id": "extranet-7782#0198",
+      "section_id": "extranet-7782#39.5",
       "status": "active",
       "title": "Disqualification"
     },
@@ -3586,13 +2818,13 @@
       "chapter": "CHAPTER 39. CONSEQUENCES OF BREAKING RULES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 199,
+      "order_index": 156,
       "page_end": 43,
       "page_start": 43,
       "referenced_articles": [
         "39.6"
       ],
-      "section_id": "extranet-7782#0199",
+      "section_id": "extranet-7782#39.6",
       "status": "active",
       "title": "Team Round Time penalties"
     },
@@ -3604,7 +2836,7 @@
       "chapter": "CHAPTER 39. CONSEQUENCES OF BREAKING RULES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 200,
+      "order_index": 157,
       "page_end": 43,
       "page_start": 43,
       "referenced_articles": [
@@ -3622,7 +2854,7 @@
       "chapter": "CHAPTER 39. CONSEQUENCES OF BREAKING RULES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 201,
+      "order_index": 158,
       "page_end": 43,
       "page_start": 43,
       "referenced_articles": [
@@ -3640,7 +2872,7 @@
       "chapter": "CHAPTER 39. CONSEQUENCES OF BREAKING RULES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 202,
+      "order_index": 159,
       "page_end": 43,
       "page_start": 43,
       "referenced_articles": [
@@ -3658,7 +2890,7 @@
       "chapter": "CHAPTER 40. PRACTICE",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 203,
+      "order_index": 160,
       "page_end": 44,
       "page_start": 44,
       "referenced_articles": [
@@ -3676,7 +2908,7 @@
       "chapter": "CHAPTER 40. PRACTICE",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 204,
+      "order_index": 161,
       "page_end": 44,
       "page_start": 44,
       "referenced_articles": [
@@ -3694,7 +2926,7 @@
       "chapter": "CHAPTER 40. PRACTICE",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 205,
+      "order_index": 162,
       "page_end": 44,
       "page_start": 44,
       "referenced_articles": [
@@ -3712,7 +2944,7 @@
       "chapter": "CHAPTER 40. PRACTICE",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 206,
+      "order_index": 163,
       "page_end": 44,
       "page_start": 44,
       "referenced_articles": [
@@ -3730,7 +2962,7 @@
       "chapter": "CHAPTER 40. PRACTICE",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 207,
+      "order_index": 164,
       "page_end": 44,
       "page_start": 44,
       "referenced_articles": [
@@ -3748,7 +2980,7 @@
       "chapter": "CHAPTER 40. PRACTICE",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 208,
+      "order_index": 165,
       "page_end": 44,
       "page_start": 44,
       "referenced_articles": [
@@ -3766,7 +2998,7 @@
       "chapter": "CHAPTER 41. QUESTIONS AND DISPUTES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 209,
+      "order_index": 166,
       "page_end": 45,
       "page_start": 45,
       "referenced_articles": [
@@ -3784,7 +3016,7 @@
       "chapter": "CHAPTER 41. QUESTIONS AND DISPUTES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 210,
+      "order_index": 167,
       "page_end": 45,
       "page_start": 45,
       "referenced_articles": [
@@ -3802,7 +3034,7 @@
       "chapter": "CHAPTER 41. QUESTIONS AND DISPUTES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 211,
+      "order_index": 168,
       "page_end": 45,
       "page_start": 45,
       "referenced_articles": [
@@ -3820,7 +3052,7 @@
       "chapter": "CHAPTER 41. QUESTIONS AND DISPUTES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 212,
+      "order_index": 169,
       "page_end": 45,
       "page_start": 45,
       "referenced_articles": [
@@ -3838,7 +3070,7 @@
       "chapter": "CHAPTER 41. QUESTIONS AND DISPUTES",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 213,
+      "order_index": 170,
       "page_end": 45,
       "page_start": 45,
       "referenced_articles": [
@@ -3856,7 +3088,7 @@
       "chapter": "CHAPTER 42. TEAM OFFICIALS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 214,
+      "order_index": 171,
       "page_end": 46,
       "page_start": 46,
       "referenced_articles": [
@@ -3874,7 +3106,7 @@
       "chapter": "CHAPTER 42. TEAM OFFICIALS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 215,
+      "order_index": 172,
       "page_end": 46,
       "page_start": 46,
       "referenced_articles": [
@@ -3892,7 +3124,7 @@
       "chapter": "CHAPTER 42. TEAM OFFICIALS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 216,
+      "order_index": 173,
       "page_end": 46,
       "page_start": 46,
       "referenced_articles": [
@@ -3910,7 +3142,7 @@
       "chapter": "CHAPTER 42. TEAM OFFICIALS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 217,
+      "order_index": 174,
       "page_end": 46,
       "page_start": 46,
       "referenced_articles": [
@@ -3928,7 +3160,7 @@
       "chapter": "CHAPTER 42. TEAM OFFICIALS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 218,
+      "order_index": 175,
       "page_end": 46,
       "page_start": 46,
       "referenced_articles": [
@@ -3946,7 +3178,7 @@
       "chapter": "CHAPTER 42. TEAM OFFICIALS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 219,
+      "order_index": 176,
       "page_end": 47,
       "page_start": 46,
       "referenced_articles": [
@@ -3964,7 +3196,7 @@
       "chapter": "CHAPTER 43. APPEALS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 220,
+      "order_index": 177,
       "page_end": 48,
       "page_start": 48,
       "referenced_articles": [
@@ -3983,7 +3215,7 @@
       "chapter": "CHAPTER 43. APPEALS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 221,
+      "order_index": 178,
       "page_end": 48,
       "page_start": 48,
       "referenced_articles": [
@@ -4001,7 +3233,7 @@
       "chapter": "CHAPTER 43. APPEALS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 222,
+      "order_index": 179,
       "page_end": 48,
       "page_start": 48,
       "referenced_articles": [
@@ -4020,13 +3252,13 @@
       "chapter": "CHAPTER 44. DRESS REGULATIONS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 223,
+      "order_index": 180,
       "page_end": 49,
       "page_start": 49,
       "referenced_articles": [
         "44.1"
       ],
-      "section_id": "extranet-7782#0223",
+      "section_id": "extranet-7782#44.1",
       "status": "active",
       "title": "Definitions"
     },
@@ -4038,7 +3270,7 @@
       "chapter": "CHAPTER 44. DRESS REGULATIONS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 224,
+      "order_index": 181,
       "page_end": 50,
       "page_start": 49,
       "referenced_articles": [
@@ -4056,7 +3288,7 @@
       "chapter": "CHAPTER 44. DRESS REGULATIONS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 225,
+      "order_index": 182,
       "page_end": 50,
       "page_start": 50,
       "referenced_articles": [
@@ -4074,7 +3306,7 @@
       "chapter": "CHAPTER 44. DRESS REGULATIONS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 226,
+      "order_index": 183,
       "page_end": 50,
       "page_start": 50,
       "referenced_articles": [
@@ -4092,7 +3324,7 @@
       "chapter": "CHAPTER 44. DRESS REGULATIONS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 227,
+      "order_index": 184,
       "page_end": 50,
       "page_start": 50,
       "referenced_articles": [
@@ -4110,7 +3342,7 @@
       "chapter": "CHAPTER 44. DRESS REGULATIONS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 228,
+      "order_index": 185,
       "page_end": 50,
       "page_start": 50,
       "referenced_articles": [
@@ -4128,13 +3360,13 @@
       "chapter": "CHAPTER 44. DRESS REGULATIONS",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 229,
+      "order_index": 186,
       "page_end": 51,
       "page_start": 51,
       "referenced_articles": [
         "44.2"
       ],
-      "section_id": "extranet-7782#0229",
+      "section_id": "extranet-7782#44.2",
       "status": "active",
       "title": "Advertising"
     },
@@ -4146,11 +3378,11 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 230,
+      "order_index": 187,
       "page_end": 52,
       "page_start": 52,
       "referenced_articles": [],
-      "section_id": "extranet-7782#0230",
+      "section_id": "extranet-7782#0187",
       "status": "active",
       "title": "CHAPTER 45. PARA ARCHERY CLASSIFICATION"
     },
@@ -4162,13 +3394,13 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 231,
+      "order_index": 188,
       "page_end": 52,
       "page_start": 52,
       "referenced_articles": [
         "45.1"
       ],
-      "section_id": "extranet-7782#0231",
+      "section_id": "extranet-7782#45.1",
       "status": "active",
       "title": "Classification Process"
     },
@@ -4180,7 +3412,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 232,
+      "order_index": 189,
       "page_end": 52,
       "page_start": 52,
       "referenced_articles": [
@@ -4198,13 +3430,13 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 233,
+      "order_index": 190,
       "page_end": 52,
       "page_start": 52,
       "referenced_articles": [
         "45.2"
       ],
-      "section_id": "extranet-7782#0233",
+      "section_id": "extranet-7782#45.2",
       "status": "active",
       "title": "Classification cards"
     },
@@ -4216,7 +3448,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 234,
+      "order_index": 191,
       "page_end": 52,
       "page_start": 52,
       "referenced_articles": [
@@ -4234,11 +3466,11 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 235,
+      "order_index": 192,
       "page_end": 54,
       "page_start": 53,
       "referenced_articles": [],
-      "section_id": "extranet-7782#0235",
+      "section_id": "extranet-7782#Appendix 1",
       "status": "active",
       "title": "AHTLETES’ EQUIPMENT"
     },
@@ -4250,11 +3482,11 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 236,
+      "order_index": 193,
       "page_end": 55,
       "page_start": 55,
       "referenced_articles": [],
-      "section_id": "extranet-7782#0236",
+      "section_id": "extranet-7782#Appendix 2",
       "status": "active",
       "title": "ADAPTIVE EQUIPMENT"
     },
@@ -4266,7 +3498,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 237,
+      "order_index": 194,
       "page_end": 55,
       "page_start": 55,
       "referenced_articles": [
@@ -4284,7 +3516,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 238,
+      "order_index": 195,
       "page_end": 55,
       "page_start": 55,
       "referenced_articles": [
@@ -4302,7 +3534,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 239,
+      "order_index": 196,
       "page_end": 55,
       "page_start": 55,
       "referenced_articles": [
@@ -4320,7 +3552,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 240,
+      "order_index": 197,
       "page_end": 55,
       "page_start": 55,
       "referenced_articles": [
@@ -4338,7 +3570,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 241,
+      "order_index": 198,
       "page_end": 56,
       "page_start": 56,
       "referenced_articles": [
@@ -4356,7 +3588,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 242,
+      "order_index": 199,
       "page_end": 56,
       "page_start": 56,
       "referenced_articles": [
@@ -4374,7 +3606,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 243,
+      "order_index": 200,
       "page_end": 56,
       "page_start": 56,
       "referenced_articles": [
@@ -4392,7 +3624,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 244,
+      "order_index": 201,
       "page_end": 56,
       "page_start": 56,
       "referenced_articles": [
@@ -4410,7 +3642,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 245,
+      "order_index": 202,
       "page_end": 57,
       "page_start": 57,
       "referenced_articles": [
@@ -4428,7 +3660,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 246,
+      "order_index": 203,
       "page_end": 57,
       "page_start": 57,
       "referenced_articles": [
@@ -4446,7 +3678,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 247,
+      "order_index": 204,
       "page_end": 57,
       "page_start": 57,
       "referenced_articles": [
@@ -4464,7 +3696,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 248,
+      "order_index": 205,
       "page_end": 57,
       "page_start": 57,
       "referenced_articles": [
@@ -4482,7 +3714,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 249,
+      "order_index": 206,
       "page_end": 57,
       "page_start": 57,
       "referenced_articles": [
@@ -4500,7 +3732,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 250,
+      "order_index": 207,
       "page_end": 57,
       "page_start": 57,
       "referenced_articles": [
@@ -4518,7 +3750,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 251,
+      "order_index": 208,
       "page_end": 57,
       "page_start": 57,
       "referenced_articles": [
@@ -4536,7 +3768,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 252,
+      "order_index": 209,
       "page_end": 58,
       "page_start": 58,
       "referenced_articles": [
@@ -4554,7 +3786,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 253,
+      "order_index": 210,
       "page_end": 58,
       "page_start": 58,
       "referenced_articles": [
@@ -4572,7 +3804,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 254,
+      "order_index": 211,
       "page_end": 58,
       "page_start": 58,
       "referenced_articles": [
@@ -4590,7 +3822,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 255,
+      "order_index": 212,
       "page_end": 58,
       "page_start": 58,
       "referenced_articles": [
@@ -4608,7 +3840,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 256,
+      "order_index": 213,
       "page_end": 58,
       "page_start": 58,
       "referenced_articles": [
@@ -4626,7 +3858,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 257,
+      "order_index": 214,
       "page_end": 58,
       "page_start": 58,
       "referenced_articles": [
@@ -4644,7 +3876,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 258,
+      "order_index": 215,
       "page_end": 58,
       "page_start": 58,
       "referenced_articles": [
@@ -4662,7 +3894,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 259,
+      "order_index": 216,
       "page_end": 59,
       "page_start": 58,
       "referenced_articles": [
@@ -4680,7 +3912,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 260,
+      "order_index": 217,
       "page_end": 59,
       "page_start": 59,
       "referenced_articles": [
@@ -4698,7 +3930,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 261,
+      "order_index": 218,
       "page_end": 59,
       "page_start": 59,
       "referenced_articles": [
@@ -4716,7 +3948,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 262,
+      "order_index": 219,
       "page_end": 59,
       "page_start": 59,
       "referenced_articles": [
@@ -4734,7 +3966,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 263,
+      "order_index": 220,
       "page_end": 59,
       "page_start": 59,
       "referenced_articles": [
@@ -4752,7 +3984,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 264,
+      "order_index": 221,
       "page_end": 59,
       "page_start": 59,
       "referenced_articles": [
@@ -4770,7 +4002,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 265,
+      "order_index": 222,
       "page_end": 59,
       "page_start": 59,
       "referenced_articles": [
@@ -4788,7 +4020,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 266,
+      "order_index": 223,
       "page_end": 59,
       "page_start": 59,
       "referenced_articles": [
@@ -4806,7 +4038,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 267,
+      "order_index": 224,
       "page_end": 60,
       "page_start": 59,
       "referenced_articles": [
@@ -4824,7 +4056,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 268,
+      "order_index": 225,
       "page_end": 60,
       "page_start": 60,
       "referenced_articles": [
@@ -4842,7 +4074,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 269,
+      "order_index": 226,
       "page_end": 60,
       "page_start": 60,
       "referenced_articles": [
@@ -4860,7 +4092,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 270,
+      "order_index": 227,
       "page_end": 60,
       "page_start": 60,
       "referenced_articles": [
@@ -4878,7 +4110,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 271,
+      "order_index": 228,
       "page_end": 60,
       "page_start": 60,
       "referenced_articles": [
@@ -4896,7 +4128,7 @@
       "chapter": "CHAPTER 45. PARA ARCHERY CLASSIFICATION",
       "doc_id": "extranet-7782",
       "language": "en",
-      "order_index": 272,
+      "order_index": 229,
       "page_end": 60,
       "page_start": 60,
       "referenced_articles": [
